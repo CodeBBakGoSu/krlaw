@@ -102,41 +102,11 @@ namespace KrLaw.LogicFindings
 
 open KrLaw.Gen KrLaw.Logic
 
-theorem f_L00001 :
-    penaltyWithoutRule normAct000202 n000202 (5400, 0) (4000, 2) = true := by decide +kernel
-
 theorem f_L00002 :
     penaltyWithoutRule normAct000534 n000534 (2700, 0) (1400, 4) = true := by decide +kernel
 
-theorem f_L00003 :
-    penaltyWithoutRule normAct001466 n001466 (5700, 1) (3500, 1) = true := by decide +kernel
-
-theorem f_L00004 :
-    penaltyWithoutRule normAct001466 n001466 (6000, 0) (3500, 2) = true := by decide +kernel
-
-theorem f_L00005 :
-    penaltyWithoutRule normAct001466 n001466 (6100, 0) (3600, 2) = true := by decide +kernel
-
-theorem f_L00006 :
-    penaltyWithoutRule normAct001466 n001466 (7000, 3) (3600, 2) = true := by decide +kernel
-
-theorem f_L00007 :
-    penaltyWithoutRule normAct001466 n001466 (7000, 4) (3000, 3) = true := by decide +kernel
-
-theorem f_L00008 :
-    penaltyWithoutRule normAct001466 n001466 (7000, 4) (3700, 2) = true := by decide +kernel
-
-theorem f_L00009 :
-    penaltyWithoutRule normAct001539 n001539 (3900, 5) (2404, 1) = true := by decide +kernel
-
 theorem f_L00010 :
     penaltyOnDeleted normAct001539 n001539 (4000, 1) (1805, 3) = true := by decide +kernel
-
-theorem f_L00011 :
-    penaltyWithoutRule normAct001539 n001539 (4000, 1) (2206, 3) = true := by decide +kernel
-
-theorem f_L00012 :
-    penaltyWithoutRule normAct001539 n001539 (4000, 2) (3400, 2) = true := by decide +kernel
 
 theorem f_L00013 :
     penaltyWithoutRule normAct001556 n001556 (4200, 3) (1600, 0) = true := by decide +kernel
@@ -177,44 +147,17 @@ theorem f_L00024 :
 theorem f_L00025 :
     penaltyWithoutRule normAct001556 n001556 (27700, 7) (8900, 5) = true := by decide +kernel
 
-theorem f_L00026 :
-    penaltyWithoutRule normAct001563 n001563 (9800, 4) (9800, 9) = true := by decide +kernel
-
-theorem f_L00027 :
-    penaltyWithoutRule normAct001563 n001563 (9800, 4) (9800, 11) = true := by decide +kernel
-
-theorem f_L00028 :
-    penaltyWithoutRule normAct001563 n001563 (9800, 4) (9800, 12) = true := by decide +kernel
-
 theorem f_L00029 :
     penaltyOnDeleted normAct001563 n001563 (9803, 5) (9800, 2) = true := by decide +kernel
 
 theorem f_L00030 :
     penaltyOnDeleted normAct001563 n001563 (9803, 5) (9800, 3) = true := by decide +kernel
 
-theorem f_L00031 :
-    penaltyWithoutRule normAct001571 n001571 (6000, 3) (4600, 3) = true := by decide +kernel
-
-theorem f_L00032 :
-    penaltyWithoutRule normAct001571 n001571 (6000, 5) (4600, 3) = true := by decide +kernel
-
-theorem f_L00033 :
-    penaltyWithoutRule normAct001571 n001571 (6000, 7) (3900, 1) = true := by decide +kernel
-
 theorem f_L00034 :
     penaltyWithoutRule normAct001571 n001571 (6802, 2) (3602, 1) = true := by decide +kernel
 
 theorem f_L00035 :
     penaltyWithoutRule normAct001571 n001571 (6802, 2) (3602, 2) = true := by decide +kernel
-
-theorem f_L00036 :
-    penaltyWithoutRule normAct001571 n001571 (6802, 2) (6300, 3) = true := by decide +kernel
-
-theorem f_L00037 :
-    penaltyWithoutRule normAct001571 n001571 (6802, 2) (6300, 7) = true := by decide +kernel
-
-theorem f_L00038 :
-    penaltyWithoutRule normAct001571 n001571 (6900, 2) (6900, 1) = true := by decide +kernel
 
 theorem f_L00039 :
     penaltyWithoutRule normAct001584 n001584 (3000, 5) (3000, 1) = true := by decide +kernel
@@ -225,12 +168,6 @@ theorem f_L00040 :
 theorem f_L00041 :
     penaltyWithoutRule normAct001584 n001584 (3000, 7) (3000, 1) = true := by decide +kernel
 
-theorem f_L00042 :
-    penaltyWithoutRule normAct001584 n001584 (8603, 6) (8603, 3) = true := by decide +kernel
-
-theorem f_L00043 :
-    penaltyWithoutRule normAct001584 n001584 (8603, 6) (8603, 4) = true := by decide +kernel
-
 theorem f_L00044 :
     penaltyWithoutRule normAct001584 n001584 (10009, 1) (10005, 1) = true := by decide +kernel
 
@@ -240,23 +177,11 @@ theorem f_L00045 :
 theorem f_L00046 :
     penaltyWithoutRule normAct001584 n001584 (10009, 1) (10005, 3) = true := by decide +kernel
 
-theorem f_L00047 :
-    penaltyWithoutRule normAct001584 n001584 (10500, 2) (10500, 1) = true := by decide +kernel
-
 theorem f_L00048 :
     penaltyWithoutRule normAct001584 n001584 (10602, 16) (10602, 1) = true := by decide +kernel
 
 theorem f_L00049 :
     penaltyWithoutRule normAct001584 n001584 (10602, 21) (10602, 1) = true := by decide +kernel
-
-theorem f_L00050 :
-    penaltyWithoutRule normAct001584 n001584 (10603, 8) (10603, 1) = true := by decide +kernel
-
-theorem f_L00051 :
-    penaltyWithoutRule normAct001584 n001584 (10603, 8) (10603, 2) = true := by decide +kernel
-
-theorem f_L00052 :
-    penaltyWithoutRule normAct001584 n001584 (10902, 3) (10902, 1) = true := by decide +kernel
 
 theorem f_L00053 :
     penaltyWithoutRule normAct001584 n001584 (10902, 3) (10902, 2) = true := by decide +kernel
@@ -266,12 +191,6 @@ theorem f_L00054 :
 
 theorem f_L00055 :
     penaltyWithoutRule normAct001584 n001584 (11103, 7) (11103, 1) = true := by decide +kernel
-
-theorem f_L00056 :
-    penaltyWithoutRule normAct001584 n001584 (11105, 3) (11105, 1) = true := by decide +kernel
-
-theorem f_L00057 :
-    penaltyWithoutRule normAct001584 n001584 (11105, 4) (11105, 1) = true := by decide +kernel
 
 theorem f_L00058 :
     penaltyWithoutRule normAct001584 n001584 (11300, 1) (10602, 1) = true := by decide +kernel
@@ -342,62 +261,8 @@ theorem f_L00079 :
 theorem f_L00080 :
     penaltyWithoutRule normAct001584 n001584 (12134, 3) (12134, 2) = true := by decide +kernel
 
-theorem f_L00081 :
-    penaltyWithoutRule normAct001584 n001584 (12605, 2) (12605, 1) = true := by decide +kernel
-
 theorem f_L00082 :
     penaltyWithoutRule normAct001584 n001584 (12607, 11) (12607, 9) = true := by decide +kernel
-
-theorem f_L00083 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (1200, 1) = true := by decide +kernel
-
-theorem f_L00084 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (1200, 3) = true := by decide +kernel
-
-theorem f_L00085 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (3200, 4) = true := by decide +kernel
-
-theorem f_L00086 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (6200, 4) = true := by decide +kernel
-
-theorem f_L00087 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (6300, 1) = true := by decide +kernel
-
-theorem f_L00088 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (6302, 1) = true := by decide +kernel
-
-theorem f_L00089 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (8506, 1) = true := by decide +kernel
-
-theorem f_L00090 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (8506, 2) = true := by decide +kernel
-
-theorem f_L00091 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (9909, 2) = true := by decide +kernel
-
-theorem f_L00092 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (9911, 1) = true := by decide +kernel
-
-theorem f_L00093 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (10424, 1) = true := by decide +kernel
-
-theorem f_L00094 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12109, 2) = true := by decide +kernel
-
-theorem f_L00095 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12117, 2) = true := by decide +kernel
-
-theorem f_L00096 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12120, 2) = true := by decide +kernel
-
-theorem f_L00097 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12121, 2) = true := by decide +kernel
-
-theorem f_L00098 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12122, 2) = true := by decide +kernel
-
-theorem f_L00099 :
-    penaltyWithoutRule normAct001584 n001584 (12800, 3) (12133, 2) = true := by decide +kernel
 
 theorem f_L00100 :
     penaltyWithoutRule normAct001584 n001584 (12800, 4) (1200, 1) = true := by decide +kernel
@@ -468,207 +333,6 @@ theorem f_L00121 :
 theorem f_L00122 :
     penaltyWithoutRule normAct001671 n001671 (15100, 1) (7600, 5) = true := by decide +kernel
 
-theorem f_L00123 :
-    penaltyWithoutRule normAct001707 n001707 (9302, 2) (1200, 2) = true := by decide +kernel
-
-theorem f_L00124 :
-    penaltyWithoutRule normAct001707 n001707 (9303, 0) (1200, 2) = true := by decide +kernel
-
-theorem f_L00125 :
-    penaltyWithoutRule normAct001707 n001707 (9400, 0) (1402, 3) = true := by decide +kernel
-
-theorem f_L00126 :
-    penaltyWithoutRule normAct001707 n001707 (9400, 0) (2800, 2) = true := by decide +kernel
-
-theorem f_L00127 :
-    penaltyWithoutRule normAct001707 n001707 (9400, 0) (7000, 1) = true := by decide +kernel
-
-theorem f_L00128 :
-    penaltyWithoutRule normAct001707 n001707 (9500, 0) (1500, 2) = true := by decide +kernel
-
-theorem f_L00129 :
-    penaltyWithoutRule normAct001707 n001707 (9500, 0) (1600, 2) = true := by decide +kernel
-
-theorem f_L00130 :
-    penaltyWithoutRule normAct001707 n001707 (9500, 0) (1602, 2) = true := by decide +kernel
-
-theorem f_L00131 :
-    penaltyWithoutRule normAct001707 n001707 (9500, 0) (6303, 2) = true := by decide +kernel
-
-theorem f_L00132 :
-    penaltyWithoutRule normAct001707 n001707 (9600, 0) (7000, 1) = true := by decide +kernel
-
-theorem f_L00133 :
-    penaltyWithoutRule normAct001707 n001707 (9700, 0) (7000, 1) = true := by decide +kernel
-
-theorem f_L00134 :
-    penaltyWithoutRule normAct001707 n001707 (10000, 1) (7000, 1) = true := by decide +kernel
-
-theorem f_L00135 :
-    penaltyWithoutRule normAct001708 n001708 (5827, 0) (5830, 0) = true := by decide +kernel
-
-theorem f_L00136 :
-    penaltyWithoutRule normAct001708 n001708 (10900, 0) (5700, 0) = true := by decide +kernel
-
-theorem f_L00137 :
-    penaltyWithoutRule normAct001708 n001708 (10900, 0) (5816, 0) = true := by decide +kernel
-
-theorem f_L00138 :
-    penaltyWithoutRule normAct001708 n001708 (10900, 0) (5830, 0) = true := by decide +kernel
-
-theorem f_L00139 :
-    penaltyWithoutRule normAct001708 n001708 (11200, 0) (5700, 0) = true := by decide +kernel
-
-theorem f_L00140 :
-    penaltyWithoutRule normAct001708 n001708 (11200, 0) (5816, 0) = true := by decide +kernel
-
-theorem f_L00141 :
-    penaltyWithoutRule normAct001708 n001708 (11200, 0) (5830, 0) = true := by decide +kernel
-
-theorem f_L00142 :
-    penaltyWithoutRule normAct001708 n001708 (11300, 0) (3102, 2) = true := by decide +kernel
-
-theorem f_L00143 :
-    penaltyWithoutRule normAct001708 n001708 (11300, 0) (5700, 0) = true := by decide +kernel
-
-theorem f_L00144 :
-    penaltyWithoutRule normAct001708 n001708 (11300, 0) (5816, 0) = true := by decide +kernel
-
-theorem f_L00145 :
-    penaltyWithoutRule normAct001708 n001708 (11300, 0) (5830, 0) = true := by decide +kernel
-
-theorem f_L00146 :
-    penaltyWithoutRule normAct001708 n001708 (11600, 0) (5700, 0) = true := by decide +kernel
-
-theorem f_L00147 :
-    penaltyWithoutRule normAct001708 n001708 (11600, 0) (5816, 0) = true := by decide +kernel
-
-theorem f_L00148 :
-    penaltyWithoutRule normAct001708 n001708 (11600, 0) (5830, 0) = true := by decide +kernel
-
-theorem f_L00149 :
-    penaltyWithoutRule normAct001708 n001708 (11700, 2) (5700, 0) = true := by decide +kernel
-
-theorem f_L00150 :
-    penaltyWithoutRule normAct001708 n001708 (11700, 2) (5816, 0) = true := by decide +kernel
-
-theorem f_L00151 :
-    penaltyWithoutRule normAct001708 n001708 (11700, 2) (5830, 0) = true := by decide +kernel
-
-theorem f_L00152 :
-    penaltyWithoutRule normAct001725 n001725 (24100, 1) (21817, 9) = true := by decide +kernel
-
-theorem f_L00153 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (7200, 4) = true := by decide +kernel
-
-theorem f_L00154 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (7300, 4) = true := by decide +kernel
-
-theorem f_L00155 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (7400, 2) = true := by decide +kernel
-
-theorem f_L00156 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (8100, 8) = true := by decide +kernel
-
-theorem f_L00157 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (8200, 4) = true := by decide +kernel
-
-theorem f_L00158 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (13702, 6) = true := by decide +kernel
-
-theorem f_L00159 :
-    penaltyWithoutRule normAct001725 n001725 (25200, 4) (8203, 2) = true := by decide +kernel
-
-theorem f_L00160 :
-    penaltyWithoutRule normAct001725 n001725 (25500, 1) (6800, 3) = true := by decide +kernel
-
-theorem f_L00161 :
-    penaltyWithoutRule normAct001725 n001725 (25500, 1) (8200, 4) = true := by decide +kernel
-
-theorem f_L00162 :
-    penaltyWithoutRule normAct001725 n001725 (25500, 2) (6500, 2) = true := by decide +kernel
-
-theorem f_L00163 :
-    penaltyWithoutRule normAct001725 n001725 (25500, 2) (6600, 3) = true := by decide +kernel
-
-theorem f_L00164 :
-    penaltyWithoutRule normAct001725 n001725 (25500, 2) (6600, 4) = true := by decide +kernel
-
-theorem f_L00165 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 1) (10802, 5) = true := by decide +kernel
-
-theorem f_L00166 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 2) (803, 6) = true := by decide +kernel
-
-theorem f_L00167 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 3) (10802, 5) = true := by decide +kernel
-
-theorem f_L00168 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 3) (21809, 3) = true := by decide +kernel
-
-theorem f_L00169 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 3) (11100, 4) = true := by decide +kernel
-
-theorem f_L00170 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 3) (16200, 5) = true := by decide +kernel
-
-theorem f_L00171 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 3) (21817, 9) = true := by decide +kernel
-
-theorem f_L00172 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 4) (13800, 6) = true := by decide +kernel
-
-theorem f_L00173 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 4) (13802, 5) = true := by decide +kernel
-
-theorem f_L00174 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 5) (6102, 7) = true := by decide +kernel
-
-theorem f_L00175 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 5) (6500, 13) = true := by decide +kernel
-
-theorem f_L00176 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 5) (6600, 8) = true := by decide +kernel
-
-theorem f_L00177 :
-    penaltyWithoutRule normAct001725 n001725 (25600, 5) (808, 11) = true := by decide +kernel
-
-theorem f_L00178 :
-    penaltyWithoutRule normAct001725 n001725 (25700, 1) (8200, 4) = true := by decide +kernel
-
-theorem f_L00179 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 4) (14800, 4) = true := by decide +kernel
-
-theorem f_L00180 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 4) (17300, 3) = true := by decide +kernel
-
-theorem f_L00181 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 6) (7400, 2) = true := by decide +kernel
-
-theorem f_L00182 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 6) (7300, 2) = true := by decide +kernel
-
-theorem f_L00183 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 6) (808, 11) = true := by decide +kernel
-
-theorem f_L00184 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 7) (14800, 4) = true := by decide +kernel
-
-theorem f_L00185 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 8) (17400, 2) = true := by decide +kernel
-
-theorem f_L00186 :
-    penaltyWithoutRule normAct001725 n001725 (26100, 8) (808, 11) = true := by decide +kernel
-
-theorem f_L00187 :
-    penaltyWithoutRule normAct001737 n001737 (11300, 1) (3400, 2) = true := by decide +kernel
-
-theorem f_L00188 :
-    penaltyWithoutRule normAct001744 n001744 (3500, 1) (800, 6) = true := by decide +kernel
-
-theorem f_L00189 :
-    penaltyWithoutRule normAct001744 n001744 (4811, 0) (4810, 6) = true := by decide +kernel
-
 theorem f_L00190 :
     penaltyWithoutRule normAct001744 n001744 (8200, 0) (300, 1) = true := by decide +kernel
 
@@ -681,92 +345,11 @@ theorem f_L00192 :
 theorem f_L00193 :
     penaltyWithoutRule normAct001748 n001748 (7000, 2) (2600, 6) = true := by decide +kernel
 
-theorem f_L00194 :
-    penaltyWithoutRule normAct001748 n001748 (7000, 2) (2602, 0) = true := by decide +kernel
-
 theorem f_L00195 :
     penaltyWithoutRule normAct001749 n001749 (9000, 0) (200, 0) = true := by decide +kernel
 
-theorem f_L00196 :
-    penaltyWithoutRule normAct001749 n001749 (9000, 0) (3500, 0) = true := by decide +kernel
-
-theorem f_L00197 :
-    penaltyWithoutRule normAct001749 n001749 (9000, 0) (4909, 0) = true := by decide +kernel
-
-theorem f_L00198 :
-    penaltyWithoutRule normAct001749 n001749 (9000, 0) (4916, 0) = true := by decide +kernel
-
-theorem f_L00199 :
-    penaltyWithoutRule normAct001749 n001749 (9200, 0) (4909, 0) = true := by decide +kernel
-
-theorem f_L00200 :
-    penaltyWithoutRule normAct001749 n001749 (9200, 0) (4916, 0) = true := by decide +kernel
-
-theorem f_L00201 :
-    penaltyWithoutRule normAct001749 n001749 (9200, 0) (3500, 0) = true := by decide +kernel
-
-theorem f_L00202 :
-    penaltyWithoutRule normAct001749 n001749 (9200, 0) (4800, 0) = true := by decide +kernel
-
-theorem f_L00203 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 1) (3500, 0) = true := by decide +kernel
-
-theorem f_L00204 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 1) (4800, 0) = true := by decide +kernel
-
-theorem f_L00205 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 1) (4909, 0) = true := by decide +kernel
-
-theorem f_L00206 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 1) (6000, 2) = true := by decide +kernel
-
-theorem f_L00207 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 2) (4909, 0) = true := by decide +kernel
-
-theorem f_L00208 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 2) (6000, 2) = true := by decide +kernel
-
-theorem f_L00209 :
-    penaltyWithoutRule normAct001749 n001749 (9400, 3) (4909, 0) = true := by decide +kernel
-
-theorem f_L00210 :
-    penaltyWithoutRule normAct001773 n001773 (9000, 0) (4500, 5) = true := by decide +kernel
-
 theorem f_L00211 :
     penaltyWithoutRule normAct001774 n001774 (3600, 0) (1500, 2) = true := by decide +kernel
-
-theorem f_L00212 :
-    penaltyWithoutRule normAct001783 n001783 (9300, 1) (4200, 5) = true := by decide +kernel
-
-theorem f_L00213 :
-    penaltyWithoutRule normAct001783 n001783 (9300, 1) (6600, 0) = true := by decide +kernel
-
-theorem f_L00214 :
-    penaltyWithoutRule normAct001783 n001783 (9400, 1) (4200, 5) = true := by decide +kernel
-
-theorem f_L00215 :
-    penaltyWithoutRule normAct001783 n001783 (9400, 1) (4406, 1) = true := by decide +kernel
-
-theorem f_L00216 :
-    penaltyWithoutRule normAct001783 n001783 (9400, 1) (6600, 0) = true := by decide +kernel
-
-theorem f_L00217 :
-    penaltyWithoutRule normAct001783 n001783 (9500, 1) (4200, 5) = true := by decide +kernel
-
-theorem f_L00218 :
-    penaltyWithoutRule normAct001783 n001783 (9500, 1) (4406, 1) = true := by decide +kernel
-
-theorem f_L00219 :
-    penaltyWithoutRule normAct001783 n001783 (9500, 1) (6600, 0) = true := by decide +kernel
-
-theorem f_L00220 :
-    penaltyWithoutRule normAct001783 n001783 (9600, 0) (4200, 5) = true := by decide +kernel
-
-theorem f_L00221 :
-    penaltyWithoutRule normAct001783 n001783 (9600, 0) (6600, 0) = true := by decide +kernel
-
-theorem f_L00222 :
-    penaltyWithoutRule normAct001783 n001783 (9600, 0) (4406, 1) = true := by decide +kernel
 
 theorem f_L00223 :
     penaltyWithoutRule normAct001783 n001783 (9600, 0) (7200, 4) = true := by decide +kernel
@@ -774,44 +357,11 @@ theorem f_L00223 :
 theorem f_L00224 :
     penaltyOnDeleted normAct001783 n001783 (9700, 0) (9402, 0) = true := by decide +kernel
 
-theorem f_L00225 :
-    penaltyWithoutRule normAct001783 n001783 (9800, 1) (4200, 5) = true := by decide +kernel
-
-theorem f_L00226 :
-    penaltyWithoutRule normAct001783 n001783 (9800, 1) (4406, 2) = true := by decide +kernel
-
-theorem f_L00227 :
-    penaltyWithoutRule normAct001783 n001783 (9800, 1) (4406, 1) = true := by decide +kernel
-
-theorem f_L00228 :
-    penaltyWithoutRule normAct001788 n001788 (7900, 2) (7900, 1) = true := by decide +kernel
-
-theorem f_L00229 :
-    penaltyWithoutRule normAct001808 n001808 (8100, 0) (2800, 0) = true := by decide +kernel
-
-theorem f_L00230 :
-    penaltyWithoutRule normAct001808 n001808 (8200, 1) (2800, 0) = true := by decide +kernel
-
-theorem f_L00231 :
-    penaltyWithoutRule normAct001821 n001821 (11700, 3) (7300, 3) = true := by decide +kernel
-
-theorem f_L00232 :
-    penaltyWithoutRule normAct001973 n001973 (4800, 2) (2300, 2) = true := by decide +kernel
-
 theorem f_L00233 :
     penaltyWithoutRule normAct001983 n001983 (5900, 1) (4900, 0) = true := by decide +kernel
 
 theorem f_L00234 :
     penaltyWithoutRule normAct002044 n002044 (1502, 1) (200, 0) = true := by decide +kernel
-
-theorem f_L00235 :
-    penaltyWithoutRule normAct009205 n009205 (5100, 0) (902, 6) = true := by decide +kernel
-
-theorem f_L00236 :
-    penaltyWithoutRule normAct009205 n009205 (5100, 0) (1900, 4) = true := by decide +kernel
-
-theorem f_L00237 :
-    penaltyWithoutRule normAct009930 n009930 (64900, 0) (8800, 0) = true := by decide +kernel
 
 theorem f_L00238 :
     penaltyWithoutRule normAct009930 n009930 (66000, 3) (25100, 0) = true := by decide +kernel
@@ -822,9 +372,6 @@ theorem f_L00239 :
 theorem f_L00240 :
     penaltyWithoutRule normAct009930 n009930 (66000, 3) (62500, 0) = true := by decide +kernel
 
-theorem f_L00241 :
-    penaltyWithoutRule normAct009930 n009930 (66000, 4) (32000, 0) = true := by decide +kernel
-
 theorem f_L00242 :
     penaltyOnDeleted normAct010005 n010005 (7800, 0) (7400, 3) = true := by decide +kernel
 
@@ -834,77 +381,11 @@ theorem f_L00243 :
 theorem f_L00244 :
     penaltyOnDeleted normAct010162 n010162 (46900, 6) (1800, 0) = true := by decide +kernel
 
-theorem f_L00245 :
-    penaltyWithoutRule normAct010162 n010162 (48000, 2) (38300, 2) = true := by decide +kernel
-
-theorem f_L00246 :
-    penaltyWithoutRule normAct010162 n010162 (48000, 5) (20200, 1) = true := by decide +kernel
-
 theorem f_L00247 :
     penaltyWithoutRule normAct010162 n010162 (48100, 3) (48100, 1) = true := by decide +kernel
 
 theorem f_L00248 :
     penaltyOnDeleted normAct010379 n010379 (13200, 4) (7600, 5) = true := by decide +kernel
-
-theorem f_L00249 :
-    penaltyWithoutRule normAct010513 n010513 (16518, 0) (16504, 4) = true := by decide +kernel
-
-theorem f_L00250 :
-    penaltyWithoutRule normAct010513 n010513 (24909, 3) (19900, 5) = true := by decide +kernel
-
-theorem f_L00251 :
-    penaltyWithoutRule normAct010513 n010513 (25300, 1) (18200, 2) = true := by decide +kernel
-
-theorem f_L00252 :
-    penaltyWithoutRule normAct010513 n010513 (25300, 3) (19900, 5) = true := by decide +kernel
-
-theorem f_L00253 :
-    penaltyWithoutRule normAct010513 n010513 (25300, 4) (18202, 2) = true := by decide +kernel
-
-theorem f_L00254 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (4200, 10) = true := by decide +kernel
-
-theorem f_L00255 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (5200, 6) = true := by decide +kernel
-
-theorem f_L00256 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (19900, 5) = true := by decide +kernel
-
-theorem f_L00257 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (25500, 0) = true := by decide +kernel
-
-theorem f_L00258 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (26000, 0) = true := by decide +kernel
-
-theorem f_L00259 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (26500, 0) = true := by decide +kernel
-
-theorem f_L00260 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (28900, 0) = true := by decide +kernel
-
-theorem f_L00261 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (30400, 0) = true := by decide +kernel
-
-theorem f_L00262 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (32317, 0) = true := by decide +kernel
-
-theorem f_L00263 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (32800, 0) = true := by decide +kernel
-
-theorem f_L00264 :
-    penaltyWithoutRule normAct010513 n010513 (42800, 4) (36700, 0) = true := by decide +kernel
-
-theorem f_L00265 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (35000, 0) = true := by decide +kernel
-
-theorem f_L00266 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (4200, 10) = true := by decide +kernel
-
-theorem f_L00267 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (5200, 6) = true := by decide +kernel
-
-theorem f_L00268 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (30400, 0) = true := by decide +kernel
 
 theorem f_L00269 :
     penaltyWithoutRule normAct010513 n010513 (44400, 0) (400, 1) = true := by decide +kernel
@@ -918,288 +399,6 @@ theorem f_L00271 :
 theorem f_L00272 :
     penaltyWithoutRule normAct010513 n010513 (44400, 0) (400, 5) = true := by decide +kernel
 
-theorem f_L00273 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (19900, 5) = true := by decide +kernel
-
-theorem f_L00274 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (25500, 0) = true := by decide +kernel
-
-theorem f_L00275 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (26000, 0) = true := by decide +kernel
-
-theorem f_L00276 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (26500, 0) = true := by decide +kernel
-
-theorem f_L00277 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (28900, 0) = true := by decide +kernel
-
-theorem f_L00278 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (32317, 0) = true := by decide +kernel
-
-theorem f_L00279 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (32800, 0) = true := by decide +kernel
-
-theorem f_L00280 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (36700, 0) = true := by decide +kernel
-
-theorem f_L00281 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (18600, 2) = true := by decide +kernel
-
-theorem f_L00282 :
-    penaltyWithoutRule normAct010513 n010513 (44400, 0) (11200, 5) = true := by decide +kernel
-
-theorem f_L00283 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (4200, 10) = true := by decide +kernel
-
-theorem f_L00284 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (5200, 6) = true := by decide +kernel
-
-theorem f_L00285 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (19900, 5) = true := by decide +kernel
-
-theorem f_L00286 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (25500, 0) = true := by decide +kernel
-
-theorem f_L00287 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (26000, 0) = true := by decide +kernel
-
-theorem f_L00288 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (26500, 0) = true := by decide +kernel
-
-theorem f_L00289 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (28900, 0) = true := by decide +kernel
-
-theorem f_L00290 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (30400, 0) = true := by decide +kernel
-
-theorem f_L00291 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (32317, 0) = true := by decide +kernel
-
-theorem f_L00292 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (32800, 0) = true := by decide +kernel
-
-theorem f_L00293 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (36700, 0) = true := by decide +kernel
-
-theorem f_L00294 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (33514, 0) = true := by decide +kernel
-
-theorem f_L00295 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (38300, 3) = true := by decide +kernel
-
-theorem f_L00296 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (44100, 0) = true := by decide +kernel
-
-theorem f_L00297 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (18600, 2) = true := by decide +kernel
-
-theorem f_L00298 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (27900, 3) = true := by decide +kernel
-
-theorem f_L00299 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (25100, 2) = true := by decide +kernel
-
-theorem f_L00300 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (34100, 1) = true := by decide +kernel
-
-theorem f_L00301 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (7800, 6) = true := by decide +kernel
-
-theorem f_L00302 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (35700, 2) = true := by decide +kernel
-
-theorem f_L00303 :
-    penaltyWithoutRule normAct010513 n010513 (44500, 0) (36100, 0) = true := by decide +kernel
-
-theorem f_L00304 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (25500, 0) = true := by decide +kernel
-
-theorem f_L00305 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (18600, 2) = true := by decide +kernel
-
-theorem f_L00306 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (11700, 0) = true := by decide +kernel
-
-theorem f_L00307 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (16900, 3) = true := by decide +kernel
-
-theorem f_L00308 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (21100, 2) = true := by decide +kernel
-
-theorem f_L00309 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (21600, 3) = true := by decide +kernel
-
-theorem f_L00310 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (21706, 2) = true := by decide +kernel
-
-theorem f_L00311 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (22700, 3) = true := by decide +kernel
-
-theorem f_L00312 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (24913, 5) = true := by decide +kernel
-
-theorem f_L00313 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (36100, 0) = true := by decide +kernel
-
-theorem f_L00314 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (33514, 0) = true := by decide +kernel
-
-theorem f_L00315 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (35000, 0) = true := by decide +kernel
-
-theorem f_L00316 :
-    penaltyWithoutRule normAct010513 n010513 (44600, 0) (36700, 0) = true := by decide +kernel
-
-theorem f_L00317 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (33514, 0) = true := by decide +kernel
-
-theorem f_L00318 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (35000, 0) = true := by decide +kernel
-
-theorem f_L00319 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (35700, 2) = true := by decide +kernel
-
-theorem f_L00320 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (36100, 0) = true := by decide +kernel
-
-theorem f_L00321 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (25200, 2) = true := by decide +kernel
-
-theorem f_L00322 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (25600, 2) = true := by decide +kernel
-
-theorem f_L00323 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (26100, 2) = true := by decide +kernel
-
-theorem f_L00324 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (26600, 2) = true := by decide +kernel
-
-theorem f_L00325 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (28100, 2) = true := by decide +kernel
-
-theorem f_L00326 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (29200, 0) = true := by decide +kernel
-
-theorem f_L00327 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (30600, 0) = true := by decide +kernel
-
-theorem f_L00328 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (32319, 0) = true := by decide +kernel
-
-theorem f_L00329 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (33400, 0) = true := by decide +kernel
-
-theorem f_L00330 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (35300, 0) = true := by decide +kernel
-
-theorem f_L00331 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (35800, 0) = true := by decide +kernel
-
-theorem f_L00332 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (36300, 0) = true := by decide +kernel
-
-theorem f_L00333 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (36800, 0) = true := by decide +kernel
-
-theorem f_L00334 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (37100, 0) = true := by decide +kernel
-
-theorem f_L00335 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (18600, 2) = true := by decide +kernel
-
-theorem f_L00336 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 1) (27900, 3) = true := by decide +kernel
-
-theorem f_L00337 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (28900, 0) = true := by decide +kernel
-
-theorem f_L00338 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (30400, 0) = true := by decide +kernel
-
-theorem f_L00339 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (32800, 0) = true := by decide +kernel
-
-theorem f_L00340 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (36700, 0) = true := by decide +kernel
-
-theorem f_L00341 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (38300, 3) = true := by decide +kernel
-
-theorem f_L00342 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 2) (44100, 0) = true := by decide +kernel
-
-theorem f_L00343 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (25200, 2) = true := by decide +kernel
-
-theorem f_L00344 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (25600, 2) = true := by decide +kernel
-
-theorem f_L00345 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (26100, 2) = true := by decide +kernel
-
-theorem f_L00346 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (26600, 2) = true := by decide +kernel
-
-theorem f_L00347 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (28100, 2) = true := by decide +kernel
-
-theorem f_L00348 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (29200, 0) = true := by decide +kernel
-
-theorem f_L00349 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (30600, 0) = true := by decide +kernel
-
-theorem f_L00350 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (33400, 0) = true := by decide +kernel
-
-theorem f_L00351 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (33514, 0) = true := by decide +kernel
-
-theorem f_L00352 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (35300, 0) = true := by decide +kernel
-
-theorem f_L00353 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (35800, 0) = true := by decide +kernel
-
-theorem f_L00354 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (36300, 0) = true := by decide +kernel
-
-theorem f_L00355 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (36800, 0) = true := by decide +kernel
-
-theorem f_L00356 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (37100, 0) = true := by decide +kernel
-
-theorem f_L00357 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (20100, 3) = true := by decide +kernel
-
-theorem f_L00358 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (21000, 3) = true := by decide +kernel
-
-theorem f_L00359 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (21500, 4) = true := by decide +kernel
-
-theorem f_L00360 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (21705, 4) = true := by decide +kernel
-
-theorem f_L00361 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (22000, 4) = true := by decide +kernel
-
-theorem f_L00362 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (22600, 4) = true := by decide +kernel
-
-theorem f_L00363 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (35700, 2) = true := by decide +kernel
-
-theorem f_L00364 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (36100, 0) = true := by decide +kernel
-
-theorem f_L00365 :
-    penaltyWithoutRule normAct010513 n010513 (44900, 3) (35000, 0) = true := by decide +kernel
-
-theorem f_L00366 :
-    penaltyWithoutRule normAct010607 n010607 (3800, 1) (1402, 2) = true := by decide +kernel
-
 theorem f_L00367 :
     penaltyOnDeleted normAct010607 n010607 (3800, 3) (1905, 2) = true := by decide +kernel
 
@@ -1209,37 +408,13 @@ theorem f_L00368 :
 theorem f_L00369 :
     penaltyOnDeleted normAct011152 n011152 (3500, 1) (600, 0) = true := by decide +kernel
 
-theorem f_L00370 :
-    penaltyWithoutRule normAct011384 n011384 (4700, 0) (2000, 3) = true := by decide +kernel
-
 theorem f_L00371 :
     penaltyWithoutRule normAct011633 n011633 (7900, 1) (1900, 0) = true := by decide +kernel
 
 theorem f_L00372 :
     penaltyWithoutRule normAct011633 n011633 (7900, 1) (2000, 0) = true := by decide +kernel
 
-theorem f_L00373 :
-    penaltyWithoutRule normAct011633 n011633 (13200, 1) (9800, 0) = true := by decide +kernel
-
-theorem f_L00374 :
-    penaltyWithoutRule normAct011633 n011633 (13700, 1) (9800, 0) = true := by decide +kernel
-
 theorem f_L00375 :
     penaltyOnDeleted normAct011902 n011902 (4600, 1) (3803, 3) = true := by decide +kernel
-
-theorem f_L00376 :
-    penaltyWithoutRule normAct012514 n012514 (7300, 2) (5000, 0) = true := by decide +kernel
-
-theorem f_L00377 :
-    penaltyWithoutRule normAct012514 n012514 (7300, 3) (1300, 6) = true := by decide +kernel
-
-theorem f_L00378 :
-    penaltyWithoutRule normAct012514 n012514 (7500, 1) (1300, 6) = true := by decide +kernel
-
-theorem f_L00379 :
-    penaltyWithoutRule normAct012805 n012805 (6000, 0) (2400, 2) = true := by decide +kernel
-
-theorem f_L00380 :
-    penaltyWithoutRule normAct013970 n013970 (8200, 2) (6300, 2) = true := by decide +kernel
 
 end KrLaw.LogicFindings

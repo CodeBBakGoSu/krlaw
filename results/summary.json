@@ -48,26 +48,24 @@
   "stale_inert": 20,
   "data_issue": 10,
   "ambiguous": 1,
-  "penalty_without_rule": 172,
   "missing_duty": 1,
-  "norm_label": 44,
   "wrong_sanction_target": 1,
   "applied_reference": 12,
-  "norm_label_artifact": 22,
   "non_sanction_reference": 2,
-  "norm_label_error": 59,
+  "norm_label_error": 31,
   "element_reference": 7,
   "benefit_reference": 17,
   "incidental_reference": 4,
   "penalty_scope_reference": 4,
   "external_target": 1,
   "enforcement_power": 1,
+  "penalty_without_rule": 4,
   "scope_definition": 1,
-  "incorporated_rule": 15,
-  "regional_permission": 1,
   "conditional_penalty": 1,
   "cross_act_target": 2,
+  "norm_label": 1,
   "wrong_target_act": 4,
+  "norm_label_artifact": 2,
   "penalty_on_deleted": 1
  },
  "names_by_verdict": {
@@ -80,5 +78,5 @@
   "repealed": 4,
   "intentional_old_version": 11
  },
- "excluded": 1026
+ "excluded": 751
 }
