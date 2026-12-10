@@ -5,208 +5,248 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KrLaw · 대한민국 법률의 고장 난 곳</title>
 <meta name="description" content="현행 법률 1,732건을 컴퓨터로 훑고 한 건씩 원문과 대조해 찾은 인용·문구·논리 오류 목록입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
+/*
+  Design: a proofread statute book.
+  Law text is set in Myeongjo (the face of the printed 법전); the interface is plain sans.
+  Red is the proofreader's pen and is used only for corrections and certainty marks.
+*/
 :root{
-  --paper:#f7f5f0; --card:#ffffff; --ink:#1c1b19; --muted:#6b675f; --line:#e3dfd6;
-  --accent:#9b2c1f; --accent-soft:#f6e4e0;
-  --certain:#9b2c1f; --probable:#b7791f; --candidate:#5f6b7a;
-  --f-reference:#9b2c1f; --f-outdated:#b7791f; --f-wording:#2f6f8f; --f-logic:#5b4a9e; --f-numbering:#4a7a4a;
-  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --paper:#fbfbfa; --ink:#1b2230; --muted:#5b6474; --rule:#dcdfe5; --wash:#f1f2f4;
+  --pen:#c4161c; --pen-wash:#fbeaea; --pencil:#7a8494;
+  --serif:"Noto Serif KR","AppleMyungjo","Batang",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+  --col:720px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
-  line-height:1.65;font-size:16px;word-break:keep-all;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-nav.top{position:sticky;top:0;z-index:10;background:rgba(247,245,240,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;align-items:center;gap:20px;height:52px;overflow-x:auto;white-space:nowrap}
-nav.top b{font-size:15px;letter-spacing:-.01em}
-nav.top a{color:var(--muted);text-decoration:none;font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
+  word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--pen)}
+:focus-visible{outline:2px solid var(--pen);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:10;background:rgba(251,251,250,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.top .wrap{display:flex;align-items:center;gap:22px;height:50px;overflow-x:auto;white-space:nowrap}
+nav.top .name{font-family:var(--serif);font-weight:800;font-size:17px;text-decoration:none}
+nav.top a{font-size:14px;color:var(--muted);text-decoration:none}
 nav.top a:hover{color:var(--ink)}
-nav.top .gh{margin-left:auto}
+nav.top .end{margin-left:auto}
 
-header.hero{padding:72px 0 40px}
-.kicker{font-size:13px;letter-spacing:.08em;color:var(--accent);font-weight:700;text-transform:uppercase}
-h1{font-size:clamp(30px,5vw,46px);line-height:1.2;letter-spacing:-.03em;margin:12px 0 18px;font-weight:800}
-.lede{font-size:18px;color:#3a3833;max-width:720px}
-.notice{margin-top:24px;padding:12px 16px;border-left:3px solid var(--accent);background:var(--accent-soft);font-size:14px;max-width:720px}
+/* hero: a statute specimen with a proofreader's mark */
+header.hero{padding:80px 0 56px}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,54px);line-height:1.25;letter-spacing:-.02em;margin:0 0 40px;max-width:16em}
+.specimen{display:grid;grid-template-columns:minmax(0,var(--col)) 260px;gap:0 40px;align-items:start}
+.statute{font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);line-height:1.9;margin:0}
+.statute .law{display:block;font-size:14px;font-family:var(--sans);color:var(--muted);margin-bottom:6px}
+.statute .art{font-weight:800}
+.mark{text-decoration:underline wavy var(--pen);text-decoration-thickness:1.5px;text-underline-offset:6px;text-decoration-skip-ink:none}
+.margin{position:relative;border-left:2px solid var(--pen);padding:2px 0 2px 16px;color:var(--pen);font-size:15px;line-height:1.6;margin-top:46px}
+.margin b{display:block;font-family:var(--serif);font-size:17px}
+.margin span{color:var(--ink)}
+.lede{font-size:18px;max-width:var(--col);margin:48px 0 0;color:#2c3445}
+.figures{display:flex;flex-wrap:wrap;gap:12px 44px;margin:36px 0 0;padding:0;list-style:none}
+.figures li{font-size:14px;color:var(--muted)}
+.figures b{display:block;font-family:var(--serif);font-size:30px;font-weight:800;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
+.figures li.pen b{color:var(--pen)}
+.notice{margin:36px 0 0;max-width:var(--col);font-size:14px;color:var(--muted)}
+.notice a{color:var(--ink)}
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:36px 0 8px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
-.stat .n{font-size:32px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.stat .l{font-size:13px;color:var(--muted)}
-.stat.hl .n{color:var(--certain)}
+/* sections */
+section{padding:72px 0;border-top:1px solid var(--rule)}
+h2{font-family:var(--serif);font-weight:800;font-size:28px;letter-spacing:-.01em;line-height:1.35;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:var(--col)}
 
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
-.sub{color:var(--muted);margin:0 0 28px;max-width:720px}
-h3{font-size:17px;margin:0 0 6px}
+/* cases: an index of articles, not cards */
+.cases{margin:0;padding:0;list-style:none;max-width:900px}
+.cases li{border-top:1px solid var(--rule)}
+.cases li:last-child{border-bottom:1px solid var(--rule)}
+.cases a{display:grid;grid-template-columns:260px 1fr;gap:4px 32px;padding:18px 0;text-decoration:none}
+.cases a:hover .where{color:var(--pen)}
+.cases .where{font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.5}
+.cases .kind{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.cases p{margin:0}
 
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
-.case{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
-.case .tag{font-size:12px;font-weight:700;color:var(--accent)}
-.case:hover{border-color:var(--accent)}
-.case p{margin:6px 0 0;font-size:15px}
+/* grade marks */
+.g{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:4px 7px 3px;border-radius:3px;border:1.5px solid var(--pen);white-space:nowrap}
+.g.certain{background:var(--pen);color:#fff}
+.g.probable{color:var(--pen);background:var(--paper)}
+.g.candidate{color:var(--pencil);border-color:var(--pencil);border-style:dashed}
 
-.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
-.type{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:10px;padding:16px 18px}
-.type .en{font-family:var(--mono);font-size:12px;color:var(--c)}
-.type p{margin:4px 0 0;font-size:14px;color:#3a3833}
-.type .q{font-weight:700;font-size:15px;color:var(--ink)}
-
-.bars{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
-.barrow{display:grid;grid-template-columns:150px 1fr 60px;align-items:center;gap:12px;margin:8px 0;font-size:14px}
-.bar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:#efece5}
-.bar span{display:block;height:100%}
-.legend{display:flex;gap:16px;font-size:13px;color:var(--muted);margin-bottom:6px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-
-table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#f0ede6;font-weight:700;font-size:13px}
-tr:last-child td{border-bottom:0}
-td.num{text-align:right;font-variant-numeric:tabular-nums}
-
-.badge{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;color:#fff;background:var(--c);white-space:nowrap}
-.badge.certain{--c:var(--certain)} .badge.probable{--c:var(--probable)} .badge.candidate{--c:var(--candidate)}
-.chipf{font-family:var(--mono);font-size:12px;color:var(--c);border:1px solid currentColor;border-radius:4px;padding:0 6px;white-space:nowrap}
+/* types table */
+table.types{border-collapse:collapse;width:100%;max-width:900px;font-size:15px}
+.types th{text-align:left;font-weight:400;font-size:13px;color:var(--muted);padding:0 16px 10px 0;border-bottom:1px solid var(--ink)}
+.types td{padding:16px 16px 16px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.types td.name{font-family:var(--serif);font-weight:800;font-size:17px;white-space:nowrap}
+.types td.name small{display:block;font-family:var(--sans);font-weight:400;font-size:12px;color:var(--muted)}
+.types .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:0;width:64px}
+.types td.n{font-family:var(--serif);font-size:17px}
+.types td.n.c{color:var(--pen);font-weight:600}
+.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:900px;margin-top:40px}
+.grades p{margin:8px 0 0;font-size:14px;color:#2c3445}
 
 /* explorer */
-.controls{position:sticky;top:52px;z-index:5;background:var(--paper);padding:12px 0 14px;border-bottom:1px solid var(--line)}
-.search{width:100%;font:inherit;font-size:16px;padding:12px 16px;border:1px solid #cfcabe;border-radius:8px;background:var(--card)}
-.search:focus{outline:2px solid var(--accent);outline-offset:-1px}
-.filters{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;align-items:center}
+.controls{position:sticky;top:50px;z-index:5;background:var(--paper);padding:14px 0 12px;border-bottom:1px solid var(--rule)}
+.search{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink)}
+.search:focus{outline:none;border-color:var(--pen)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}
 .fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.fgroup > span{font-size:12px;color:var(--muted);margin-right:2px}
-.tog{font:inherit;font-size:13px;padding:4px 11px;border-radius:999px;border:1px solid #cfcabe;background:var(--card);color:var(--ink);cursor:pointer}
+.fgroup > span{font-size:13px;color:var(--muted);margin-right:4px}
+.tog{font:inherit;font-size:13px;line-height:1;padding:7px 10px;border-radius:3px;border:1px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer}
+.tog:hover{border-color:var(--ink)}
 .tog[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
-.tog:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.count{font-size:14px;color:var(--muted);margin:14px 0 10px}
+.count{font-size:14px;color:var(--muted);margin:18px 0 6px}
 .count b{color:var(--ink)}
-.toplaws{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
-.toplaws button{font:inherit;font-size:12px;border:0;background:#ebe7de;border-radius:4px;padding:3px 8px;cursor:pointer;color:#3a3833}
-.toplaws button:hover{background:#ddd7ca}
+.toplaws{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:2}
+.toplaws button{font:inherit;font-size:13px;border:0;background:none;padding:0;margin-right:14px;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.toplaws button:hover{text-decoration-color:var(--pen)}
 
-.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:10px}
-.item{scroll-margin-top:260px}
-.item:target{outline:2px solid var(--accent)}
-.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--muted)}
-.meta .id{font-family:var(--mono);color:var(--muted);text-decoration:none}
-.meta .id:hover{color:var(--accent)}
-.where{font-size:16px;font-weight:700;margin:8px 0 4px;letter-spacing:-.01em}
-.where a{color:var(--ink);text-decoration:none;border-bottom:1px solid #cfcabe}
-.where a:hover{border-color:var(--accent)}
-.where .arrow{color:var(--muted);font-weight:400;margin:0 6px}
-.where .tgt{font-weight:600;color:#3a3833}
-.note{margin:4px 0 0;font-size:15px}
-details{margin-top:10px;font-size:14px}
-summary{cursor:pointer;color:var(--muted);font-size:13px}
-blockquote{margin:8px 0 0;padding:10px 14px;background:#f5f3ee;border-left:3px solid #cfcabe;font-size:14px;color:#3a3833}
-.kv{margin:8px 0 0;font-size:13px;color:var(--muted)}
-.kv code{font-family:var(--mono);font-size:12px}
-.more{display:block;margin:16px auto 0;font:inherit;font-size:15px;padding:10px 24px;border-radius:8px;border:1px solid var(--ink);background:var(--card);cursor:pointer}
+.item{display:grid;grid-template-columns:minmax(0,var(--col)) 1fr;gap:0 40px;padding:22px 0;border-bottom:1px solid var(--rule);scroll-margin-top:260px}
+.item:target .where{background:var(--pen-wash)}
+.item .side{font-size:13px;color:var(--muted);display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-top:4px}
+.item .side .id{font-variant-numeric:tabular-nums;text-decoration:none}
+.item .side .id:hover{color:var(--pen)}
+.where{font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.5;margin:0}
+.where a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.where a:hover{border-color:var(--pen)}
+.cite{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.cite a{color:var(--ink)}
+.cite .del{color:var(--pen)}
+.note{margin:10px 0 0}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--muted);font-size:14px;width:max-content}
+summary:hover{color:var(--ink)}
+.quote{font-family:var(--serif);font-size:16px;line-height:1.9;margin:10px 0 0;padding-left:16px;border-left:1px solid var(--ink)}
+.dl{margin:12px 0 0;font-size:13px;color:var(--muted)}
+.dl dt{float:left;clear:left;width:76px}
+.dl dd{margin:0 0 4px 76px;color:var(--ink);word-break:break-all}
+.more{display:block;margin:28px 0 0;font:inherit;font-size:15px;padding:11px 22px;border-radius:4px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.more:hover{background:var(--ink);color:#fff}
 .more[hidden]{display:none}
-.empty{padding:40px;text-align:center;color:var(--muted)}
+.empty{padding:48px 0;color:var(--muted)}
 
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
-.step::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700;margin-bottom:8px}
-.step p{margin:4px 0 0;font-size:14px;color:#3a3833}
-ul.plain{padding-left:20px;margin:0}
-ul.plain li{margin:6px 0}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+/* method: a real sequence, so numbered */
+ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;max-width:900px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 200px 1fr;gap:0 24px;padding:18px 0;border-top:1px solid var(--rule)}
+ol.steps li::before{content:counter(s);font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.3}
+ol.steps h3{font-family:var(--serif);font-size:17px;margin:0;line-height:1.6}
+ol.steps p{margin:0}
+.basis{margin-top:44px;max-width:900px}
+.basis dl{display:grid;grid-template-columns:200px 80px 1fr;gap:0 24px;margin:0}
+.basis dt,.basis dd{margin:0;padding:12px 0;border-top:1px solid var(--rule)}
+.basis dt{font-weight:700}
+.basis dd.n{font-family:var(--serif);font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
 
-footer{border-top:1px solid var(--line);padding:32px 0 56px;font-size:13px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:980px}
+ul.plain{padding-left:18px;margin:0}
+ul.plain li{margin:8px 0}
+.small{font-size:14px;color:var(--muted)}
+code{font-family:inherit;background:var(--wash);padding:1px 5px;border-radius:3px;font-size:.92em}
 
-@media (max-width:720px){
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .barrow{grid-template-columns:96px 1fr 44px}
-  .two{grid-template-columns:1fr}
-  header.hero{padding:44px 0 24px}
+footer{border-top:1px solid var(--rule);padding:32px 0 60px;font-size:13px;color:var(--muted)}
+
+@media (max-width:860px){
+  .specimen,.item{grid-template-columns:1fr}
+  .margin{margin-top:20px}
+  .item .side{flex-direction:row;flex-wrap:wrap;align-items:center;order:-1;padding:0 0 8px}
+  .cases a{grid-template-columns:1fr}
+  .grades,.two{grid-template-columns:1fr}
+  ol.steps li{grid-template-columns:36px 1fr}
+  ol.steps li p{grid-column:2}
+  .basis dl{grid-template-columns:1fr 64px}
+  .basis dd:not(.n){grid-column:1 / -1;border-top:0;padding-top:0}
+  header.hero{padding:48px 0 40px}
+  h1 br{display:none}
+  .types td.ex,.types th.ex{display:none}
 }
 </style>
 </head>
 <body>
 <nav class="top"><div class="wrap">
-  <b>KrLaw</b>
+  <a class="name" href="#">KrLaw</a>
   <a href="#cases">대표 사례</a>
   <a href="#types">오류 종류</a>
   <a href="#explore">오류 찾아보기</a>
   <a href="#method">확인 방법</a>
   <a href="#limits">한계</a>
-  <a class="gh" href="https://github.com/CodeBBakGoSu/krlaw">GitHub ↗</a>
+  <a class="end" href="https://github.com/CodeBBakGoSu/krlaw">GitHub</a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="kicker">대한민국 현행 법률 1,732건 전수 점검</div>
-  <h1>법률이 가리키는 곳이<br>실제로 있을까요?</h1>
-  <p class="lede">법률은 서로를 많이 가리킵니다. 「형법」 제241조에 따라, 제3항을 위반한 자는… 같은 식입니다.
-  그런데 가리키는 조문이 이미 삭제됐거나, 법 이름이 바뀌었거나, 글자가 틀린 경우가 있습니다.
-  KrLaw는 현행 법률을 컴퓨터로 전부 훑어 이런 곳을 찾고, 찾은 것을 사람과 AI가 한 건씩 원문과 대조해 확인했습니다.</p>
-  <div class="notice"><b>실험 결과입니다.</b> 법률 자문이나 공식 목록이 아닙니다. 효력이 있는 본문은 관보와
-  <a href="https://www.law.go.kr">국가법령정보센터</a> 원문입니다. 기준일은 2026-12-10입니다.</div>
-  <div class="stats" id="stats">
-    <div class="stat hl"><div class="n">684</div><div class="l">확실: 원문으로 확인한 오류</div></div>
-    <div class="stat"><div class="n">694</div><div class="l">개연: 오류일 가능성이 높음</div></div>
-    <div class="stat"><div class="n">129</div><div class="l">Lean 증명으로 확인한 건</div></div>
-    <div class="stat"><div class="n">238,716</div><div class="l">검사한 인용 (외부+내부)</div></div>
+  <h1>법률이 가리키는 조문이<br>실제로 있을까요?</h1>
+
+  <div class="specimen">
+    <p class="statute">
+      <span class="law">형사소송법, 현행</span>
+      <span class="art">제229조(배우자의 고소)</span> ① <span class="mark">「형법」 제241조</span>의 경우에는 혼인이 해소되거나 이혼소송을 제기한 후가 아니면 고소할 수 없다.
+    </p>
+    <aside class="margin" aria-label="교정 메모">
+      <b>삭제된 조문</b>
+      <span>「형법」 제241조(간통)는 2015년 위헌 결정 뒤 2016.1.6. 삭제됐습니다.</span>
+    </aside>
   </div>
+
+  <p class="lede">법률은 서로를 많이 가리킵니다. 그런데 가리키는 조문이 이미 삭제됐거나, 법 이름이 바뀌었거나, 글자가 틀린 경우가 있습니다.
+  KrLaw는 현행 법률 1,732건을 컴퓨터로 전부 훑어 이런 곳을 찾고, 사람과 AI가 한 건씩 원문과 대조해 확인했습니다.</p>
+
+  <ul class="figures">
+    <li class="pen"><b>684건</b>원문으로 확인한 오류</li>
+    <li><b>694건</b>오류일 가능성이 높은 곳</li>
+    <li><b>238,716개</b>검사한 인용</li>
+    <li><b>129건</b>Lean으로 증명한 사실</li>
+  </ul>
+
+  <p class="notice">실험 결과이며 법률 자문이나 공식 목록이 아닙니다. 효력이 있는 본문은 관보와
+  <a href="https://www.law.go.kr">국가법령정보센터</a> 원문입니다. 기준일은 2026년 12월 10일입니다.</p>
 </div></header>
 
 <section id="cases"><div class="wrap">
-  <h2>대표 사례</h2>
-  <p class="sub">이런 오류가 지금 시행 중인 법률 본문에 남아 있습니다.</p>
-  <div class="cases">
-    <a class="case" href="#K00029"><div class="tag">깨진 인용 · 확실</div><h3>형사소송법 제229조</h3>
-      <p>아직도 「형법」 제241조(간통죄)를 가리킵니다. 간통죄는 2015년 위헌 결정을 받았고 2016년에 삭제됐습니다.</p></a>
-    <a class="case" href="#K00044"><div class="tag">낡은 표현 · 확실·개연</div><h3>관광진흥법 제16조 등</h3>
-      <p>2016년에 삭제된 「학교보건법」 제6조를 8번 가리킵니다. 내용은 「교육환경 보호에 관한 법률」로 옮겨졌습니다.</p></a>
-    <a class="case" href="#I00026"><div class="tag">깨진 인용 · 확실</div><h3>매장유산법 제35조</h3>
-      <p>벌칙 조문인데, 처벌 대상 행위를 정한 자기 법 제6조가 2024년에 삭제됐습니다.</p></a>
-    <a class="case" href="#I00001"><div class="tag">낡은 표현 · 확실</div><h3>가정폭력방지법 제22조 등</h3>
-      <p>제1항이 삭제됐는데도 "제1항 및 제2항에 따른 과태료"라고 씁니다.</p></a>
-    <a class="case" href="#I00022"><div class="tag">깨진 인용 · 확실</div><h3>수산자원관리법 제33조</h3>
-      <p>"제30항제3항"은 "제30조제3항"의 오타로 보입니다.</p></a>
-  </div>
+  <h2>지금 시행 중인 본문에 남아 있는 오류</h2>
+  <p class="sub">항목을 누르면 아래 목록에서 원문과 근거를 볼 수 있습니다.</p>
+  <ul class="cases">
+    <li><a href="#K00029"><div class="where">형사소송법 제229조<span class="kind">깨진 인용</span></div>
+      <p>2016년에 삭제된 「형법」 제241조(간통죄)를 아직 가리킵니다.</p></a></li>
+    <li><a href="#K00044"><div class="where">관광진흥법 제16조 등<span class="kind">낡은 표현</span></div>
+      <p>2016년에 삭제된 「학교보건법」 제6조를 8번 가리킵니다. 내용은 「교육환경 보호에 관한 법률」로 옮겨졌습니다.</p></a></li>
+    <li><a href="#I00026"><div class="where">매장유산법 제35조<span class="kind">깨진 인용</span></div>
+      <p>벌칙 조문인데, 처벌 대상 행위를 정한 자기 법 제6조가 2024년에 삭제됐습니다.</p></a></li>
+    <li><a href="#I00001"><div class="where">가정폭력방지법 제22조<span class="kind">낡은 표현</span></div>
+      <p>제1항이 삭제됐는데도 "제1항 및 제2항에 따른 과태료"라고 씁니다.</p></a></li>
+    <li><a href="#I00022"><div class="where">수산자원관리법 제33조<span class="kind">깨진 인용</span></div>
+      <p>"제30조제3항"을 "제30항제3항"으로 잘못 적었습니다.</p></a></li>
+  </ul>
 </div></section>
 
 <section id="types"><div class="wrap">
-  <h2>오류는 5종류, 등급은 3단계</h2>
-  <p class="sub">각 건은 어떤 종류의 문제인지, 그리고 얼마나 확실한지로 나눴습니다.</p>
-  <div class="types">
-    <div class="type" style="--c:var(--f-reference)"><div class="en">reference</div><h3>깨진 인용</h3>
-      <p class="q">가리키는 곳이 실제로 있나?</p><p>삭제된 조문, 없는 조문, 폐지된 법을 가리킴</p></div>
-    <div class="type" style="--c:var(--f-outdated)"><div class="en">outdated</div><h3>낡은 표현</h3>
-      <p class="q">시대에 맞나?</p><p>바뀌기 전 법 이름, 옮겨진 조문의 옛 번호, 없어진 기관명</p></div>
-    <div class="type" style="--c:var(--f-wording)"><div class="en">wording</div><h3>문구 오류</h3>
-      <p class="q">글자가 맞나?</p><p>오타, 법 이름에서 단어가 빠짐, 띄어쓰기</p></div>
-    <div class="type" style="--c:var(--f-logic)"><div class="en">logic</div><h3>논리 오류</h3>
-      <p class="q">의도대로 읽어도 작동하나?</p><p>벌칙이 처벌하는 조문에 지켜야 할 의무가 없음</p></div>
-    <div class="type" style="--c:var(--f-numbering)"><div class="en">numbering</div><h3>번호 오류</h3>
-      <p class="q">번호 체계가 맞나?</p><p>같은 조 번호가 두 번 나옴, 항 번호가 건너뜀</p></div>
-  </div>
-
-  <div class="bars">
-    <div class="legend"><span><i style="background:var(--certain)"></i>확실</span><span><i style="background:var(--probable)"></i>개연</span><span><i style="background:var(--candidate)"></i>후보</span></div>
-    <div id="bars"></div>
-  </div>
-
-  <div style="margin-top:28px">
-  <table>
-    <tr><th style="width:90px">등급</th><th>뜻</th></tr>
-    <tr><td><span class="badge certain">확실</span></td><td>원문을 읽어 실제 오류임을 확인했습니다.</td></tr>
-    <tr><td><span class="badge probable">개연</span></td><td>오류일 가능성이 높지만 실제 영향은 불확실합니다. 예: 옛 법 이름이지만 부칙의 간주 규정 덕에 법적 효과는 있음.</td></tr>
-    <tr><td><span class="badge candidate">후보</span></td><td>기계 검사로 찾았지만 아직 사람이 읽지 않았습니다(5건).</td></tr>
+  <h2>오류의 종류와 확실한 정도</h2>
+  <p class="sub">각 건을 어떤 문제인지에 따라 다섯 가지로 나누고, 얼마나 확실한지에 따라 등급을 매겼습니다.</p>
+  <table class="types">
+    <thead><tr><th>종류</th><th>묻는 질문</th><th class="ex">예</th><th class="n">확실</th><th class="n">개연</th></tr></thead>
+    <tbody id="typerows">
+      <tr data-f="reference"><td class="name">깨진 인용<small>reference</small></td><td>가리키는 곳이 실제로 있나?</td><td class="ex">삭제된 조문, 없는 조문, 폐지된 법을 가리킴</td></tr>
+      <tr data-f="outdated"><td class="name">낡은 표현<small>outdated</small></td><td>시대에 맞나?</td><td class="ex">바뀌기 전 법 이름, 옮겨진 조문의 옛 번호, 없어진 기관명</td></tr>
+      <tr data-f="wording"><td class="name">문구 오류<small>wording</small></td><td>글자가 맞나?</td><td class="ex">오타, 법 이름에서 단어가 빠짐, 띄어쓰기</td></tr>
+      <tr data-f="logic"><td class="name">논리 오류<small>logic</small></td><td>의도대로 읽어도 작동하나?</td><td class="ex">벌칙이 처벌하는 조문에 지켜야 할 의무가 없음</td></tr>
+      <tr data-f="numbering"><td class="name">번호 오류<small>numbering</small></td><td>번호 체계가 맞나?</td><td class="ex">같은 조 번호가 두 번 나옴, 항 번호가 건너뜀</td></tr>
+    </tbody>
   </table>
-  <p class="kv">확인해 보니 오류가 아니었던 건(제외)은 이 목록에 없고, 근거만 저장소의 <code>results/verify/</code>에 보관합니다.</p>
+  <div class="grades">
+    <div><span class="g certain">확실</span><p>원문을 읽어 실제 오류임을 확인했습니다.</p></div>
+    <div><span class="g probable">개연</span><p>오류일 가능성이 높지만 실제 영향은 불확실합니다. 예를 들어 옛 법 이름이지만 부칙의 간주 규정 덕에 법적 효과는 있습니다.</p></div>
+    <div><span class="g candidate">후보</span><p>기계 검사로 찾았지만 아직 사람이 읽지 않았습니다. 5건입니다.</p></div>
   </div>
+  <p class="small" style="margin-top:28px">확인해 보니 오류가 아니었던 건은 목록에서 뺐고, 그 근거는 저장소의 <code>results/verify/</code>에 남겨 두었습니다.</p>
 </div></section>
 
 <section id="explore"><div class="wrap">
   <h2>오류 찾아보기</h2>
-  <p class="sub">법률 이름, 조문, 설명으로 검색하세요. 조문 이름을 누르면 국가법령정보센터 원문으로 이동합니다.</p>
+  <p class="sub">법률 이름, 조문, 설명으로 검색하세요. 조문 이름을 누르면 국가법령정보센터 원문이 열립니다.</p>
   <div class="controls">
     <input id="q" class="search" type="search" placeholder="예: 형사소송법, 제229조, 간통, 학교보건법" aria-label="오류 검색">
     <div class="filters">
@@ -215,28 +255,28 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;font-size:13px;color
       <div class="fgroup" id="fg-basis"><span>근거</span></div>
     </div>
   </div>
-  <div class="count" id="count">불러오는 중…</div>
+  <div class="count" id="count">목록을 불러오고 있습니다.</div>
   <div class="toplaws" id="toplaws"></div>
   <div id="list"></div>
-  <button class="more" id="more" hidden>더 보기</button>
+  <button class="more" id="more" type="button" hidden>더 보기</button>
 </div></section>
 
 <section id="method"><div class="wrap">
-  <h2>어떻게 확인했나</h2>
+  <h2>확인한 방법</h2>
   <p class="sub">컴퓨터가 후보를 찾고, 사람과 AI가 원문을 읽어 판정했습니다. 판정마다 근거가 남아 있습니다.</p>
-  <div class="steps">
-    <div class="step"><h3>원문 수집</h3><p>국가법령정보센터 API로 현행 법률 1,732건의 모든 조·항을 데이터로 옮기고 삭제 여부를 표시했습니다.</p></div>
-    <div class="step"><h3>인용 검사</h3><p>외부 인용 40,515개, 내부 인용 198,201개를 뽑아 가리키는 곳이 실제로 있는지 검사했습니다.</p></div>
-    <div class="step"><h3>Lean 증명</h3><p>"이 인용은 삭제된 조문을 가리킨다" 같은 사실을 증명 검사기 Lean이 원문 데이터에서 확인했습니다.</p></div>
-    <div class="step"><h3>독립 재독해</h3><p>찾은 후보를 다른 사람이 앞선 판정을 보지 않고 다시 읽어 등급을 매겼습니다. 부칙의 간주 규정도 원문을 인용해 확인했습니다.</p></div>
-  </div>
-  <div style="margin-top:28px">
-  <table>
-    <tr><th>근거</th><th class="num">건수</th><th>뜻</th></tr>
-    <tr><td><b>증명</b> <span class="chipf" style="--c:var(--ink)">proved</span></td><td class="num">129</td><td>Lean이 원문 데이터에서 삭제·부재를 확인했습니다. 법적 의미는 사람이 읽어 판단했습니다.</td></tr>
-    <tr><td><b>기계 검사</b> <span class="chipf" style="--c:var(--ink)">mechanical</span></td><td class="num">147</td><td>프로그램이 찾았지만 Lean 증명은 없습니다. 예: 현행 법 목록에 없는 법 이름.</td></tr>
-    <tr><td><b>독해</b> <span class="chipf" style="--c:var(--ink)">reading</span></td><td class="num">1,107</td><td>법률 97건의 모든 항을 하나씩 읽으며 발견했고, 두 번째 독해로 확인했습니다.</td></tr>
-  </table>
+  <ol class="steps">
+    <li><h3>원문 수집</h3><p>국가법령정보센터 API로 현행 법률 1,732건의 모든 조와 항을 데이터로 옮기고 삭제 여부를 표시했습니다.</p></li>
+    <li><h3>인용 검사</h3><p>외부 인용 40,515개와 내부 인용 198,201개를 뽑아, 가리키는 곳이 실제로 있는지 검사했습니다.</p></li>
+    <li><h3>Lean 증명</h3><p>"이 인용은 삭제된 조문을 가리킨다" 같은 사실을 증명 검사기 Lean이 원문 데이터에서 확인했습니다.</p></li>
+    <li><h3>독립 재독해</h3><p>다른 사람이 앞선 판정을 보지 않고 후보를 다시 읽어 등급을 매겼습니다. 부칙의 간주 규정도 원문을 인용해 확인했습니다.</p></li>
+  </ol>
+  <div class="basis">
+    <h3 class="small" style="font-weight:400;margin:0 0 10px">각 건이 어떤 근거로 찾아졌는지</h3>
+    <dl>
+      <dt>증명</dt><dd class="n">129</dd><dd>Lean이 원문 데이터에서 삭제나 부재를 확인했습니다. 그것이 법적으로 무엇을 뜻하는지는 사람이 읽어 판단했습니다.</dd>
+      <dt>기계 검사</dt><dd class="n">147</dd><dd>프로그램이 찾았지만 Lean 증명은 없습니다. 예를 들어 현행 법 목록에 없는 법 이름입니다.</dd>
+      <dt>독해</dt><dd class="n">1,107</dd><dd>법률 97건의 모든 항을 하나씩 읽으며 발견했고, 두 번째 독해로 확인했습니다.</dd>
+    </dl>
   </div>
 </div></section>
 
@@ -246,29 +286,29 @@ footer{border-top:1px solid var(--line);padding:32px 0 56px;font-size:13px;color
       <h2>한계</h2>
       <ul class="plain">
         <li>Lean 정리는 읽은 대로의 텍스트에 대한 증명일 뿐, 그 독해가 맞다는 증명은 아닙니다.</li>
-        <li>대상은 현행 법률뿐입니다. 시행령·시행규칙·자치법규와 호·목 단위 인용은 다루지 않습니다.</li>
+        <li>대상은 현행 법률뿐입니다. 시행령, 시행규칙, 자치법규와 호·목 단위 인용은 다루지 않습니다.</li>
         <li>'문법 오류'와 '잘못 쓴 단어'는 판단이 들어가는 분류입니다. 입법 관행상 허용되는 표현이 섞여 있을 수 있습니다.</li>
-        <li>옛 법 이름(N) 판정은 한 번만 읽었습니다.</li>
+        <li>옛 법 이름 판정은 한 번만 읽었습니다.</li>
         <li>컴퓨터가 놓치는 오류 비율은 무작위 60개 조문 표본으로만 추정했습니다.</li>
-        <li>다른 법 부칙이 고친 내용이 API 본문에 바로 반영되지 않은 경우가 있어, 그런 건은 제외했습니다.</li>
+        <li>다른 법 부칙이 고친 내용이 API 본문에 아직 반영되지 않은 경우가 있어, 그런 건은 뺐습니다.</li>
       </ul>
     </div>
     <div>
       <h2>데이터 받기</h2>
       <ul class="plain">
-        <li><a href="data/errors.json">errors.json</a>: 이 페이지가 쓰는 전체 목록 (1,383건)</li>
+        <li><a href="data/errors.json">errors.json</a>: 이 페이지가 쓰는 전체 목록, 1,383건</li>
         <li><a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/results/errors.csv">errors.csv</a>: 스프레드시트용</li>
         <li><a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/CONFIRMED_ERRORS.md">CONFIRMED_ERRORS.md</a>: 확실 등급 684건 문서</li>
         <li><a href="https://github.com/CodeBBakGoSu/krlaw">GitHub 저장소</a>: 코드, Lean 증명, 판정 근거</li>
       </ul>
-      <p class="kv">코드는 MIT, 데이터·문서는 CC BY 4.0입니다. 출처 표기 예:<br>
+      <p class="small" style="margin-top:18px">코드는 MIT, 데이터와 문서는 CC BY 4.0입니다. 출처는 이렇게 적어 주세요.<br>
       <code>KrLaw (https://github.com/CodeBBakGoSu/krlaw), CC BY 4.0</code></p>
     </div>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  KrLaw · 기준일 2026-12-10 · 법률 자문이 아닙니다. 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다.
+  KrLaw, 기준일 2026년 12월 10일. 법률 자문이 아닙니다. 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다.
 </div></footer>
 
 <script>
@@ -276,8 +316,8 @@ const GRADE = {certain:"확실", probable:"개연", candidate:"후보"};
 const FAMILY = {reference:"깨진 인용", outdated:"낡은 표현", wording:"문구 오류", logic:"논리 오류", numbering:"번호 오류"};
 const BASIS = {proved:"증명", mechanical:"기계 검사", reading:"독해"};
 const VERDICT = {
-  broken:"깨진 인용", stale_saved:"옛 번호(간주 규정으로 유지)", stale_inert:"무해한 옛 인용",
-  renamed_deemed:"바뀐 법 이름(간주 규정 있음)", renamed_no_deeming:"바뀐 법 이름(간주 규정 없음)",
+  broken:"깨진 인용", stale_saved:"옛 번호, 간주 규정으로 유지", stale_inert:"무해한 옛 인용",
+  renamed_deemed:"바뀐 법 이름, 간주 규정 있음", renamed_no_deeming:"바뀐 법 이름, 간주 규정 없음",
   repealed:"폐지된 법", typo_or_variant:"법 이름 오타", grammar:"문법", wrong_word:"잘못 쓴 단어",
   spacing:"띄어쓰기", typo:"오타", wrong_paragraph:"엉뚱한 항", wrong_target:"엉뚱한 대상",
   deleted_target:"삭제된 대상", missing_target:"없는 대상", scope_mismatch:"범위 불일치",
@@ -291,6 +331,7 @@ const PAGE = 40;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt = n => n.toLocaleString("ko-KR");
+const date = s => s.replace(/^(\d{4})(\d\d)(\d\d)$/, "$1.$2.$3");
 
 const state = {q:"", grade:new Set(["certain","probable"]), family:new Set(), basis:new Set(), shown:PAGE};
 let rows = [], filtered = [];
@@ -325,7 +366,7 @@ function apply(){
   const p = new URLSearchParams();
   if (state.q) p.set("q", state.q);
   const gs = [...state.grade].sort().join(",");
-  if (gs !== "certain,probable") p.set("grade", gs || "none");
+  if (gs !== "certain,probable") p.set("grade", gs || "all");
   if (state.family.size) p.set("family", [...state.family].join(","));
   if (state.basis.size) p.set("basis", [...state.basis].join(","));
   const qs = p.toString();
@@ -334,69 +375,75 @@ function apply(){
 }
 
 function itemHTML(r){
-  const fam = `var(--f-${r.family})`;
-  const v = VERDICT[r.verdict];
-  const citing = r.citing_url
-    ? `<a href="${esc(r.citing_url)}" target="_blank" rel="noopener">${esc(r.citing)} ${esc(r.citing_art||"")}</a>`
-    : `${esc(r.citing)} ${esc(r.citing_art||"")}`;
-  let tgt = "";
+  const art = `${esc(r.citing)} ${esc(r.citing_art||"")}`;
+  const where = r.citing_url ? `<a href="${esc(r.citing_url)}" target="_blank" rel="noopener">${art}</a>` : art;
+  let cite = "";
   if (r.target) {
     const t = `「${esc(r.target)}」 ${esc(r.target_art||"")}`;
-    tgt = `<span class="arrow">→</span><span class="tgt">${r.target_url ? `<a href="${esc(r.target_url)}" target="_blank" rel="noopener">${t}</a>` : t}</span>`;
+    const tl = r.target_url ? `<a href="${esc(r.target_url)}" target="_blank" rel="noopener">${t}</a>` : t;
+    cite = `<p class="cite">인용한 곳: ${tl}${r.target_deleted_on ? `, <span class="del">${esc(r.target_deleted_on)}. 삭제</span>` : ""}</p>`;
   }
-  const extra = [];
-  if (r.target_deleted_on) extra.push(`대상 삭제일 ${esc(r.target_deleted_on)}`);
-  if (r.fix_scheduled) extra.push(`개정 예정 ${esc(r.fix_scheduled.replace(/(\d{4})(\d\d)(\d\d)/,"$1-$2-$3"))}`);
-  if (r.theorem) extra.push(`Lean 정리 <code>${esc(r.theorem)}</code>`);
-  const hasDetail = r.quote || r.saving_clause || extra.length;
+  const dl = [];
+  if (r.fix_scheduled) dl.push(["개정 예정", esc(date(r.fix_scheduled))]);
+  if (r.theorem) dl.push(["Lean 정리", `<code>${esc(r.theorem)}</code>`]);
+  const v = VERDICT[r.verdict];
+  const detail = r.quote || r.saving_clause || dl.length;
   return `<article class="item" id="${esc(r.id)}">
-    <div class="meta">
-      <span class="badge ${r.grade}">${GRADE[r.grade]}</span>
-      <span class="chipf" style="--c:${fam}">${FAMILY[r.family]}</span>
-      ${v ? `<span>${esc(v)}</span>` : ""}
-      <span>· ${BASIS[r.basis]}</span>
-      <a class="id" href="#${esc(r.id)}" style="margin-left:auto">${esc(r.id)}</a>
+    <div class="main">
+      <h3 class="where">${where}</h3>
+      ${cite}
+      ${r.note ? `<p class="note">${esc(r.note)}</p>` : ""}
+      ${detail ? `<details><summary>원문과 근거</summary>
+        ${r.quote ? `<p class="quote">…${esc(r.quote)}…</p>` : ""}
+        ${r.saving_clause ? `<p class="dl" style="margin-top:14px">관련 부칙</p><p class="quote">${esc(r.saving_clause)}</p>` : ""}
+        ${dl.length ? `<dl class="dl">${dl.map(([k,x]) => `<dt>${k}</dt><dd>${x}</dd>`).join("")}</dl>` : ""}
+      </details>` : ""}
     </div>
-    <div class="where">${citing}${tgt}</div>
-    ${r.note ? `<p class="note">${esc(r.note)}</p>` : ""}
-    ${hasDetail ? `<details><summary>원문과 근거 보기</summary>
-      ${r.quote ? `<blockquote>${esc(r.quote)}</blockquote>` : ""}
-      ${r.saving_clause ? `<p class="kv">관련 부칙</p><blockquote>${esc(r.saving_clause)}</blockquote>` : ""}
-      ${extra.length ? `<p class="kv">${extra.join(" · ")}</p>` : ""}
-    </details>` : ""}
+    <div class="side">
+      <span class="g ${r.grade}">${GRADE[r.grade]}</span>
+      <span>${FAMILY[r.family]}${v && v !== FAMILY[r.family] ? `, ${esc(v)}` : ""}</span>
+      <span>근거: ${BASIS[r.basis]}</span>
+      <a class="id" href="#${esc(r.id)}" title="이 항목 링크">${esc(r.id)}</a>
+    </div>
   </article>`;
 }
 
 function render(){
-  $("#count").innerHTML = `<b>${fmt(filtered.length)}건</b> / 전체 ${fmt(rows.length)}건`;
+  $("#count").innerHTML = `<b>${fmt(filtered.length)}건</b>, 전체 ${fmt(rows.length)}건 중`;
   const list = $("#list");
-  if (!filtered.length) { list.innerHTML = `<div class="empty">조건에 맞는 오류가 없습니다.</div>`; $("#more").hidden = true; return; }
+  if (!filtered.length) {
+    list.innerHTML = `<div class="empty">조건에 맞는 오류가 없습니다. 검색어를 줄이거나 등급 필터를 더 켜 보세요.</div>`;
+    $("#more").hidden = true; return;
+  }
   list.innerHTML = filtered.slice(0, state.shown).map(itemHTML).join("");
   $("#more").hidden = filtered.length <= state.shown;
-  $("#more").textContent = `더 보기 (${fmt(filtered.length - state.shown)}건 남음)`;
+  $("#more").textContent = `${fmt(Math.min(PAGE, filtered.length - state.shown))}건 더 보기`;
 }
 
-function bars(){
-  const el = $("#bars");
-  const max = Math.max(...ORDER_FAMILY.map(f => rows.filter(r => r.family === f).length));
-  el.innerHTML = ORDER_FAMILY.map(f => {
+function typeCounts(){
+  document.querySelectorAll("#typerows tr").forEach(tr => {
+    const f = tr.dataset.f;
     const n = g => rows.filter(r => r.family === f && r.grade === g).length;
-    const tot = rows.filter(r => r.family === f).length;
-    const seg = ORDER_GRADE.map(g => `<span title="${GRADE[g]} ${n(g)}" style="width:${n(g)/max*100}%;background:var(--${g})"></span>`).join("");
-    return `<div class="barrow"><div>${FAMILY[f]}</div><div class="bar">${seg}</div><div class="num" style="text-align:right">${fmt(tot)}</div></div>`;
-  }).join("");
+    tr.insertAdjacentHTML("beforeend", `<td class="n c">${fmt(n("certain"))}</td><td class="n">${fmt(n("probable"))}</td>`);
+  });
 }
 
 function topLaws(){
   const c = new Map();
   rows.filter(r => r.grade === "certain").forEach(r => c.set(r.citing, (c.get(r.citing)||0)+1));
-  const top = [...c].sort((a,b) => b[1]-a[1]).slice(0, 10);
-  $("#toplaws").innerHTML = `<span style="font-size:12px;color:var(--muted);align-self:center">확실 오류가 많은 법률</span>` +
-    top.map(([law,n]) => `<button type="button" data-law="${esc(law)}">${esc(law)} ${n}</button>`).join("");
+  const top = [...c].sort((a,b) => b[1]-a[1]).slice(0, 8);
+  $("#toplaws").innerHTML = `확실한 오류가 많은 법률: ` +
+    top.map(([law,n]) => `<button type="button" data-law="${esc(law)}">${esc(law)} ${n}건</button>`).join("");
   $("#toplaws").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     state.q = b.dataset.law; $("#q").value = state.q; state.shown = PAGE; apply();
   };
+}
+
+function focusId(h){
+  state.q = h; state.grade = new Set(); state.family.clear(); state.basis.clear(); state.shown = PAGE;
+  $("#q").value = h; syncToggles(); apply();
+  document.getElementById(h)?.scrollIntoView({block:"start"});
 }
 
 function readURL(){
@@ -405,8 +452,6 @@ function readURL(){
   if (p.has("grade")) state.grade = new Set(p.get("grade").split(",").filter(k => GRADE[k]));
   if (p.has("family")) state.family = new Set(p.get("family").split(",").filter(k => FAMILY[k]));
   if (p.has("basis")) state.basis = new Set(p.get("basis").split(",").filter(k => BASIS[k]));
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (/^[A-Z]\d{5}$/.test(h)) { state.q = h; state.grade = new Set(); }
 }
 
 makeToggles("#fg-grade", ORDER_GRADE, GRADE, state.grade);
@@ -415,21 +460,19 @@ makeToggles("#fg-basis", ORDER_BASIS, BASIS, state.basis);
 
 let t;
 $("#q").addEventListener("input", e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value.trim(); state.shown = PAGE; apply(); }, 150); });
+$("#more").onclick = () => { state.shown += PAGE; render(); };
 window.addEventListener("hashchange", () => {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (!/^[A-Z]\d{5}$/.test(h) || !rows.length) return;
-  state.q = h; state.grade = new Set(); state.family.clear(); state.basis.clear(); state.shown = PAGE;
-  $("#q").value = h; syncToggles(); apply();
-  document.getElementById(h)?.scrollIntoView({block:"center"});
+  if (/^[A-Z]\d{5}$/.test(h) && rows.length) focusId(h);
 });
-$("#more").onclick = () => { state.shown += PAGE; render(); };
 
 fetch("data/errors.json").then(r => r.json()).then(data => {
   rows = data.map(r => ({...r, _hay: [r.id, r.citing, r.citing_art, r.target, r.target_art, r.note, r.quote, VERDICT[r.verdict]||r.verdict].join(" ").toLowerCase()}));
   readURL(); syncToggles(); $("#q").value = state.q;
-  bars(); topLaws(); apply();
-  if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
-}).catch(() => { $("#count").textContent = "데이터를 불러오지 못했습니다."; });
+  typeCounts(); topLaws();
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (/^[A-Z]\d{5}$/.test(h)) focusId(h); else apply();
+}).catch(() => { $("#count").textContent = "목록을 불러오지 못했습니다. 페이지를 새로 고치거나 data/errors.json 링크로 직접 받아 주세요."; });
 </script>
 </body>
 </html>
