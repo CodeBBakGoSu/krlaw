@@ -1,0 +1,156 @@
+{
+ "ref_date": "20261210",
+ "acts": 1732,
+ "refs": {
+  "ok": 40158,
+  "unresolved": 224,
+  "articleDeleted": 72,
+  "citingNotYetInForce": 943,
+  "paraDeleted": 7,
+  "articleMissing": 17,
+  "actRepealed": 18,
+  "notFetched": 17,
+  "paraMissing": 4,
+  "internal_ok": 198170,
+  "internal_paraDeleted": 11,
+  "internal_articleDeleted": 15,
+  "internal_paraMissing": 4,
+  "internal_articleMissing": 1
+ },
+ "findings": {
+  "external:articleDeleted": 72,
+  "external:paraDeleted": 7,
+  "external:articleMissing": 17,
+  "external:actRepealed": 18,
+  "external:paraMissing": 4,
+  "internal:paraDeleted": 11,
+  "internal:articleDeleted": 15,
+  "internal:paraMissing": 4,
+  "internal:articleMissing": 1
+ },
+ "text": {
+  "repeatedWord": 5
+ },
+ "unresolved_top": [
+  [
+   "지방자치분권 및 지역균형발전에 관한 특별법",
+   37
+  ],
+  [
+   "기부금품의 모집 및 사용에 관한 법률",
+   25
+  ],
+  [
+   "도서개발 촉진법",
+   9
+  ],
+  [
+   "주식회사의 외부감사에 관한 법률",
+   8
+  ],
+  [
+   "총포ㆍ도검ㆍ화약류 등 단속법",
+   7
+  ],
+  [
+   "산업교육진흥 및 산학협력촉진에 관한 법률",
+   7
+  ],
+  [
+   "임대주택법",
+   7
+  ],
+  [
+   "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   6
+  ],
+  [
+   "소음ㆍ진동규제법",
+   5
+  ],
+  [
+   "국가정보화 기본법",
+   5
+  ],
+  [
+   "지역균형개발 및 지방중소기업 육성에 관한 법률",
+   4
+  ],
+  [
+   "잔류성유기오염물질 관리법",
+   4
+  ],
+  [
+   "수목원 조성 및 진흥에 관한 법률",
+   4
+  ],
+  [
+   "저탄소 녹색성장 기본법",
+   4
+  ],
+  [
+   "장애인평생교육법",
+   3
+  ],
+  [
+   "농수산물 온라인 도매거래 촉진에 관한 법률",
+   3
+  ],
+  [
+   "해사안전법",
+   3
+  ],
+  [
+   "치료감호법",
+   3
+  ],
+  [
+   "해양법에 관한 국제연합협약",
+   2
+  ],
+  [
+   "지역특화발전특구에 대한 규제특례법",
+   2
+  ],
+  [
+   "전자거래기본법",
+   2
+  ],
+  [
+   "국유재산관리특별회계법",
+   2
+  ],
+  [
+   "정신보건법",
+   2
+  ],
+  [
+   "폐광지역개발 지원에 관한 특별법",
+   2
+  ],
+  [
+   "어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법",
+   2
+  ],
+  [
+   "여수세계박람회 지원 및 사후활용에 관한 특별법",
+   2
+  ],
+  [
+   "농어촌 빈집 정비 및 관리에 관한 특별법",
+   2
+  ],
+  [
+   "문화재보호법",
+   2
+  ],
+  [
+   "대한민국과 미합중국간의 한국노무단의 지위에 관한 협정",
+   2
+  ],
+  [
+   "대한민국과 아메리카합중국 간의 상호방위조약",
+   2
+  ]
+ ]
+}

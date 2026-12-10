@@ -1,0 +1,3807 @@
+{
+  "as_of": "2026-12-10",
+  "scope": "현행 조문과 부칙을 기준으로 판독. 확정된 시행예정 개정은 future에 기록.",
+  "grading": {
+    "certain": "현행 조문에서 인용 오류를 확인함",
+    "probable": "인용 오류가 의심되지만 적용 범위 또는 원문을 확정하기 어려움",
+    "excluded": "문맥, 부칙 또는 시행 시점상 오류로 볼 근거가 없음"
+  },
+  "rows": [
+    {
+      "id": "K00001",
+      "citing_id": "000156",
+      "citing_title": "폐기물처리시설 설치촉진 및 주변지역지원 등에 관한 법률",
+      "citing_art": "제4조",
+      "target_id": "001771",
+      "target_name": "폐기물관리법",
+      "art_str": "제9조",
+      "para": 0,
+      "grade": "certain",
+      "note": "도시ㆍ군기본계획에 반영할 폐기물 처리 기본계획은 제9조에서 삭제됐고, 개정 부칙 제4조는 기존 계획의 효력만 새 연차계획 시행 전까지 보존한다.",
+      "citing_quote": "「폐기물관리법」 제9조에 따른 폐기물 처리 기본계획에 포함된 폐기물처리시설의 설치계획을 종합하여 그 도시ㆍ군기본계획에 반영하여야 한다.",
+      "target_quote": "제9조 삭제 <2017.11.28>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270708"
+      }
+    },
+    {
+      "id": "K00002",
+      "citing_id": "000202",
+      "citing_title": "사회복지사업법",
+      "citing_art": "제19조",
+      "target_id": "001652",
+      "target_name": "지방재정법",
+      "art_str": "제97조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "지방보조금 관련 범죄의 인용은 지방보조금법 제정 부칙 제4조가 대응하는 규정의 인용으로 본다. 종전 지방재정법 제97조는 같은 부칙 제3조로 삭제됐다.",
+      "citing_quote": "「지방재정법」 제97조, 「영유아보육법」 제54조제2항제1호, 「장애아동 복지지원법」 제39조제1항제1호 또는 「형법」 제28장ㆍ제40장(제360조는 제외한다)의 죄를 범하거나 이 법을 위반하여 다음 각 목의 어느 하나에 해당하는 사람",
+      "target_quote": "제97조 삭제 <2021.1.12>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00003",
+      "citing_id": "000219",
+      "citing_title": "보건의료기술 진흥법",
+      "citing_art": "제14조",
+      "target_id": "010301",
+      "target_name": "국가재정법",
+      "art_str": "제53조",
+      "para": 5,
+      "grade": "certain",
+      "note": "기술료 사용 전 협의 근거인 제53조제5항은 삭제됐고, 2014년 개정 부칙 제6조가 보존한 사전 협의 건의 효력도 2014년 말까지다.",
+      "citing_quote": "② 보건복지부장관은 제1항에 따라 징수한 기술료를 다음 각 호의 사업에 사용할 수 있다. 이 경우 「국가재정법」 제53조제5항에 따라 기획예산처장관과의 협의를 거쳐야 한다.",
+      "target_quote": "⑤ 삭제 <2014.1.1>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00004",
+      "citing_id": "000478",
+      "citing_title": "농어촌정비법",
+      "citing_art": "제86조의2",
+      "target_id": "001854",
+      "target_name": "전기사업법",
+      "art_str": "제66조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "매년 받는 일반용전기설비 점검은 전기안전관리법 제12조로 옮겨졌고, 그 법 제정 부칙 제7조가 종전 전기사업법의 인용을 이어준다.",
+      "citing_quote": "5. 농어촌민박사업자는 매년 1회 「전기사업법」 제66조 및 「액화석유가스의 안전관리 및 사업법」 제30조에 따라 안전점검을 받은 후 확인서를 발급받아 보관하고, 그 사본을 시장ㆍ군수ㆍ구청장에게 제출하여야 한다.",
+      "target_quote": "제66조 삭제 <2020.3.31>",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20271028",
+        "target_future": "20270316"
+      }
+    },
+    {
+      "id": "K00005",
+      "citing_id": "000520",
+      "citing_title": "화재로 인한 재해보상과 보험가입에 관한 법률",
+      "citing_art": "제20조",
+      "target_id": "001532",
+      "target_name": "보험업법",
+      "art_str": "제13조",
+      "para": 0,
+      "grade": "certain",
+      "note": "협회 임원 선임 제한이 삭제된 보험업법 제13조를 가리킨다. 금융회사지배구조법 제5조가 현행 임원 자격을 정하며 제정 부칙 제8조는 재임 중이던 임원에게 적용된다.",
+      "citing_quote": "① 「보험업법」 제13조에 따라 보험회사의 임원으로 선임될 수 없는 사람은 협회의 임원이 될 수 없다.",
+      "target_quote": "제13조 삭제 <2015.7.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270309"
+      }
+    },
+    {
+      "id": "K00006",
+      "citing_id": "000534",
+      "citing_title": "금융산업의 구조개선에 관한 법률",
+      "citing_art": "제13조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제370조",
+      "para": 2,
+      "grade": "certain",
+      "note": "정부등의 출자에 적용하는 무의결권주식 한도로 제370조제2항을 들고 있으나, 현행 한도는 상법 제344조의3제2항에 있다.",
+      "citing_quote": "정부등이 다음 각 호의 어느 하나에 해당하는 금융기관에 출자하는 경우 그 금융기관은 「상법」 제370조제2항 및 「자본시장과 금융투자업에 관한 법률」 제165조의15제2항에 따른 한도를 초과하여 의결권 없는 주식을 발행할 수 있다.",
+      "target_quote": "제370조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00007",
+      "citing_id": "000534",
+      "citing_title": "금융산업의 구조개선에 관한 법률",
+      "citing_art": "제23조의8",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제370조",
+      "para": 2,
+      "grade": "certain",
+      "note": "산업은행이 지원한 금융기관의 무의결권주식 한도 특례에 삭제된 상법 제370조제2항이 남았다. 현행 한도는 제344조의3제2항이다.",
+      "citing_quote": "① 한국산업은행이 금융기관에 자금지원을 하는 경우에는 해당 금융기관은 「상법」 제370조제2항 및 「자본시장과 금융투자업에 관한 법률」 제165조의15제2항에 따른 한도를 초과하여 의결권 없는 주식을 발행할 수 있다.",
+      "target_quote": "제370조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00008",
+      "citing_id": "000729",
+      "citing_title": "보조금 관리에 관한 법률",
+      "citing_art": "제26조의8",
+      "target_id": "000123",
+      "target_name": "고용정책 기본법",
+      "art_str": "제13조의3",
+      "para": 1,
+      "grade": "excluded",
+      "note": "고용정책 기본법 제13조의3은 현행에 없지만, 2019년 개정 부칙 제3조의 인용 간주로 현재 재정지원 일자리사업 통합망을 규정한 제13조의2제1항제7호에 연결할 수 있다.",
+      "citing_quote": "9. 「고용정책 기본법」 제13조의3제1항에 따른 정보시스템\n② 제1항 각 호의 시스템과 보조금통합관리망의 연계를 통하여 수집할 수 있는 자료 또는 정보는",
+      "target_quote": "제13조의2(재정지원 일자리사업의 효율화)",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제13조의2",
+        "제14조"
+      ],
+      "target_neighbour_quotes": [
+        "제13조의2(재정지원 일자리사업의 효율화)",
+        "제14조(국제협력)"
+      ],
+      "target_evidence_note": "제13조의3 없음. 제13조의2, 제14조 확인.",
+      "related_target_text": {
+        "article": "제13조의2",
+        "quote": "7. 재정지원 일자리사업을 통합 관리하는 정보전산망 운영"
+      }
+    },
+    {
+      "id": "K00009",
+      "citing_id": "000865",
+      "citing_title": "산업교육진흥 및 산학연협력촉진에 관한 법률",
+      "citing_art": "제36조의4",
+      "target_id": "001591",
+      "target_name": "독점규제 및 공정거래에 관한 법률",
+      "art_str": "제8조의2",
+      "para": 1,
+      "grade": "excluded",
+      "note": "벤처지주회사 정의가 공정거래법 제18조제1항제2호로 이동했고, 2020년 전부개정 부칙 제26조가 종전 규정의 인용을 현행 규정으로 본다.",
+      "citing_quote": "④ 기술지주회사(「독점규제 및 공정거래에 관한 법률」 제8조의2제1항제2호에 따른 벤처지주회사에 해당되는 기술지주회사는 제외한다)는 자회사 설립 시 자회사의 의결권 있는 주식의 100분의 10 이상을 보유하여야 한다.",
+      "target_quote": "제8조(과징금)\n제9조(기업결합의 제한)",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270909"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제8조",
+        "제9조"
+      ],
+      "target_neighbour_quotes": [
+        "제8조(과징금)",
+        "제9조(기업결합의 제한)"
+      ],
+      "target_evidence_note": "제8조의2 없음. 제8조, 제9조 확인.",
+      "related_target_text": {
+        "article": "제18조",
+        "quote": "\"벤처지주회사\"란 벤처기업 또는 대통령령으로 정하는 중소기업을 자회사로 하는 지주회사"
+      }
+    },
+    {
+      "id": "K00010",
+      "citing_id": "000959",
+      "citing_title": "자연재해대책법",
+      "citing_art": "제14조의2",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제8조",
+      "para": 0,
+      "grade": "certain",
+      "note": "자연재해위험개선사업의 협의 의제가 삭제된 매장유산법 제8조를 가리킨다. 국가유산영향진단법 제정 부칙 제3조는 시행 당시 진행 중인 협의에 한해 종전 규정을 남긴다.",
+      "citing_quote": "「자연유산의 보존 및 활용에 관한 법률」 제17조제1항제1호ㆍ제2호에 따른 허가와 「매장유산 보호 및 조사에 관한 법률」 제8조에 따른 협의",
+      "target_quote": "제8조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00011",
+      "citing_id": "001466",
+      "citing_title": "자유무역지역의 지정 및 운영에 관한 법률",
+      "citing_art": "제45조",
+      "target_id": "001566",
+      "target_name": "주세법",
+      "art_str": "제31조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "자유무역지역 반입을 수출로 보는 면세는 현행 주세법 제20조제1항제1호에 대응하며, 주세법 전부개정 부칙 제7조가 구 제31조의 인용을 이어준다.",
+      "citing_quote": "「주세법」 제31조제1항제1호, 「개별소비세법」 제15조제1항제1호 또는 「교통ㆍ에너지ㆍ환경세법」 제13조제1항제1호에 따라 수출하거나",
+      "target_quote": "제26조(주류 제조 위탁 관련 적용)",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20270527",
+        "target_future": null
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제26조",
+        "제27조"
+      ],
+      "target_neighbour_quotes": [
+        "제26조(주류 제조 위탁 관련 적용)",
+        "제27조(과태료)"
+      ],
+      "target_evidence_note": "제31조 없음. 제26조, 제27조 확인.",
+      "related_target_text": {
+        "article": "제20조",
+        "quote": "다음 각 호의 어느 하나에 해당하는 주류에 대해서는 대통령령으로 정하는 바에 따라 주세를 면제한다."
+      }
+    },
+    {
+      "id": "K00012",
+      "citing_id": "001466",
+      "citing_title": "자유무역지역의 지정 및 운영에 관한 법률",
+      "citing_art": "제45조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제13조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "자유무역지역 반입물의 수출 면세를 가리킨다. 로컬 파일은 폐지문만 담고 있으며 그 폐지 시행일은 2028년 1월 1일이므로 현행 폐지 판정은 성립하지 않는다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제13조제1항제1호에 따라 수출하거나 「수출용원재료에 대한 관세 등 환급에 관한 특례법」 제4조제1호 또는 제3호에 따라 수출 또는 공급하는 것으로 보아 관세등을 면제하거나 환급한다.",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270527",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제13조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00013",
+      "citing_id": "001556",
+      "citing_title": "관세법",
+      "citing_art": "제224조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제25조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "보세운송업자 제재 요건이 종전 과태료 부과 사실을 가리킨다. 2028년에 시행될 폐지문만으로 현행 제25조제1항을 폐지된 것으로 볼 수 없다.",
+      "citing_quote": "5. 보세운송업자등(그 임직원 및 사용인을 포함한다)이 보세운송업자등의 업무와 관련하여 「개별소비세법」 제29조제1항 또는 「교통ㆍ에너지ㆍ환경세법」 제25조제1항에 따른 과태료를 부과받은 경우",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제25조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00014",
+      "citing_id": "001569",
+      "citing_title": "농어촌특별세법",
+      "citing_art": "제4조",
+      "target_id": "001584",
+      "target_name": "조세특례제한법",
+      "art_str": "제30조의2",
+      "para": 0,
+      "grade": "excluded",
+      "note": "정규직 전환 세액공제는 제30조의2 삭제 뒤에도 2022년 개정 부칙 제33조가 정한 과세연도에는 적용돼, 그 감면에 대한 농어촌특별세 비과세 인용에 쓰인다.",
+      "citing_quote": "11의3. 「조세특례제한법」 제30조의2 및 제30조의4에 따른 감면\n11의4. 「조세특례제한법」 제121조의24에 따른 감면",
+      "target_quote": "제30조의2 삭제 <2022.12.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "K00015",
+      "citing_id": "001571",
+      "citing_title": "부가가치세법",
+      "citing_art": "제8조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제18조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "개업 신고를 부가가치세 사업자등록 신청으로 보는 제11항제1호의 인용이다. 대상 법률의 폐지 시행일은 2028년 1월 1일이라 현행 폐지 오류로 볼 수 없다.",
+      "citing_quote": "1. 「개별소비세법」 제21조제1항 전단 또는 「교통ㆍ에너지ㆍ환경세법」 제18조제1항 전단에 따른 개업 신고를 한 경우: 제1항 및 제2항에 따른 사업자 등록의 신청",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제18조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00016",
+      "citing_id": "001571",
+      "citing_title": "부가가치세법",
+      "citing_art": "제8조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제18조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "휴업ㆍ폐업ㆍ변경 신고를 제8항 신고로 보는 제11항제2호는 제18조제1항 후단을 특정한다. 로컬 폐지문은 2028년 시행 예정이다.",
+      "citing_quote": "2. 「개별소비세법」 제21조제1항 후단 또는 「교통ㆍ에너지ㆍ환경세법」 제18조제1항 후단에 따른 휴업ㆍ폐업ㆍ변경 신고를 한 경우: 제8항에 따른 해당 휴업ㆍ폐업 신고 또는 등록사항 변경 신고",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제18조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00017",
+      "citing_id": "001571",
+      "citing_title": "부가가치세법",
+      "citing_art": "제8조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제18조",
+      "para": 3,
+      "grade": "excluded",
+      "note": "사업자단위과세 신고를 등록 또는 변경등록 신청으로 보는 제11항제3호에 해당한다. 로컬 파일의 2028년 폐지문은 현행 제18조제3항의 삭제 근거가 될 수 없다.",
+      "citing_quote": "3. 「개별소비세법」 제21조제2항 및 제3항 또는 「교통ㆍ에너지ㆍ환경세법」 제18조제3항 및 제4항에 따른 사업자단위과세사업자 신고를 한 경우: 제3항에 따른 사업자 단위 과세 사업자 등록 신청 또는 제4항에 따른 사업자 단위 과세 사업자 변경등록 신청",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제18조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00018",
+      "citing_id": "001571",
+      "citing_title": "부가가치세법",
+      "citing_art": "제8조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제18조",
+      "para": 2,
+      "grade": "excluded",
+      "note": "양수ㆍ상속ㆍ합병 신고를 등록사항 변경 신고로 갈음하는 제11항제4호다. 폐지 시행 전이어서 제18조제2항에 대한 현행 폐지 판정은 성립하지 않는다.",
+      "citing_quote": "4. 「개별소비세법」 제21조제4항 및 제5항 또는 「교통ㆍ에너지ㆍ환경세법」 제18조제2항에 따른 양수, 상속, 합병 신고를 한 경우: 제8항에 따른 등록사항 변경 신고",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제18조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00019",
+      "citing_id": "001583",
+      "citing_title": "조세범 처벌법",
+      "citing_art": "제4조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제15조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "외국항행선박과 원양어업선박에 공급하는 면세유의 부정 반출을 처벌하는 항이다. 2028년 폐지 때 시행할 타법개정과 현행 인용을 구분해야 한다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제15조제1항제3호에 따른 외국항행선박 또는 원양어업선박에 사용할 목적으로 개별소비세 및 교통ㆍ에너지ㆍ환경세를 면제받는 석유류를",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제15조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00020",
+      "citing_id": "001584",
+      "citing_title": "조세특례제한법",
+      "citing_art": "제104조의21",
+      "target_id": "001563",
+      "target_name": "법인세법",
+      "art_str": "제49조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "한국토지주택공사 설립 합병에 한정된 세무조정 승계다. 법인세법 개정 부칙 제1조ㆍ제6조는 제49조 삭제를 2010년 7월 1일 이후 최초 합병분부터 적용한다.",
+      "citing_quote": "각 사업연도의 소득금액 및 과세표준의 계산에서 익금 또는 손금에 산입하거나 산입하지 아니한 금액을 「법인세법」 제49조에도 불구하고 승계한다.",
+      "target_quote": "제49조 삭제 <2009.12.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "K00021",
+      "citing_id": "001584",
+      "citing_title": "조세특례제한법",
+      "citing_art": "제111조의5",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제2조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "2026년 말까지 공급하는 연안화물선용 경유의 과세물품 정의를 가리킨다. 로컬 폐지문에 적힌 폐지는 이 감면기간 뒤인 2028년에 시행된다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제2조제1항제2호에 따른 경유(이하 이 조에서 \"경유\"라 한다)에 대해서는 교통ㆍ에너지ㆍ환경세액을 리터당 56원 감면한다.",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제2조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00022",
+      "citing_id": "001584",
+      "citing_title": "조세특례제한법",
+      "citing_art": "제111조의5",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제3조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "법정 감면을 받지 못한 경유의 환급ㆍ공제 신청 주체를 지정하는 인용이다. 제3조 본문은 로컬에서 빠졌으며 폐지는 2028년 시행 예정이다.",
+      "citing_quote": "② 「교통ㆍ에너지ㆍ환경세법」 제3조에 따른 납세의무자가 제1항에 따른 감면대상에 해당하는 경유에 대하여 제1항에 따라 감면받지 못한 경우에는 대통령령으로 정하는 바에 따라 세액을 환급받거나 납부 또는 징수할 세액에서 공제받을 수 있다.",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제3조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00023",
+      "citing_id": "001584",
+      "citing_title": "조세특례제한법",
+      "citing_art": "제113조의2",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제15조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "제1항제3호의 ‘폐지되기 전의 것을 말한다. 이하 이 항에서 같다’가 제4호 선박용 면세유의 제15조 인용에도 적용된다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제15조제1항제3호에 따른 외국항행선박 또는 원양어업선박에 사용하는 석유류\n② 국세청장은 제1항에 따른 전산시스템 구축 및 운영을 위하여",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제15조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00024",
+      "citing_id": "001605",
+      "citing_title": "국민체육진흥법",
+      "citing_art": "제18조의3",
+      "target_id": "001652",
+      "target_name": "지방재정법",
+      "art_str": "제32조의4",
+      "para": 0,
+      "grade": "excluded",
+      "note": "스포츠윤리센터가 조사할 지방보조금 용도 외 사용은 지방보조금법 제13조에 대응하고, 제정 부칙 제4조에서 종전 지방재정법 인용을 이어준다.",
+      "citing_quote": "「지방재정법」 제32조의4에 따른 지방보조금의 용도 외 사용 금지 위반에 관한 사항",
+      "target_quote": "제32조의4 삭제 <2021.1.12>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270421",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00025",
+      "citing_id": "001649",
+      "citing_title": "지방세법",
+      "citing_art": "제135조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제3조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "주행분 자동차세를 부담할 유류 납세의무자를 가리킨다. 로컬 본문이 폐지문으로 대체됐지만 폐지 시행일은 2028년 1월 1일이다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제3조 및 제11조에 따른 납세의무자를 말한다)에게 부과한다. <개정 2014.1.1>",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제3조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00026",
+      "citing_id": "001649",
+      "citing_title": "지방세법",
+      "citing_art": "제137조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제8조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "주행분 자동차세를 신고ㆍ납부할 기한을 교통ㆍ에너지ㆍ환경세 납부기한에 맞춘 조문이다. 2028년 시행 폐지문으로 현행 제8조가 폐지됐다고 볼 수 없다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제8조에 따른 과세물품에 대한 교통ㆍ에너지ㆍ환경세 납부기한까지 교통ㆍ에너지ㆍ환경세의 납세지를 관할하는 지방자치단체의 장에게 자동차세의 과세표준과 세액을",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제8조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00027",
+      "citing_id": "001649",
+      "citing_title": "지방세법",
+      "citing_art": "제137조의2",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제3조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "자동차세 특별징수의무자가 담보를 요구할 상대방을 제3조로 특정한다. 로컬 폐지문은 2028년부터 효력을 갖는다.",
+      "citing_quote": "① 특별징수의무자는 자동차세의 납세보전을 위하여 대통령령으로 정하는 바에 따라 「교통ㆍ에너지ㆍ환경세법」 제3조에 따른 납세의무자에게 담보의 제공을 요구할 수 있다.",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제3조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00028",
+      "citing_id": "001670",
+      "citing_title": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률",
+      "citing_art": "제6조",
+      "target_id": "002015",
+      "target_name": "화장품법",
+      "art_str": "제7조",
+      "para": 0,
+      "grade": "certain",
+      "note": "세관 소속 사법경찰관리의 수입물품 수사 범위에 제7조 위반을 나열하지만, 화장품법 제7조는 2018년 삭제되어 현행 위반행위를 특정하지 못한다.",
+      "citing_quote": "「화장품법」 제7조, 제9조, 제10조, 제15조 및 제16조제1항제1호, 「의료기기법」 제20조부터 제23조까지 및 제26조를 위반한 범죄",
+      "target_quote": "제7조 삭제 <2018.3.13>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20290101"
+      }
+    },
+    {
+      "id": "K00029",
+      "citing_id": "001671",
+      "citing_title": "형사소송법",
+      "citing_art": "제229조",
+      "target_id": "001692",
+      "target_name": "형법",
+      "art_str": "제241조",
+      "para": 0,
+      "grade": "certain",
+      "note": "이혼 등을 고소 요건으로 정한 배우자 고소 조항에 삭제된 형법상 간통죄 제241조가 남아 있다.",
+      "citing_quote": "①「형법」 제241조의 경우에는 혼인이 해소되거나 이혼소송을 제기한 후가 아니면 고소할 수 없다. <개정 2007.6.1>",
+      "target_quote": "제241조 삭제 <2016.1.6>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20271231",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00030",
+      "citing_id": "001697",
+      "citing_title": "부동산등기법",
+      "citing_art": "제29조",
+      "target_id": "001649",
+      "target_name": "지방세법",
+      "art_str": "제20조의2",
+      "para": 0,
+      "grade": "certain",
+      "note": "등기신청 각하 여부를 가르는 취득세 분할납부의 예외가 2015년에 삭제된 지방세법 제20조의2를 인용한다.",
+      "citing_quote": "10. 취득세(「지방세법」 제20조의2에 따라 분할납부하는 경우에는 등기하기 이전에 분할납부하여야 할 금액을 말한다), 등록면허세(등록에 대한 등록면허세만 해당한다) 또는 수수료를 내지 아니하거나 등기신청과 관련하여 다른 법률에 따라 부과된 의무를 이행하지 아니한 경우",
+      "target_quote": "제20조의2 삭제 <2015.7.24>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270909"
+      }
+    },
+    {
+      "id": "K00031",
+      "citing_id": "001708",
+      "citing_title": "변호사법",
+      "citing_art": "제58조의17",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제545조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "법무법인(유한)에 유한회사 규정을 준용하면서 제545조를 적용 대상에서 빼고 있다. 제545조가 삭제된 뒤에도 준용 범위에는 빈틈이 생기지 않는다.",
+      "citing_quote": "① 법무법인(유한)에 관하여 이 법에 정한 것 외에는 「상법」 중 유한회사에 관한 규정(「상법」 제545조는 제외한다)을 준용한다.",
+      "target_quote": "제545조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270220",
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00032",
+      "citing_id": "001725",
+      "citing_title": "공직선거법",
+      "citing_art": "제261조",
+      "target_id": "010592",
+      "target_name": "질서위반행위규제법",
+      "art_str": "제17조",
+      "para": 3,
+      "grade": "certain",
+      "note": "후보자 기탁금에서 공제하는 과태료에 국세징수법을 준용하지 않는 특례의 전제가 2016년에 삭제된 제17조제3항이다.",
+      "citing_quote": "2. 「질서위반행위규제법」 제17조제3항에도 불구하고 이 조 제10항 후단에 따라 해당 후보자의 기탁금에서 공제하는 과태료에 대하여는 「국세징수법」 제13조부터 제16조까지의 규정을 준용하지 아니한다.",
+      "target_quote": "③ 삭제 <2016.12.2>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280301"
+      }
+    },
+    {
+      "id": "K00033",
+      "citing_id": "001728",
+      "citing_title": "자산재평가법",
+      "citing_art": "제26조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제452조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "이미 재평가한 자산에 제452조를 적용하지 않는 조문이다. 제452조 삭제로 배제할 현행 규정이 없어졌으며, 재평가의 효력은 이 인용에 의존하지 않는다.",
+      "citing_quote": "제26조(상법규정의 배제) 재평가를 한 자산에 대하여는 「상법」 제452조의 규정을 적용하지 아니한다. <개정 1984.4.10, 2010.5.14>",
+      "target_quote": "제452조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00034",
+      "citing_id": "001729",
+      "citing_title": "교육세법",
+      "citing_art": "제12조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제17조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "교통ㆍ에너지ㆍ환경세액에 붙은 교육세도 함께 환급하기 위한 준용이다. 현행 파일이 폐지문을 반환했으나 실제 폐지 시행일은 2028년 1월 1일이다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제17조 및 「주세법」 제18조ㆍ제19조를 준용한다. <개정 2022.12.31>",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제17조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00035",
+      "citing_id": "001737",
+      "citing_title": "항만법",
+      "citing_art": "제34조",
+      "target_id": "001854",
+      "target_name": "전기사업법",
+      "art_str": "제65조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "항만 시설장비 검사 면제가 전기설비 정기검사를 전제로 한다. 전기안전관리법 제11조가 그 검사를 이어받고, 제정 부칙 제7조가 종전 인용을 살린다.",
+      "citing_quote": "1. 「전기사업법」 제65조에 따른 정기검사\n2. 「시설물의 안전 및 유지관리에 관한 특별법」 제11조에 따른 안전점검",
+      "target_quote": "제65조 삭제 <2020.3.31>",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20271028",
+        "target_future": "20270316"
+      }
+    },
+    {
+      "id": "K00036",
+      "citing_id": "001737",
+      "citing_title": "항만법",
+      "citing_art": "제98조",
+      "target_id": "001854",
+      "target_name": "전기사업법",
+      "art_str": "제62조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "항만개발사업의 인허가 의제에 필요한 자가용전기설비 공사계획 인가ㆍ신고는 전기안전관리법 제8조에 대응하며, 제정 부칙 제7조가 인용을 이어준다.",
+      "citing_quote": "22. 「전기사업법」 제62조에 따른 자가용전기설비 공사계획의 인가 또는 신고",
+      "target_quote": "제62조 삭제 <2020.3.31>",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20271028",
+        "target_future": "20270316"
+      }
+    },
+    {
+      "id": "K00037",
+      "citing_id": "001743",
+      "citing_title": "해운법",
+      "citing_art": "제41조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제2조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "내항화물운송사업자 보조액을 경유 세액 인상액으로 계산하는 인용이다. 대상 법은 2028년 폐지 예정이라 현행 폐지로 표시할 수 없다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제2조제1항제2호, 「지방세법」 제136조제1항에 따라 경유에 각각 부과되는 교육세, 교통ㆍ에너지ㆍ환경세, 자동차세",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270101",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제2조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00038",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제16조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "학교 출입문 75미터 이내 관광숙박시설에 옛 학교보건법 단서를 배제하던 제6항은 2015년 개정 부칙 제2조의 5년 한시 규정이다.",
+      "citing_quote": "학교설립예정지 출입문으로부터 직선거리로 75미터 이내에 위치한 관광숙박시설의 설치와 관련하여서는 「학교보건법」 제6조제1항 각 호 외의 부분 단서를 적용하지 아니한다. <신설 2015.12.22>",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00039",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제16조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "학교보건법상 숙박시설 금지를 적용하지 않던 제7항 본문은 2015년 개정 부칙 제2조가 정한 5년간의 특례다.",
+      "citing_quote": "⑦ 제15조제1항에 따른 사업계획의 승인 또는 변경승인을 받은 경우 그 사업계획에 따른 관광숙박시설로서 다음 각 호에 적합한 시설에 대해서는 「학교보건법」 제6조제1항제13호를 적용하지 아니한다.",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00040",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제16조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "숙박시설 안에 두면 특례를 받을 수 없는 행위ㆍ시설을 정한 제7항제1호다. 2015년 개정 부칙 제2조에 따라 제7항의 효력은 5년으로 제한된다.",
+      "citing_quote": "1. 관광숙박시설에서 「학교보건법」 제6조제1항제12호, 제14호부터 제16호까지 또는 제18호부터 제20호까지의 규정에 따른 행위 및 시설 중 어느 하나에 해당하는 행위 및 시설이 없을 것",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00041",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제16조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "제8항의 건축위원회 심의는 학교보건법 금지의 예외를 이용하는 경우에만 붙던 절차다. 2015년 개정 부칙 제2조가 제8항의 효력을 5년으로 제한한다.",
+      "citing_quote": "⑧ 제7항 각 호의 요건을 충족하여 「학교보건법」 제6조제1항제13호를 적용받지 아니하고 관광숙박시설을 설치하려는 자는 「건축법」 제4조에 따른 건축위원회의 교육환경 저해여부에 관한 심의를 받아야 한다.",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00042",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제16조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "제9항은 옛 숙박시설 금지 예외에 해당하는 승인에 보호조치 조건을 붙이는 권한이다. 2015년 개정 부칙 제2조의 한시 대상이다.",
+      "citing_quote": "「학교보건법」 제6조제1항제13호를 적용받지 아니하고 관광숙박시설을 설치하려는 자의 사업계획에 한정한다)의 승인 또는 변경승인을 하려는 경우에는 교육환경 보호 및 교통안전 보호조치를 취하도록 하는 조건을 붙일 수 있다.",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00043",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제17조",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "등록심의위원회가 옛 숙박시설 예외 요건을 심의하던 제3항제3호는 2015년 개정 부칙 제2조에서 별도로 5년 효력을 정했다.",
+      "citing_quote": "「학교보건법」 제6조제1항제13호를 적용받지 아니하고 관광숙박시설을 설치하려는 경우에 한정한다)을 신청한 경우 제16조제7항 각 호의 요건을 충족하는지에 관한 사항",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00044",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제18조의2",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "이미 제16조제7항의 특례로 설치한 숙박시설을 특정하는 인용이며, 교육환경보호법 제정 부칙 제12조에도 종전 학교보건법 제6조 인용 간주가 있다.",
+      "citing_quote": "「학교보건법」 제6조제1항제13호를 적용받지 아니하고 관광숙박시설을 설치한 자는 다음 각 호의 사항을 준수하여야 한다.",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00045",
+      "citing_id": "001744",
+      "citing_title": "관광진흥법",
+      "citing_art": "제18조의2",
+      "target_id": "000890",
+      "target_name": "학교보건법",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "특례로 설치한 숙박시설의 금지 행위ㆍ시설을 열거하는 제1호다. 교육환경보호법 제정 부칙 제12조는 대응하는 현행 규정의 인용으로 본다.",
+      "citing_quote": "1. 관광숙박시설에서 「학교보건법」 제6조제1항제12호, 제14호부터 제16호까지 또는 제18호부터 제20호까지의 규정에 따른 행위 및 시설 중 어느 하나에 해당하는 행위 및 시설이 없을 것",
+      "target_quote": "제6조 삭제 <2016.2.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270201",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00046",
+      "citing_id": "001747",
+      "citing_title": "자동차관리법",
+      "citing_art": "제9조",
+      "target_id": "001849",
+      "target_name": "액화석유가스의 안전관리 및 사업법",
+      "art_str": "제28조",
+      "para": 0,
+      "grade": "certain",
+      "note": "자동차 신규등록 거부 사유인 LPG 연료사용 제한의 근거 제28조가 2019년에 삭제됐다.",
+      "citing_quote": "4. 「액화석유가스의 안전관리 및 사업법」 제28조에 따른 액화석유가스의 연료사용제한 규정을 위반하여 등록하려는 경우",
+      "target_quote": "제28조 삭제 <2019.3.26>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270701",
+        "target_future": "20261231"
+      }
+    },
+    {
+      "id": "K00047",
+      "citing_id": "001748",
+      "citing_title": "화물자동차 운수사업법",
+      "citing_art": "제43조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제2조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "화물 운송ㆍ운송가맹 사업자 등의 경유 유류세 인상분 보조를 계산하는 인용이다. 2028년 시행 폐지문으로 현행 과세 근거가 없어졌다고 볼 수 없다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제2조제1항제2호, 「지방세법」 제136조제1항에 따라 경유에 각각 부과되는 교육세, 교통ㆍ에너지ㆍ환경세, 자동차세",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제2조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00048",
+      "citing_id": "001749",
+      "citing_title": "여객자동차 운수사업법",
+      "citing_art": "제50조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제2조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "여객자동차 운송사업자 경유 보조금의 기준 세율을 가리킨다. 2028년 예정 폐지로 현행 제2조제1항제2호를 폐지 처리한 결과다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제2조제1항제2호, 「지방세법」 제136조제1항에 따라 경유에 각각 부과되는 교육세, 교통ㆍ에너지ㆍ환경세, 자동차 주행에 대한 자동차세",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제2조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00049",
+      "citing_id": "001773",
+      "citing_title": "대기환경보전법",
+      "citing_art": "제35조",
+      "target_id": "012708",
+      "target_name": "지방세징수법",
+      "art_str": "제30조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "대기 배출부과금 가산금의 준용은 지방세징수법 2020년 개정 부칙 제5조에 따라 종전 제30조ㆍ제31조로 계속 적용된다.",
+      "citing_quote": "⑥제5항에 따른 가산금에 관하여는 「지방세징수법」 제30조 및 제31조를 준용한다. <개정 2012.5.23, 2016.12.27>",
+      "target_quote": "제30조 삭제 <2020.12.29>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270110",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00050",
+      "citing_id": "001774",
+      "citing_title": "환경기술 및 환경산업 지원법",
+      "citing_art": "제5조의2",
+      "target_id": "009177",
+      "target_name": "과학기술기본법",
+      "art_str": "제11조의2",
+      "para": 1,
+      "grade": "excluded",
+      "note": "환경기술 개발사업 참여제한 사유는 국가연구개발혁신법 제32조제1항에 대응하며, 제정 부칙 제8조가 종전 과학기술기본법 제11조의2 인용을 이어준다.",
+      "citing_quote": "「과학기술기본법」 제11조의2제1항 각 호의 어느 하나에 해당하는 경우에는 5년(과거에 이미 동일한 참여제한 사유로 다른 국가연구개발사업 과제에서 참여를 제한받은 자에 대해서는 10년)의 범위에서 개발사업",
+      "target_quote": "제11조의2 삭제 <2020.6.9>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270212"
+      }
+    },
+    {
+      "id": "K00051",
+      "citing_id": "001774",
+      "citing_title": "환경기술 및 환경산업 지원법",
+      "citing_art": "제5조의2",
+      "target_id": "009177",
+      "target_name": "과학기술기본법",
+      "art_str": "제11조의2",
+      "para": 1,
+      "grade": "excluded",
+      "note": "성실하게 수행했으나 결과가 극히 불량한 과제의 제재 감면을 정한 항이다. 국가연구개발혁신법 제32조제1항제1호에 대응하며 제정 부칙 제8조의 인용 간주가 적용된다.",
+      "citing_quote": "⑥ 기후에너지환경부장관은 제1항에 따라 참여제한 또는 환수 조치를 받는 자에 대하여 「과학기술기본법」 제11조의2제1항제1호에 해당하는 경우로서 연구개발을 성실하게 수행한 사실이 인정되는 경우에는 참여제한 기간과 사업비 환수액을 감면할 수 있다.",
+      "target_quote": "제11조의2 삭제 <2020.6.9>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270212"
+      }
+    },
+    {
+      "id": "K00052",
+      "citing_id": "001788",
+      "citing_title": "의료법",
+      "citing_art": "제21조",
+      "target_id": "000187",
+      "target_name": "장애인복지법",
+      "art_str": "제32조",
+      "para": 7,
+      "grade": "certain",
+      "note": "장애 정도 심사기관의 진료기록 요청이 삭제된 제32조제7항을 가리킨다. 대통령령으로 정하는 정밀심사 공공기관은 현행 제6항에 나온다.",
+      "citing_quote": "15. 「장애인복지법」 제32조제7항에 따라 대통령령으로 정하는 공공기관의 장이 장애 정도에 관한 심사와 관련하여 장애인 등록을 신청한 사람 및 장애인으로 등록한 사람을 진료한 의료기관에",
+      "target_quote": "⑦ 삭제 <2021.7.27>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20271021",
+        "target_future": "20270512"
+      }
+    },
+    {
+      "id": "K00053",
+      "citing_id": "001792",
+      "citing_title": "감염병의 예방 및 관리에 관한 법률",
+      "citing_art": "제76조의2",
+      "target_id": "009882",
+      "target_name": "위치정보의 보호 및 이용 등에 관한 법률",
+      "art_str": "제5조",
+      "para": 7,
+      "grade": "certain",
+      "note": "경찰관서가 위치정보를 요청할 개인위치정보사업자를 제5조제7항으로 지정하지만, 현행 제5조는 제6항까지이며 사업자 정의는 제2항에 있다.",
+      "citing_quote": "「위치정보의 보호 및 이용 등에 관한 법률」 제5조제7항에 따른 개인위치정보사업자, 「전기통신사업법」 제2조제8호에 따른 전기통신사업자에게 감염병환자등 및 감염병의심자의 위치정보를 요청할 수 있고",
+      "target_quote": "② 제1항에 따라 위치정보사업의 등록을 한 자(이하 \"개인위치정보사업자\"라 한다)가",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20271021",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00054",
+      "citing_id": "001808",
+      "citing_title": "건설산업기본법",
+      "citing_art": "제29조의3",
+      "target_id": "001766",
+      "target_name": "산업안전보건법",
+      "art_str": "제9조의2",
+      "para": 1,
+      "grade": "excluded",
+      "note": "하도급 제한을 촉발하는 산업재해 발생건수 공표는 산업안전보건법 제10조제1항으로 이동했고, 전부개정 부칙 제21조가 종전 제9조의2의 인용을 이어준다.",
+      "citing_quote": "4. 다음 각 목의 사업장에 해당되어 「산업안전보건법」 제9조의2제1항에 따라 산업재해 발생건수등이 공표된 자\n가. 「산업안전보건법」 제2조제1호에 따른 산업재해로 인한 사망자",
+      "target_quote": "제9조(산업재해 예방 통합정보시스템 구축ㆍ운영 등)",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20271028"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제9조",
+        "제10조"
+      ],
+      "target_neighbour_quotes": [
+        "제9조(산업재해 예방 통합정보시스템 구축ㆍ운영 등)",
+        "제10조(산업재해 발생건수 등의 공표)"
+      ],
+      "target_evidence_note": "제9조의2 없음. 제9조, 제10조 확인.",
+      "related_target_text": {
+        "article": "제10조",
+        "quote": "제10조(산업재해 발생건수 등의 공표)"
+      }
+    },
+    {
+      "id": "K00055",
+      "citing_id": "001815",
+      "citing_title": "하수도법",
+      "citing_art": "제71조",
+      "target_id": "001744",
+      "target_name": "관광진흥법",
+      "art_str": "제4조",
+      "para": 2,
+      "grade": "certain",
+      "note": "하수처리 기준 위반으로 등록 취소를 요청할 관광객이용시설업의 등록 근거가 삭제된 관광진흥법 제4조제2항이며, 현재 등록은 제1항이 규정한다.",
+      "citing_quote": "「관광진흥법」 제4조제2항에 따라 관광객이용시설업(외국인전용관광기념품판매업은 제외한다)의 등록을 한 자가 제1항 각 호의 어느 하나에 해당하는 경우에는",
+      "target_quote": "② 삭제 <2009.3.25>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270201"
+      }
+    },
+    {
+      "id": "K00056",
+      "citing_id": "001821",
+      "citing_title": "도로법",
+      "citing_art": "제29조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제8조",
+      "para": 0,
+      "grade": "certain",
+      "note": "도로구역 결정ㆍ변경 시 의제할 매장유산 협의가 삭제된 제8조를 가리킨다. 국가유산영향진단법 제정 부칙 제3조의 종전법 적용은 진행 중이던 협의에 한정된다.",
+      "citing_quote": "8. 「매장유산 보호 및 조사에 관한 법률」 제8조에 따른 협의\n9. 「사방사업법」 제14조에 따른 입목ㆍ죽(竹)의 벌채 등의 허가",
+      "target_quote": "제8조 삭제 <2024.2.13>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270323",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00057",
+      "citing_id": "001829",
+      "citing_title": "개발이익 환수에 관한 법률",
+      "citing_art": "제21조",
+      "target_id": "012708",
+      "target_name": "지방세징수법",
+      "art_str": "제30조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "체납 개발부담금 가산금은 지방세징수법 2020년 개정 부칙 제5조가 종전 제30조ㆍ제31조의 인용으로 보아 징수하도록 정한다.",
+      "citing_quote": "② 개발부담금 또는 체납된 개발부담금을 납부 기한까지 완납하지 아니한 경우에는 「지방세징수법」 제30조 및 제31조를 준용한다. <개정 2014.1.14, 2020.2.18>",
+      "target_quote": "제30조 삭제 <2020.12.29>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00058",
+      "citing_id": "001860",
+      "citing_title": "석유 및 석유대체연료 사업법",
+      "citing_art": "제39조",
+      "target_id": "000623",
+      "target_name": "교통ㆍ에너지ㆍ환경세법",
+      "art_str": "제15조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "용도 외 반출 금지의 대상인 외국항행선박ㆍ원양어업선박용 석유류를 인용한다. 로컬 폐지문 시행일이 2028년이어서 현행 폐지 판정은 성립하지 않는다.",
+      "citing_quote": "「교통ㆍ에너지ㆍ환경세법」 제15조제1항제3호에 따른 외국항행선박 또는 원양어업선박에 사용하여야 하는 석유류를 외국항행선박 또는 원양어업선박의 연료 외의 용도로 반출하거나 반출된 사실을 알면서 취득하는 행위",
+      "target_quote": "교통ㆍ에너지ㆍ환경세법은 이를 폐지한다.",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [],
+      "target_evidence_note": "제15조 없음. 로컬 조문 파일에는 폐지문만 확인됨.",
+      "repeal_effective_date": "2028년 1월 1일",
+      "repeal_effective_date_source": "2024.12.31. 법률 제20609호 부칙 제3조제1항"
+    },
+    {
+      "id": "K00059",
+      "citing_id": "001968",
+      "citing_title": "국가통합교통체계효율화법",
+      "citing_art": "제82조",
+      "target_id": "001734",
+      "target_name": "전기통신기본법",
+      "art_str": "제29조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "지능형교통체계 표준의 예외로 인용한 전기통신 표준은 방송통신발전 기본법 제33조에 대응하며, 그 법 제정 부칙 제4조와 제7조가 표준의 효력과 인용을 이어준다.",
+      "citing_quote": "3. 「전기통신기본법」 제29조에 따른 전기통신의 표준\n4. 「전파법」 제63조에 따른 전파이용 기술의 표준",
+      "target_quote": "제29조 삭제 <2010.3.22>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00060",
+      "citing_id": "001968",
+      "citing_title": "국가통합교통체계효율화법",
+      "citing_art": "제96조",
+      "target_id": "001734",
+      "target_name": "전기통신기본법",
+      "art_str": "제29조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "교통기술 표준 고시에서 전기통신 분야 표준을 존중하도록 한 인용이다. 방송통신발전 기본법 제정 부칙 제7조에 따라 현행 제33조로 이어진다.",
+      "citing_quote": "3. 「전기통신기본법」 제29조에 따른 전기통신의 표준\n4. 「전파법」 제63조에 따른 전파이용 기술의 표준",
+      "target_quote": "제29조 삭제 <2010.3.22>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00061",
+      "citing_id": "001973",
+      "citing_title": "국민기초생활 보장법",
+      "citing_art": "제19조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제14조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "보장기관이 배치할 사회복지전담공무원은 사회보장급여법 제43조에 규정돼 있고, 사회복지사업법 2017년 개정 부칙 제9조가 제14조 인용을 명시적으로 이어준다.",
+      "citing_quote": "「사회복지사업법」 제14조에 따른 사회복지 전담공무원(이하 \"사회복지 전담공무원\"이라 한다)을 배치하여야 한다. 이 경우 제15조에 따른 자활급여 업무를 수행하는 사회복지 전담공무원은 따로 배치하여야 한다.",
+      "target_quote": "제14조 삭제 <2017.10.24>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00062",
+      "citing_id": "001983",
+      "citing_title": "문화산업진흥 기본법",
+      "citing_art": "제45조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제545조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "문화산업전문회사에 유한회사 사원 수 상한을 적용하지 않는 규정이다. 상법이 제545조의 상한 자체를 없애 이 예외가 가리키는 현행 제한이 없다.",
+      "citing_quote": "제45조(사원의 수) 문화산업전문회사의 사원 수에 관하여는 「상법」 제545조를 적용하지 아니한다.",
+      "target_quote": "제545조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00063",
+      "citing_id": "002009",
+      "citing_title": "특정범죄신고자 등 보호법",
+      "citing_art": "제2조",
+      "target_id": "001676",
+      "target_name": "특정범죄 가중처벌 등에 관한 법률",
+      "art_str": "제5조의8",
+      "para": 0,
+      "grade": "probable",
+      "note": "신고자 보호 범죄단체 정의에 2013년 삭제 조항이 남아 있다. 제1호자목의 형법 제114조와 겹치는 범위 및 옛 단체 범죄의 신고 보호 범위까지는 확정하기 어렵다.",
+      "citing_quote": "「특정범죄 가중처벌 등에 관한 법률」 제5조의8의 단체 구성원의 그 단체의 활동과 관련된 범죄",
+      "target_quote": "제5조의8 삭제 <2013.4.5>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00064",
+      "citing_id": "009190",
+      "citing_title": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법",
+      "citing_art": "제60조",
+      "target_id": "009177",
+      "target_name": "과학기술기본법",
+      "art_str": "제11조",
+      "para": 3,
+      "grade": "excluded",
+      "note": "공동기술개발 과제 선정ㆍ협약 특례는 국가연구개발혁신법 제10조ㆍ제11조에 대응하고, 제정 부칙 제8조가 종전 과학기술기본법 제11조제3항의 인용을 이어준다.",
+      "citing_quote": "「과학기술기본법」 제11조제3항에 따라 국가연구개발사업의 과제의 선정과 협약 등에 관한 사항을 정할 때 핵심전략기술 관련 기술개발 참여기업 또는 공급기업과의 공동기술개발에 참여하는 수요기업에 대한",
+      "target_quote": "③ 삭제 <2020.6.9>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270212"
+      }
+    },
+    {
+      "id": "K00065",
+      "citing_id": "009205",
+      "citing_title": "부동산투자회사법",
+      "citing_art": "제35조",
+      "target_id": "010513",
+      "target_name": "자본시장과 금융투자업에 관한 법률",
+      "art_str": "제24조",
+      "para": 0,
+      "grade": "probable",
+      "note": "두 공공기관에 대한 신탁업 인가 특례가 삭제된 임원 자격 조문을 배제한다. 자격 요건이 금융회사지배구조법 제5조로 옮겨진 뒤에도 이 특례가 같은 범위인지 문언상 불명확하다.",
+      "citing_quote": "② 한국토지주택공사 및 한국자산관리공사는 제1항에 따라 부동산의 보관업무를 수행하려면 「자본시장과 금융투자업에 관한 법률」에 따른 신탁업의 인가를 받아야 한다. 이 경우 「자본시장과 금융투자업에 관한 법률」 제24조는 적용하지 아니한다.",
+      "target_quote": "제24조 삭제 <2015.7.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270204"
+      }
+    },
+    {
+      "id": "K00066",
+      "citing_id": "009280",
+      "citing_title": "콘텐츠산업 진흥법",
+      "citing_art": "제24조",
+      "target_id": "001733",
+      "target_name": "전기통신사업법",
+      "art_str": "제5조",
+      "para": 4,
+      "grade": "certain",
+      "note": "불공정 계약 요구를 금지할 부가통신사업자를 제5조제4항으로 지정하지만, 현행 정의는 제3항에 있고 제4항은 없다.",
+      "citing_quote": "② 정보통신망사업자, 「전기통신사업법」 제5조제4항에 따른 부가통신사업을 하는 사업자 중 대통령령으로 정하는 자 및 그 밖에 콘텐츠 상품의 제작ㆍ판매ㆍ유통 등에 종사하는 자는 합리적인 이유 없이",
+      "target_quote": "③ 부가통신사업은 부가통신역무를 제공하는 사업으로 한다.",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00067",
+      "citing_id": "009620",
+      "citing_title": "학교폭력예방 및 대책에 관한 법률",
+      "citing_art": "제11조의4",
+      "target_id": "000886",
+      "target_name": "교원의 지위 향상 및 교육활동 보호를 위한 특별법",
+      "art_str": "제14조의2",
+      "para": 0,
+      "grade": "certain",
+      "note": "학교폭력 담당 교원에게 법률지원을 제공할 법률지원단은 교원지위법 제21조에서 정한다. 인용된 제14조의2는 현행 법령에 없다.",
+      "citing_quote": "「교원의 지위 향상 및 교육활동 보호를 위한 특별법」 제14조의2에 따른 법률지원단을 통하여 학교폭력과 관련된 상담 및 민사소송이나 형사 고소ㆍ고발 등을 당한 경우 이에 대한 상담 등 필요한 법률서비스를 제공할 수 있다.",
+      "target_quote": "제14조(교원의 교육활동 보호에 관한 종합계획의 수립ㆍ시행 등)",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270101",
+        "target_future": null
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제14조",
+        "제15조"
+      ],
+      "target_neighbour_quotes": [
+        "제14조(교원의 교육활동 보호에 관한 종합계획의 수립ㆍ시행 등)",
+        "제15조(시행계획의 수립ㆍ시행)"
+      ],
+      "target_evidence_note": "제14조의2 없음. 제14조, 제15조 확인.",
+      "related_target_text": {
+        "article": "제21조",
+        "quote": "제21조(법률지원단의 구성 및 운영)"
+      }
+    },
+    {
+      "id": "K00068",
+      "citing_id": "009627",
+      "citing_title": "인터넷주소자원에 관한 법률",
+      "citing_art": "제15조",
+      "target_id": "000030",
+      "target_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+      "art_str": "제22조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "2020년 개인정보 보호법 개정 부칙 제10조제2항에 따라 개인정보 수집ㆍ이용 동의에 관한 종전 정보통신망법 제22조 인용은 그에 대응하는 개인정보 보호법 규정으로 읽는다.",
+      "citing_quote": "② 제1항에 따른 개인정보보호에 관하여는 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제22조, 제23조, 제23조의2, 제24조, 제24조의2, 제25조, 제26조의2, 제27조, 제27조의2",
+      "target_quote": "제22조 삭제 <2020.2.4>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270401"
+      }
+    },
+    {
+      "id": "K00069",
+      "citing_id": "009930",
+      "citing_title": "채무자 회생 및 파산에 관한 법률",
+      "citing_art": "제206조",
+      "target_id": "001532",
+      "target_name": "보험업법",
+      "art_str": "제19조",
+      "para": 0,
+      "grade": "probable",
+      "note": "회생 신주발행 때 배제하는 보험업법 제19조는 금융회사지배구조법 제33조의 소수주주권으로 이동했다. 현행 조문에서 그 배제가 같은 범위로 유지되는지 분명하지 않다.",
+      "citing_quote": "2. 「보험업법」 제19조\n3. 「자본시장과 금융투자업에 관한 법률」 제344조\n4. 「금융산업의 구조개선에 관한 법률」 제24조",
+      "target_quote": "제19조 삭제 <2015.7.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20270309"
+      }
+    },
+    {
+      "id": "K00070",
+      "citing_id": "009930",
+      "citing_title": "채무자 회생 및 파산에 관한 법률",
+      "citing_art": "제207조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제360조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "포괄적 주식교환에서 자기주식을 이전할 때의 회생계획 기재사항이 삭제된 제360조의6을 인용한다. 현행 상법은 제360조의3제3항제2호에서 이를 다룬다.",
+      "citing_quote": "9. 「상법」 제360조의6(신주발행에 갈음할 자기주식의 이전)의 규정에 의하여 완전모회사가 되는 회사가 자기의 주식을 이전하는 때에는 이전할 주식의 총수 및 종류와 종류별 주식의 수",
+      "target_quote": "제360조의6 삭제 <2015.12.1>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00071",
+      "citing_id": "009930",
+      "citing_title": "채무자 회생 및 파산에 관한 법률",
+      "citing_art": "제267조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제471조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "회생계획에 따라 새 납입 없이 사채를 발행할 때 적용하지 않던 사채모집 제한이 폐지됐다. 사채권자 지위는 제1항이 직접 정한다.",
+      "citing_quote": "②제1항의 경우에는 「상법」 제471조(사채모집의 제한)의 규정은 적용하지 아니한다.\n③제1항의 경우 회생계획의 규정에 의하여",
+      "target_quote": "제471조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00072",
+      "citing_id": "009930",
+      "citing_title": "채무자 회생 및 파산에 관한 법률",
+      "citing_art": "제267조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제470조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "회생채권자에게 발행한 사채를 총액 산정에서 빼는 예외다. 상법 제470조의 총액 상한이 사라져 현행 발행에 이 인용이 필요하지 않다.",
+      "citing_quote": "③제1항의 경우 회생계획의 규정에 의하여 회생채권자 또는 회생담보권자에 대하여 발행하는 사채의 액은 「상법」 제470조(총액의 제한)의 규정에서 정하는 사채의 총액에 산입하지 아니한다.",
+      "target_quote": "제470조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00073",
+      "citing_id": "009942",
+      "citing_title": "실종아동등의 보호 및 지원에 관한 법률",
+      "citing_art": "제6조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제14조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "실종아동 신고 의무자에 드는 사회복지전담공무원은 사회보장급여법 제43조에서 정하며, 사회복지사업법 2017년 개정 부칙 제9조가 제14조 인용을 이어준다.",
+      "citing_quote": "4. 「사회복지사업법」 제14조에 따른 사회복지전담공무원\n5. 「의료법」 제3조에 따른 의료기관에서 업무를 하는 의료인, 종사자 및 의료기관의 장",
+      "target_quote": "제14조 삭제 <2017.10.24>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00074",
+      "citing_id": "009942",
+      "citing_title": "실종아동등의 보호 및 지원에 관한 법률",
+      "citing_art": "제9조",
+      "target_id": "009882",
+      "target_name": "위치정보의 보호 및 이용 등에 관한 법률",
+      "art_str": "제5조",
+      "para": 7,
+      "grade": "certain",
+      "note": "실종아동 수색에 필요한 위치정보를 요청할 사업자를 현행에 없는 제5조제7항으로 지정했다. 같은 조 제2항에 등록사업자 정의가 있다.",
+      "citing_quote": "1. 「위치정보의 보호 및 이용 등에 관한 법률」 제5조제7항에 따른 개인위치정보사업자\n2. 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제3호에 따른 정보통신서비스 제공자",
+      "target_quote": "② 제1항에 따라 위치정보사업의 등록을 한 자(이하 \"개인위치정보사업자\"라 한다)가",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00075",
+      "citing_id": "010111",
+      "citing_title": "긴급복지지원법",
+      "citing_art": "제11조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제7조의2",
+      "para": 0,
+      "grade": "excluded",
+      "note": "긴급지원기관의 협력을 맡을 협의체는 사회보장급여법 제41조에 대응하며, 사회복지사업법 2017년 개정 부칙 제9조가 제7조의2의 인용을 이어준다.",
+      "citing_quote": "「사회복지사업법」 제7조의2에 따른 지역사회복지협의체를 통하여 사회복지ㆍ보건의료 관련 기관ㆍ단체 간의 연계ㆍ협력을 강화하여야 한다.",
+      "target_quote": "제7조의2 삭제 <2017.10.24>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00076",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제305조",
+      "target_id": "001849",
+      "target_name": "액화석유가스의 안전관리 및 사업법",
+      "art_str": "제28조",
+      "para": 0,
+      "grade": "probable",
+      "note": "제2항의 LPG 연료 사용 특례에 삭제된 전국 연료 제한의 예외 문구가 남아 있다. 도지사의 사용 지시 권한은 같은 항에 직접 적혀 있다.",
+      "citing_quote": "② 도지사는 「액화석유가스의 안전관리 및 사업법」 제28조에도 불구하고 자연환경 보전을 위하여 제주자치도 내 경유자동차를 액화석유가스자동차로 대체하기 위하여 필요하면 도조례로 정하는 바에 따라",
+      "target_quote": "제28조 삭제 <2019.3.26>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20261231"
+      }
+    },
+    {
+      "id": "K00077",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제305조",
+      "target_id": "001849",
+      "target_name": "액화석유가스의 안전관리 및 사업법",
+      "art_str": "제28조",
+      "para": 0,
+      "grade": "certain",
+      "note": "제주 밖 반출금지 대상에서 제외할 LPG 자동차의 범위를 삭제된 제28조로 정해 현행 조문에서 그 자동차의 범위를 찾을 수 없다.",
+      "citing_quote": "③ 제2항에 따라 액화석유가스를 연료로 사용하는 자동차 중 「액화석유가스의 안전관리 및 사업법」 제28조에 따른 자동차 외의 자동차는 대통령령으로 정한 경우를 제외하고는 제주자치도 외의 지역으로 반출하여서는 아니 된다.",
+      "target_quote": "제28조 삭제 <2019.3.26>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20261231"
+      }
+    },
+    {
+      "id": "K00078",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제325조",
+      "target_id": "000190",
+      "target_name": "아동복지법",
+      "art_str": "제16조",
+      "para": 4,
+      "grade": "certain",
+      "note": "제주도 조례에 위임하는 보호기간 연장 사유가 삭제된 제16조제4항제3호를 가리킨다. 관련 위임은 현행 아동복지법 제16조의3제3항제3호에 있다.",
+      "citing_quote": "제325조(아동복지에 관한 특례) 「아동복지법」 제16조제4항제3호, 제30조, 제31조제1항ㆍ제3항, 제32조제2항, 제45조제5항, 제50조제4항",
+      "target_quote": "④ 삭제 <2021.12.21>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "K00079",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제327조",
+      "target_id": "001777",
+      "target_name": "노인복지법",
+      "art_str": "제23조의2",
+      "para": 3,
+      "grade": "certain",
+      "note": "노인일자리전담기관에 관한 제주도 조례 위임이 삭제된 제23조의2제3항을 가리킨다. 새 노인일자리법 부칙 제3조는 기존 기관을 승계하는 조치다.",
+      "citing_quote": "제327조(노인복지 등에 관한 특례) 「노인복지법」 제23조의2제3항, 제24조제2항제5호, 제26조제1항, 제27조제1항 전단, 제30조제2항",
+      "target_quote": "제23조의2 삭제 <2023.10.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20261231"
+      }
+    },
+    {
+      "id": "K00080",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제411조",
+      "target_id": "000237",
+      "target_name": "시설물의 안전 및 유지관리에 관한 특별법",
+      "art_str": "제31조",
+      "para": 2,
+      "grade": "certain",
+      "note": "도지사에게 옮길 국토교통부장관 권한 중 시설물안전법 제31조제2항이 삭제됐다. 현행 등록취소ㆍ영업정지 권한은 제1항에서 시ㆍ도지사에게 부여한다.",
+      "citing_quote": "① 「시설물의 안전 및 유지관리에 관한 특별법」 제31조제2항ㆍ제3항 및 제35조에 따른 국토교통부장관의 권한은 도지사의 권한으로 한다.",
+      "target_quote": "② 삭제 <2024.1.16>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00081",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제436조",
+      "target_id": "001994",
+      "target_name": "연안관리법",
+      "art_str": "제9조",
+      "para": 4,
+      "grade": "certain",
+      "note": "제주도지사가 단독으로 수립할 연안관리지역계획을 제9조와 제10조로 특정하지만, 2018년 개정으로 승인 절차와 계획 수립 조항이 함께 삭제됐다.",
+      "citing_quote": "제436조(연안관리지역계획 등에 관한 특례) 도지사는 「연안관리법」 제9조제4항ㆍ제5항에도 불구하고 해양수산부장관의 승인을 받거나 중앙연안관리심의회의 심의를 받지 아니하고 같은 법 제9조제1항ㆍ제2항과 제10조에 따른 연안관리지역계획을 수립할 수 있다.",
+      "target_quote": "제9조 삭제 <2018.4.17>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20270923"
+      }
+    },
+    {
+      "id": "K00082",
+      "citing_id": "010513",
+      "citing_title": "자본시장과 금융투자업에 관한 법률",
+      "citing_art": "제340조",
+      "target_id": "001702",
+      "target_name": "상법",
+      "art_str": "제470조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "상법의 사채 총액 제한은 삭제됐지만 종합금융회사 채권 한도인 자기자본 10배는 제340조제1항에서 직접 정한다.",
+      "citing_quote": "① 종합금융회사는 「상법」 제470조에 불구하고 자기자본의 10배의 범위에서 채권을 발행할 수 있다.",
+      "target_quote": "제470조 삭제 <2011.4.14>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270204",
+        "target_future": "20270101"
+      }
+    },
+    {
+      "id": "K00083",
+      "citing_id": "010759",
+      "citing_title": "산업단지 인ㆍ허가 절차 간소화를 위한 특례법",
+      "citing_art": "제7조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제6조",
+      "para": 1,
+      "grade": "certain",
+      "note": "산업단지계획 수립 전 지표조사 의무가 삭제된 제6조제1항을 인용한다. 국가유산영향진단법 제정 부칙 제3조는 이미 진행 중이던 조사에만 종전법을 적용한다.",
+      "citing_quote": "「매장유산 보호 및 조사에 관한 법률」 제6조제1항에 따른 매장유산 지표조사를 실시하여야 한다. <개정 2023.8.8>",
+      "target_quote": "제6조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00084",
+      "citing_id": "011021",
+      "citing_title": "농업인등의 농외소득 활동 지원에 관한 법률",
+      "citing_art": "제2조",
+      "target_id": "001649",
+      "target_name": "지방세법",
+      "art_str": "제197조",
+      "para": 0,
+      "grade": "certain",
+      "note": "농외소득에서 제외하는 농업소득의 한 근거인 지방세법 제197조가 현행에 없다. 같은 호의 소득세법 제19조 인용만으로 없어진 번호가 정당화되지는 않는다.",
+      "citing_quote": "2. \"농외소득\"이란 「지방세법」 제197조에 따른 농업소득과 「소득세법」 제19조에 따른 농업 및 임업에서 발생하는 사업소득 외의 소득을 말한다.",
+      "target_quote": "제153조(부족세액의 추징 및 가산세)",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270909"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제153조",
+        "제154조"
+      ],
+      "target_neighbour_quotes": [
+        "제153조(부족세액의 추징 및 가산세)",
+        "제154조(환급)"
+      ],
+      "target_evidence_note": "제197조 없음. 제153조, 제154조 확인."
+    },
+    {
+      "id": "K00085",
+      "citing_id": "011154",
+      "citing_title": "농수산물의 원산지 표시 등에 관한 법률",
+      "citing_art": "제5조",
+      "target_id": "000319",
+      "target_name": "소금산업 진흥법",
+      "art_str": "제40조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "천일염생산방식인증을 이미 받은 소금은 소금산업 진흥법 2018년 개정 부칙 제3조가 종전 인증 규정을 유지하므로 원산지 표시 의제의 대상이 남는다.",
+      "citing_quote": "2의2. 「소금산업 진흥법」 제40조에 따른 천일염생산방식인증의 표시를 한 경우\n3. 「소금산업 진흥법」 제41조에 따른 친환경천일염인증의 표시를 한 경우",
+      "target_quote": "제40조 삭제 <2018.12.11>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00086",
+      "citing_id": "011154",
+      "citing_title": "농수산물의 원산지 표시 등에 관한 법률",
+      "citing_art": "제5조",
+      "target_id": "000319",
+      "target_name": "소금산업 진흥법",
+      "art_str": "제41조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "친환경천일염인증을 취득한 천일염에 대한 종전 인증 규정은 2018년 개정 부칙 제3조가 보존한다. 그 인증 표시로 원산지를 표시할 수 있다.",
+      "citing_quote": "3. 「소금산업 진흥법」 제41조에 따른 친환경천일염인증의 표시를 한 경우\n4. 「농수산물 품질관리법」 제24조에 따른 이력추적관리의 표시를 한 경우",
+      "target_quote": "제41조 삭제 <2018.12.11>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00087",
+      "citing_id": "011178",
+      "citing_title": "지방세특례제한법",
+      "citing_art": "제57조의2",
+      "target_id": "001519",
+      "target_name": "농업협동조합법",
+      "art_str": "제134조의2",
+      "para": 0,
+      "grade": "excluded",
+      "note": "중앙회 사업구조 개편으로 재산을 넘겨받는 농협경제지주회사를 설립 당시 근거로 특정한다. 그 회사의 현행 근거는 같은 항 제2호나목에 나오는 제161조의2다.",
+      "citing_quote": "3. 「농업협동조합법」 제134조의2에 따라 설립된 농협경제지주회사가 이 조 제3항제3호에 따라 중앙회로부터 경제사업을 이관받아 취득하는 재산",
+      "target_quote": "제134조의2 삭제 <2016.12.27>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20270311"
+      }
+    },
+    {
+      "id": "K00088",
+      "citing_id": "011330",
+      "citing_title": "장애인활동 지원에 관한 법률",
+      "citing_art": "제8조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제7조",
+      "para": 3,
+      "grade": "excluded",
+      "note": "수급자격심의위원의 결격사유는 사회보장급여법 제40조제4항에 대응하며, 사회복지사업법 2017년 개정 부칙 제9조가 종전 제7조의 인용을 이어준다.",
+      "citing_quote": "⑤ 「사회복지사업법」 제7조제3항 각 호의 어느 하나에 해당하는 사람은 수급자격심의위원회의 위원이 될 수 없다. <신설 2015.12.29>",
+      "target_quote": "제7조 삭제 <2017.10.24>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280527",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00089",
+      "citing_id": "011330",
+      "citing_title": "장애인활동 지원에 관한 법률",
+      "citing_art": "제15조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제14조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "당사자나 가족 동의를 받아 활동지원급여 신청을 대리할 전담공무원은 사회보장급여법 제43조에 대응한다. 사회복지사업법 2017년 개정 부칙 제9조가 인용을 이어준다.",
+      "citing_quote": "② 「사회복지사업법」 제14조에 따른 사회복지전담공무원은 관할 지역에 거주하는 사람의 제1항에 따른 활동지원급여 신청 등을 본인 또는 가족의 동의를 받아 대리할 수 있다.",
+      "target_quote": "제14조 삭제 <2017.10.24>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280527",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00090",
+      "citing_id": "011384",
+      "citing_title": "석면안전관리법",
+      "citing_art": "제30조의4",
+      "target_id": "001766",
+      "target_name": "산업안전보건법",
+      "art_str": "제38조의5",
+      "para": 1,
+      "grade": "excluded",
+      "note": "감리인이 확인할 석면농도기준은 산업안전보건법 제124조제1항으로 이동했다. 전부개정 부칙 제21조에 따라 종전 제38조의5 인용이 그 규정을 가리킨다.",
+      "citing_quote": "2. 「산업안전보건법」 제38조의5제1항에 따른 석면농도기준(이하 이 조에서 \"석면농도기준\"이라 한다) 준수 여부 관리",
+      "target_quote": "제38조(안전조치)\n제39조(보건조치)",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20270220",
+        "target_future": "20271028"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제38조",
+        "제39조"
+      ],
+      "target_neighbour_quotes": [
+        "제38조(안전조치)",
+        "제39조(보건조치)"
+      ],
+      "target_evidence_note": "제38조의5 없음. 제38조, 제39조 확인.",
+      "related_target_text": {
+        "article": "제124조",
+        "quote": "공기 중 석면농도가 고용노동부령으로 정하는 기준 이하가 되도록 하고"
+      }
+    },
+    {
+      "id": "K00091",
+      "citing_id": "011384",
+      "citing_title": "석면안전관리법",
+      "citing_art": "제30조의4",
+      "target_id": "001766",
+      "target_name": "산업안전보건법",
+      "art_str": "제38조의5",
+      "para": 3,
+      "grade": "excluded",
+      "note": "석면농도 초과 시 감리인이 요청할 철거ㆍ해체 중지는 현행 산업안전보건법 제124조제3항에 대응한다. 전부개정 부칙 제21조가 종전 인용을 이어준다.",
+      "citing_quote": "3. 「산업안전보건법」 제38조의5제3항에 따른 건축물이나 설비의 철거 또는 해체 중지(석면농도기준을 초과하는 경우만 해당한다)",
+      "target_quote": "제38조(안전조치)\n제39조(보건조치)",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20270220",
+        "target_future": "20271028"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제38조",
+        "제39조"
+      ],
+      "target_neighbour_quotes": [
+        "제38조(안전조치)",
+        "제39조(보건조치)"
+      ],
+      "target_evidence_note": "제38조의5 없음. 제38조, 제39조 확인.",
+      "related_target_text": {
+        "article": "제124조",
+        "quote": "해당 작업장의 공기 중 석면농도가 고용노동부령으로 정하는 기준 이하가 되도록 하고"
+      }
+    },
+    {
+      "id": "K00092",
+      "citing_id": "011443",
+      "citing_title": "장애아동 복지지원법",
+      "citing_art": "제19조",
+      "target_id": "000187",
+      "target_name": "장애인복지법",
+      "art_str": "제36조",
+      "para": 0,
+      "grade": "certain",
+      "note": "장애아동 의료비의 지원 대상과 기준을 정할 근거가 삭제된 장애인복지법 제36조다. 현재 장애인의 의료비 지원은 장애인건강권법 제17조에 규정돼 있다.",
+      "citing_quote": "③ 제1항의 의료비지원의 지원 대상ㆍ기준ㆍ범위 및 방법 등에 관한 사항은 「장애인복지법」 제36조에 따른다.",
+      "target_quote": "제36조 삭제 <2015.12.29>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280527",
+        "target_future": "20270512"
+      }
+    },
+    {
+      "id": "K00093",
+      "citing_id": "011443",
+      "citing_title": "장애아동 복지지원법",
+      "citing_art": "제20조",
+      "target_id": "000187",
+      "target_name": "장애인복지법",
+      "art_str": "제66조",
+      "para": 0,
+      "grade": "certain",
+      "note": "장애아동 보조기구 지원의 품목과 기준을 정할 장애인복지법 제66조가 삭제됐으며, 현행 보조기기 지원은 별도 보조기기법 제7조에 규정돼 있다.",
+      "citing_quote": "② 제1항에 따른 보조기구지원의 품목, 대상, 기준 및 방법 등에 관한 구체적인 사항은 「장애인복지법」 제66조에 따른다.",
+      "target_quote": "제66조 삭제 <2015.12.29>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280527",
+        "target_future": "20270512"
+      }
+    },
+    {
+      "id": "K00094",
+      "citing_id": "011532",
+      "citing_title": "2018 평창 동계올림픽대회 및 동계패럴림픽대회 지원 등에 관한 특별법",
+      "citing_art": "제33조",
+      "target_id": "001854",
+      "target_name": "전기사업법",
+      "art_str": "제62조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "평창 대회 관련 사업계획 승인에서 의제할 자가용전기설비 공사계획 인가ㆍ신고는 전기안전관리법 제8조로 이어지며, 제정 부칙 제7조가 인용을 보존한다.",
+      "citing_quote": "9. 「전기사업법」 제62조에 따른 자가용전기설비 공사계획의 인가 또는 신고\n10. 「관광진흥법」 제15조에 따른 사업계획의 승인",
+      "target_quote": "제62조 삭제 <2020.3.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20270316"
+      }
+    },
+    {
+      "id": "K00095",
+      "citing_id": "011633",
+      "citing_title": "식물신품종 보호법",
+      "citing_art": "제50조",
+      "target_id": "001973",
+      "target_name": "국민기초생활 보장법",
+      "art_str": "제5조",
+      "para": 0,
+      "grade": "probable",
+      "note": "품종보호권 설정등록료를 면제할 수급권자의 제5조 인용에 대한 2015년 말까지의 특례가 끝났다. 급여별로 나뉜 현행 기준 중 어느 범위가 이어지는지 불분명하다.",
+      "citing_quote": "3. 「국민기초생활 보장법」 제5조에 따른 수급권자가 품종보호권의 설정등록을 받기 위하여 품종보호료를 납부하여야 하는 경우",
+      "target_quote": "제5조 삭제 <2014.12.30>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "K00096",
+      "citing_id": "011633",
+      "citing_title": "식물신품종 보호법",
+      "citing_art": "제126조",
+      "target_id": "001973",
+      "target_name": "국민기초생활 보장법",
+      "art_str": "제5조",
+      "para": 0,
+      "grade": "probable",
+      "note": "수수료 면제 대상의 제5조 인용을 보존하던 2014년 개정 부칙의 기한이 2015년 말에 끝났다. 급여별 현행 자격 기준에 대응하는 범위가 명확하지 않다.",
+      "citing_quote": "① 국가, 지방자치단체, 「국민기초생활 보장법」 제5조에 따른 수급권자 및 공동부령으로 정하는 자에 대하여는 제125조에도 불구하고 수수료를 면제한다.",
+      "target_quote": "제5조 삭제 <2014.12.30>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "K00097",
+      "citing_id": "011995",
+      "citing_title": "주거급여법",
+      "citing_art": "제6조",
+      "target_id": "000202",
+      "target_name": "사회복지사업법",
+      "art_str": "제14조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "주거급여 조사ㆍ결정ㆍ실시를 맡을 전담공무원은 사회보장급여법 제43조에 대응한다. 사회복지사업법 2017년 개정 부칙 제9조가 인용을 이어준다.",
+      "citing_quote": "보장업무를 수행하게 하기 위하여 「사회복지사업법」 제14조에 따른 사회복지 전담공무원을 배치하여야 한다.",
+      "target_quote": "제14조 삭제 <2017.10.24>",
+      "future": {
+        "status": "fixedByCitingAmendment",
+        "citing_future": "20280101",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00098",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제5조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의3",
+      "para": 0,
+      "grade": "certain",
+      "note": "2026년 8월 11일부터 시ㆍ도 기본계획에 지역혁신대학지원위원회 심의가 필요하지만, 위원회 근거인 고등교육법 제59조의3은 2027년 3월 11일에 시행된다.",
+      "citing_quote": "「고등교육법」 제59조의3에 따른 지역혁신대학지원위원회의 심의를 거쳐야 한다. 다만, 대통령령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다.",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의3 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00099",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제5조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "시ㆍ도 기본계획 간 조정을 위한 수정 요구의 전제인 동반성장 지원위원회가 현행 고등교육법에 없다. 제59조의6은 2027년 3월 11일에 생긴다.",
+      "citing_quote": "「고등교육법」 제59조의6에 따른 대학ㆍ지역 동반성장 지원위원회의 심의를 거쳐 해당 시ㆍ도지사에게 시ㆍ도 기본계획의 수정을 요구할 수 있다.",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의6 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00100",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제6조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의3",
+      "para": 0,
+      "grade": "certain",
+      "note": "연도별 시ㆍ도 시행계획 심의를 맡을 지역혁신대학지원위원회 조문은 2027년 3월 11일 시행 예정이다. 종전 계획을 남기는 부칙이 새 위원회 근거를 마련해 주지는 않는다.",
+      "citing_quote": "② 시ㆍ도지사가 시ㆍ도 시행계획을 수립할 때에는 「고등교육법」 제59조의3에 따른 지역혁신대학지원위원회의 심의를 거쳐야 한다. <개정 2026.2.10>",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의3 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00101",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제6조의2",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "정부의 5년 단위 동반성장 지원전략을 확정할 위원회 근거가 2027년 3월 11일 시행 예정이다. 종전 기본계획을 지원전략으로 보는 부칙은 이 심의 공백을 메우지 않는다.",
+      "citing_quote": "② 지원전략은 교육부장관이 관계 중앙행정기관의 장 및 지방자치단체의 장의 의견을 들어 수립하며, 「고등교육법」 제59조의6에 따른 대학ㆍ지역 동반성장 지원위원회의 심의를 거쳐 확정한다. 지원전략을 변경하는 경우에도 또한 같다.",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의6 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00102",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제6조의3",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "교육부장관이 연도별 세부 지원전략과 실적을 종합한 뒤 거쳐야 하는 심의의 근거인 제59조의6은 2027년 3월 11일 시행 예정이다.",
+      "citing_quote": "교육부장관은 이를 종합ㆍ조정하여 「고등교육법」 제59조의6에 따른 대학ㆍ지역 동반성장 지원위원회의 심의를 거쳐야 한다.",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의6 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00103",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제13조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "지역인재 채용실적 공개의 전제인 동반성장 지원위원회 심의 규정이 현행 고등교육법에 없다. 제59조의6은 2027년 3월 11일 신설된다.",
+      "citing_quote": "「고등교육법」 제59조의6에 따른 대학ㆍ지역 동반성장 지원위원회의 심의 결과 지역인재의 채용실적이 부진한 공공기관 및 기업에 대하여 그 채용실적을 공개하여야 하고",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의6 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00104",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제17조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의6",
+      "para": 0,
+      "grade": "certain",
+      "note": "특성화 지방대학을 지정할 때 거치는 동반성장 지원위원회 심의는 현행 조문에서 요구하지만, 위원회 설치 규정은 2027년 3월 11일 시행 예정이다.",
+      "citing_quote": "「고등교육법」 제59조의6에 따른 대학ㆍ지역 동반성장 지원위원회의 심의를 거쳐 대통령령으로 정하는 기준에 적합한 지방대학을 특성화 지방대학으로 지정할 수 있다.",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의6 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00105",
+      "citing_id": "011996",
+      "citing_title": "지방대학 및 지역균형인재 육성에 관한 법률",
+      "citing_art": "제17조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제59조의10",
+      "para": 0,
+      "grade": "certain",
+      "note": "특성화 지방대학에 적용할 규제특례의 구체적인 근거인 제59조의10이 현행 고등교육법에 없고 2027년 3월 11일 시행 예정이다.",
+      "citing_quote": "⑤ 국가와 지방자치단체는 제1항에 따라 지정된 특성화 지방대학에 대해서는 「고등교육법」 제59조의10에 따른 규제특례를 적용할 수 있다. <신설 2026.2.10>",
+      "target_quote": "제60조(시정 또는 변경 명령 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제59조",
+        "제60조"
+      ],
+      "target_neighbour_quotes": [
+        "제59조(각종학교)",
+        "제60조(시정 또는 변경 명령 등)"
+      ],
+      "target_evidence_note": "제59조의10 없음. 제59조, 제60조 확인."
+    },
+    {
+      "id": "K00106",
+      "citing_id": "012003",
+      "citing_title": "택시운송사업의 발전에 관한 법률",
+      "citing_art": "제15조",
+      "target_id": "001849",
+      "target_name": "액화석유가스의 안전관리 및 사업법",
+      "art_str": "제28조",
+      "para": 0,
+      "grade": "certain",
+      "note": "택시 복지기금의 차량 판매 수입을 정하면서 삭제된 LPG법 제28조 단서에 해당하는 차량으로 대상을 한정하고 있다.",
+      "citing_quote": "3. 「액화석유가스의 안전관리 및 사업법」 제28조 단서에 따라 액화석유가스를 연료로 사용하는 차량을 판매하여 발생한 수입 중 일부로서 택시운송사업자가 조성하는 수입금",
+      "target_quote": "제28조 삭제 <2019.3.26>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20261231"
+      }
+    },
+    {
+      "id": "K00107",
+      "citing_id": "012227",
+      "citing_title": "노후거점산업단지의 활력증진 및 경쟁력강화를 위한 특별법",
+      "citing_art": "제2조",
+      "target_id": "001476",
+      "target_name": "중소기업진흥에 관한 법률",
+      "art_str": "제37조",
+      "para": 0,
+      "grade": "certain",
+      "note": "노후산업단지 경쟁력강화사업의 협업사업 범위에 삭제된 제37조ㆍ제38조가 포함돼 있다. 2015년 개정 부칙 제2조는 이미 승인된 사업의 실시기간만 보호한다.",
+      "citing_quote": "4) 「중소기업진흥에 관한 법률」 제37조부터 제40조까지의 중소기업 간 협업사업",
+      "target_quote": "제37조 삭제 <2015.5.18>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00108",
+      "citing_id": "012334",
+      "citing_title": "소규모 공공시설 안전관리 등에 관한 법률",
+      "citing_art": "제13조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제8조",
+      "para": 0,
+      "grade": "certain",
+      "note": "소규모 공공시설 실시계획 또는 공사허가에서 의제하는 매장유산 협의의 제8조가 삭제됐다. 국가유산영향진단법의 종전 절차 적용은 진행 중인 협의에 한정된다.",
+      "citing_quote": "제17조제1항제1호ㆍ제2호ㆍ제4호ㆍ제5호에 따른 허가, 「매장유산 보호 및 조사에 관한 법률」 제8조에 따른 협의",
+      "target_quote": "제8조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00109",
+      "citing_id": "012440",
+      "citing_title": "국토교통과학기술 육성법",
+      "citing_art": "제4조",
+      "target_id": "009177",
+      "target_name": "과학기술기본법",
+      "art_str": "제9조",
+      "para": 1,
+      "grade": "certain",
+      "note": "국토교통 연구개발 종합계획의 필수 심의 기관으로 없어진 국가과학기술심의회를 적고 있다. 현행 심의 기능은 국가과학기술자문회의법 제2조제2호에서 정한다.",
+      "citing_quote": "「과학기술기본법」 제9조제1항에 따른 국가과학기술심의회의 심의를 거쳐야 한다.\n③ 종합계획에는 다음 각 호에 관한 사항이 포함되어야 한다.",
+      "target_quote": "제9조 삭제 <2018.1.16>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270212"
+      }
+    },
+    {
+      "id": "K00110",
+      "citing_id": "012508",
+      "citing_title": "국민보호와 공공안전을 위한 테러방지법",
+      "citing_art": "제9조",
+      "target_id": "009882",
+      "target_name": "위치정보의 보호 및 이용 등에 관한 법률",
+      "art_str": "제5조",
+      "para": 7,
+      "grade": "certain",
+      "note": "제3항에서 위치정보 요구를 받을 개인위치정보사업자의 근거로 현행에 없는 제5조제7항을 인용했다. 사업자 정의는 제5조제2항에 있다.",
+      "citing_quote": "「위치정보의 보호 및 이용 등에 관한 법률」 제5조제7항에 따른 개인위치정보사업자 및 같은 법 제5조의2제3항에 따른 사물위치정보사업자에게 요구할 수 있다.",
+      "target_quote": "② 제1항에 따라 위치정보사업의 등록을 한 자(이하 \"개인위치정보사업자\"라 한다)가",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00111",
+      "citing_id": "012514",
+      "citing_title": "주식ㆍ사채 등의 전자등록에 관한 법률",
+      "citing_art": "제19조",
+      "target_id": "001549",
+      "target_name": "은행법",
+      "art_str": "제5조",
+      "para": 0,
+      "grade": "certain",
+      "note": "전자등록 계좌관리기관 목록에 은행으로 간주되던 수협 신용사업 부문이 남아 있다. 수산업협동조합법 개정에 따라 은행법 제5조가 2016년 12월 1일 삭제됐다.",
+      "citing_quote": "나. 「은행법」 제5조에서 은행으로 보는 신용사업 부문\n다. 「농업협동조합법」에 따른 농협은행\n라. 「한국산업은행법」에 따른 한국산업은행",
+      "target_quote": "제5조 삭제 <2016.5.29>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270204",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00112",
+      "citing_id": "012805",
+      "citing_title": "빈집 및 소규모주택 정비에 관한 특례법",
+      "citing_art": "제53조",
+      "target_id": "001823",
+      "target_name": "건축법",
+      "art_str": "제35조의2",
+      "para": 0,
+      "grade": "probable",
+      "note": "기술지원에 활용할 건축법상 주택관리지원센터의 근거가 삭제됐다. 건축물관리법 제40조의 지역건축물관리지원센터나 이미 설치된 센터를 포괄하는지는 문언상 분명하지 않다.",
+      "citing_quote": "3. 「건축법」 제35조의2에 따라 설치된 주택관리지원센터\n4. 「장애인ㆍ고령자 등 주거약자 지원에 관한 법률」 제17조에 따라 설치된 주거지원센터",
+      "target_quote": "제35조의2 삭제 <2019.4.30>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": "20280812"
+      }
+    },
+    {
+      "id": "K00113",
+      "citing_id": "013574",
+      "citing_title": "양식산업발전법",
+      "citing_art": "제26조",
+      "target_id": "010379",
+      "target_name": "해양환경관리법",
+      "art_str": "제23조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "양식면허 제한의 원인이 되는 예외적 해양배출은 해양폐기물관리법 제7조제2항에 대응한다. 제정 부칙 제6조가 종전 해양환경관리법 인용을 이어준다.",
+      "citing_quote": "5. 「해양환경관리법」 제23조제1항 단서에 따른 폐기물의 해양배출로 인하여 배출해역 바닥에서 서식하는 수산동물의 위생관리가 필요한 경우",
+      "target_quote": "제23조 삭제 <2019.12.3>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270212",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00114",
+      "citing_id": "013970",
+      "citing_title": "도시 공업지역의 관리 및 활성화에 관한 특별법",
+      "citing_art": "제47조",
+      "target_id": "012708",
+      "target_name": "지방세징수법",
+      "art_str": "제30조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "공업지역 밖 지원기반시설 설치비용의 가산금은 지방세징수법 2020년 개정 부칙 제5조가 종전 제30조 인용으로 보아 계속 징수하도록 한다.",
+      "citing_quote": "⑥ 시장ㆍ군수등은 납부의무자가 제1항 및 제3항에 따른 지원기반시설의 설치비용을 납부기한까지 내지 아니하면 가산금을 징수한다. 이 경우 가산금에 관하여는 「지방세징수법」 제30조를 준용한다.",
+      "target_quote": "제30조 삭제 <2020.12.29>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270909",
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00115",
+      "citing_id": "013994",
+      "citing_title": "생활물류서비스산업발전법",
+      "citing_art": "제35조",
+      "target_id": "001760",
+      "target_name": "산업재해보상보험법",
+      "art_str": "제125조",
+      "para": 0,
+      "grade": "certain",
+      "note": "생활물류서비스의 권익 평가에 쓰는 산재보험 가입정보가 삭제된 제125조에 묶여 있다. 현행 노무제공자의 보험 적용은 제91조의15 이하에서 정한다.",
+      "citing_quote": "「산업재해보상보험법」 제125조에 따른 산업재해보상보험의 가입 등 대통령령으로 정한 정보를 같은 법 제10조에 따른 근로복지공단에 요청할 수 있다. 이 경우 근로복지공단은 특별한 사유가 없으면 이에 따라야 한다.",
+      "target_quote": "제125조 삭제 <2022.6.10>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": null,
+        "target_future": "20270330"
+      }
+    },
+    {
+      "id": "K00116",
+      "citing_id": "014149",
+      "citing_title": "디지털 기반의 원격교육 활성화 기본법",
+      "citing_art": "제18조",
+      "target_id": "000899",
+      "target_name": "고등교육법",
+      "art_str": "제11조의4",
+      "para": 2,
+      "grade": "certain",
+      "note": "원격교육 통계 준용문의 개정은 2026년 9월 11일 시행됐지만, 교육통계조사가 고등교육법 제11조의3에서 제11조의4로 옮겨가는 시점은 2027년 3월 11일이다.",
+      "citing_quote": "「고등교육법」 제11조의4제2항부터 제7항까지를 준용한다. <개정 2026.3.10>\n③ 제1항에 따른 원격교육 통계조사의 대상, 절차 및 결과 공개 등에 필요한 사항은 대통령령으로 정한다.",
+      "target_quote": "제11조의3(교육통계조사 등)",
+      "future": {
+        "status": "fixedByTargetAmendment",
+        "citing_future": null,
+        "target_future": "20270311"
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제11조의3",
+        "제12조"
+      ],
+      "target_neighbour_quotes": [
+        "제11조의3(교육통계조사 등)",
+        "제12조(학생자치활동)"
+      ],
+      "target_evidence_note": "제11조의4 없음. 제11조의3, 제12조 확인."
+    },
+    {
+      "id": "K00117",
+      "citing_id": "014238",
+      "citing_title": "국가첨단전략산업 경쟁력 강화 및 보호에 관한 특별조치법",
+      "citing_art": "제19조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제8조",
+      "para": 0,
+      "grade": "certain",
+      "note": "첨단전략산업 특화단지의 신속처리 대상인 개발사업 협의가 삭제된 매장유산법 제8조를 가리킨다. 시행 당시 진행 중인 협의에만 종전 절차가 남는다.",
+      "citing_quote": "4. 「매장유산 보호 및 조사에 관한 법률」 제8조에 따른 개발사업 협의\n5. 그 밖에 특화단지의 조성을 위하여 대통령령으로 정하는 사항",
+      "target_quote": "제8조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "K00118",
+      "citing_id": "014520",
+      "citing_title": "도심항공교통 활용 촉진 및 지원에 관한 법률",
+      "citing_art": "제23조",
+      "target_id": "000762",
+      "target_name": "기초연구진흥 및 기술개발지원에 관한 법률",
+      "art_str": "제14조의2",
+      "para": 1,
+      "grade": "excluded",
+      "note": "기업부설연구소법 제정 부칙이 도심항공교통법 제23조제3항제4호를 새 법 제7조제1항으로 직접 고쳤다. 로컬 인용 조문에 시행된 개정이 반영되지 않았다.",
+      "citing_quote": "4. 「기초연구진흥 및 기술개발지원에 관한 법률」 제14조의2제1항에 따라 인정받은 기업부설연구소\n5. 「산업기술연구조합 육성법」에 따른 산업기술연구조합",
+      "target_quote": "제14조의2 삭제 <2025.1.31>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00001",
+      "citing_id": "000182",
+      "citing_title": "가정폭력방지 및 피해자보호 등에 관한 법률",
+      "citing_art": "제22조",
+      "target_id": "000182",
+      "target_name": "가정폭력방지 및 피해자보호 등에 관한 법률",
+      "art_str": "제22조",
+      "para": 1,
+      "grade": "excluded",
+      "note": "제1항은 삭제됐지만 2026년 개정 부칙 제2조가 시행 전 제9조의4제3항 위반의 과태료를 보존해, 제3항 부과ㆍ징수 인용에 적용할 대상이 남는다.",
+      "citing_quote": "③ 제1항 및 제2항에 따른 과태료는 대통령령으로 정하는 바에 따라 성평등가족부장관 또는 시장ㆍ군수ㆍ구청장이 부과ㆍ징수한다.",
+      "target_quote": "① 삭제 <2026.4.7>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00002",
+      "citing_id": "001539",
+      "citing_title": "상호저축은행법",
+      "citing_art": "제40조",
+      "target_id": "001539",
+      "target_name": "상호저축은행법",
+      "art_str": "제18조의5",
+      "para": 3,
+      "grade": "certain",
+      "note": "신용하락 경고문구를 광고에 싣지 않은 저축은행에 대한 과태료가 삭제된 제18조의5제3항을 인용한다. 현행 광고 규율은 금융소비자보호법 제22조에 있다.",
+      "citing_quote": "5의2. 제18조의5제3항을 위반하여 대출과 관련된 신용등급 또는 개인신용평점의 하락 가능성을 알리는 경고문구 등 거래자를 보호하기 위한 사항을 광고에 포함하지 아니한 상호저축은행",
+      "target_quote": "제18조의5 삭제 <2020.3.24>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00003",
+      "citing_id": "001563",
+      "citing_title": "법인세법",
+      "citing_art": "제98조의3",
+      "target_id": "001563",
+      "target_name": "법인세법",
+      "art_str": "제98조",
+      "para": 3,
+      "grade": "certain",
+      "note": "외국법인 채권 원천징수 가산세의 준용 범위에 삭제된 제98조제3항이 남아 있다. 현재 납부불성실 가산액의 징수는 같은 조 제4항이 정한다.",
+      "citing_quote": "⑤ 제1항부터 제4항까지의 규정을 적용할 때 원천징수세액의 납부기한, 가산세의 납부 및 징수에 관하여는 제98조제1항부터 제3항까지의 규정을 준용한다. <개정 2010.12.30>",
+      "target_quote": "③ 삭제 <2011.12.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "I00004",
+      "citing_id": "001584",
+      "citing_title": "조세특례제한법",
+      "citing_art": "제72조",
+      "target_id": "001584",
+      "target_name": "조세특례제한법",
+      "art_str": "제63조의3",
+      "para": 0,
+      "grade": "excluded",
+      "note": "당기순이익과세 조합법인에 적용하지 않는 감면을 열거한 항이다. 제63조의3 자체가 없어져 조합법인에 별도로 적용을 배제할 감면도 없다.",
+      "citing_quote": "제31조제4항부터 제6항까지, 제32조제4항, 제33조, 제63조, 제63조의2, 제63조의3, 제64조, 제66조부터 제68조까지, 제99조의9, 제102조, 제104조의14 및 제104조의15를 적용하지 아니한다.",
+      "target_quote": "제63조의3 삭제 <2008.12.26>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280101",
+        "target_future": "20280101"
+      }
+    },
+    {
+      "id": "I00005",
+      "citing_id": "001654",
+      "citing_title": "공인중개사법",
+      "citing_art": "제40조",
+      "target_id": "001654",
+      "target_name": "공인중개사법",
+      "art_str": "제51조",
+      "para": 1,
+      "grade": "certain",
+      "note": "재등록 중개사에게 1년간 승계되는 제재 목록에 2014년 삭제된 제51조제1항 위반을 넣고 있다. 현행 과태료 위반은 제2항과 제3항에 남아 있다.",
+      "citing_quote": "제51조제1항 각 호, 같은 조 제2항 각 호 및 같은 조 제3항 각 호의 위반행위를 사유로 행한 행정처분의 효과는 그 처분일부터 1년간 다시 중개사무소의 개설등록을 한 자",
+      "target_quote": "① 삭제 <2014.1.28>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00006",
+      "citing_id": "001707",
+      "citing_title": "출입국관리법",
+      "citing_art": "제26조",
+      "target_id": "001707",
+      "target_name": "출입국관리법",
+      "art_str": "제25조의3",
+      "para": 0,
+      "grade": "certain",
+      "note": "허위서류 제출 금지의 적용 대상에 삭제된 제25조의3의 연장허가 신청이 남았다. 2022년 개정으로 체류 연장 특칙이 제25조의2로 통합됐다.",
+      "citing_quote": "제26조(허위서류 제출 등의 금지) 누구든지 제20조, 제21조, 제23조부터 제25조까지, 제25조의2, 제25조의3 및 제25조의4에 따른 허가 신청과 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 해서는 아니 된다.",
+      "target_quote": "제25조의3 삭제 <2022.12.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00007",
+      "citing_id": "001707",
+      "citing_title": "출입국관리법",
+      "citing_art": "제26조",
+      "target_id": "001707",
+      "target_name": "출입국관리법",
+      "art_str": "제25조의4",
+      "para": 0,
+      "grade": "certain",
+      "note": "아동학대 피해 외국인 아동 등의 체류연장 근거가 제25조의2제1항제3호로 옮겨졌는데, 새 허가 신청을 규율하는 제26조에 종전 제25조의4가 남았다.",
+      "citing_quote": "제26조(허위서류 제출 등의 금지) 누구든지 제20조, 제21조, 제23조부터 제25조까지, 제25조의2, 제25조의3 및 제25조의4에 따른 허가 신청과 관련하여 다음 각 호의 어느 하나에 해당하는 행위를 해서는 아니 된다.",
+      "target_quote": "제25조의4 삭제 <2022.12.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00008",
+      "citing_id": "001742",
+      "citing_title": "선박안전법",
+      "citing_art": "제89조",
+      "target_id": "001742",
+      "target_name": "선박안전법",
+      "art_str": "제89조",
+      "para": 1,
+      "grade": "certain",
+      "note": "해양수산부장관이 부과ㆍ징수할 과태료의 범위를 제1항부터로 잡고 있지만, 제1항이 2015년에 삭제되어 현행 부과 근거는 제2항과 제3항이다.",
+      "citing_quote": "④제1항부터 제3항까지의 규정에 따른 과태료는 대통령령으로 정하는 바에 따라 해양수산부장관이 부과ㆍ징수한다.",
+      "target_quote": "① 삭제 <2015.1.6>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00009",
+      "citing_id": "001783",
+      "citing_title": "약사법",
+      "citing_art": "제85조의3",
+      "target_id": "001783",
+      "target_name": "약사법",
+      "art_str": "제94조의2",
+      "para": 0,
+      "grade": "certain",
+      "note": "홍삼ㆍ백삼을 판매하는 인삼류제조업자에게 적용할 약사법 규정 중 제94조의2가 삭제됐다. 제3항은 종전 행위로 적용 대상을 한정하지 않는다.",
+      "citing_quote": "③ 제2항에 따라 홍삼 및 백삼을 판매하는 인삼류제조업자에게는 제47조, 제69조, 제71조, 제94조, 제94조의2, 제95조, 제96조 및 제97조를 적용한다.",
+      "target_quote": "제94조의2 삭제 <2016.12.2>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20271021",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "I00010",
+      "citing_id": "001783",
+      "citing_title": "약사법",
+      "citing_art": "제97조",
+      "target_id": "001783",
+      "target_name": "약사법",
+      "art_str": "제94조의2",
+      "para": 0,
+      "grade": "probable",
+      "note": "양벌규정의 현행 범죄 목록에 삭제된 제94조의2가 남았다. 2016년 개정 부칙 제8조가 시행 전 행위의 벌칙을 보존해 과거 위반에는 의미가 있다.",
+      "citing_quote": "제93조, 제94조, 제94조의2, 제95조, 제95조의2 또는 제96조의 위반행위를 하면 그 행위자를 벌하는 외에 그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다.",
+      "target_quote": "제94조의2 삭제 <2016.12.2>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20271021",
+        "target_future": "20271021"
+      }
+    },
+    {
+      "id": "I00011",
+      "citing_id": "002000",
+      "citing_title": "전자문서 및 전자거래 기본법",
+      "citing_art": "제31조의2",
+      "target_id": "002000",
+      "target_name": "전자문서 및 전자거래 기본법",
+      "art_str": "제31조의9",
+      "para": 6,
+      "grade": "certain",
+      "note": "전자문서센터 지정 신청의 요건인 인적ㆍ물적 독립성의 근거 번호가 제31조의9제6항으로 적혀 있으나 실제 근거는 제5항이다.",
+      "citing_quote": "제31조의9제6항에 따른 인적ㆍ물적 측면에서 독립성 및 그 밖의 시설ㆍ장비 등을 갖추어 과학기술정보통신부장관에게 지정을 신청하여야 한다.",
+      "target_quote": "⑤ 공인전자문서센터는 전자문서보관등을 신뢰성있게 수행하기 위하여 이용자와의 관계에서 인적ㆍ물적 측면에서 독립성을 유지하여야 하며",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00012",
+      "citing_id": "002044",
+      "citing_title": "아동ㆍ청소년의 성보호에 관한 법률",
+      "citing_art": "제57조",
+      "target_id": "002044",
+      "target_name": "아동ㆍ청소년의 성보호에 관한 법률",
+      "art_str": "제35조의2",
+      "para": 0,
+      "grade": "excluded",
+      "note": "제56조제1항제24호 전체를 받아 가족센터를 나열한 문맥이다. 제35조의2는 현행 건강가정기본법에서 가족센터를 정한다.",
+      "citing_quote": "16. 제56조제1항제24호의 건강가정지원센터 및 제35조의2에 따른 가족센터\n17. 제56조제1항제25호의 다문화가족지원센터",
+      "target_quote": "제35조(신고의무자에 대한 교육)",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      },
+      "target_evidence": "absent",
+      "target_neighbours": [
+        "제35조",
+        "제36조"
+      ],
+      "target_neighbour_quotes": [
+        "제35조(신고의무자에 대한 교육)",
+        "제36조(피해아동ㆍ청소년의 보호)"
+      ],
+      "target_evidence_note": "제35조의2 없음. 제35조, 제36조 확인."
+    },
+    {
+      "id": "I00013",
+      "citing_id": "010005",
+      "citing_title": "산림자원의 조성 및 관리에 관한 법률",
+      "citing_art": "제78조",
+      "target_id": "010005",
+      "target_name": "산림자원의 조성 및 관리에 관한 법률",
+      "art_str": "제74조",
+      "para": 3,
+      "grade": "certain",
+      "note": "법인ㆍ개인도 처벌하는 양벌규정이 2020년 삭제된 제74조제3항 위반을 열거한다. 제74조에 현행 벌칙은 제1항ㆍ제2항과 상습범 가중항이 남아 있다.",
+      "citing_quote": "제74조제1항ㆍ제2항ㆍ제3항, 제76조 또는 제77조의 위반행위를 하면 그 행위자를 벌하는 외에 그 법인 또는 개인에게도 해당 조문의 벌금 또는 과료의 형을 과(科)하고",
+      "target_quote": "③ 삭제 <2020.6.9>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270513",
+        "target_future": "20270513"
+      }
+    },
+    {
+      "id": "I00014",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제24조",
+      "target_id": "010162",
+      "target_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "art_str": "제394조",
+      "para": 2,
+      "grade": "certain",
+      "note": "국토관리 우선 이양 사무가 삭제된 제394조제2항을 가리킨다. 2018년 개정은 제2항ㆍ제3항을 삭제하며 수도사업 권한을 제1항에 모았다.",
+      "citing_quote": "1. 국토관리: 제274조제4항, 제394조제2항, 제412조제2항ㆍ제3항, 제413조제2항 및 제418조제2항에 따른 사무",
+      "target_quote": "② 삭제 <2018.6.8>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20280701"
+      }
+    },
+    {
+      "id": "I00015",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제24조",
+      "target_id": "010162",
+      "target_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "art_str": "제440조",
+      "para": 2,
+      "grade": "certain",
+      "note": "해양수산 우선 이양 목록에 제440조제2항이 남아 있다. 2016년 항만운송사업법 개정 부칙은 관련 권한을 제1항에 넣고 제2항을 삭제했다.",
+      "citing_quote": "제438조제2항ㆍ제3항, 제439조제3항, 제440조제1항ㆍ제2항 및 제441조에 따른 사무",
+      "target_quote": "② 삭제 <2016.12.27>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20280701"
+      }
+    },
+    {
+      "id": "I00016",
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제24조",
+      "target_id": "010162",
+      "target_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "art_str": "제394조",
+      "para": 3,
+      "grade": "certain",
+      "note": "환경 분야 우선 이양 목록이 삭제된 수도사업 특례 제394조제3항을 가리킨다. 현행 수도사업 권한 이양은 제1항에서 정한다.",
+      "citing_quote": "5. 환경: 제367조제1항 전단, 제371조제2항, 제372조제1항(「하수도법」 제25조제2항에 관한 사항으로 한정한다), 제375조제1항 단서 및 제394조제3항에 따른 사무",
+      "target_quote": "③ 삭제 <2018.6.8>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20280701",
+        "target_future": "20280701"
+      }
+    },
+    {
+      "id": "I00017",
+      "citing_id": "010379",
+      "citing_title": "해양환경관리법",
+      "citing_art": "제132조",
+      "target_id": "010379",
+      "target_name": "해양환경관리법",
+      "art_str": "제76조",
+      "para": 5,
+      "grade": "certain",
+      "note": "권리ㆍ의무 승계신고 누락에 대한 과태료가 삭제된 제76조제5항 후단을 인용한다. 해양폐기물 관련 의무의 이관 뒤에도 이 과태료 문구가 남았다.",
+      "citing_quote": "17의2. 제76조제5항 후단을 위반하여 권리ㆍ의무의 승계신고를 하지 아니한 자\n18. 제111조제2항의 규정에 따른 시정명령을 이행하지 아니한 자",
+      "target_quote": "제76조 삭제 <2019.12.3>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00018",
+      "citing_id": "010513",
+      "citing_title": "자본시장과 금융투자업에 관한 법률",
+      "citing_art": "제117조의6",
+      "target_id": "010513",
+      "target_name": "자본시장과 금융투자업에 관한 법률",
+      "art_str": "제28조",
+      "para": 0,
+      "grade": "probable",
+      "note": "온라인소액투자중개업자에 적용하지 않는 종전 내부통제 조문 제28조가 삭제됐다. 제2항에 별도 내부통제 의무가 있고 금융회사지배구조법과 적용 범위도 확인이 필요하다.",
+      "citing_quote": "③ 제28조, 제28조의2, 제29조, 제30조, 제31조는 온라인소액투자중개업자에 대하여 적용하지 아니한다.",
+      "target_quote": "제28조 삭제 <2015.7.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270204",
+        "target_future": "20270204"
+      }
+    },
+    {
+      "id": "I00019",
+      "citing_id": "010513",
+      "citing_title": "자본시장과 금융투자업에 관한 법률",
+      "citing_art": "제117조의6",
+      "target_id": "010513",
+      "target_name": "자본시장과 금융투자업에 관한 법률",
+      "art_str": "제29조",
+      "para": 0,
+      "grade": "probable",
+      "note": "온라인소액투자중개업자의 준법감시인 예외가 삭제된 제29조를 가리킨다. 금융회사지배구조법으로 옮긴 규정과의 적용 관계가 이 문구만으로는 분명하지 않다.",
+      "citing_quote": "③ 제28조, 제28조의2, 제29조, 제30조, 제31조는 온라인소액투자중개업자에 대하여 적용하지 아니한다.",
+      "target_quote": "제29조 삭제 <2015.7.31>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270204",
+        "target_future": "20270204"
+      }
+    },
+    {
+      "id": "I00020",
+      "citing_id": "010513",
+      "citing_title": "자본시장과 금융투자업에 관한 법률",
+      "citing_art": "제117조의9",
+      "target_id": "010513",
+      "target_name": "자본시장과 금융투자업에 관한 법률",
+      "art_str": "제57조",
+      "para": 0,
+      "grade": "certain",
+      "note": "온라인소액증권 투자광고에 관한 보충 준용이 삭제된 자본시장법 제57조에 걸려 있다. 현행 광고 규율은 금융소비자보호법 제22조에 있다.",
+      "citing_quote": "③ 온라인소액투자중개업자 또는 온라인소액증권발행인이 투자광고를 하는 경우 이 조에서 규정하지 아니한 사항은 제57조를 준용한다.",
+      "target_quote": "제57조 삭제 <2020.3.24>",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270204",
+        "target_future": "20270204"
+      }
+    },
+    {
+      "id": "I00021",
+      "citing_id": "010607",
+      "citing_title": "식품산업진흥법",
+      "citing_art": "제38조",
+      "target_id": "010607",
+      "target_name": "식품산업진흥법",
+      "art_str": "제19조의5",
+      "para": 2,
+      "grade": "certain",
+      "note": "변경사항 미신고 과태료가 삭제된 제19조의5제2항을 위반 요건으로 삼아 현행 의무 조문을 특정할 수 없다.",
+      "citing_quote": "③ 제19조의5제2항을 위반하여 변경사항을 신고하지 아니한 자에게는 100만원 이하의 과태료를 부과한다.",
+      "target_quote": "제19조의5 삭제 <2020.2.18>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00022",
+      "citing_id": "010965",
+      "citing_title": "수산자원관리법",
+      "citing_art": "제33조",
+      "target_id": "010965",
+      "target_name": "수산자원관리법",
+      "art_str": "제33조",
+      "para": 30,
+      "grade": "certain",
+      "note": "어업자협약의 공고 근거를 ‘제30항제3항’으로 잘못 적었다. 공고 의무는 제30조제3항에 있고 제31조가 변경 시 이를 준용한다.",
+      "citing_quote": "② 어업자협약이 제30항제3항 및 제31조에 따라 공고된 후 어업자협약을 체결한 어업자로부터 해당 어선ㆍ어구 등을 임차 또는 이전받아",
+      "target_quote": "제33조(어업자협약의 준수 및 승계)",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270617",
+        "target_future": "20270617"
+      }
+    },
+    {
+      "id": "I00023",
+      "citing_id": "010965",
+      "citing_title": "수산자원관리법",
+      "citing_art": "제33조",
+      "target_id": "010965",
+      "target_name": "수산자원관리법",
+      "art_str": "제33조",
+      "para": 3,
+      "grade": "certain",
+      "note": "‘제30항제3항’의 뒤쪽 제3항도 동일한 오기의 일부다. 제33조에는 제3항이 없고, 협약 승인 뒤의 공고는 제30조제3항에서 정한다.",
+      "citing_quote": "② 어업자협약이 제30항제3항 및 제31조에 따라 공고된 후 어업자협약을 체결한 어업자로부터 해당 어선ㆍ어구 등을 임차 또는 이전받아 해당 어업허가를 받은 자의 지위를 승계한 자는 종전의 어업자협약 체결자의 지위를 승계한다.",
+      "target_quote": "① 어업자협약을 체결한 어업자 또는 어업자단체 소속 어업자는 어업자협약 대상 수역에서 어업을 하는 경우에는",
+      "future": {
+        "status": "stillBroken",
+        "citing_future": "20270617",
+        "target_future": "20270617"
+      }
+    },
+    {
+      "id": "I00024",
+      "citing_id": "011006",
+      "citing_title": "정보통신산업 진흥법",
+      "citing_art": "제52조",
+      "target_id": "011006",
+      "target_name": "정보통신산업 진흥법",
+      "art_str": "제52조",
+      "para": 1,
+      "grade": "certain",
+      "note": "정보통신산업진흥원 유사명칭 과태료의 부과ㆍ징수 조문이 2015년 정보보호산업 규정과 함께 삭제된 제1항까지 계속 인용한다.",
+      "citing_quote": "③ 제1항 및 제2항에 따른 과태료는 대통령령으로 정하는 바에 따라 과학기술정보통신부장관이 부과ㆍ징수한다.",
+      "target_quote": "① 삭제 <2015.6.22>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00025",
+      "citing_id": "011152",
+      "citing_title": "매장유산 보호 및 조사에 관한 법률",
+      "citing_art": "제24조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제6조",
+      "para": 0,
+      "grade": "probable",
+      "note": "새 지표조사 계약을 공사계약과 분리하는 근거에 삭제된 제6조가 남았다. 다만 시행 당시 진행 중인 지표조사에는 종전법이 이어진다.",
+      "citing_quote": "④ 제6조 또는 제11조제1항에 따라 건설공사의 사업시행자가 조사기관과 지표조사 또는 발굴조사를 위한 계약을 체결할 때에는 해당 공사 관련 계약과 분리하여 체결하여야 한다.",
+      "target_quote": "제6조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00026",
+      "citing_id": "011152",
+      "citing_title": "매장유산 보호 및 조사에 관한 법률",
+      "citing_art": "제35조",
+      "target_id": "011152",
+      "target_name": "매장유산 보호 및 조사에 관한 법률",
+      "art_str": "제6조",
+      "para": 0,
+      "grade": "probable",
+      "note": "현행 지표조사 방해죄가 삭제된 제6조에 매여 있다. 국가유산영향진단법 제정 부칙 제6조는 시행 전 행위의 벌칙에 종전법을 유지한다.",
+      "citing_quote": "① 정당한 사유 없이 제6조에 따른 지표조사를 거부하거나 방해 또는 기피한 자는 5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다.",
+      "target_quote": "제6조 삭제 <2024.2.13>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00027",
+      "citing_id": "011366",
+      "citing_title": "제약산업 육성 및 지원에 관한 특별법",
+      "citing_art": "제9조",
+      "target_id": "011366",
+      "target_name": "제약산업 육성 및 지원에 관한 특별법",
+      "art_str": "제17조",
+      "para": 0,
+      "grade": "excluded",
+      "note": "혁신형 제약기업 인증 취소 후 이미 제공한 우대조치를 거두는 조문이다. 우대조치 근거가 나중에 삭제돼도 종전 조치의 취소 대상을 특정할 수 있다.",
+      "citing_quote": "③ 정부는 제1항에 따라 인증이 취소된 제약기업에 대하여 제13조부터 제17조까지 및 제17조의2의 규정에 따라 제공한 각종 우대조치를 취소할 수 있다.",
+      "target_quote": "제17조 삭제 <2022.6.10>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00028",
+      "citing_id": "011902",
+      "citing_title": "정보통신 진흥 및 융합 활성화 등에 관한 특별법",
+      "citing_art": "제42조",
+      "target_id": "011902",
+      "target_name": "정보통신 진흥 및 융합 활성화 등에 관한 특별법",
+      "art_str": "제24조",
+      "para": 0,
+      "grade": "certain",
+      "note": "뇌물죄 적용에서 공무원으로 보는 연구소 임직원을 특정할 제24조가 2020년에 삭제됐는데 제42조제6호에 그 번호가 남았다.",
+      "citing_quote": "6. 제24조에 따른 연구소\n7. 제29조제4항에 따라 과학기술정보통신부장관과 행정안전부장관이 지정한 전문기관",
+      "target_quote": "제24조 삭제 <2020.6.9>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00029",
+      "citing_id": "011902",
+      "citing_title": "정보통신 진흥 및 융합 활성화 등에 관한 특별법",
+      "citing_art": "제46조",
+      "target_id": "011902",
+      "target_name": "정보통신 진흥 및 융합 활성화 등에 관한 특별법",
+      "art_str": "제38조의3",
+      "para": 3,
+      "grade": "certain",
+      "note": "실증 규제특례의 결과 미제출 과태료가 삭제된 제38조의3제3항에 근거한다. 현행 제38조의3에는 그 제출 의무가 없다.",
+      "citing_quote": "3. 제38조의3제3항을 위반하여 실증을 위한 규제특례의 지정 결과를 과학기술정보통신부장관 및 관계기관의 장에게 제출하지 아니한 자",
+      "target_quote": "③ 삭제 <2022.6.10>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00030",
+      "citing_id": "012709",
+      "citing_title": "국제항해선박 등에 대한 해적행위 피해예방에 관한 법률",
+      "citing_art": "제12조",
+      "target_id": "012709",
+      "target_name": "국제항해선박 등에 대한 해적행위 피해예방에 관한 법률",
+      "art_str": "제12조",
+      "para": 7,
+      "grade": "certain",
+      "note": "선원대피처 시설기준 위반 때 진입을 제한하는 항이 삭제된 제7항을 인용한다. 기준을 해양수산부령으로 정하는 위임은 현재 제3항에 있다.",
+      "citing_quote": "② 해양수산부장관은 선원대피처를 설치하지 아니하거나 제7항에 따른 시설기준에 적합하지 아니하게 설치한 국제항해선박등에 대하여는 위험해역에의 진입을 제한할 수 있다.",
+      "target_quote": "⑦ 삭제 <2021.8.17>",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    },
+    {
+      "id": "I00031",
+      "citing_id": "013098",
+      "citing_title": "생활화학제품 및 살생물제의 안전관리에 관한 법률",
+      "citing_art": "제11조",
+      "target_id": "013098",
+      "target_name": "생활화학제품 및 살생물제의 안전관리에 관한 법률",
+      "art_str": "제11조",
+      "para": 6,
+      "grade": "excluded",
+      "note": "제10조제1항의 확인과 나란히 든 ‘제6항에 따른 승인’은 문맥상 같은 제10조제6항의 제품 승인을 가리킨다.",
+      "citing_quote": "제10조제1항에 따른 확인 또는 제6항에 따른 승인을 신청할 수 없다. <개정 2020.3.24>",
+      "target_quote": "제11조(안전확인대상생활화학제품의 제조ㆍ수입 금지 등)",
+      "future": {
+        "status": "noFutureVersion",
+        "citing_future": null,
+        "target_future": null
+      }
+    }
+  ],
+  "comparison": {
+    "baseline": "results/verify/reading.json",
+    "baseline_defaults_applied": true,
+    "blind_rows_sha256": "900ee4c18e15014c2d64807a8bf3d7fad5f5fafc5efa123f1d03253aced18427",
+    "total": 149,
+    "agreed": 64,
+    "disagreed": 85,
+    "agreement_rate": 0.42953020134228187,
+    "first_grade_counts": {
+      "certain": 126,
+      "probable": 21,
+      "excluded": 2
+    },
+    "second_grade_counts": {
+      "certain": 66,
+      "excluded": 71,
+      "probable": 12
+    },
+    "grade_pairs": [
+      {
+        "first_grade": "certain",
+        "second_grade": "certain",
+        "count": 63
+      },
+      {
+        "first_grade": "certain",
+        "second_grade": "excluded",
+        "count": 51
+      },
+      {
+        "first_grade": "certain",
+        "second_grade": "probable",
+        "count": 12
+      },
+      {
+        "first_grade": "excluded",
+        "second_grade": "certain",
+        "count": 1
+      },
+      {
+        "first_grade": "excluded",
+        "second_grade": "excluded",
+        "count": 1
+      },
+      {
+        "first_grade": "probable",
+        "second_grade": "certain",
+        "count": 2
+      },
+      {
+        "first_grade": "probable",
+        "second_grade": "excluded",
+        "count": 19
+      }
+    ],
+    "notes_on_agreements": [
+      {
+        "id": "K00003",
+        "note": "제53조제5항 삭제 판정은 일치한다. 기획예산처장관은 현행 국가재정법 제53조제6항에도 나와 기관명 자체를 별도 오류로 세지 않았다."
+      }
+    ],
+    "source_corrections": [
+      {
+        "id": "K00002",
+        "grade": "excluded",
+        "blind_note": "지방보조금법 제정 부칙 제4조의 인용 간주가 개정 전 지방보조금 범죄에 대한 인용을 이어주며, 제3조는 종전 행위의 벌칙을 보존한다.",
+        "correction": "출처 재확인에서 제정 부칙 제3조는 지방재정법 제97조의 삭제 조항임을 확인했다. 인용 간주를 정한 제4조에 따른 판정 등급은 동일하다."
+      }
+    ]
+  },
+  "disagreements": [
+    {
+      "id": "K00002",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "지방보조금 관련 범죄의 인용은 지방보조금법 제정 부칙 제4조가 대응하는 규정의 인용으로 본다. 종전 지방재정법 제97조는 같은 부칙 제3조로 삭제됐다."
+    },
+    {
+      "id": "K00004",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "매년 받는 일반용전기설비 점검은 전기안전관리법 제12조로 옮겨졌고, 그 법 제정 부칙 제7조가 종전 전기사업법의 인용을 이어준다."
+    },
+    {
+      "id": "K00008",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "고용정책 기본법 제13조의3은 현행에 없지만, 2019년 개정 부칙 제3조의 인용 간주로 현재 재정지원 일자리사업 통합망을 규정한 제13조의2제1항제7호에 연결할 수 있다."
+    },
+    {
+      "id": "K00009",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "벤처지주회사 정의가 공정거래법 제18조제1항제2호로 이동했고, 2020년 전부개정 부칙 제26조가 종전 규정의 인용을 현행 규정으로 본다."
+    },
+    {
+      "id": "K00011",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "자유무역지역 반입을 수출로 보는 면세는 현행 주세법 제20조제1항제1호에 대응하며, 주세법 전부개정 부칙 제7조가 구 제31조의 인용을 이어준다."
+    },
+    {
+      "id": "K00012",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "자유무역지역 반입물의 수출 면세를 가리킨다. 로컬 파일은 폐지문만 담고 있으며 그 폐지 시행일은 2028년 1월 1일이므로 현행 폐지 판정은 성립하지 않는다."
+    },
+    {
+      "id": "K00013",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "보세운송업자 제재 요건이 종전 과태료 부과 사실을 가리킨다. 2028년에 시행될 폐지문만으로 현행 제25조제1항을 폐지된 것으로 볼 수 없다."
+    },
+    {
+      "id": "K00014",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "정규직 전환 세액공제는 제30조의2 삭제 뒤에도 2022년 개정 부칙 제33조가 정한 과세연도에는 적용돼, 그 감면에 대한 농어촌특별세 비과세 인용에 쓰인다."
+    },
+    {
+      "id": "K00015",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "개업 신고를 부가가치세 사업자등록 신청으로 보는 제11항제1호의 인용이다. 대상 법률의 폐지 시행일은 2028년 1월 1일이라 현행 폐지 오류로 볼 수 없다."
+    },
+    {
+      "id": "K00016",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "휴업ㆍ폐업ㆍ변경 신고를 제8항 신고로 보는 제11항제2호는 제18조제1항 후단을 특정한다. 로컬 폐지문은 2028년 시행 예정이다."
+    },
+    {
+      "id": "K00017",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "사업자단위과세 신고를 등록 또는 변경등록 신청으로 보는 제11항제3호에 해당한다. 로컬 파일의 2028년 폐지문은 현행 제18조제3항의 삭제 근거가 될 수 없다."
+    },
+    {
+      "id": "K00018",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "양수ㆍ상속ㆍ합병 신고를 등록사항 변경 신고로 갈음하는 제11항제4호다. 폐지 시행 전이어서 제18조제2항에 대한 현행 폐지 판정은 성립하지 않는다."
+    },
+    {
+      "id": "K00019",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "외국항행선박과 원양어업선박에 공급하는 면세유의 부정 반출을 처벌하는 항이다. 2028년 폐지 때 시행할 타법개정과 현행 인용을 구분해야 한다."
+    },
+    {
+      "id": "K00020",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "한국토지주택공사 설립 합병에 한정된 세무조정 승계다. 법인세법 개정 부칙 제1조ㆍ제6조는 제49조 삭제를 2010년 7월 1일 이후 최초 합병분부터 적용한다."
+    },
+    {
+      "id": "K00021",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "2026년 말까지 공급하는 연안화물선용 경유의 과세물품 정의를 가리킨다. 로컬 폐지문에 적힌 폐지는 이 감면기간 뒤인 2028년에 시행된다."
+    },
+    {
+      "id": "K00022",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "법정 감면을 받지 못한 경유의 환급ㆍ공제 신청 주체를 지정하는 인용이다. 제3조 본문은 로컬에서 빠졌으며 폐지는 2028년 시행 예정이다."
+    },
+    {
+      "id": "K00023",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "제1항제3호의 ‘폐지되기 전의 것을 말한다. 이하 이 항에서 같다’가 제4호 선박용 면세유의 제15조 인용에도 적용된다."
+    },
+    {
+      "id": "K00024",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "스포츠윤리센터가 조사할 지방보조금 용도 외 사용은 지방보조금법 제13조에 대응하고, 제정 부칙 제4조에서 종전 지방재정법 인용을 이어준다."
+    },
+    {
+      "id": "K00025",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "주행분 자동차세를 부담할 유류 납세의무자를 가리킨다. 로컬 본문이 폐지문으로 대체됐지만 폐지 시행일은 2028년 1월 1일이다."
+    },
+    {
+      "id": "K00026",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "주행분 자동차세를 신고ㆍ납부할 기한을 교통ㆍ에너지ㆍ환경세 납부기한에 맞춘 조문이다. 2028년 시행 폐지문으로 현행 제8조가 폐지됐다고 볼 수 없다."
+    },
+    {
+      "id": "K00027",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "자동차세 특별징수의무자가 담보를 요구할 상대방을 제3조로 특정한다. 로컬 폐지문은 2028년부터 효력을 갖는다."
+    },
+    {
+      "id": "K00031",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": "삭제된 조문을 적용 제외 대상으로 나열 (무해하지만 낡은 인용)",
+      "reason": "법무법인(유한)에 유한회사 규정을 준용하면서 제545조를 적용 대상에서 빼고 있다. 제545조가 삭제된 뒤에도 준용 범위에는 빈틈이 생기지 않는다."
+    },
+    {
+      "id": "K00033",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": "삭제된 조문을 적용 제외 대상으로 나열",
+      "reason": "이미 재평가한 자산에 제452조를 적용하지 않는 조문이다. 제452조 삭제로 배제할 현행 규정이 없어졌으며, 재평가의 효력은 이 인용에 의존하지 않는다."
+    },
+    {
+      "id": "K00034",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "교통ㆍ에너지ㆍ환경세액에 붙은 교육세도 함께 환급하기 위한 준용이다. 현행 파일이 폐지문을 반환했으나 실제 폐지 시행일은 2028년 1월 1일이다."
+    },
+    {
+      "id": "K00035",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "항만 시설장비 검사 면제가 전기설비 정기검사를 전제로 한다. 전기안전관리법 제11조가 그 검사를 이어받고, 제정 부칙 제7조가 종전 인용을 살린다."
+    },
+    {
+      "id": "K00036",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "항만개발사업의 인허가 의제에 필요한 자가용전기설비 공사계획 인가ㆍ신고는 전기안전관리법 제8조에 대응하며, 제정 부칙 제7조가 인용을 이어준다."
+    },
+    {
+      "id": "K00037",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "내항화물운송사업자 보조액을 경유 세액 인상액으로 계산하는 인용이다. 대상 법은 2028년 폐지 예정이라 현행 폐지로 표시할 수 없다."
+    },
+    {
+      "id": "K00038",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "학교 출입문 75미터 이내 관광숙박시설에 옛 학교보건법 단서를 배제하던 제6항은 2015년 개정 부칙 제2조의 5년 한시 규정이다."
+    },
+    {
+      "id": "K00039",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "학교보건법상 숙박시설 금지를 적용하지 않던 제7항 본문은 2015년 개정 부칙 제2조가 정한 5년간의 특례다."
+    },
+    {
+      "id": "K00040",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "숙박시설 안에 두면 특례를 받을 수 없는 행위ㆍ시설을 정한 제7항제1호다. 2015년 개정 부칙 제2조에 따라 제7항의 효력은 5년으로 제한된다."
+    },
+    {
+      "id": "K00041",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "제8항의 건축위원회 심의는 학교보건법 금지의 예외를 이용하는 경우에만 붙던 절차다. 2015년 개정 부칙 제2조가 제8항의 효력을 5년으로 제한한다."
+    },
+    {
+      "id": "K00042",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "제9항은 옛 숙박시설 금지 예외에 해당하는 승인에 보호조치 조건을 붙이는 권한이다. 2015년 개정 부칙 제2조의 한시 대상이다."
+    },
+    {
+      "id": "K00043",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "등록심의위원회가 옛 숙박시설 예외 요건을 심의하던 제3항제3호는 2015년 개정 부칙 제2조에서 별도로 5년 효력을 정했다."
+    },
+    {
+      "id": "K00044",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "이미 제16조제7항의 특례로 설치한 숙박시설을 특정하는 인용이며, 교육환경보호법 제정 부칙 제12조에도 종전 학교보건법 제6조 인용 간주가 있다."
+    },
+    {
+      "id": "K00045",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "특례로 설치한 숙박시설의 금지 행위ㆍ시설을 열거하는 제1호다. 교육환경보호법 제정 부칙 제12조는 대응하는 현행 규정의 인용으로 본다."
+    },
+    {
+      "id": "K00047",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "화물 운송ㆍ운송가맹 사업자 등의 경유 유류세 인상분 보조를 계산하는 인용이다. 2028년 시행 폐지문으로 현행 과세 근거가 없어졌다고 볼 수 없다."
+    },
+    {
+      "id": "K00048",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "여객자동차 운송사업자 경유 보조금의 기준 세율을 가리킨다. 2028년 예정 폐지로 현행 제2조제1항제2호를 폐지 처리한 결과다."
+    },
+    {
+      "id": "K00049",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "대기 배출부과금 가산금의 준용은 지방세징수법 2020년 개정 부칙 제5조에 따라 종전 제30조ㆍ제31조로 계속 적용된다."
+    },
+    {
+      "id": "K00050",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "환경기술 개발사업 참여제한 사유는 국가연구개발혁신법 제32조제1항에 대응하며, 제정 부칙 제8조가 종전 과학기술기본법 제11조의2 인용을 이어준다."
+    },
+    {
+      "id": "K00051",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "성실하게 수행했으나 결과가 극히 불량한 과제의 제재 감면을 정한 항이다. 국가연구개발혁신법 제32조제1항제1호에 대응하며 제정 부칙 제8조의 인용 간주가 적용된다."
+    },
+    {
+      "id": "K00054",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "하도급 제한을 촉발하는 산업재해 발생건수 공표는 산업안전보건법 제10조제1항으로 이동했고, 전부개정 부칙 제21조가 종전 제9조의2의 인용을 이어준다."
+    },
+    {
+      "id": "K00057",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "체납 개발부담금 가산금은 지방세징수법 2020년 개정 부칙 제5조가 종전 제30조ㆍ제31조의 인용으로 보아 징수하도록 정한다."
+    },
+    {
+      "id": "K00058",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "대상 법률이 2026-01-02 폐지됨. 폐지 법률의 경과 규정(종전 규정 적용)으로 인용이 계속 의미를 가질 수 있음",
+      "reason": "용도 외 반출 금지의 대상인 외국항행선박ㆍ원양어업선박용 석유류를 인용한다. 로컬 폐지문 시행일이 2028년이어서 현행 폐지 판정은 성립하지 않는다."
+    },
+    {
+      "id": "K00059",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "지능형교통체계 표준의 예외로 인용한 전기통신 표준은 방송통신발전 기본법 제33조에 대응하며, 그 법 제정 부칙 제4조와 제7조가 표준의 효력과 인용을 이어준다."
+    },
+    {
+      "id": "K00060",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "교통기술 표준 고시에서 전기통신 분야 표준을 존중하도록 한 인용이다. 방송통신발전 기본법 제정 부칙 제7조에 따라 현행 제33조로 이어진다."
+    },
+    {
+      "id": "K00061",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "보장기관이 배치할 사회복지전담공무원은 사회보장급여법 제43조에 규정돼 있고, 사회복지사업법 2017년 개정 부칙 제9조가 제14조 인용을 명시적으로 이어준다."
+    },
+    {
+      "id": "K00062",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "문화산업전문회사에 유한회사 사원 수 상한을 적용하지 않는 규정이다. 상법이 제545조의 상한 자체를 없애 이 예외가 가리키는 현행 제한이 없다."
+    },
+    {
+      "id": "K00063",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "신고자 보호 범죄단체 정의에 2013년 삭제 조항이 남아 있다. 제1호자목의 형법 제114조와 겹치는 범위 및 옛 단체 범죄의 신고 보호 범위까지는 확정하기 어렵다."
+    },
+    {
+      "id": "K00064",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "공동기술개발 과제 선정ㆍ협약 특례는 국가연구개발혁신법 제10조ㆍ제11조에 대응하고, 제정 부칙 제8조가 종전 과학기술기본법 제11조제3항의 인용을 이어준다."
+    },
+    {
+      "id": "K00065",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "두 공공기관에 대한 신탁업 인가 특례가 삭제된 임원 자격 조문을 배제한다. 자격 요건이 금융회사지배구조법 제5조로 옮겨진 뒤에도 이 특례가 같은 범위인지 문언상 불명확하다."
+    },
+    {
+      "id": "K00068",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "2020년 개인정보 보호법 개정 부칙 제10조제2항에 따라 개인정보 수집ㆍ이용 동의에 관한 종전 정보통신망법 제22조 인용은 그에 대응하는 개인정보 보호법 규정으로 읽는다."
+    },
+    {
+      "id": "K00069",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "회생 신주발행 때 배제하는 보험업법 제19조는 금융회사지배구조법 제33조의 소수주주권으로 이동했다. 현행 조문에서 그 배제가 같은 범위로 유지되는지 분명하지 않다."
+    },
+    {
+      "id": "K00071",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "회생계획에 따라 새 납입 없이 사채를 발행할 때 적용하지 않던 사채모집 제한이 폐지됐다. 사채권자 지위는 제1항이 직접 정한다."
+    },
+    {
+      "id": "K00072",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "회생채권자에게 발행한 사채를 총액 산정에서 빼는 예외다. 상법 제470조의 총액 상한이 사라져 현행 발행에 이 인용이 필요하지 않다."
+    },
+    {
+      "id": "K00073",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "실종아동 신고 의무자에 드는 사회복지전담공무원은 사회보장급여법 제43조에서 정하며, 사회복지사업법 2017년 개정 부칙 제9조가 제14조 인용을 이어준다."
+    },
+    {
+      "id": "K00075",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "긴급지원기관의 협력을 맡을 협의체는 사회보장급여법 제41조에 대응하며, 사회복지사업법 2017년 개정 부칙 제9조가 제7조의2의 인용을 이어준다."
+    },
+    {
+      "id": "K00076",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "제2항의 LPG 연료 사용 특례에 삭제된 전국 연료 제한의 예외 문구가 남아 있다. 도지사의 사용 지시 권한은 같은 항에 직접 적혀 있다."
+    },
+    {
+      "id": "K00082",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "상법의 사채 총액 제한은 삭제됐지만 종합금융회사 채권 한도인 자기자본 10배는 제340조제1항에서 직접 정한다."
+    },
+    {
+      "id": "K00085",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "천일염생산방식인증을 이미 받은 소금은 소금산업 진흥법 2018년 개정 부칙 제3조가 종전 인증 규정을 유지하므로 원산지 표시 의제의 대상이 남는다."
+    },
+    {
+      "id": "K00086",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "친환경천일염인증을 취득한 천일염에 대한 종전 인증 규정은 2018년 개정 부칙 제3조가 보존한다. 그 인증 표시로 원산지를 표시할 수 있다."
+    },
+    {
+      "id": "K00087",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "중앙회 사업구조 개편으로 재산을 넘겨받는 농협경제지주회사를 설립 당시 근거로 특정한다. 그 회사의 현행 근거는 같은 항 제2호나목에 나오는 제161조의2다."
+    },
+    {
+      "id": "K00088",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "수급자격심의위원의 결격사유는 사회보장급여법 제40조제4항에 대응하며, 사회복지사업법 2017년 개정 부칙 제9조가 종전 제7조의 인용을 이어준다."
+    },
+    {
+      "id": "K00089",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "당사자나 가족 동의를 받아 활동지원급여 신청을 대리할 전담공무원은 사회보장급여법 제43조에 대응한다. 사회복지사업법 2017년 개정 부칙 제9조가 인용을 이어준다."
+    },
+    {
+      "id": "K00090",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "감리인이 확인할 석면농도기준은 산업안전보건법 제124조제1항으로 이동했다. 전부개정 부칙 제21조에 따라 종전 제38조의5 인용이 그 규정을 가리킨다."
+    },
+    {
+      "id": "K00091",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "석면농도 초과 시 감리인이 요청할 철거ㆍ해체 중지는 현행 산업안전보건법 제124조제3항에 대응한다. 전부개정 부칙 제21조가 종전 인용을 이어준다."
+    },
+    {
+      "id": "K00094",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "평창 대회 관련 사업계획 승인에서 의제할 자가용전기설비 공사계획 인가ㆍ신고는 전기안전관리법 제8조로 이어지며, 제정 부칙 제7조가 인용을 보존한다."
+    },
+    {
+      "id": "K00095",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "품종보호권 설정등록료를 면제할 수급권자의 제5조 인용에 대한 2015년 말까지의 특례가 끝났다. 급여별로 나뉜 현행 기준 중 어느 범위가 이어지는지 불분명하다."
+    },
+    {
+      "id": "K00096",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "수수료 면제 대상의 제5조 인용을 보존하던 2014년 개정 부칙의 기한이 2015년 말에 끝났다. 급여별 현행 자격 기준에 대응하는 범위가 명확하지 않다."
+    },
+    {
+      "id": "K00097",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "주거급여 조사ㆍ결정ㆍ실시를 맡을 전담공무원은 사회보장급여법 제43조에 대응한다. 사회복지사업법 2017년 개정 부칙 제9조가 인용을 이어준다."
+    },
+    {
+      "id": "K00112",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "기술지원에 활용할 건축법상 주택관리지원센터의 근거가 삭제됐다. 건축물관리법 제40조의 지역건축물관리지원센터나 이미 설치된 센터를 포괄하는지는 문언상 분명하지 않다."
+    },
+    {
+      "id": "K00113",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "양식면허 제한의 원인이 되는 예외적 해양배출은 해양폐기물관리법 제7조제2항에 대응한다. 제정 부칙 제6조가 종전 해양환경관리법 인용을 이어준다."
+    },
+    {
+      "id": "K00114",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "공업지역 밖 지원기반시설 설치비용의 가산금은 지방세징수법 2020년 개정 부칙 제5조가 종전 제30조 인용으로 보아 계속 징수하도록 한다."
+    },
+    {
+      "id": "K00118",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "기업부설연구소법 제정 부칙이 도심항공교통법 제23조제3항제4호를 새 법 제7조제1항으로 직접 고쳤다. 로컬 인용 조문에 시행된 개정이 반영되지 않았다."
+    },
+    {
+      "id": "I00001",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "제1항은 삭제됐지만 2026년 개정 부칙 제2조가 시행 전 제9조의4제3항 위반의 과태료를 보존해, 제3항 부과ㆍ징수 인용에 적용할 대상이 남는다."
+    },
+    {
+      "id": "I00003",
+      "first_grade": "probable",
+      "second_grade": "certain",
+      "first_note": "범위 인용(제X부터 제Y까지) 안에 삭제된 조·항이 포함됨. 실무상 영향 작음",
+      "reason": "외국법인 채권 원천징수 가산세의 준용 범위에 삭제된 제98조제3항이 남아 있다. 현재 납부불성실 가산액의 징수는 같은 조 제4항이 정한다."
+    },
+    {
+      "id": "I00004",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": null,
+      "reason": "당기순이익과세 조합법인에 적용하지 않는 감면을 열거한 항이다. 제63조의3 자체가 없어져 조합법인에 별도로 적용을 배제할 감면도 없다."
+    },
+    {
+      "id": "I00008",
+      "first_grade": "probable",
+      "second_grade": "certain",
+      "first_note": "범위 인용(제X부터 제Y까지) 안에 삭제된 조·항이 포함됨. 실무상 영향 작음",
+      "reason": "해양수산부장관이 부과ㆍ징수할 과태료의 범위를 제1항부터로 잡고 있지만, 제1항이 2015년에 삭제되어 현행 부과 근거는 제2항과 제3항이다."
+    },
+    {
+      "id": "I00010",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "양벌규정의 현행 범죄 목록에 삭제된 제94조의2가 남았다. 2016년 개정 부칙 제8조가 시행 전 행위의 벌칙을 보존해 과거 위반에는 의미가 있다."
+    },
+    {
+      "id": "I00012",
+      "first_grade": "certain",
+      "second_grade": "excluded",
+      "first_note": "아청법에는 제35조의2가 없음. 「건강가정기본법」 제35조의2(가족센터)를 뜻한 것으로 보이며 법령명이 빠짐",
+      "reason": "제56조제1항제24호 전체를 받아 가족센터를 나열한 문맥이다. 제35조의2는 현행 건강가정기본법에서 가족센터를 정한다."
+    },
+    {
+      "id": "I00018",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": "삭제된 조문을 적용 제외 대상으로 나열",
+      "reason": "온라인소액투자중개업자에 적용하지 않는 종전 내부통제 조문 제28조가 삭제됐다. 제2항에 별도 내부통제 의무가 있고 금융회사지배구조법과 적용 범위도 확인이 필요하다."
+    },
+    {
+      "id": "I00019",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": "삭제된 조문을 적용 제외 대상으로 나열",
+      "reason": "온라인소액투자중개업자의 준법감시인 예외가 삭제된 제29조를 가리킨다. 금융회사지배구조법으로 옮긴 규정과의 적용 관계가 이 문구만으로는 분명하지 않다."
+    },
+    {
+      "id": "I00023",
+      "first_grade": "excluded",
+      "second_grade": "certain",
+      "first_note": "I00022와 같은 오기에서 파생된 중복",
+      "reason": "‘제30항제3항’의 뒤쪽 제3항도 동일한 오기의 일부다. 제33조에는 제3항이 없고, 협약 승인 뒤의 공고는 제30조제3항에서 정한다. 첫 판독은 I00022와 중복이라 제외했다. 둘째 판독은 해당 추출행의 인용 오류를 판정했으며, 원문 오기는 두 행을 합쳐 한 건이다."
+    },
+    {
+      "id": "I00025",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "새 지표조사 계약을 공사계약과 분리하는 근거에 삭제된 제6조가 남았다. 다만 시행 당시 진행 중인 지표조사에는 종전법이 이어진다."
+    },
+    {
+      "id": "I00026",
+      "first_grade": "certain",
+      "second_grade": "probable",
+      "first_note": null,
+      "reason": "현행 지표조사 방해죄가 삭제된 제6조에 매여 있다. 국가유산영향진단법 제정 부칙 제6조는 시행 전 행위의 벌칙에 종전법을 유지한다."
+    },
+    {
+      "id": "I00027",
+      "first_grade": "probable",
+      "second_grade": "excluded",
+      "first_note": "범위 인용(제X부터 제Y까지) 안에 삭제된 조·항이 포함됨. 실무상 영향 작음",
+      "reason": "혁신형 제약기업 인증 취소 후 이미 제공한 우대조치를 거두는 조문이다. 우대조치 근거가 나중에 삭제돼도 종전 조치의 취소 대상을 특정할 수 있다."
+    }
+  ]
+}

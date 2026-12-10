@@ -1,0 +1,747 @@
+{
+ "K00001": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270708"
+ },
+ "K00002": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00003": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270101"
+ },
+ "K00004": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20271028",
+  "target_future": "20270316"
+ },
+ "K00005": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270309"
+ },
+ "K00006": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270101"
+ },
+ "K00007": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270101"
+ },
+ "K00008": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00009": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270909"
+ },
+ "K00010": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00011": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20270527",
+  "target_future": null
+ },
+ "K00012": {
+  "status": "stillBroken",
+  "citing_future": "20270527",
+  "target_future": "20280101"
+ },
+ "K00013": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00014": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00015": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00016": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00017": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00018": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00019": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00020": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "K00021": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "K00022": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "K00023": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "K00024": {
+  "status": "stillBroken",
+  "citing_future": "20270421",
+  "target_future": null
+ },
+ "K00025": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20280101"
+ },
+ "K00026": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20280101"
+ },
+ "K00027": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20280101"
+ },
+ "K00028": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20290101"
+ },
+ "K00029": {
+  "status": "stillBroken",
+  "citing_future": "20271231",
+  "target_future": null
+ },
+ "K00030": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270909"
+ },
+ "K00031": {
+  "status": "stillBroken",
+  "citing_future": "20270220",
+  "target_future": "20270101"
+ },
+ "K00032": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280301"
+ },
+ "K00033": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270101"
+ },
+ "K00034": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00035": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20271028",
+  "target_future": "20270316"
+ },
+ "K00036": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20271028",
+  "target_future": "20270316"
+ },
+ "K00037": {
+  "status": "stillBroken",
+  "citing_future": "20270101",
+  "target_future": "20280101"
+ },
+ "K00038": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00039": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00040": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00041": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00042": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00043": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00044": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00045": {
+  "status": "stillBroken",
+  "citing_future": "20270201",
+  "target_future": "20271021"
+ },
+ "K00046": {
+  "status": "stillBroken",
+  "citing_future": "20270701",
+  "target_future": "20261231"
+ },
+ "K00047": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "K00048": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00049": {
+  "status": "stillBroken",
+  "citing_future": "20270110",
+  "target_future": null
+ },
+ "K00050": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270212"
+ },
+ "K00051": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270212"
+ },
+ "K00052": {
+  "status": "stillBroken",
+  "citing_future": "20271021",
+  "target_future": "20270512"
+ },
+ "K00053": {
+  "status": "stillBroken",
+  "citing_future": "20271021",
+  "target_future": null
+ },
+ "K00054": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20271028"
+ },
+ "K00055": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270201"
+ },
+ "K00056": {
+  "status": "stillBroken",
+  "citing_future": "20270323",
+  "target_future": null
+ },
+ "K00057": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00058": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00059": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00060": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00061": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": null
+ },
+ "K00062": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270101"
+ },
+ "K00063": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00064": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270212"
+ },
+ "K00065": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270204"
+ },
+ "K00066": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00067": {
+  "status": "stillBroken",
+  "citing_future": "20270101",
+  "target_future": null
+ },
+ "K00068": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270401"
+ },
+ "K00069": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20270309"
+ },
+ "K00070": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20270101"
+ },
+ "K00071": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20270101"
+ },
+ "K00072": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20270101"
+ },
+ "K00073": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00074": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00075": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00076": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20261231"
+ },
+ "K00077": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20261231"
+ },
+ "K00078": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20271021"
+ },
+ "K00079": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20261231"
+ },
+ "K00080": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": null
+ },
+ "K00081": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20270923"
+ },
+ "K00082": {
+  "status": "stillBroken",
+  "citing_future": "20270204",
+  "target_future": "20270101"
+ },
+ "K00083": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00084": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270909"
+ },
+ "K00085": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00086": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00087": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20270311"
+ },
+ "K00088": {
+  "status": "stillBroken",
+  "citing_future": "20280527",
+  "target_future": null
+ },
+ "K00089": {
+  "status": "stillBroken",
+  "citing_future": "20280527",
+  "target_future": null
+ },
+ "K00090": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20270220",
+  "target_future": "20271028"
+ },
+ "K00091": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20270220",
+  "target_future": "20271028"
+ },
+ "K00092": {
+  "status": "stillBroken",
+  "citing_future": "20280527",
+  "target_future": "20270512"
+ },
+ "K00093": {
+  "status": "stillBroken",
+  "citing_future": "20280527",
+  "target_future": "20270512"
+ },
+ "K00094": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20270316"
+ },
+ "K00095": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00096": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20280101"
+ },
+ "K00097": {
+  "status": "fixedByCitingAmendment",
+  "citing_future": "20280101",
+  "target_future": null
+ },
+ "K00098": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00099": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00100": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00101": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00102": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00103": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00104": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00105": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00106": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20261231"
+ },
+ "K00107": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00108": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00109": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270212"
+ },
+ "K00110": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00111": {
+  "status": "stillBroken",
+  "citing_future": "20270204",
+  "target_future": null
+ },
+ "K00112": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": "20280812"
+ },
+ "K00113": {
+  "status": "stillBroken",
+  "citing_future": "20270212",
+  "target_future": null
+ },
+ "K00114": {
+  "status": "stillBroken",
+  "citing_future": "20270909",
+  "target_future": null
+ },
+ "K00115": {
+  "status": "stillBroken",
+  "citing_future": null,
+  "target_future": "20270330"
+ },
+ "K00116": {
+  "status": "fixedByTargetAmendment",
+  "citing_future": null,
+  "target_future": "20270311"
+ },
+ "K00117": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "K00118": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00001": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00002": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00003": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "I00004": {
+  "status": "stillBroken",
+  "citing_future": "20280101",
+  "target_future": "20280101"
+ },
+ "I00005": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00006": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00007": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00008": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00009": {
+  "status": "stillBroken",
+  "citing_future": "20271021",
+  "target_future": "20271021"
+ },
+ "I00010": {
+  "status": "stillBroken",
+  "citing_future": "20271021",
+  "target_future": "20271021"
+ },
+ "I00011": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00012": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00013": {
+  "status": "stillBroken",
+  "citing_future": "20270513",
+  "target_future": "20270513"
+ },
+ "I00014": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20280701"
+ },
+ "I00015": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20280701"
+ },
+ "I00016": {
+  "status": "stillBroken",
+  "citing_future": "20280701",
+  "target_future": "20280701"
+ },
+ "I00017": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00018": {
+  "status": "stillBroken",
+  "citing_future": "20270204",
+  "target_future": "20270204"
+ },
+ "I00019": {
+  "status": "stillBroken",
+  "citing_future": "20270204",
+  "target_future": "20270204"
+ },
+ "I00020": {
+  "status": "stillBroken",
+  "citing_future": "20270204",
+  "target_future": "20270204"
+ },
+ "I00021": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00022": {
+  "status": "stillBroken",
+  "citing_future": "20270617",
+  "target_future": "20270617"
+ },
+ "I00023": {
+  "status": "stillBroken",
+  "citing_future": "20270617",
+  "target_future": "20270617"
+ },
+ "I00024": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00025": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00026": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00027": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00028": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00029": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00030": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ },
+ "I00031": {
+  "status": "noFutureVersion",
+  "citing_future": null,
+  "target_future": null
+ }
+}

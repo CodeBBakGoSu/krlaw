@@ -1,0 +1,3302 @@
+{
+ "method": "Every one of the 224 rows was read individually (citing article full text from data/api/<citing_id>.json, the successor/old act text, its 부칙 incl. '다른 법률의 개정' and deeming clauses, and later versions of the citing act fetched from law.go.kr eflaw history). Row grade/class/note are manual verdicts; scripts/classify_names.py only gathers context and validates quotes. Classes: renamed_deemed(probable; certain when the cited provision has no counterpart so the deeming clause cannot reach it), renamed_no_deeming(certain), repealed(certain), typo_or_variant(wording), not_an_act(excluded: treaties, parser artefact), not_yet_in_force(excluded), already_amended(excluded: the renaming act's 부칙 or a later version already fixed the citation but law.go.kr's 현행 text — the version with the latest 시행일 — was promulgated earlier and does not show it), intentional_old_version(excluded: deliberate reference to the old act/version). Quotes: citing_quote is a verbatim substring of one field, or of adjacent fields joined by a single space; target_quote is a verbatim substring of the target_source file (data/api/<ID>.json or data/api/names/<ID|old_MST>.json).",
+ "names": {
+  "1994년도 관세 및 무역에 관한 일반협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "GATT 1994 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "건설기술관리법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "건설기술 진흥법",
+   "successor_id": "001807",
+   "renaming_act": "법률 제11794호(2013.5.22 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 「건설기술관리법」 또는 그 규정을 인용하고 있는 경우에 이 법 가운데 그에 해당하는 규정이 있을 때에는 종전의 「건설기술관리법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001807 부칙 11794",
+   "evidence": "부칙 제26조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "고령자고용촉진법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률",
+   "successor_id": "000121",
+   "renaming_act": "법률 제8962호(2008.3.21)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「고령자고용촉진법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있는 경우에는 종전의 규정에 갈음하여 이 법 또는 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "000121 부칙 08962",
+   "evidence": "부칙 제3조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "고문 및 그 밖의 잔혹하거나 비인도적 또는 굴욕적인 대우나 처벌의 방지에 관한 협약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "고문방지협약 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "공공기관 운영에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "공공기관의 운영에 관한 법률",
+   "successor_id": "010375",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "법명에서 '의' 누락; 이런 법명의 법률은 존재한 적 없음",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "공사채 등록법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "주식ㆍ사채 등의 전자등록에 관한 법률",
+   "successor_id": "012514",
+   "renaming_act": "법률 제14096호(2016.3.22 제정, 2019.9.16 시행; 공사채 등록법 폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「공사채 등록법」 및 「전자단기사채등의 발행 및 유통에 관한 법률」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "012514 부칙 14096",
+   "evidence": "폐지ㆍ대체, 부칙 제11조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "공업소유권의 보호를 위한 파리 협약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "파리협약 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "공유수면관리법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "공유수면 관리 및 매립에 관한 법률",
+   "successor_id": "011186",
+   "renaming_act": "법률 제10272호(2010.4.15; 공유수면관리법ㆍ공유수면매립법 통합)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의「공유수면관리법」, 「공유수면매립법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "011186 부칙 10272",
+   "evidence": "폐지ㆍ통합, 부칙 제14조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "공익사업을 위한 토지 등의 취득 및 손실보상에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+   "successor_id": "009295",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'보상'을 '손실보상'으로 오기(같은 조 다른 항은 정확)",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "공인중개사의 업무 및 부동산 거래신고에 관한 법률": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "공인중개사법",
+   "successor_id": "001654",
+   "renaming_act": "법률 제12374호(2014.1.28 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음(2016 부동산거래신고법 부칙 제11조 의제는 거래신고 규정만 대상)",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 1
+   }
+  },
+  "광산보안법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "광산안전법",
+   "successor_id": "001859",
+   "renaming_act": "법률 제13729호(2016.1.6 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「광산보안법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있을 때에는 종전의 「광산보안법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001859 부칙 13729",
+   "evidence": "부칙 제7조 의제; 부칙 제6조②가 광업법 일부만 개정",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "국가균형발전 특별법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "지방자치분권 및 지역균형발전에 관한 특별법(현 지방자치분권 및 균형성장에 관한 특별법)",
+   "successor_id": "014455",
+   "renaming_act": "법률 제19430호(2023.6.9 폐지ㆍ통합)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「지방자치분권 및 지방행정체제개편에 관한 특별법」, 「국가균형발전 특별법」 또는 그 규정을 인용하고 있는 경우에는 이 법에 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "014455 부칙 19430",
+   "evidence": "부칙 제22조 의제; 단 인용된 제17조는 2021.8.17 지역산업위기대응법(014138)으로 이관돼 의제 대상 없음(행 등급 certain)",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/certain": 1
+   }
+  },
+  "국가보위에 관한 특별조치법": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "국가보위에 관한 특별조치법 제5조제4항에 의한 동원대상지역 내의 토지의 수용ㆍ사용에 관한 특별조치령에 의하여 수용ㆍ사용된 토지의 정리에 관한 특별조치법",
+   "successor_id": "001417",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "실제 인용대상은 현행 법률 001417; 인용문 중간 닫는 괄호(」) 오기로 1981 폐지(법률 제3470호)된 국가보위법을 인용한 것처럼 보임",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "국가정보화 기본법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "지능정보화 기본법",
+   "successor_id": "000028",
+   "renaming_act": "법률 제17344호(2020.6.9 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「국가정보화 기본법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있을 때에는 종전의 「국가정보화 기본법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000028 부칙 17344",
+   "evidence": "부칙 제8조 의제; 조번호 다수 변경(제3조→제2조 등)",
+   "rows": 5,
+   "row_verdicts": {
+    "renamed_deemed/probable": 5
+   }
+  },
+  "국유재산관리특별회계법": {
+   "class": "repealed",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "(일반회계로 통합)",
+   "successor_id": "",
+   "renaming_act": "법률 제7724호(2005.12.14 폐지, 2007.1.1 시행)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음",
+   "rows": 2,
+   "row_verdicts": {
+    "repealed/certain": 2
+   }
+  },
+  "국유재산의 현물출자에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "국유재산법",
+   "successor_id": "001598",
+   "renaming_act": "법률 제9401호(2009.1.30 국유재산법 전부개정으로 흡수ㆍ폐지)",
+   "deeming_clause": "다른 법령에서 종전의 「국유재산법」이나 「국유재산의 현물출자에 관한 법률」 및 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여",
+   "deeming_source": "001598 부칙 09401",
+   "evidence": "부칙 제11조제2항 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "근로자복지기본법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "근로복지기본법",
+   "successor_id": "009252",
+   "renaming_act": "법률 제10361호(2010.6.4 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「근로자복지기본법」 또는 그 규정 및 종전의 「사내근로복지기금법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「근로자복지기본법」 또는 그 규정 및 종전의 「사내근로복지기금법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "009252 부칙 10361",
+   "evidence": "부칙 제12조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "근로자직업능력 개발법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "국민 평생 직업능력 개발법",
+   "successor_id": "000117",
+   "renaming_act": "법률 제18425호(2021.8.17 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「근로자직업능력 개발법」 또는 그 법의 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000117 부칙 18425",
+   "evidence": "부칙 제3조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "기부금품의 모집 및 사용에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "기부금품의 모집ㆍ사용 및 기부문화 활성화에 관한 법률",
+   "successor_id": "001021",
+   "renaming_act": "법률 제20154호(2024.1.30 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「기부금품의 모집 및 사용에 관한 법률」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있는 때에는 종전의 「기부금품의 모집 및 사용에 관한 법률」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "001021 부칙 20154",
+   "evidence": "부칙 제2조 의제; 인용 조문(제4조, 제5조제2항ㆍ제3항) 모두 현행 동일",
+   "rows": 25,
+   "row_verdicts": {
+    "renamed_deemed/probable": 25
+   }
+  },
+  "내수면어업개발촉진법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "내수면어업법",
+   "successor_id": "000385",
+   "renaming_act": "법률 제6255호(2000.1.28 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법률과의 관계) 이 법 시행당시 다른 법률에서 종전의 내수면어업개발촉진법 또는 그 규정을 인용한 경우 이 법중 그에 해당하는 규정이 있는 경우에는 종전의 규정에 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000385 부칙 06255",
+   "evidence": "부칙 제7조 의제; 유일한 인용 행은 '법률 제2835호'를 특정한 의도적 구법 인용",
+   "rows": 1,
+   "row_verdicts": {
+    "intentional_old_version/excluded": 1
+   }
+  },
+  "농수산물 온라인 도매거래 촉진에 관한 법률": {
+   "class": "not_yet_in_force",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "(공포, 시행 전)",
+   "successor_id": "015060",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "2027.3.11 시행 예정인 신법 — 구법명 아님",
+   "rows": 3,
+   "row_verdicts": {
+    "not_yet_in_force/excluded": 3
+   }
+  },
+  "농수산자조금의 조성 및 운영에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "농수산자조금의 조성 및 운용에 관한 법률",
+   "successor_id": "011565",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'운용'을 '운영'으로 오기",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "농어촌 빈집 정비 및 관리에 관한 특별법": {
+   "class": "not_yet_in_force",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "(공포, 시행 전)",
+   "successor_id": "015147",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "2027.6.17 시행 예정인 신법",
+   "rows": 2,
+   "row_verdicts": {
+    "not_yet_in_force/excluded": 2
+   }
+  },
+  "농어촌발전 특별조치법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "농업ㆍ농촌 및 식품산업 기본법",
+   "successor_id": "001979",
+   "renaming_act": "법률 제9717호(2009.5.22 폐지ㆍ대체)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령(이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법령을 포함한다)에서 종전의 「농업ㆍ농촌 및 식품산업 기본법」, 종전의 「농어촌발전 특별조치법」, 종전의 「해양수산발전 기본법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "001979 부칙 09717",
+   "evidence": "부칙 제7조 의제; 어업인 부분은 수산업ㆍ어촌 발전 기본법으로 분리",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "농업ㆍ농촌 및 농식품산업 기본법": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "농업ㆍ농촌 및 식품산업 기본법",
+   "successor_id": "001979",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'식품산업'을 '농식품산업'으로 오기",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "농업에 관한 협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "WTO 농업협정 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "대한민국과 미합중국간의 한국노무단의 지위에 관한 협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "한국노무단 지위협정 — 조약",
+   "rows": 2,
+   "row_verdicts": {
+    "not_an_act/excluded": 2
+   }
+  },
+  "대한민국과 아메리카합중국 간의 상호방위조약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "한미상호방위조약 — 조약",
+   "rows": 2,
+   "row_verdicts": {
+    "not_an_act/excluded": 2
+   }
+  },
+  "대한민국과 아메리카합중국 간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "한미 주둔군지위협정(SOFA) 표기 변형 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "대한민국과 아메리카합중국간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "한미 주둔군지위협정(SOFA) 표기 변형 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "대한민국과아메리카합중국간의상호방위조약제4조에의한시설과구역및대한민국에서의합중국군대의지위에관한협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "한미 주둔군지위협정(SOFA) 표기 변형 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "도서개발 촉진법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "섬 발전 촉진법",
+   "successor_id": "000998",
+   "renaming_act": "법률 제17692호(2020.12.22 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음; 용어도 도서→섬, 개발대상도서→개발대상섬(지정섬)",
+   "rows": 9,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 9
+   }
+  },
+  "도시계획법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "국토의 계획 및 이용에 관한 법률",
+   "successor_id": "009294",
+   "renaming_act": "법률 제6655호(2002.2.4 제정, 국토이용관리법ㆍ도시계획법 통합ㆍ폐지)",
+   "deeming_clause": "다른 법률과의 관계) ①이 법 시행 당시 다른 법률에서 종전의 국토이용관리법 또는 도시계획법 및 그 규정을 인용하고 있는 경우 이 법중 그에 해당하는 규정이 있는 때에는 종전의 규정에 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "009294 부칙 06655",
+   "evidence": "부칙 제24조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "도축장 구조조정법": {
+   "class": "repealed",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "(한시법, 후속법 없음)",
+   "successor_id": "",
+   "renaming_act": "유효기간 2015.12.31 만료",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음; 유일한 인용 행은 과거 자금지급 사실을 특정하는 의도적 인용",
+   "rows": 1,
+   "row_verdicts": {
+    "intentional_old_version/excluded": 1
+   }
+  },
+  "문화유산 보존 및 활용에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "문화유산의 보존 및 활용에 관한 법률",
+   "successor_id": "001607",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'의' 누락(같은 조 다음 호는 정확)",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "문화재보호법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "문화유산의 보존 및 활용에 관한 법률 / 천연기념물ㆍ명승은 자연유산의 보존 및 활용에 관한 법률",
+   "successor_id": "001607",
+   "renaming_act": "법률 제19590호(2023.8.8 개명) / 자연유산법 법률 제19251호(2023.3.21)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령(이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법령을 포함한다)에서 종전의 「문화재보호법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「문화재보호법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001607 부칙 19590",
+   "evidence": "부칙 제10조 의제(001607), 부칙 제9조 의제(014410)",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_deemed/probable": 2
+   }
+  },
+  "문화적 표현의 다양성 보호와 증진에 관한 협약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "유네스코 문화다양성협약 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "벤처기업육성에 관한 특별조치법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "벤처기업육성에 관한 특별법",
+   "successor_id": "001471",
+   "renaming_act": "법률 제19990호(2024 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「벤처기업육성에 관한 특별조치법」의 규정을 인용한 경우에는 이 법 중 그에 해당하는 규정이 있을 때에는 종전의 규정을 갈음하여 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001471 부칙 19990",
+   "evidence": "부칙 제3조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "보조금의 관리에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "보조금 관리에 관한 법률",
+   "successor_id": "000729",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'보조금의 관리' — 이런 법명은 존재한 적 없음",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "보조금의 예산 및 관리에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "보조금 관리에 관한 법률",
+   "successor_id": "000729",
+   "renaming_act": "법률 제10898호(2011.7.25 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「보조금의 예산 및 관리에 관한 법률」 또는 그 규정을 인용한 경우에는 종전의 「보조금의 예산 및 관리에 관한 법률」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000729 부칙 10898",
+   "evidence": "부칙 제5조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "사법경찰관리의 직무를 행할 자와 그 직무범위에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률",
+   "successor_id": "001670",
+   "renaming_act": "법률 제9109호(2008.6.13 개명)",
+   "deeming_clause": "다른 법률과의 관계) 이 법 시행 당시 다른 법률에서 종전의 「사법경찰관리의 직무를 행할 자와 그 직무범위에 관한 법률」의 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "001670 부칙 09109",
+   "evidence": "부칙 제3조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "사회적기업 육성법": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "사회적기업 육성법",
+   "successor_id": "010365",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "파서 오류: 법인세법 제24조 표(박스문자) 안 줄바꿈으로 법명이 끊김; 실제로는 현행 법률 정확 인용",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "산업교육진흥 및 산학협력촉진에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "산업교육진흥 및 산학연협력촉진에 관한 법률",
+   "successor_id": "000865",
+   "renaming_act": "법률 제10907호(2011.7.25 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 「산업교육진흥 및 산학협력촉진에 관한 법률」 또는 그 규정을 인용하는 경우 이 법 중 그에 해당하는 규정이 있는 때에는 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000865 부칙 10907",
+   "evidence": "부칙 제3조 의제",
+   "rows": 7,
+   "row_verdicts": {
+    "renamed_deemed/probable": 7
+   }
+  },
+  "선박평형수 관리법": {
+   "class": "typo_or_variant",
+   "grade": "probable",
+   "family": "wording",
+   "successor": "선박평형수(船舶平衡水) 관리법",
+   "successor_id": "010601",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "공식 법명의 한자 병기 생략 — 오기라기보다 이형 표기",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/probable": 1
+   }
+  },
+  "소음ㆍ진동규제법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "소음ㆍ진동관리법",
+   "successor_id": "000167",
+   "renaming_act": "법률 제9770호(2009.6.9 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「소음ㆍ진동규제법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000167 부칙 09770",
+   "evidence": "부칙 제7조 의제; 인용된 제13조는 같은 날 삭제돼 2개 행은 대응규정 없음(certain)",
+   "rows": 5,
+   "row_verdicts": {
+    "renamed_deemed/probable": 3,
+    "renamed_deemed/certain": 2
+   }
+  },
+  "수도권신공항건설 촉진법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "공항시설법",
+   "successor_id": "012522",
+   "renaming_act": "법률 제14113호(2016.3.29 제정, 수도권신공항건설 촉진법 폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「항공법」과 종전의 「수도권신공항건설 촉진법」 또는 그 규정을 인용하고 있는 경우 이 법 중 그에 해당하는 규정이 있는 경우에는 종전의 「항공법」과 종전의 「수도권신공항건설 촉진법」 또는 그 규정을 갈음하여 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "012522 부칙 14113",
+   "evidence": "부칙 제18조 의제; 부칙 제4조②로 기본계획 승계",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "수목원 조성 및 진흥에 관한 법률": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "수목원ㆍ정원의 조성 및 진흥에 관한 법률",
+   "successor_id": "009201",
+   "renaming_act": "법률 제13027호(2015.1.20 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음",
+   "rows": 4,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 4
+   }
+  },
+  "수산물품질관리법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "농수산물 품질관리법",
+   "successor_id": "001978",
+   "renaming_act": "법률 제10885호(2011.7.21 통합ㆍ폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 법률, 종전의 「수산물품질관리법」 또는 그 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 법률, 종전의 「수산물품질관리법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001978 부칙 10885",
+   "evidence": "부칙 제20조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "수소경제 및 수소 안전관리에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "수소경제 육성 및 수소 안전관리에 관한 법률",
+   "successor_id": "013670",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'육성' 누락",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "신발전지역 육성을 위한 투자촉진 특별법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "지역 개발 및 지원에 관한 법률",
+   "successor_id": "012067",
+   "renaming_act": "법률 제12737호(2014.6.3 통합ㆍ폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 「신발전지역 육성을 위한 투자촉진 특별법」 및 「지역균형개발 및 지방중소기업 육성에 관한 법률」 또는 그 규정을 인용한 경우로서 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "012067 부칙 12737",
+   "evidence": "부칙 제10조 의제, 제3조 지구 승계",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "재생에너지 개발ㆍ이용ㆍ보급 촉진법 (신에너지는 수소경제 육성 및 수소 안전관리에 관한 법률로 이관)",
+   "successor_id": "000299",
+   "renaming_act": "법률 제21462호(2026.3.17 공포, 2026.9.18 시행)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있으면 종전의 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000299 부칙 21462",
+   "evidence": "부칙 제26조 의제; 일부 행은 수소법 개정 제21467호 부칙으로 이미 개정(시행일 역전)",
+   "rows": 6,
+   "row_verdicts": {
+    "already_amended/excluded": 2,
+    "renamed_deemed/certain": 1,
+    "renamed_deemed/probable": 3
+   }
+  },
+  "신용정보의 이용 및 보험에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "신용정보의 이용 및 보호에 관한 법률",
+   "successor_id": "001540",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'보호'를 '보험'으로 오기",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법": {
+   "class": "repealed",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "(연근해어업의 구조개선 및 지원에 관한 법률 부칙으로 폐지)",
+   "successor_id": "011432",
+   "renaming_act": "법률 제10947호(2011.7.25 공포, 2012.7.26 시행)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음",
+   "rows": 2,
+   "row_verdicts": {
+    "repealed/certain": 2
+   }
+  },
+  "여수세계박람회 지원 및 사후활용에 관한 특별법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "여수세계박람회 기념 및 사후활용에 관한 특별법",
+   "successor_id": "010704",
+   "renaming_act": "법률 제11543호(2012.12.11 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전법 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있을 때에는 종전의 규정을 갈음하여 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "010704 부칙 11543",
+   "evidence": "부칙 제8조 '종전법' 의제; 인용된 정의 조항은 신법에 없음(행 등급 certain)",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_deemed/certain": 2
+   }
+  },
+  "이북5도에 관한 특별조치법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "이북5도 등에 관한 특별조치법",
+   "successor_id": "001097",
+   "renaming_act": "법률 제13291호(2015.5.18 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 1
+   }
+  },
+  "일제강점하 강제동원피해 진상규명 등에 관한 특별법": {
+   "class": "repealed",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "대일항쟁기 강제동원 피해조사 및 국외강제동원 희생자 등 지원에 관한 특별법",
+   "successor_id": "011169",
+   "renaming_act": "법률 제10143호(2010.3.22, 부칙 제6조로 폐지)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음; 유일한 인용 행은 흡수법 자신의 의도적 구법 인용",
+   "rows": 1,
+   "row_verdicts": {
+    "intentional_old_version/excluded": 1
+   }
+  },
+  "임대주택법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "민간임대주택에 관한 특별법",
+   "successor_id": "000243",
+   "renaming_act": "법률 제13499호(2015.8.28 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「임대주택법」 또는 그 규정을 인용하고 있는 경우 이 법 중 그에 해당하는 규정이 있는 경우에는",
+   "deeming_source": "000243 부칙 13499",
+   "evidence": "부칙 제16조 의제; 그러나 인용 7행 모두 부도임대주택특별법 제1조가 '법률 제13499호로 개정되기 전의 것'으로 정의한 의도적 구법 인용",
+   "rows": 7,
+   "row_verdicts": {
+    "intentional_old_version/excluded": 7
+   }
+  },
+  "입양특례법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "국내입양에 관한 특별법",
+   "successor_id": "001171",
+   "renaming_act": "법률 제19555호(2023.7.18 공포, 2025.7.19 시행)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 「입양특례법」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001171 부칙 19555",
+   "evidence": "부칙 제19조 의제; 조번호 변경(제11조→제21조, 제16조→제28조)",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_deemed/probable": 2
+   }
+  },
+  "잔류성유기오염물질 관리법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "잔류성오염물질 관리법",
+   "successor_id": "010383",
+   "renaming_act": "법률 제13886호(2016.1.27 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「잔류성유기오염물질 관리법」 또는 그 규정을 인용한 경우 이 법에서 그에 해당하는 규정이 있으면 종전의 「잔류성유기오염물질 관리법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "010383 부칙 13886",
+   "evidence": "부칙 제5조 의제",
+   "rows": 4,
+   "row_verdicts": {
+    "renamed_deemed/probable": 4
+   }
+  },
+  "장애인평생교육법": {
+   "class": "not_yet_in_force",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "(공포, 시행 전)",
+   "successor_id": "014971",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "2027.5.12 시행 예정인 신법",
+   "rows": 3,
+   "row_verdicts": {
+    "not_yet_in_force/excluded": 3
+   }
+  },
+  "저출산ㆍ고령사회기본법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "인구전략기본법",
+   "successor_id": "009933",
+   "renaming_act": "법률 제21777호(2026.6.9 공포, 2026.9.10 시행)",
+   "deeming_clause": "다른 법령과의 관계) ① 이 법 시행 당시 다른 법령에서 종전의 「저출산ㆍ고령사회기본법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있는 때에는 종전의 「저출산ㆍ고령사회기본법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "009933 부칙 21777",
+   "evidence": "부칙 제10조 의제; 유일한 행은 부칙 ⑧로 이미 개정",
+   "rows": 1,
+   "row_verdicts": {
+    "already_amended/excluded": 1
+   }
+  },
+  "저탄소 녹색성장 기본법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법",
+   "successor_id": "014152",
+   "renaming_act": "법률 제18469호(2021.9.24 제정, 저탄소법 폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「저탄소 녹색성장 기본법」 또는 그 법의 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "014152 부칙 18469",
+   "evidence": "부칙 제10조 의제; 인용된 제39조ㆍ제41조(에너지기본계획)는 신법에 대응규정 없어 4행 모두 certain",
+   "rows": 4,
+   "row_verdicts": {
+    "renamed_deemed/certain": 4
+   }
+  },
+  "전자거래기본법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "전자문서 및 전자거래 기본법",
+   "successor_id": "002000",
+   "renaming_act": "법률 제11461호(2012.6.1 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 2
+   }
+  },
+  "정보격차해소에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "국가정보화 기본법 → 지능정보화 기본법",
+   "successor_id": "000028",
+   "renaming_act": "법률 제9705호(2009.5.22 국가정보화 기본법 부칙 제2조로 폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「정보화촉진기본법」, 종전의 「정보격차해소에 관한 법률」 및 종전의 「지식정보자원 관리법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있을 때에는 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "old_212081 부칙 09705",
+   "evidence": "부칙 제7조 의제 + 2020 지능정보화 기본법 부칙 제8조 의제(이중 의제)",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "정신보건법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률",
+   "successor_id": "000222",
+   "renaming_act": "법률 제14224호(2016.5.29 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「정신보건법」 또는 그 규정을 인용하고 있는 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "000222 부칙 14224",
+   "evidence": "부칙 제21조 의제, 제7조는 열거 조항(축산법 등)에 종전 정의 유지",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_deemed/probable": 2
+   }
+  },
+  "주식회사의 외부감사에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "주식회사 등의 외부감사에 관한 법률",
+   "successor_id": "001701",
+   "renaming_act": "법률 제15022호(2017.10.31 전부개정ㆍ개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「주식회사의 외부감사에 관한 법률」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「주식회사의 외부감사에 관한 법률」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001701 부칙 15022",
+   "evidence": "부칙 제15조 의제; 조번호 대폭 변경",
+   "rows": 8,
+   "row_verdicts": {
+    "renamed_deemed/probable": 8
+   }
+  },
+  "지방자치분권 및 지역균형발전에 관한 특별법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "지방자치분권 및 균형성장에 관한 특별법",
+   "successor_id": "014455",
+   "renaming_act": "법률 제21738호(2026.6.2 공포ㆍ시행)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령(이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법령을 포함한다)에서 종전의 「지방자치분권 및 지역균형발전에 관한 특별법」 또는 그 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「지방자치분권 및 지역균형발전에 관한 특별법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "014455 부칙 21738",
+   "evidence": "부칙 제4조 의제; 37행 전부가 같은 법 부칙 제3조로 이미 개정됐으나 law.go.kr 현행본(시행일이 더 늦은 선행 공포본)에 미반영 — 전부 already_amended",
+   "rows": 37,
+   "row_verdicts": {
+    "already_amended/excluded": 37
+   }
+  },
+  "지역균형개발 및 지방중소기업 육성에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "지역 개발 및 지원에 관한 법률 (지방중소기업 부분은 중소기업진흥에 관한 법률)",
+   "successor_id": "012067",
+   "renaming_act": "법률 제12737호(2014.6.3 통합ㆍ폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 「신발전지역 육성을 위한 투자촉진 특별법」 및 「지역균형개발 및 지방중소기업 육성에 관한 법률」 또는 그 규정을 인용한 경우로서 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "012067 부칙 12737",
+   "evidence": "부칙 제10조 의제, 제4조 지구ㆍ계획 승계",
+   "rows": 4,
+   "row_verdicts": {
+    "renamed_deemed/probable": 4
+   }
+  },
+  "지역특화발전특구에 대한 규제특례법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "규제자유특구 및 지역특화발전특구에 관한 규제특례법",
+   "successor_id": "009641",
+   "renaming_act": "법률 제15852호(2018.10.16 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「지역특화발전특구에 대한 규제특례법」 또는 그 법의 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "009641 부칙 15852",
+   "evidence": "부칙 제2조 의제; 특구 지정 조문 제9조→제11조",
+   "rows": 2,
+   "row_verdicts": {
+    "renamed_deemed/probable": 2
+   }
+  },
+  "철도의 건설 및 유지관리에 관한 법률": {
+   "class": "typo_or_variant",
+   "grade": "certain",
+   "family": "wording",
+   "successor": "철도의 건설 및 철도시설 유지관리에 관한 법률",
+   "successor_id": "009847",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "'철도시설' 누락 — 이런 법명의 법률은 존재한 적 없음",
+   "rows": 1,
+   "row_verdicts": {
+    "typo_or_variant/certain": 1
+   }
+  },
+  "총포ㆍ도검ㆍ화약류 등 단속법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률",
+   "successor_id": "001642",
+   "renaming_act": "법률 제12960호(2015.1.6 개명)",
+   "deeming_clause": "다른 법률과의 관계) 이 법 시행 당시 다른 법률에서 종전의 「총포ㆍ도검ㆍ화약류 등 단속법」 또는 그 규정을 인용한 경우 이 법 또는 이 법의 해당 규정을 각각 인용한 것으로 본다",
+   "deeming_source": "001642 부칙 12960",
+   "evidence": "부칙 제6조 의제",
+   "rows": 7,
+   "row_verdicts": {
+    "renamed_deemed/probable": 7
+   }
+  },
+  "치료감호법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "치료감호 등에 관한 법률",
+   "successor_id": "009998",
+   "renaming_act": "법률 제13525호(2015.12.1 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "개명법에 의제조항 없음",
+   "rows": 3,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 3
+   }
+  },
+  "특수임무수행자 지원 및 단체설립에 관한 법률": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "특수임무유공자 예우 및 단체설립에 관한 법률",
+   "successor_id": "009631",
+   "renaming_act": "법률 제11029호(2011.8.4 개명)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "명칭변경 경과조치만 있고 인용 의제조항 없음",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_no_deeming/certain": 1
+   }
+  },
+  "파리협정": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "파리협정 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "폐광지역 개발 지원에 관한 특별법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "석탄산업전환지역 개발 지원에 관한 특별법",
+   "successor_id": "000288",
+   "renaming_act": "법률 제21254호(2025.12.30 공포, 2026.3.31 시행)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음; 부칙 제2조②가 개별소비세법 해당 규정 개정 — 행은 already_amended",
+   "rows": 1,
+   "row_verdicts": {
+    "already_amended/excluded": 1
+   }
+  },
+  "폐광지역개발 지원에 관한 특별법": {
+   "class": "renamed_no_deeming",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "석탄산업전환지역 개발 지원에 관한 특별법",
+   "successor_id": "000288",
+   "renaming_act": "법률 제21254호(2025.12.30 공포, 2026.3.31 시행)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "띄어쓰기 이형 표기; 부칙 제2조②로 이미 개정 — 행은 already_amended",
+   "rows": 2,
+   "row_verdicts": {
+    "already_amended/excluded": 2
+   }
+  },
+  "하천구역편입토지 보상에 관한 특별조치법": {
+   "class": "repealed",
+   "grade": "certain",
+   "family": "outdated",
+   "successor": "하천편입토지 보상 등에 관한 특별조치법",
+   "successor_id": "010948",
+   "renaming_act": "법률 제9543호(2009.3.25 제정, 구법 폐지)",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "의제조항 없음; 유일한 인용 행은 신법 자신의 의도적 구법 인용",
+   "rows": 1,
+   "row_verdicts": {
+    "intentional_old_version/excluded": 1
+   }
+  },
+  "항공법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "항공안전법 / 항공사업법 / 공항시설법",
+   "successor_id": "012524",
+   "renaming_act": "법률 제14116호ㆍ제14115호ㆍ제14113호(2016.3.29 분법ㆍ폐지)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「항공법」 또는 그 규정을 인용하고 있는 경우 이 법 중 그에 해당하는 규정이 있는 경우에는 종전의 「항공법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "012524 부칙 14116",
+   "evidence": "세 법 부칙(제55조ㆍ제26조ㆍ제18조) 모두 의제; 정의 조항이 셋으로 나뉨",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "해사안전법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "해사안전기본법 / 해상교통안전법",
+   "successor_id": "014483",
+   "renaming_act": "법률 제19572호ㆍ제19573호(2023.7.25 분법, 2024.1.26 시행)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「해사안전법」 또는 그 법의 규정을 인용하고 있는 경우 이 법 가운데 그에 해당하는 규정이 있을 때에는 종전의 「해사안전법」 또는 그 법의 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "014483 부칙 19573",
+   "evidence": "해상교통안전법 부칙 제11조ㆍ해사안전기본법 부칙 제7조 의제; 2행은 부칙 ⑭로 이미 개정(시행일 역전)",
+   "rows": 3,
+   "row_verdicts": {
+    "already_amended/excluded": 2,
+    "renamed_deemed/probable": 1
+   }
+  },
+  "해양법에 관한 국제연합 협약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "유엔해양법협약 — 조약",
+   "rows": 1,
+   "row_verdicts": {
+    "not_an_act/excluded": 1
+   }
+  },
+  "해양법에 관한 국제연합협약": {
+   "class": "not_an_act",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "",
+   "successor_id": "",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "유엔해양법협약(붙여쓴 표기) — 조약",
+   "rows": 2,
+   "row_verdicts": {
+    "not_an_act/excluded": 2
+   }
+  },
+  "화재예방, 소방시설 설치ㆍ유지 및 안전관리에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "소방시설 설치 및 관리에 관한 법률 / 화재의 예방 및 안전관리에 관한 법률",
+   "successor_id": "009503",
+   "renaming_act": "법률 제18522호ㆍ제18523호(2021.11.30 분법)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「화재예방, 소방시설의 설치ㆍ유지 및 안전관리에 관한 법률」 또는 그 규정을 인용한 경우 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「화재예방, 소방시설의 설치ㆍ유지 및 안전관리에 관한 법률」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "009503 부칙 18522",
+   "evidence": "소방시설법 부칙 제15조ㆍ화재예방법 부칙 제15조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "환경기술개발 및 지원에 관한 법률": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "환경기술 및 환경산업 지원법",
+   "successor_id": "001774",
+   "renaming_act": "법률 제10615호(2011.4.28 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「환경기술개발 및 지원에 관한 법률」 또는 그 규정을 인용한 경우에 이 법 가운데 그에 해당하는 규정이 있으면 종전의 「환경기술개발 및 지원에 관한 법률」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 규정을 인용한 것으로 본다",
+   "deeming_source": "001774 부칙 10615",
+   "evidence": "부칙 제9조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "환경분쟁 조정법": {
+   "class": "renamed_deemed",
+   "grade": "probable",
+   "family": "outdated",
+   "successor": "환경분쟁 조정 및 환경피해 구제 등에 관한 법률",
+   "successor_id": "000170",
+   "renaming_act": "법률 제20385호(2024.3.19 개명)",
+   "deeming_clause": "다른 법령과의 관계) 이 법 시행 당시 다른 법령에서 종전의 「환경분쟁 조정법」 또는 그 규정을 인용한 경우 이 법 중 그에 해당하는 규정이 있는 때에는 종전의 「환경분쟁 조정법」 또는 그 규정을 갈음하여 이 법 또는 이 법의 해당 조항을 인용한 것으로 본다",
+   "deeming_source": "000170 부칙 20385",
+   "evidence": "부칙 제13조 의제",
+   "rows": 1,
+   "row_verdicts": {
+    "renamed_deemed/probable": 1
+   }
+  },
+  "환자기본법": {
+   "class": "not_yet_in_force",
+   "grade": "excluded",
+   "family": "none",
+   "successor": "(공포, 시행 전)",
+   "successor_id": "015115",
+   "renaming_act": "",
+   "deeming_clause": "",
+   "deeming_source": "",
+   "evidence": "2027.4.29 시행 예정인 신법",
+   "rows": 1,
+   "row_verdicts": {
+    "not_yet_in_force/excluded": 1
+   }
+  }
+ },
+ "rows": {
+  "N00001": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "물류시설법 제52조 인허가의제 목록이 2015년 개명 전 법명 인용; 총포화약법 부칙 제6조 의제조항 있고 제25조제1항(화약류저장소 설치허가) 내용 동일",
+   "citing_quote": "14. 「총포ㆍ도검ㆍ화약류 등 단속법」 제25조제1항에 따른 화약류(간이)저장소설치의 허가 및 같은 법 제43조에 따른 완성검사",
+   "target_quote": "① 화약류저장소를 설치하려는 자는 대통령령으로 정하는 화약류저장소의 종류별 구분에 따라",
+   "target_source": "001642"
+  },
+  "N00002": {
+   "name": "지역균형개발 및 지방중소기업 육성에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "폐기물시설촉진법 제4조가 폐지된 지역균형개발법 제5조 광역개발계획 인용(그 조문은 2014.6.3 삭제); 지역개발지원법 부칙 제10조 의제 및 제4조로 광역개발사업계획→지역개발계획 승계",
+   "citing_quote": "「지역균형개발 및 지방중소기업 육성에 관한 법률」 제5조에 따른 광역개발계획 및 「폐기물관리법」 제9조에 따른 폐기물 처리 기본계획에 포함된",
+   "target_quote": "지역개발사업을 추진하려는 경우에는 지역개발계획을 수립하여야 한다",
+   "target_source": "012067"
+  },
+  "N00003": {
+   "name": "잔류성유기오염물질 관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "토양환경보전법이 2016년 개명 전 법명 인용; 잔류성오염물질 관리법 부칙 제5조 의제, 제2조제1호 정의는 '잔류성오염물질'로 확대(수은 포함)되어 용어도 불일치",
+   "citing_quote": "토양오염물질 외에 「잔류성유기오염물질 관리법」 제2조제1호에 따른 잔류성유기오염물질(토양오염물질로서 이 법 제15조의3제1항에 따른 정화기준이 정하여진 물질은 제외하며",
+   "target_quote": "독성ㆍ잔류성ㆍ생물농축성 및 장거리이동성 등의 특성을 지니고 있어 사람과 생태계를 위태롭게 하는 물질로서",
+   "target_source": "010383"
+  },
+  "N00004": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "화학물질관리법 적용제외 목록이 구 법명 인용; 의제조항 있고 현행 총포화약법 제2조제3항 '화약류' 정의 그대로 존재",
+   "citing_quote": "9. 「총포ㆍ도검ㆍ화약류 등 단속법」 제2조제3항에 따른 화약류 10. 「군수품관리법」 제2조 및 「방위사업법」 제3조제2호에 따른 군수품",
+   "target_quote": "③ 이 법에서 \"화약류\"란 다음 각 호의 화약, 폭약 및 화공품",
+   "target_source": "001642"
+  },
+  "N00005": {
+   "name": "도시계획법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "소음진동관리법 공장 정의 단서가 2002년 폐지된 도시계획법 제12조제1항(2000년 전부개정 전 조번호의 도시계획결정) 인용; 국토계획법 부칙 제24조 의제로 같은 법 도시ㆍ군관리계획 결정에 대응, 조번호는 이중으로 낡음",
+   "citing_quote": "다만, 「도시계획법」 제12조제1항에 따라 결정된 공항시설 안의 항공기 정비공장은 제외한다.",
+   "target_quote": "다른 법률에서 종전의 국토이용관리법 또는 도시계획법 및 그 규정을 인용하고 있는 경우",
+   "target_source": "009294"
+  },
+  "N00006": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "독도생태계법 제8조가 2020.12.22 법률 제17692호로 '섬 발전 촉진법'으로 개명된 법을 구명으로 인용; 개정법 부칙에 다른 법령 인용 의제조항 없음(제6조제3항 사업계획 내용은 동일)",
+   "citing_quote": "4. 「도서개발 촉진법」 제6조제3항의 사업계획에 따른 개발 행위 5. 「문화유산의 보존 및 활용에 관한 법률」 또는",
+   "target_quote": "③ 제1항에 따른 사업계획에는 다음 각 호의 사항이 포함되어야 한다.",
+   "target_source": "000998"
+  },
+  "N00007": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "재해구호법 의연금품 정의가 2024년 개명 전 기부금품법 제2조제1호 인용; 부칙(제20154호) 제2조 의제 있으나 현행 제2조제1호는 '기부' 정의이고 '기부금품'은 제2호로 이동",
+   "citing_quote": "\"의연금품\"이란 「기부금품의 모집 및 사용에 관한 법률」 제2조제1호에 따른 기부금품 중 「재난 및 안전관리 기본법」 제3조제1호가목에 따른 자연재난으로",
+   "target_quote": "명칭이 어떠하든 반대급부 없이 취득하는 금전, 물품, 그 밖에 이와 유사한 금전적 가치를 갖는 물건",
+   "target_source": "001021"
+  },
+  "N00008": {
+   "name": "장애인평생교육법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "장애인복지법 제59조의3이 2026년 제정·2027.5.12 시행 예정인 장애인평생교육법 제18조 인용; 구법명이 아니라 시행 전 신법 인용(현행 목록에 없을 뿐)",
+   "citing_quote": "11. 「장애인평생교육법」 제18조에 따른 장애인평생교육시설 및 같은 법 제19조에 따른 학교형태의 장애인평생교육시설",
+   "target_quote": "국가ㆍ지방자치단체 및 시ㆍ도교육감은 관할 구역의 장애인을 대상으로 평생교육프로그램 운영과",
+   "target_source": "old_286237"
+  },
+  "N00009": {
+   "name": "장애인평생교육법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "장애인복지법 제59조의4 신고의무자 목록도 시행 예정(2027.5.12) 장애인평생교육법 제18조 인용; 법명은 공포된 신법 그대로",
+   "citing_quote": "22. 「장애인평생교육법」 제18조에 따른 장애인평생교육시설 및 같은 법 제19조에 따른 학교형태의 장애인평생교육시설의 장과 그 종사자",
+   "target_quote": "장애인평생교육시설을 설치 또는 지정ㆍ운영할 수 있다",
+   "target_source": "old_286237"
+  },
+  "N00010": {
+   "name": "수소경제 및 수소 안전관리에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "에너지특별회계법 제5조 세입 목록의 법명에서 '육성'이 빠진 오기; 현행 「수소경제 육성 및 수소 안전관리에 관한 법률」 제25조의8 과징금 조문 존재",
+   "citing_quote": "7의2. 「수소경제 및 수소 안전관리에 관한 법률」 제25조의8제1항 및 제2항에 따른 과징금 및 가산금 8. 투자계정 보유자산의 매각수입",
+   "target_quote": "부족분에 대하여 대통령령으로 정하는 바에 따라 해당 연도 최고등급 청정수소의 시장가격과",
+   "target_source": "013670"
+  },
+  "N00011": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "산업기술단지법 제17조(국립학교)가 2011년 '산학연협력'으로 개명 전 법명 인용; 개정법 부칙 제3조 의제, 제25조 산학협력단 조문 동일",
+   "citing_quote": "국립학교에 두는 「산업교육진흥 및 산학협력촉진에 관한 법률」 제25조에 따른 산학협력단은 해당 국립학교의 기성회 회계",
+   "target_quote": "대학에 산학연협력에 관한 업무를 관장하는 조직(이하 \"산학협력단\"이라 한다)을 둘 수 있다",
+   "target_source": "000865"
+  },
+  "N00012": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "같은 제17조 후단이 구 법명으로 제32조(산학협력단 지출) 인용; 의제조항 있고 현행 제32조 지출 규정 존속",
+   "citing_quote": "해당 산학협력단의 「산업교육진흥 및 산학협력촉진에 관한 법률」 제32조에 따른 지출의 일부를 산업기술단지의 조성ㆍ운영을 지원하기 위하여 사업시행자에게",
+   "target_quote": "① 산학협력단은 다음 각 호의 지출을 할 수 있다.",
+   "target_source": "000865"
+  },
+  "N00013": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "제18조(사립학교) 역시 2011년 개명 전 법명으로 제25조 산학협력단 인용; 부칙 제3조 의제, 조문 동일",
+   "citing_quote": "사립학교에 두는 「산업교육진흥 및 산학협력촉진에 관한 법률」 제25조에 따른 산학협력단은 해당 사립학교의 「사립학교법」",
+   "target_quote": "③ 산학협력단은 대통령령으로 정하는 바에 따라 주된 사무소의 소재지에서 설립등기를",
+   "target_source": "000865"
+  },
+  "N00014": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "제18조 후단의 제32조(지출) 인용도 구 법명; 의제조항으로 현행 제32조에 연결",
+   "citing_quote": "해당 산학협력단의 「산업교육진흥 및 산학협력촉진에 관한 법률」 제32조에 따른 지출의 일부를 산업기술단지의 조성ㆍ운영을 지원하기 위하여 사업시행자에게 출연할 수 있다.",
+   "target_quote": "2. 산학연협력계약의 이행에 필요한 경비",
+   "target_source": "000865"
+  },
+  "N00015": {
+   "name": "해양법에 관한 국제연합협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "EEZ 외국인어업법 제14조가 유엔해양법협약(조약) 제77조제4항 인용; 국내 법률이 아니므로 대상 아님",
+   "citing_quote": "(「해양법에 관한 국제연합협약」 제77조제4항의 정착성 어종에 속하는 생물을 말한다)에 관련되는 어업활동등에 관하여는",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00016": {
+   "name": "해양법에 관한 국제연합협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "같은 법 제15조가 유엔해양법협약 제66조제1항(하천회귀성 어종) 인용; 조약",
+   "citing_quote": "「해양법에 관한 국제연합협약」 제66조제1항에 따라 해당 어족자원에 대한 우선적인 이익과 책임을 가진다.",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00017": {
+   "name": "지역특화발전특구에 대한 규제특례법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "초지법 제23조가 2018년 개명 전 특구법 제9조제1항(특구 지정) 인용; 부칙 제2조 의제 있으나 지정 조문은 현행 제11조제1항으로 이동(현행 제9조는 특화특구계획)",
+   "citing_quote": "7. 「지역특화발전특구에 대한 규제특례법」 제9조제1항에 따라 지역특화발전특구로 지정하기 위하여 전용하는 경우",
+   "target_quote": "제12조에 따른 지역특화발전특구위원회의 심의ㆍ의결을 거쳐 특화특구를 지정한다",
+   "target_source": "009641"
+  },
+  "N00018": {
+   "name": "농수산물 온라인 도매거래 촉진에 관한 법률",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "농안법 제27조제5호가 2026.3.10 제정·2027.3.11 시행 예정 법률 제28조제3항(면직) 인용; 구법명 아닌 시행 전 신법",
+   "citing_quote": "5. 제82조제4항 및 「농수산물 온라인 도매거래 촉진에 관한 법률」 제28조제3항에 따라 면직된 후 2년이 지나지 아니한 사람",
+   "target_quote": "해당 거래중개인에 대하여 6개월 이내의 업무정지 또는 면직을 명하게 할 수 있다",
+   "target_source": "old_283907"
+  },
+  "N00019": {
+   "name": "농수산물 온라인 도매거래 촉진에 관한 법률",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "같은 조 제6호(업무정지기간 중인 사람)도 시행 예정 신법 제28조제3항 인용",
+   "citing_quote": "6. 제82조제4항 및 「농수산물 온라인 도매거래 촉진에 관한 법률」 제28조제3항에 따른 업무정지기간 중에 있는 사람 ③ 도매시장법인은 경매사가",
+   "target_quote": "농림축산식품부장관 및 해양수산부장관은 거래중개인이 다음 각 호의 어느 하나에 해당하는 경우에는",
+   "target_source": "old_283907"
+  },
+  "N00020": {
+   "name": "농수산물 온라인 도매거래 촉진에 관한 법률",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "농안법 제82조 경매사 결격 사유가 시행 예정 신법 제28조제3항 인용; 신법 시행 전까지 적용 대상 없음일 뿐 구법명 아님",
+   "citing_quote": "5. 「농수산물 온라인 도매거래 촉진에 관한 법률」 제28조제3항에 따라 업무가 정지되거나 면직된 경우",
+   "target_quote": "시장운영자 또는 온라인도매판매자로 하여금 해당 거래중개인에 대하여",
+   "target_source": "old_283907"
+  },
+  "N00021": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "농어촌정비법 제106조 인허가의제 목록이 개명(2020.12.22) 전 '도서개발 촉진법' 제6조 인용; 의제조항 없음, 현행 섬 발전 촉진법 제6조 사업계획 수립은 동일",
+   "citing_quote": "5. 「도서개발 촉진법」 제6조에 따른 사업계획의 수립 및 같은 법 제7조에 따른 사업계획의 확정",
+   "target_quote": "지정섬을 관할하는 시ㆍ도지사는 대통령령으로 정하는 바에 따라 사업계획을 작성하여",
+   "target_source": "000998"
+  },
+  "N00022": {
+   "name": "농업ㆍ농촌 및 농식품산업 기본법",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "농수산식품유통공사법 제10조제5호가 '식품산업'을 '농식품산업'으로 잘못 쓴 오기(같은 조 제2호는 정확한 법명 사용); 현행 기본법 제3조제7호 '식품' 정의 존재",
+   "citing_quote": "5. 농수산물과 그 가공제품 및 식품(「농업ㆍ농촌 및 농식품산업 기본법」 제3조제7호에 따른 식품 또는 「수산식품산업의 육성 및 지원에 관한 법률」 제2조제3호에 따른 수산식품을 말한다",
+   "target_quote": "7. \"식품\"이란 다음 각 목의 어느 하나에 해당하는 것을 말한다.",
+   "target_source": "001979"
+  },
+  "N00023": {
+   "name": "전자거래기본법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "같은 조 제8호가 2012.6.1 법률 제11461호로 개명된 전자거래기본법을 구명으로 인용; 개명법 부칙은 개별 타법만 정비하고 일반 의제조항 없음(현행 제2조제5호 전자거래 정의는 존속)",
+   "citing_quote": "8. 농수산물 및 식품의 전자거래(「전자거래기본법」 제2조제5호에 따른 전자거래를 말한다)에 관한 사업",
+   "target_quote": "5. \"전자거래\"란 재화나 용역을 거래할 때 그 전부 또는 일부가 전자문서 등 전자적 방식으로 처리되는 거래를 말한다.",
+   "target_source": "002000"
+  },
+  "N00024": {
+   "name": "농수산자조금의 조성 및 운영에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "인삼산업법 제4조제6항이 '운용'을 '운영'으로 쓴 법명 오기; 현행 농수산자조금법 제2조제3호 자조금단체 정의 존재",
+   "citing_quote": "「농수산자조금의 조성 및 운영에 관한 법률」 제2조제3호에 따른 자조금단체 중 인삼 관련 자조금단체(이하 \"인삼자조금단체\"라 한다)에 제공할 수 있다.",
+   "target_quote": "\"농수산물\"이란 「농업ㆍ농촌 및 식품산업 기본법」 제3조제6호가목에 따른 농산물과",
+   "target_source": "011565"
+  },
+  "N00025": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "과학관법 제19조의2가 2024.1.30 개명 전 기부금품법 제5조제2항 본문 인용; 개명법 부칙 제2조 의제, 현행 제5조제2항(국가 등 기탁금품 접수 제한) 동일",
+   "citing_quote": "① 과학관은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00026": {
+   "name": "공공기관 운영에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "한국마사회법 제36조제12호가 '공공기관의 운영에 관한 법률'에서 '의'를 빠뜨린 오기; 그런 이름의 법은 존재한 적 없음, 현행 제4조 공공기관 지정 조문 존재",
+   "citing_quote": "12. 정부ㆍ지방자치단체 또는 「공공기관 운영에 관한 법률」 제4조에 따른 공공기관으로부터 위탁받은 사업 13. 유휴공간을 활용한",
+   "target_quote": "다음 각 호의 어느 하나에 해당하는 기관을 공공기관으로 지정할 수 있다",
+   "target_source": "010375"
+  },
+  "N00027": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "도서관법 제47조제2항(2026.12.3 시행본)이 개명 전 기부금품법 제5조제2항 인용; 부칙 의제조항 있고 조문 내용 동일",
+   "citing_quote": "「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 접수할 수 있다.",
+   "target_quote": "그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는 자발적으로 기탁하는 금품이라도",
+   "target_source": "001021"
+  },
+  "N00028": {
+   "name": "장애인평생교육법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "평생교육법 제10조 진흥위원회 심의사항이 2027.5.12 시행 예정 장애인평생교육법 제9조 각 호 인용; 공포된 신법이라 구법명 문제 아님",
+   "citing_quote": "4의2. 「장애인평생교육법」 제9조 각 호의 사항 5. 그 밖에 평생교육진흥정책을 위하여",
+   "target_quote": "2. 제6조제1항에 따른 장애인평생교육 진흥정책의 평가 및 제도 개선에 관한 사항",
+   "target_source": "old_286237"
+  },
+  "N00029": {
+   "name": "보조금의 예산 및 관리에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "자연재해대책법 제52조가 2011년 '보조금 관리에 관한 법률'로 개명 전 법명 인용; 부칙(제10898호) 제5조 의제, 제22조(용도 외 사용 금지) 동일",
+   "citing_quote": "「보조금의 예산 및 관리에 관한 법률」 제22조에도 불구하고 중앙대책본부장의 승인을 받아 사업비가 부족한 다른 재해복구사업에 충당할 수 있다.",
+   "target_quote": "선량한 관리자의 주의로 성실히 그 보조사업을 수행하여야 하며 그 보조금을 다른 용도에 사용하여서는 아니 된다",
+   "target_source": "000729"
+  },
+  "N00030": {
+   "name": "해사안전법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "유선도선법 제12조제3항 후단은 해상교통안전법(법률 제19573호, 2023.7.25 공포·2024.1.26 시행) 부칙 제11조⑭가 이미 '「해상교통안전법」 제39조제4항'으로 개정(연혁본 확인); 코퍼스 현행본(제19225호, 2023.2.14 공포·2024.2.15 시행)이 나중 공포된 개정을 누락한 시행일 역전",
+   "citing_quote": "이 경우 음주로 정상적인 조종을 할 수 없는 우려가 있는 경우란 「해사안전법」 제41조제5항에 따른 술에 취한 상태를 말한다.",
+   "target_quote": "음주로 정상적인 조종을 할 수 없는 우려가 있는 경우란 「해상교통안전법」 제39조제4항에 따른 술에 취한 상태를 말한다",
+   "target_source": "old_252939"
+  },
+  "N00031": {
+   "name": "해사안전법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "유선도선법 제16조제3항 후단(도선)도 같은 부칙 ⑭로 '「해상교통안전법」 제39조제4항'으로 개정 완료(제19573호 연혁본 확인); 현행본 반영 누락",
+   "citing_quote": "③ 도선사업자와 선원은 음주, 약물중독, 그 밖의 사유로 정상적인 조종을 할 수 없는 우려가 있는 경우에는 도선을 조종하여서는 아니 된다. 이 경우 음주로 정상적인 조종을 할 수 없는 우려가 있는 경우란 「해사안전법」 제41조제5항에 따른 술에 취한 상태를 말한다.",
+   "target_quote": "제12조제3항 후단 및 제16조제3항 후단 중 \"「해사안전법」 제41조제5항\"을 각각 \"「해상교통안전법」 제39조제4항\"으로 한다",
+   "target_source": "014483"
+  },
+  "N00032": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "기부금품법 제14조제3항이 2017년 전부개정으로 개명된 외감법의 구 법명을 쓰면서 조번호는 신법(제2조제7호 '감사인') 기준; 부칙 제15조 의제, 법명만 낡음",
+   "citing_quote": "「주식회사의 외부감사에 관한 법률」 제2조제7호에 따른 감사인이 작성한 감사보고서를 첨부하여 등록청에 제출하거나 기부통합관리시스템에 입력하여야 한다.",
+   "target_quote": "7. \"감사인\"이란 다음 각 목의 어느 하나에 해당하는 자를 말한다.",
+   "target_source": "001701"
+  },
+  "N00033": {
+   "name": "치료감호법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "형사보상법 제26조제1항제2호가 2015.12.1 법률 제13525호로 '치료감호 등에 관한 법률'로 개명된 법을 구명으로 인용; 개정법 부칙에 인용 의제조항 없음(제7조 독립청구 조문은 존속)",
+   "citing_quote": "2. 「치료감호법」 제7조에 따라 치료감호의 독립 청구를 받은 피치료감호청구인의 치료감호사건이 범죄로 되지 아니하거나",
+   "target_quote": "1. 피의자가 「형법」 제10조제1항에 해당하여 벌할 수 없는 경우",
+   "target_source": "009998"
+  },
+  "N00034": {
+   "name": "잔류성유기오염물질 관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "환경범죄단속법 제15조의2제36호(2026.12.10 시행본)가 2016년 개명 전 법명으로 벌칙 조문 인용; 부칙 제5조 의제, 현행 제32조 이하 벌칙 존재",
+   "citing_quote": "36. 「잔류성유기오염물질 관리법」 제32조, 제32조의2, 제33조, 제33조의2 및 제34조부터 제37조까지 37. 「환경오염피해 배상책임",
+   "target_quote": "취급금지 잔류성오염물질을 허용된 용도 외로 제조ㆍ수출입 또는 사용한 자는",
+   "target_source": "010383"
+  },
+  "N00035": {
+   "name": "국유재산관리특별회계법",
+   "grade": "certain",
+   "class": "repealed",
+   "note": "등기특별회계법 제3조 세입 제1호가 2005.12.14 폐지(2007.1.1 시행)된 국유재산관리특별회계법 제6조 인용; 회계는 일반회계로 승계되고 후속 법률·의제조항 없음, '불구하고' 대상이 사라진 사문",
+   "citing_quote": "1. 「국유재산관리특별회계법」 제6조의 규정에 불구하고 「국유재산법」 제30조의 규정에 의하여 용도를 폐지한 등기소의 부지 및 시설의 매각대금",
+   "target_quote": "폐지 전에 확정된 사업은 일반회계 예산을 편성할 때에 계속 지원할 수 있다",
+   "target_source": "old_72243"
+  },
+  "N00036": {
+   "name": "국유재산관리특별회계법",
+   "grade": "certain",
+   "class": "repealed",
+   "note": "같은 조 세출 제1호(등기소 설치ㆍ관리 경비)도 폐지된 국유재산관리특별회계법 제6조(사법시설계정)를 '불구하고' 대상으로 인용; 승계 법률 없음",
+   "citing_quote": "1. 「국유재산관리특별회계법」 제6조의 규정에 불구하고 등기소의 설치ㆍ관리를 위한 경비",
+   "target_quote": "②사법시설계정의 세출은 다음 각호와 같다.",
+   "target_source": "old_3307"
+  },
+  "N00037": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "5ㆍ18보상법 제20조제2항(등록 의제)이 개명 전 기부금품법 제4조 인용; 개명법 부칙 의제, 현행 제4조 모집 등록 조문 동일",
+   "citing_quote": "② 제1항에 따른 성금 모금은 「기부금품의 모집 및 사용에 관한 법률」 제4조에 따라 등록을 한 것으로 본다.",
+   "target_quote": "모집ㆍ사용계획서를 작성하여 대통령령으로 정하는 바에 따라 행정안전부장관 또는",
+   "target_source": "001021"
+  },
+  "N00038": {
+   "name": "공인중개사의 업무 및 부동산 거래신고에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "법무사법 제23조제2항제6호가 2014.1.28 법률 제12374호로 '공인중개사법'으로 개명된 법을 구명으로 인용; 개명법 부칙에 의제 없음, 2016년 부동산거래신고법 의제는 그 법 규정에만 해당(중개사무소 개설등록은 공인중개사법 제9조)",
+   "citing_quote": "6. 「공인중개사의 업무 및 부동산 거래신고에 관한 법률」 제9조에 따른 중개사무소 개설을 등록한 자 ③ 법무사는 그 업무의",
+   "target_quote": "에게 중개사무소의 개설등록을 하여야 한다",
+   "target_source": "001654"
+  },
+  "N00039": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "국회도서관법 제11조제2항이 개명 전 기부금품법 제5조 인용; 의제조항 있고 제5조(모집ㆍ접수 제한) 동일",
+   "citing_quote": "② 도서관은 「기부금품의 모집 및 사용에 관한 법률」 제5조에도 불구하고 금품을 접수할 수 있다.",
+   "target_quote": "①국가나 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는 기부금품을 모집할 수 없다.",
+   "target_source": "001021"
+  },
+  "N00040": {
+   "name": "근로자복지기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "북한이탈주민법 제26조의4가 2010년 전부개정으로 개명된 근로자복지기본법 제17조(생활안정자금) 인용; 부칙 제12조 의제 있으나 해당 규정은 현행 근로복지기본법 제19조로 이동(현행 제17조는 주택구입자금)",
+   "citing_quote": "보호대상자는 「근로자복지기본법」 제17조에 따른 생활안정자금 지원 및 「국민기초생활 보장법」 제15조에 따른 금품의 지급 또는 대여시",
+   "target_quote": "① 국가는 근로자의 생활안정을 지원하기 위하여 근로자 및 그 가족의 의료비ㆍ혼례비ㆍ장례비 등의 융자 등 필요한 지원을 하여야 한다.",
+   "target_source": "009252"
+  },
+  "N00041": {
+   "name": "공업소유권의 보호를 위한 파리 협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "특허법 제55조가 파리협약(조약) 제4조D(1) 우선권 인용; 국내 법률 아님",
+   "citing_quote": "2. 선출원이 「공업소유권의 보호를 위한 파리 협약」 제4조D(1)에 따른 우선권 주장을 수반하는 출원인 경우",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00042": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "산업기술혁신촉진법 제5조제3항은 개명법 법률 제21738호(2026.6.2 공포·시행) 부칙 제3조<31>로 이미 새 법명으로 개정(제21738호 연혁본 확인); 코퍼스 현행본(제21467호, 2026.3.17 공포·9.18 시행)이 나중 공포 개정을 누락한 시행일 역전",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제6조에 따른 지방시대 종합계획과 같은 법 제8조제3항에 따른 부문별 시행계획과 상호 연계될 수 있도록 하여야 한다.",
+   "target_quote": "「지방자치분권 및 균형성장에 관한 특별법」 제6조에 따른 지방시대 종합계획과 같은 법 제8조제3항에 따른 부문별 시행계획",
+   "target_source": "old_286565"
+  },
+  "N00043": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "산업집적법 제3조제4항제2호는 법률 제21738호 부칙 제3조<33>가 새 법명으로 개정; 현행본 반영 누락(시행일 역전)",
+   "citing_quote": "2. 「지방자치분권 및 지역균형발전에 관한 특별법」 제6조에 따른 지방시대 종합계획 3. 「국토의 계획 및 이용에 관한 법률」 제2조제2호에 따른",
+   "target_quote": "제3조제4항제2호, 제22조의8제2항 및 제45조의11제3항제2호 중",
+   "target_source": "014455"
+  },
+  "N00044": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "산업집적법 제22조의8제2항도 같은 부칙 제3조<33>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제86조 등 관계 법령에서 정하는 바에 따라 보조금의 지급 등 필요한 지원을 할 수 있다.",
+   "target_quote": "제3조제4항제2호, 제22조의8제2항 및 제45조의11제3항제2호 중",
+   "target_source": "014455"
+  },
+  "N00045": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "산업집적법 제45조의11제3항제2호도 같은 부칙 제3조<33>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "2. 「지방자치분권 및 지역균형발전에 관한 특별법」 제29조에 따라 상생형지역일자리사업에 참여하는 기관ㆍ법인ㆍ단체",
+   "target_quote": "산업집적활성화 및 공장설립에 관한 법률 일부를 다음과 같이 개정한다.",
+   "target_source": "014455"
+  },
+  "N00046": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "유통산업발전법 제12조의5가 2017년 전부개정 전 외감법 제3조제1항(감사인)을 인용; 부칙 제15조 의제로 대응규정은 신법 제2조제7호(감사인 정의), 조번호 불일치",
+   "citing_quote": "「주식회사의 외부감사에 관한 법률」 제3조제1항에 따른 감사인(이하 이 조에서 \"감사인\"이라 한다)의 회계감사를 매년 1회 이상 받아야 한다.",
+   "target_quote": "7. \"감사인\"이란 다음 각 목의 어느 하나에 해당하는 자를 말한다.",
+   "target_source": "001701"
+  },
+  "N00047": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "중소기업창업지원법 제10조제2항제4호는 법률 제21738호 부칙 제3조<50>가 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락",
+   "citing_quote": "(「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제12호에 따른 인구감소지역 및 「접경지역 지원 특별법」 제2조제1호에 따른 접경지역은 제외한다)",
+   "target_quote": "제10조제2항제4호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00048": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "상공회의소법 제48조의2가 구 외감법 제3조(감사인) 인용; 신법 부칙 제15조 의제로 제2조제7호에 대응, 현행 제3조는 '다른 법률과의 관계'라 조번호 낡음",
+   "citing_quote": "회계연도마다 「주식회사의 외부감사에 관한 법률」 제3조에 따른 감사인(이하 이 조에서 \"감사인\"이라 한다)의 회계감사를 받아야 한다.",
+   "target_quote": "다른 법령에서 종전의 「주식회사의 외부감사에 관한 법률」 또는 그 규정을 인용한 경우에",
+   "target_source": "001701"
+  },
+  "N00049": {
+   "name": "도축장 구조조정법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "축산물위생관리법 제22조제6호가 2015.12.31 유효기간 만료된 한시법 도축장 구조조정법 제10조제1항(조정자금)을 과거 지급사실 특정 목적으로 인용; 후속법 없고 의도된 과거 사실 참조라 오류 아님(폐업 후 10년 제한도 사실상 경과)",
+   "citing_quote": "6. 「도축장 구조조정법」 제10조제1항에 따른 도축장구조조정자금을 지급받고 폐업한 도축장이 소재한 같은 장소(제21조제1항제1호에 따른 도축업의 허가를 받은 부지를 말한다)",
+   "target_quote": "이 법은 2015년 12월 31일까지 효력을 가진다",
+   "target_source": "old_165966"
+  },
+  "N00050": {
+   "name": "정신보건법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "축산법 제12조제2항제2호가 2016년 전부개정된 정신보건법 제3조제1호 인용; 신법 부칙 제7조가 이 조항(제24호)을 명시해 개정 전까지 종전 정의를 따르도록 함 — 의도적으로 보존된 인용",
+   "citing_quote": "2. 「정신보건법」 제3조제1호에 따른 정신질환자. 다만, 정신건강의학과전문의가 수정사로서 업무를 수행할 수 있다고 인정하는 사람은 그러하지 아니하다.",
+   "target_quote": "24. 「축산법」 제12조제2항제2호",
+   "target_source": "000222"
+  },
+  "N00051": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "신용협동조합법 제47조제5항이 구 외감법 제3조(감사인) 인용; 의제조항으로 신법 제2조제7호에 대응",
+   "citing_quote": "금융위원회가 조합원의 보호를 위하여 외부감사가 필요하다고 인정하여 감사를 의뢰한 조합은 매년 「주식회사의 외부감사에 관한 법률」 제3조에 따른 감사인의 감사를",
+   "target_quote": "가. 「공인회계사법」 제23조에 따른 회계법인(이하 \"회계법인\"이라 한다)",
+   "target_source": "001701"
+  },
+  "N00052": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "신용협동조합법 제47조제7항 준용목록(제4조제1항 전단, 제4조의4 등)이 전부 2017년 전부개정 전 외감법 조번호; 의제조항으로 대응규정에 연결되나 현행 제4조는 '외부감사의 대상'이라 조번호 혼동 큼",
+   "citing_quote": "⑦ 조합 및 감사인에 관하여는 「주식회사의 외부감사에 관한 법률」 제4조제1항 전단 및 같은 조 제4항ㆍ제5항, 제4조의4, 제4조의5, 제5조제1항",
+   "target_quote": "① 다음 각 호의 어느 하나에 해당하는 회사는 재무제표를 작성하여 회사로부터 독립된 외부의 감사인",
+   "target_source": "001701"
+  },
+  "N00053": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "신용협동조합법 제47조제7항 후단 읽기규정의 '제4조의4, 제4조의5' 등도 2017년 전부개정 전 외감법 조번호(현행법에 제4조의4 없음); 의제조항에만 의존",
+   "citing_quote": "이 경우 「주식회사의 외부감사에 관한 법률」 제4조의4, 제4조의5, 제8조제1항, 제14조, 제15조의2 및 제16조의2 중 \"증권선물위원회\"는 \"금융감독원장\"으로 보고",
+   "target_quote": "이 법 가운데 그에 해당하는 규정이 있으면 종전의 「주식회사의 외부감사에 관한 법률」 또는 그 규정을 갈음하여",
+   "target_source": "001701"
+  },
+  "N00054": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "신용협동조합법 제81조제2항(중앙회 회계감사)이 구 외감법 제3조 감사인 인용; 의제조항으로 신법 제2조제7호에 대응",
+   "citing_quote": "② 중앙회는 사업연도마다 「주식회사의 외부감사에 관한 법률」 제3조에 따른 감사인의 회계감사를 받아야 한다.",
+   "target_quote": "나. 「공인회계사법」 제41조에 따라 설립된 한국공인회계사회",
+   "target_source": "001701"
+  },
+  "N00055": {
+   "name": "공사채 등록법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "은행법 제33조의3제2항이 2016.3.22 전자증권법(2019.9.16 시행)으로 폐지된 공사채 등록법 제3조 등록기관 인용; 전자증권법 부칙 제11조 의제(전자등록기관)로 연결되나 같은 항 후단의 자본시장법 제309조제5항 등록 방식도 함께 낡음",
+   "citing_quote": "「공사채 등록법」 제3조에 따른 등록기관에 등록하여 발행하여야 한다. 이 경우 「자본시장과 금융투자업에 관한 법률」 제309조제5항에 따른 방법으로",
+   "target_quote": "다른 법령에서 종전의 「공사채 등록법」 및 「전자단기사채등의 발행 및 유통에 관한 법률」 또는 그 규정을 인용한 경우에",
+   "target_source": "012514"
+  },
+  "N00056": {
+   "name": "사회적기업 육성법",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "법인세법 제24조 손금산입 계산식 표(박스문자) 안에서 「사회적기업 육성법」이 줄바꿈으로 끊겨 파서가 '사회적기업  │ │육성법'으로 오인; 실제 법명은 현행 법률과 일치",
+   "citing_quote": "이월하여 손금에 산입한 금액을 포함한다)] × 10퍼센트(사업연도 종료일 현재 「사회적기업  │\n│육성법」 제2조제1호에 따른 사회적기업은 30퍼센트로 한다)",
+   "target_quote": "\"사회적기업\"이란 취약계층에게 사회서비스 또는 일자리를 제공하거나",
+   "target_source": "010365"
+  },
+  "N00057": {
+   "name": "폐광지역 개발 지원에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "개별소비세법 제1조제3항제5호의 구 법명은 개명법(법률 제21254호, 2025.12.30, 2026.3.31 시행) 부칙 제2조제2항이 이미 '석탄산업전환지역 개발 지원에 관한 특별법'으로 개정; 코퍼스 현행본(제21216호, 2025.12.23 공포·2026.4.24 시행)이 나중 공포된 개정을 반영 못한 시행일 역전",
+   "citing_quote": "5. 카지노 : 1명 1회 입장에 대하여 5만원(「폐광지역 개발 지원에 관한 특별법」 제11조에 따라 허가를 받은 카지노의 경우에는 1명 1회 입장에 대하여 6천300원)",
+   "target_quote": "제1조제3항제5호 본문 중 \"「폐광지역 개발 지원에 관한 특별법」\"을 \"「석탄산업전환지역 개발 지원에 관한 특별법」\"으로 하고",
+   "target_source": "000288"
+  },
+  "N00058": {
+   "name": "폐광지역개발 지원에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "개별소비세법 제1조제5항(카지노 과세장소)의 '폐광지역개발' 표기도 법률 제21254호 부칙 제2조제2항이 개정 완료; 코퍼스 현행본 반영 누락",
+   "citing_quote": "「관광진흥법」 제5조제1항에 따라 허가를 받은 카지노(「폐광지역개발 지원에 관한 특별법」 제11조에 따라 허가를 받은 카지노를 포함한다) : 연간 총매출액",
+   "target_quote": "같은 조 제5항 중 \"「폐광지역개발 지원에 관한 특별법」\"을 \"「석탄산업전환지역 개발 지원에 관한 특별법」\"으로 한다",
+   "target_source": "000288"
+  },
+  "N00059": {
+   "name": "폐광지역개발 지원에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "개별소비세법 제19조의2제3호(외국인 카지노 입장 면세)도 법률 제21254호 부칙이 개정; 코퍼스 현행본 반영 누락",
+   "citing_quote": "3. 외국인이나 대통령령으로 정하는 해외 거주 국민이 「폐광지역개발 지원에 관한 특별법」 제11조에 따라 허가받은 카지노에 입장하는 경우",
+   "target_quote": "제19조의2제3호 중 \"「폐광지역개발 지원에 관한 특별법」\"을 \"「석탄산업전환지역 개발 지원에 관한 특별법」\"으로 한다",
+   "target_source": "000288"
+  },
+  "N00060": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "조특법 제2조제1항제10호의2(인구감소지역 정의)는 법률 제21738호(2026.6.2 공포·시행) 부칙 제3조<47>가 '지방자치분권 및 균형성장에 관한 특별법'으로 개정; 코퍼스 현행본(제21467호, 2026.3.17 공포·9.18 시행)이 나중 공포된 개정 누락",
+   "citing_quote": "10의2. \"인구감소지역\"이란 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제12호에 따른 인구감소지역을 말한다. 10의3.",
+   "target_quote": "제2조제1항제10호의2, 제63조제1항제2호가목2)가), 제71조의2제1항제2호",
+   "target_source": "014455"
+  },
+  "N00061": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "조특법 제71조의2제1항제2호(인구감소관심지역)도 법률 제21738호 부칙 제3조<47>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "2. 수도권 밖의 지역으로서 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제12호의2에 따른 인구감소관심지역 ② 1주택을 보유한",
+   "target_quote": "중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 각각 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다",
+   "target_source": "014455"
+  },
+  "N00062": {
+   "name": "신발전지역 육성을 위한 투자촉진 특별법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "조특법 제85조의3제2호(2015.12.31까지 현물출자 특례, 사실상 종료)가 2014.6.3 폐지된 신발전지역법 제2조제4호 인용; 지역개발지원법 부칙 제10조 의제·제3조 경과조치로 지구가 승계됨",
+   "citing_quote": "2. 내국법인이 「신발전지역 육성을 위한 투자촉진 특별법」제2조제4호에 따른 신발전지역발전촉진지구의 개발사업을 전담하는 대통령령으로 정하는 기업",
+   "target_quote": "신발전지역발전촉진지구ㆍ신발전지역투자촉진지구 및 그 사업시행자는 각각 이 법에 따른",
+   "target_source": "012067"
+  },
+  "N00063": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "조특법 제99조의4제1항제1호가목 본문(기회발전특구)은 법률 제21738호(2026.6.2) 부칙 제3조<47>가 새 법명으로 개정; 현행본(제21467호 공포 2026.3.17·시행 9.18)이 이를 누락",
+   "citing_quote": "가. 취득 당시 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제13호에 따른 기회발전특구(인구감소지역 및 「접경지역 지원 특별법」 제2조제1호에 따른 접경지역이 아닌",
+   "target_quote": "제99조의4제1항제1호가목1)부터 5)까지 외의 부분 중",
+   "target_source": "014455"
+  },
+  "N00064": {
+   "name": "어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법",
+   "grade": "certain",
+   "class": "repealed",
+   "note": "조특법 제104조의2제1항제2호가 2011.7.25 연근해어업구조개선법 부칙으로 폐지(2012.7.26)된 어업협정지원법 제5조제1항 실업지원금 인용; 의제조항 없고 지급근거 소멸한 사문 과세특례",
+   "citing_quote": "2. 어선원이 「어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법」 제5조제1항에 따라 받는 실업지원금 ② 어업자등이",
+   "target_quote": "어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법은 폐지한다",
+   "target_source": "011432"
+  },
+  "N00065": {
+   "name": "어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법",
+   "grade": "certain",
+   "class": "repealed",
+   "note": "같은 조 제2항이 폐지된 어업협정지원법 제4조제3항(2009.12.31까지 보조금) 인용; 후속법·의제 없음, 기한 경과 사문",
+   "citing_quote": "② 어업자등이 「어업협정체결에 따른 어업인 등의 지원 및 수산업발전특별법」 제4조제3항에 따라 2009년 12월 31일까지 보조받는 어선ㆍ어구(漁具)의 개조 비용 및 출어 비용",
+   "target_quote": "③어업자등이 지원금을 받지 아니하고 대통령령이 정하는 수역에서 새로운 어장을 개발하고자 하는 경우에는",
+   "target_source": "old_115803"
+  },
+  "N00066": {
+   "name": "여수세계박람회 지원 및 사후활용에 관한 특별법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "조특법 제104조의9제1호가 2012.12.11 '기념 및 사후활용' 특별법으로 개명 전 법의 제2조제6호(박람회장 조성사업구역) 인용; 개명법 부칙 제8조 '종전법' 의제가 있으나 현행 제2조에 해당 정의가 없어 의제 대상 부재(2012년 한시 특례)",
+   "citing_quote": "1. 2012년 12월 31일까지 「여수세계박람회 지원 및 사후활용에 관한 특별법」제2조제6호에 따른 박람회장 조성사업구역에 설치할 사업용 고정자산을",
+   "target_quote": "6. \"박람회장 조성사업구역\"(이하 \"조성사업구역\"이라 한다)이란 박람회장을 조성하기 위하여",
+   "target_source": "old_122394"
+  },
+  "N00067": {
+   "name": "여수세계박람회 지원 및 사후활용에 관한 특별법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "조특법 제109조의3제1항이 개명 전 법 제2조제2호 '박람회 직접시설' 인용; 현행 법 제2조에 해당 정의 없음(제2호는 '박람회 사후활용')으로 의제 연결 불가, 박람회 종료 후 사문",
+   "citing_quote": "「여수세계박람회 지원 및 사후활용에 관한 특별법」 제2조제2호에 따른 박람회 직접시설의 제작ㆍ건설 및 박람회 운영에 사용하기 위하여 구입하는 물품으로서",
+   "target_quote": "2. \"박람회 직접시설\"이란 박람회장 조성사업구역에 조성되는 다음 각 목의 어느 하나에 해당하는 시설을 말한다.",
+   "target_source": "old_122394"
+  },
+  "N00068": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "문화유산법 제69조의4제2항(국외문화유산재단)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있고 조문 동일",
+   "citing_quote": "「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "다만, 다음 각 호의 어느 하나에 해당하면 이를 접수할 수 있다.",
+   "target_source": "001021"
+  },
+  "N00069": {
+   "name": "주식회사의 외부감사에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "새마을금고법 제79조제4항이 구 외감법 제3조제1항제1호(회계법인) 인용; 2017 전부개정 부칙은 같은 법 제34조ㆍ제76조만 고치고 이 조는 누락, 의제로 신법 제2조제7호가목에 대응",
+   "citing_quote": "④ 회장은 필요하다고 인정하면 금고의 부담으로 「주식회사의 외부감사에 관한 법률」 제3조제1항제1호에 따른 회계법인에 회계감사를 요청할 수 있다.",
+   "target_quote": "제34조제2항 및 제76조제1항 중 \"「주식회사의 외부감사에 관한 법률」 제3조\"를",
+   "target_source": "001701"
+  },
+  "N00070": {
+   "name": "보조금의 관리에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "지방재정법 제27조의5제2항이 '보조금 관리에 관한 법률'을 '보조금의 관리에 관한 법률'로 잘못 표기(그런 법명은 존재한 적 없음); 현행 제12조제2항 보조금 예산 통지 존재",
+   "citing_quote": "제24조, 제27조의4 및 「보조금의 관리에 관한 법률」 제12조제2항에 따라 행정안전부장관에게 보고 또는 통보를 할 때에는",
+   "target_quote": "② 중앙관서의 장은 제1항에 따라 통지한 보조금 예산안이 국회에서 심의ㆍ확정된 후에는",
+   "target_source": "000729"
+  },
+  "N00071": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "해운법 제44조제2항(2018 신설)이 '도서개발 촉진법' 제2조 도서 인용; 2020.12.22 법률 제17692호로 '섬 발전 촉진법'으로 개명되며 의제조항 없음, 현행 제2조는 '섬' 정의",
+   "citing_quote": "② 국가 또는 지방자치단체는 예산의 범위에서 「도서개발 촉진법」 제2조에 따른 도서의 도서민이 사용할 목적의 유류, 가스, 연탄, 목재펠릿의 해상운송비 중 일부를",
+   "target_quote": "① 이 법에서 \"섬\"이란 만조(滿潮) 시에 바다로 둘러싸인 지역을 말한다.",
+   "target_source": "000998"
+  },
+  "N00072": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "자동차관리법 제68조의13제10호(인허가 의제)가 2015년 개명 전 총포 단속법 제25조제1항 인용; 부칙 제6조 의제, 화약류저장소 설치허가 조문 동일",
+   "citing_quote": "10. 「총포ㆍ도검ㆍ화약류 등 단속법」 제25조제1항에 따른 화약류간이저장소 설치의 허가 11. 「토양환경보전법」 제12조에 따른",
+   "target_quote": "그 설치하려는 곳을 관할하는 시ㆍ도경찰청장 또는 경찰서장의 허가를 받아야 한다",
+   "target_source": "001642"
+  },
+  "N00073": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "같은 조 제8호가 구 법명으로 제43조(완성검사) 인용; 의제조항 있고 현행 제43조 완성검사 동일",
+   "citing_quote": "8. 「총포ㆍ도검ㆍ화약류 등 단속법」 제43조에 따른 완성검사 9. 「하수도법」 제37조에 따른 개인하수처리시설의 준공검사",
+   "target_quote": "제조업자, 판매업자 또는 화약류저장소설치자는 그 허가를 받은 날부터 1년 이내에 그 시설 또는 설비에 대하여 허가관청의 검사를 받아야 하며",
+   "target_source": "001642"
+  },
+  "N00074": {
+   "name": "사법경찰관리의 직무를 행할 자와 그 직무범위에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "자동차관리법 제85조제4항(2015.8.11 개정)이 2008년 개명 전 '직무를 행할 자' 법명 사용; 개명법 부칙 제3조 의제, 현행 제5조제35호(자동차 단속 지방공무원) 내용 일치",
+   "citing_quote": "「사법경찰관리의 직무를 행할 자와 그 직무범위에 관한 법률」 제5조제35호에 따라 지명을 받은 공무원(이하 \"특별사법경찰관리\"라 한다)이 한다.",
+   "target_quote": "무등록자동차정비업, 자동차 소유권 이전등록 미신청, 자동차 무단방치 및 의무보험 미가입 자동차 운행에 관한 단속 사무",
+   "target_source": "001670"
+  },
+  "N00075": {
+   "name": "건설기술관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "도시철도법 제8조제1항제1호(인허가 의제)가 2013년 전부개정으로 개명된 건설기술관리법 제5조 인용; 건설기술진흥법 부칙 제26조 의제, 현행 제5조 건설기술심의위원회 존재",
+   "citing_quote": "1. 「건설기술관리법」 제5조에 따른 건설기술심의위원회의 심의 2. 「건축법」 제4조에 따른 건축위원회의 심의",
+   "target_quote": "건설기술에 관한 사항을 심의하기 위하여 국토교통부에 중앙건설기술심의위원회",
+   "target_source": "001807"
+  },
+  "N00076": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "폐기물관리법 제54조제1항제5호는 수소법 개정법률 제21467호(2026.3.17 공포·9.18 시행) 부칙 <31>이 '재생에너지 개발ㆍ이용ㆍ보급 촉진법' 및 수소법 인용으로 교체(9.18 연혁본 확인); 코퍼스 현행본(제21129호, 2025.11.11 공포·2026.11.12 시행)은 그보다 먼저 공포돼 이 개정을 반영하지 못한 시행일 역전",
+   "citing_quote": "5. 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제3호에 따른 신ㆍ재생에너지 설비 6. 「주차장법」 제2조제1호에 따른 주차장",
+   "target_quote": "5. 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제3호에 따른 재생에너지 설비",
+   "target_source": "old_284397"
+  },
+  "N00077": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "농어촌보건의료특조법 제8조 가목이 개명(2020.12.22) 전 '도서개발 촉진법' 제2조 도서 인용; 의제조항 없음, 현행 섬 발전 촉진법 제2조 '섬'",
+   "citing_quote": "가. 「도서개발 촉진법」 제2조에 따른 도서 나. 「접경지역 지원 특별법」 제2조제1호에 따른 접경지역",
+   "target_quote": "다만, 다음 각 호의 어느 하나에 해당하는 지역은 제외한다.",
+   "target_source": "000998"
+  },
+  "N00078": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "같은 법 제20조 가목도 구 '도서개발 촉진법' 제2조 인용; 개명법에 의제 없음",
+   "citing_quote": "가. 「도서개발 촉진법」 제2조에 따른 도서 나. 「접경지역 지원 특별법」 제2조제1호에 따른 접경지역",
+   "target_quote": "방파제 또는 교량 등으로 육지와 연결된 때부터 대통령령으로 정하는 기간이 지난 섬",
+   "target_source": "000998"
+  },
+  "N00079": {
+   "name": "환자기본법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "의료법 제4조제3항(2026.4.28 개정)이 같은 날 제정되어 2027.4.29 시행 예정인 환자기본법 제4조 인용; 구법명 아님(신법 시행 전)",
+   "citing_quote": "③ 의료기관의 장은 「환자기본법」 제4조에 따른 환자의 권리를 환자가 쉽게 볼 수 있도록 의료기관 내에 게시하여야 한다.",
+   "target_quote": "1. 양질의 적정한 보건의료서비스를 필요한 때에 받을 권리",
+   "target_source": "old_285699"
+  },
+  "N00080": {
+   "name": "지역균형개발 및 지방중소기업 육성에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "도시공원법 제14조제7호가 폐지된 지역균형개발법 제38조의3(2014.6.3 삭제) 지역종합개발계획 인용; 지역개발지원법 부칙 제10조 의제·제4조제3항으로 지역종합개발지구 개발계획이 지역개발계획으로 승계",
+   "citing_quote": "7. 「지역균형개발 및 지방중소기업 육성에 관한 법률」 제38조의3에 따른 지역종합개발계획 8. 다른 법률에 따라",
+   "target_quote": "지역종합개발지구 개발계획은 이 법에 따른 지역개발계획으로 보며",
+   "target_source": "012067"
+  },
+  "N00081": {
+   "name": "공익사업을 위한 토지 등의 취득 및 손실보상에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "하수도법 제10조제1항이 '취득 및 보상'을 '취득 및 손실보상'으로 잘못 쓴 법명 오기(같은 조 제2항은 정확한 법명); 현행 토지보상법 제3조(적용 대상) 존재",
+   "citing_quote": "①공공하수도를 설치하고자 하는 자는 공공하수도 설치에 필요한 때에는 「공익사업을 위한 토지 등의 취득 및 손실보상에 관한 법률」 제3조의 규정에 따른",
+   "target_quote": "1. 토지 및 이에 관한 소유권 외의 권리",
+   "target_source": "009295"
+  },
+  "N00082": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도로법 제5조제2항제3호는 개명법 법률 제21738호(2026.6.2) 부칙 제3조<22>가 새 법명으로 개정; 현행본(2026.9.18 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "3. 「지방자치분권 및 지역균형발전에 관한 특별법」 제6조제1항에 따른 지방시대 종합계획 ③ 종합계획에는",
+   "target_quote": "제5조제2항제3호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00083": {
+   "name": "국유재산의 현물출자에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "한국수자원공사법 제4조제6항(2014 개정)이 2009.1.30 국유재산법 전부개정으로 폐지된 현물출자법 제4조(가액 결정) 준용; 국유재산법 부칙 의제, 대응규정은 국유재산법 제62조(출자가액 산정)",
+   "citing_quote": "⑥ 제3항에 따라 지방자치단체나 「한국산업은행법」에 따른 한국산업은행이 동산 또는 부동산을 현물로 출자하는 경우에는 「국유재산의 현물출자에 관한 법률」 제4조를 준용한다.",
+   "target_quote": "제60조에 따라 현물출자하는 경우에 일반재산의 출자가액은 제44조에 따라 산정한다",
+   "target_source": "001598"
+  },
+  "N00084": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "광산안전법 제10조제1항(2025.10.1 개정)이 2015년 개명 전 총포 단속법과 제28조(화약류관리보안책임자) 인용; 총포화약법 부칙 제6조 의제, 현행 제28조 보안책임자 면허 존재",
+   "citing_quote": "다만, 「총포ㆍ도검ㆍ화약류 등 단속법」 제28조에 따른 화약류관리보안책임자는 그의 책임으로 산업통상부령으로 정하는 일정한 자격을 가진 사람에게만",
+   "target_quote": "화약류제조보안책임자면허 또는 화약류관리보안책임자면허를 받을 수 있다",
+   "target_source": "001642"
+  },
+  "N00085": {
+   "name": "광산보안법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "광업법 제35조제3항제5호(2016.1.6 신설)가 같은 날 '광산안전법'으로 개명된 광산보안법 제15조의2 인용; 개명법 부칙은 제1항제5호ㆍ제2항제9호만 고치고 제3항은 누락, 부칙 제7조 의제로 현행 광산안전법 제15조의2(구호명령)에 연결",
+   "citing_quote": "5. 「광산보안법」 제15조의2에 따른 명령을 위반한 경우 제35조(광업권의 취소)",
+   "target_quote": "광산에서 재해를 입은 사람을 구출하기 위하여 필요하다고 인정할 때에는 광업권자나 조광권자에게 필요한 조치를 명할 수 있다",
+   "target_source": "001859"
+  },
+  "N00086": {
+   "name": "소음ㆍ진동규제법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "국가통합교통체계효율화법 제65조 인허가 의제 목록이 2009년 개명 전 소음진동규제법 제8조(배출시설 허가) 인용; 소음진동관리법 부칙 의제, 현행 제8조 배출시설 신고ㆍ허가 존재",
+   "citing_quote": "4. 「대기환경보전법」 제23조, 「물환경보전법」 제33조 및 「소음ㆍ진동규제법」 제8조에 따른 배출시설 설치의 허가 또는 신고 5. 「도로법」 제61조에 따른 도로점용허가",
+   "target_quote": "배출시설을 설치하려는 자는 대통령령으로 정하는 바에 따라 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장",
+   "target_source": "000167"
+  },
+  "N00087": {
+   "name": "소음ㆍ진동규제법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "같은 조 제3호가 구 소음진동규제법 제13조(가동개시 신고) 인용; 해당 조문은 2009.6.9 삭제되어 현행 소음진동관리법에 대응규정 없음 — 의제로도 연결 불가한 죽은 인용",
+   "citing_quote": "3. 「대기환경보전법」 제30조, 「물환경보전법」 제37조 및 「소음ㆍ진동규제법」 제13조에 따른 배출시설과 방지시설의 가동개시 신고 4. 「소방시설공사업법」",
+   "target_quote": "미리 시장ㆍ군수ㆍ구청장에게 가동개시 신고를 하여야 한다",
+   "target_source": "old_86373"
+  },
+  "N00088": {
+   "name": "농어촌 빈집 정비 및 관리에 관한 특별법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "한국농어촌공사법 제24조제2항이 공포됐으나 시행 전(2027.6.17 예정)인 농어촌 빈집 정비 특별법 제2조제3호 빈집정비사업 인용; 구법명 아님",
+   "citing_quote": "수익금은 농어촌정비사업, 농업기반시설 유지ㆍ관리 및 농어촌지역개발사업과 「농어촌 빈집 정비 및 관리에 관한 특별법」 제2조제3호에 따른 빈집정비사업에 사용하여야 한다",
+   "target_quote": "\"농어촌\"이란 「농업ㆍ농촌 및 식품산업 기본법」 제3조제5호가목",
+   "target_source": "old_289335"
+  },
+  "N00089": {
+   "name": "공유수면관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "문화산업진흥 기본법 제28조제2호가 2010.4.15 폐지된 공유수면관리법 제5조(점용ㆍ사용 허가) 인용; 공유수면매립법 통합법 부칙 제14조 의제, 대응규정은 현행 제8조(현행 제5조는 금지행위)",
+   "citing_quote": "2. 「공유수면관리법」 제5조에 따른 공유수면 점용 또는 사용의 허가 3. 「하천법」 제30조에 따른 하천공사 시행의 허가",
+   "target_quote": "공유수면관리청으로부터 공유수면의 점용 또는 사용(이하 \"점용ㆍ사용\"이라 한다)의 허가",
+   "target_source": "011186"
+  },
+  "N00090": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "책임운영기관법 제39조의2제1항이 개명 전 기부금품법 제5조제2항 본문 인용; 의제조항 있고 조문 동일",
+   "citing_quote": "「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 물품(금전은 제외한다. 이하 이 조에서 같다)을",
+   "target_quote": "출자ㆍ출연하여 설립된 법인ㆍ단체는 자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는",
+   "target_source": "001021"
+  },
+  "N00091": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "민주화운동보상법 제22조제2항(성금 모금 등록 의제)이 개명 전 기부금품법 제4조 인용; 개명법 부칙 의제, 현행 제4조 모집 등록 제도 존속",
+   "citing_quote": "② 제1항에 따른 성금 모금은 「기부금품의 모집 및 사용에 관한 법률」 제4조에 따라 등록을 한 것으로 본다. 제22조(성금의 모금)",
+   "target_quote": "(이하 \"등록청\"이라 한다)에게 등록하여야 한다",
+   "target_source": "001021"
+  },
+  "N00092": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "제주4ㆍ3특별법 제28조제1항(재단 기탁금품 접수)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있고 현행 제5조제2항 동일",
+   "citing_quote": "① 제25조에 따른 재단은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00093": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "수목원정원법 제18조의23제1항(관리원 기부금품 접수)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "① 관리원은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 기부금품을 사업목적에",
+   "target_quote": "국가 또는 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는",
+   "target_source": "001021"
+  },
+  "N00094": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "해양수산발전 기본법 제6조제2항제7호가 개명(2020.12.22 섬 발전 촉진법) 전 법명·용어 '개발대상도서'(현행 '개발대상섬/지정섬') 인용; 의제조항 없음",
+   "citing_quote": "7. 도서(島嶼, 「도서개발 촉진법」 제4조에 따라 개발대상도서로 지정된 도서와 「독도 등 도서지역의 생태계 보전에 관한 특별법」 제4조에 따라",
+   "target_quote": "개발이 필요하다고 인정되는 섬을 개발대상섬(이하 \"지정섬\"이라 한다)으로 지정한다",
+   "target_source": "000998"
+  },
+  "N00095": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "기술이전법 제2조제10호 단서가 2011년 '산학연협력촉진'으로 개명 전 법명으로 제25조 산학협력단 인용; 개명법 부칙 제3조 의제, 현행 제25조 산학협력단 존재",
+   "citing_quote": "다만, 「산업교육진흥 및 산학협력촉진에 관한 법률」 제25조에 따른 산학협력단이 보유하고 있는 기술의 사업화를 목적으로 회사를 설립하는 경우에는 제외한다.",
+   "target_quote": "대학에 산학연협력에 관한 업무를 관장하는 조직(이하 \"산학협력단\"이라 한다)을 둘 수 있다",
+   "target_source": "000865"
+  },
+  "N00096": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "기술이전법 제21조의2 제2호가 구 법명으로 제25조 산학협력단 인용; 의제조항 있음",
+   "citing_quote": "① 다음 각 호에 해당하는 자는 기술등을 국가에 기부채납(寄附採納)할 수 있다. 1. 공공연구기관 2. 「산업교육진흥 및 산학협력촉진에 관한 법률」 제25조에 따른 산학협력단",
+   "target_quote": "대학은 학교규칙으로 정하는 바에 따라 대학에 산학연협력에 관한 업무를 관장하는 조직",
+   "target_source": "000865"
+  },
+  "N00097": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도시정비법 제39조제1항 단서는 개명법 법률 제21738호(2026.6.2) 부칙 제3조<23>이 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "다만, 「지방자치분권 및 지역균형발전에 관한 특별법」 제25조에 따른 공공기관지방이전 및 혁신도시 활성화를 위한 시책 등에 따라 이전하는 공공기관이 소유한 토지",
+   "target_quote": "제39조제1항 각 호 외의 부분 단서 및 제76조제1항제7호나목4) 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00098": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도시정비법 제76조제1항제7호나목4)도 같은 부칙 제3조<23>으로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "4) 「지방자치분권 및 지역균형발전에 관한 특별법」 제25조에 따른 공공기관지방이전 및 혁신도시 활성화를 위한 시책 등에 따라 이전하는 공공기관이 소유한 주택을 양수한 자",
+   "target_quote": "각각 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다",
+   "target_source": "014455"
+  },
+  "N00099": {
+   "name": "수도권신공항건설 촉진법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "경제자유구역법 제7조의6제10호가 2016.3.29 공항시설법 제정으로 폐지된 수도권신공항건설촉진법 제4조 기본계획 인용; 공항시설법 부칙 의제·제4조제2항으로 기본계획 승계",
+   "citing_quote": "10. 「수도권신공항건설 촉진법」 제4조에 따른 신공항건설에 관한 기본계획 11. 「산업단지 인ㆍ허가 절차 간소화를 위한 특례법」",
+   "target_quote": "종전의 「수도권신공항건설 촉진법」 제4조에 따라 수립된 기본계획은 제4조에 따라 수립된 것으로 본다",
+   "target_source": "012522"
+  },
+  "N00100": {
+   "name": "산업교육진흥 및 산학협력촉진에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "중소기업인력지원법 제16조가 구 산학협력법 제37조 협력연구소 인용; 개명법 의제, 현행 제37조 협력연구소 규정 존재",
+   "citing_quote": "제16조(기업부설연구소 설립에 대한 특례) 중소기업이 대학 연구인력의 활용을 확대하기 위하여 대학에 「산업교육진흥 및 산학협력촉진에 관한 법률」 제37조에 따른",
+   "target_quote": "연구기관 및 산업체등이 운영하는 연구소(이하 \"협력연구소\"라 한다)",
+   "target_source": "000865"
+  },
+  "N00101": {
+   "name": "수목원 조성 및 진흥에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "백두대간법 제7조제1항제2호가 2015.1.20 '수목원ㆍ정원의 조성 및 진흥에 관한 법률'로 개명(법률 제13027호) 전 법명 사용; 개명법에 의제조항 없음, 현행 제2조제1호 수목원 정의 존속",
+   "citing_quote": "2. 「수목원 조성 및 진흥에 관한 법률」 제2조제1호에 따른 수목원, 「산림문화ㆍ휴양에 관한 법률」 제2조제2호 및 제5호에 따른 자연휴양림과 치유의 숲",
+   "target_quote": "\"수목원\"이란 수목을 중심으로 수목유전자원을 수집ㆍ증식ㆍ보존ㆍ관리 및 전시하고",
+   "target_source": "009201"
+  },
+  "N00102": {
+   "name": "농어촌 빈집 정비 및 관리에 관한 특별법",
+   "grade": "excluded",
+   "class": "not_yet_in_force",
+   "note": "농어업인삶의질법 제29조제2호가 공포됐으나 2027.6.17 시행 예정인 농어촌 빈집 정비 특별법 제2조제2호 빈집 인용; 구법명 아님",
+   "citing_quote": "2. 「농어촌 빈집 정비 및 관리에 관한 특별법」 제2조제2호에 따른 빈집의 철거 및 정비 3. 「수도법」 제3조제9호에 따른 마을상수도",
+   "target_quote": "\"빈집\"이란 농어촌 지역의 시장(특별자치시의 경우에는 특별자치시장을 말하고",
+   "target_source": "old_289335"
+  },
+  "N00103": {
+   "name": "농업에 관한 협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "FTA농어업법 제2조제9호의 「농업에 관한 협정」은 WTO 마라케쉬협정 부속서 1.가.의 조약으로 국내 법률 아님; 법령 DB 대상 외",
+   "citing_quote": "9. \"농산물\"이란 「세계무역기구 설립을 위한 마라케쉬협정」 부속서 1.가.의 「농업에 관한 협정」 제2조에 따른 품목으로서",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00104": {
+   "name": "수산물품질관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "FTA농어업법 제2조제10호가 2011.7.21 농수산물품질관리법으로 통합ㆍ폐지된 수산물품질관리법 제2조제1호ㆍ제4호 인용; 통합법 부칙 제20조 의제, 현행 제2조제1항(수산물ㆍ수산가공품 정의 포함)으로 대응하나 호 번호 달라짐",
+   "citing_quote": "10. \"수산물\"이란 「수산물품질관리법」 제2조제1호의 수산물 및 같은 법 제2조제4호의 수산가공품을 말한다. 11. \"농촌\"이란",
+   "target_quote": "\"농수산물\"이란 다음 각 목의 농산물과 수산물을 말한다",
+   "target_source": "001978"
+  },
+  "N00105": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "규제특례법 제74조제1항제8호는 법률 제21738호(2026.6.2) 부칙 제3조⑭가 새 법명으로 개정; 현행본(2026.9.18 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "8. 「지방자치분권 및 지역균형발전에 관한 특별법」 제7조의 시ㆍ도 지방시대 계획과의 연계에 관한 사항 9. 규제자유특구 및 인근지역의 부동산가격 안정방안",
+   "target_quote": "제74조제1항제8호, 같은 조 제2항, 제75조제1항, 제76조제3항 및 제77조제7항 중",
+   "target_source": "014455"
+  },
+  "N00106": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "규제특례법 제74조제2항(시ㆍ도 지방시대위원회 의견청취)도 같은 부칙 제3조⑭로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제67조제1항에 따른 시ㆍ도 지방시대위원회(비수도권 시장ㆍ군수ㆍ구청장이 규제자유특구계획을 수립한 경우",
+   "target_quote": "규제자유특구 및 지역특화발전특구에 관한 규제특례법 일부를 다음과 같이 개정한다.",
+   "target_source": "014455"
+  },
+  "N00107": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "규제특례법 제75조제1항(지방시대위원장 통보)도 같은 부칙 제3조⑭로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제62조에 따른 지방시대위원회 위원장(이하 \"지방시대위원장\"이라 한다)에게 통보하여야 한다.",
+   "target_quote": "제74조제1항제8호, 같은 조 제2항, 제75조제1항, 제76조제3항 및 제77조제7항 중",
+   "target_source": "014455"
+  },
+  "N00108": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "규제특례법 제76조제3항(지역혁신융복합단지 우선 상정)도 같은 부칙 제3조⑭로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제27조제2항에 따라 지정된 지역혁신융복합단지의 전부 또는 일부를 규제자유특구로 지정 신청한 경우에는",
+   "target_quote": "제74조제1항제8호, 같은 조 제2항, 제75조제1항, 제76조제3항 및 제77조제7항 중",
+   "target_source": "014455"
+  },
+  "N00109": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "규제특례법 제77조제7항(시ㆍ도 지방시대지원단 협조)도 같은 부칙 제3조⑭로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제67조제2항에 따른 시ㆍ도 지방시대지원단에 이와 관련한 지원을 협조 요청할 수 있으며",
+   "target_quote": "각각 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다",
+   "target_source": "014455"
+  },
+  "N00110": {
+   "name": "문화재보호법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "야생생물법 제2조제4호아목(지정관리 야생동물 제외대상)이 구 문화재보호법 제25조 천연기념물 인용; 2023 분법으로 천연기념물은 자연유산법 제11조로 이관(현행 문화유산법 제25조는 '사적'), 자연유산법 부칙 제9조 천연기념물 인용 의제로 연결",
+   "citing_quote": "아. 「문화재보호법」 제25조에 따라 천연기념물로 지정된 동물 5. \"유해야생동물\"이란 사람의 생명이나 재산에 피해를 주는 야생동물로서",
+   "target_quote": "이 법 시행 당시 다른 법령에서 종전의 「문화재보호법」에 따른 천연기념물 또는 명승",
+   "target_source": "014410"
+  },
+  "N00111": {
+   "name": "수목원 조성 및 진흥에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "야생생물법 제35조제1항 단서가 2015 개명 전 수목원법 제9조(수목원 등록) 인용; 의제조항 없음, 현행 수목원정원법 제9조 등록 규정 존속",
+   "citing_quote": "다만, 「수목원 조성 및 진흥에 관한 법률」 제9조에 따라 등록한 수목원은 이 법에 따라 생물자원 보전시설로 등록한 것으로 본다.",
+   "target_quote": "수목원(국립수목원은 제외한다)을 운영하는 자는 그 설립 목적을 달성하기 위하여 필요한 전문관리인",
+   "target_source": "009201"
+  },
+  "N00112": {
+   "name": "수목원 조성 및 진흥에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "야생생물법 제37조제2항(2025.10.1 개정)이 구 수목원법 제4조 인용; 개명법 의제 없음, 현행 제4조 수목원 구분 존속",
+   "citing_quote": "생물자원 보전시설(「수목원 조성 및 진흥에 관한 법률」 제4조에 따른 수목원은 제외한다)에 대하여 예산의 범위에서 그 비용의 전부 또는 일부를 지원할 수 있다.",
+   "target_quote": "수목원은 그 조성 및 운영 주체에 따라 다음 각 호와 같이 구분한다",
+   "target_source": "009201"
+  },
+  "N00113": {
+   "name": "수목원 조성 및 진흥에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "야생생물법 제54조제10호(수렵 제한지역)가 구 수목원법 제4조 수목원 인용; 의제조항 없음",
+   "citing_quote": "「산림보호법」 제7조제1항제5호에 따른 산림유전자원보호구역의 산지 10. 「수목원 조성 및 진흥에 관한 법률」 제4조에 따른 수목원",
+   "target_quote": "1. 국립수목원: 산림청장이 조성ㆍ운영하는 수목원",
+   "target_source": "009201"
+  },
+  "N00114": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "연구개발특구법 제19조 각 호 외의 부분은 법률 제21738호(2026.6.2) 부칙 제3조<39>가 새 법명으로 개정; 현행본(2026.11.27 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "특구의 주요 운영 성과를 「지방자치분권 및 지역균형발전에 관한 특별법」 제7조에 따른 시ㆍ도 지방시대 계획과 연계하여 특구 외의 지역으로 확산하고",
+   "target_quote": "제19조 각 호 외의 부분 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00115": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "어촌ㆍ어항법 제58조의5제3호(한국어촌어항공단 재원)가 개명 전 기부금품법 제5조제2항 단서 인용; 의제조항 있고 현행 제5조제2항 단서 존속",
+   "citing_quote": "3. 정부 외의 자의 기부금(「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 단서에 따라 자발적으로 기탁받은 금품에 한정한다) 4. 그 밖에 정관으로 정하는 수입금",
+   "target_quote": "다만, 다음 각 호의 어느 하나에 해당하면 이를 접수할 수 있다.",
+   "target_source": "001021"
+  },
+  "N00116": {
+   "name": "1994년도 관세 및 무역에 관한 일반협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "FTA관세특례법 제2조제1호의 「1994년도 관세 및 무역에 관한 일반협정」(GATT 1994)은 조약으로 국내 법률 아님",
+   "citing_quote": "세율의 연차적인 인하 등 무역의 자유화를 내용으로 하여 체결한 「1994년도 관세 및 무역에 관한 일반협정」 제24조에 따른 국제협정과 이에 준하는 관세의 철폐 또는 인하에 관한 조약ㆍ협정을 말한다.",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00117": {
+   "name": "대한민국과아메리카합중국간의상호방위조약제4조에의한시설과구역및대한민국에서의합중국군대의지위에관한협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "주한미군공여구역법 제2조제1호의 SOFA(한미 주둔군지위협정, 띄어쓰기 없는 표기)는 조약으로 국내 법률 아님",
+   "citing_quote": "1. \"공여구역\"이라 함은 「대한민국과아메리카합중국간의상호방위조약제4조에의한시설과구역및대한민국에서의합중국군대의지위에관한협정」제2조의 규정에 의하여 대한민국이 미합중국에게 주한미군의 사용을 위하여 제공한 시설 및 구역을 말한다.",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00118": {
+   "name": "저탄소 녹색성장 기본법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "에너지법 제5조가 2021.9.24 탄소중립기본법으로 폐지된 저탄소법 제39조(에너지정책 기본원칙) 인용; 부칙 제10조 의제는 '해당 규정이 있으면'만 갈음하나 탄소중립기본법 제39조는 기후위기 적응 점검으로 대응규정 없음 — 실질적 죽은 인용",
+   "citing_quote": "제5조(적용 범위) 에너지에 관한 법령을 제정하거나 개정하는 경우에는 「저탄소 녹색성장 기본법」 제39조에 따른 기본원칙과 이 법의 목적에 맞도록 하여야 한다.",
+   "target_quote": "정부는 저탄소 녹색성장을 추진하기 위하여 에너지정책 및 에너지와 관련된 계획을 다음 각 호의 원칙에 따라 수립ㆍ시행하여야 한다",
+   "target_source": "old_211627"
+  },
+  "N00119": {
+   "name": "저탄소 녹색성장 기본법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "에너지법 제7조제1항(지역에너지계획)이 폐지된 저탄소법 제41조 에너지기본계획 인용; 탄소중립기본법에 에너지기본계획 규정 없어 의제 대상 부재(현행 제41조는 공공기관 적응대책)",
+   "citing_quote": "관할 구역의 지역적 특성을 고려하여 「저탄소 녹색성장 기본법」 제41조에 따른 에너지기본계획(이하 \"기본계획\"이라 한다)의 효율적인 달성과 지역경제의 발전을 위한",
+   "target_quote": "정부는 에너지정책의 기본원칙에 따라 20년을 계획기간으로 하는 에너지기본계획",
+   "target_source": "old_211627"
+  },
+  "N00120": {
+   "name": "저탄소 녹색성장 기본법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "에너지법 제10조제1호(에너지위원회 심의)가 폐지된 저탄소법 제41조제2항(에너지기본계획 사전심의) 인용; 후속법에 대응규정 없음",
+   "citing_quote": "1. 「저탄소 녹색성장 기본법」 제41조제2항에 따른 에너지기본계획 수립ㆍ변경의 사전심의에 관한 사항 2. 비상계획에 관한 사항",
+   "target_quote": "에너지기본계획을 수립하거나 변경하는 경우에는 「에너지법」 제9조에 따른 에너지위원회의 심의를 거친 다음",
+   "target_source": "old_211627"
+  },
+  "N00121": {
+   "name": "농어촌발전 특별조치법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "아시아문화중심도시법 제39조제3항(2026.3.5 개정)이 2009.5.22 농업ㆍ농촌 및 식품산업 기본법으로 대체ㆍ폐지된 농어촌발전특조법 제2조제2호 '농림어업인' 인용; 대체법 부칙 제7조 의제가 있으나 현행법은 '농업인'(제3조제2호)만 정의해 어업인 부분은 수산업ㆍ어촌발전기본법으로 분리",
+   "citing_quote": "해당 조성사업지역의 「농어촌발전 특별조치법」 제2조제2호의 규정에 따른 농림어업인인 토지소유자에 대하여 우선적으로 조성사업에 투자하게 할 수 있고",
+   "target_quote": "\"농업인\"이란 농업을 경영하거나 이에 종사하는 자로서 대통령령으로 정하는 기준에 해당하는 자를 말한다",
+   "target_source": "001979"
+  },
+  "N00122": {
+   "name": "국가보위에 관한 특별조치법",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "해양생태계법 제32조제1항 단서는 현행 법률 '국가보위에 관한 특별조치법 제5조제4항에 의한 ... 토지의 정리에 관한 특별조치법'(001417) 제2조ㆍ제3조를 인용하나 법명 중간에 닫는 괄호(」)가 잘못 들어가 1981년 폐지된 국가보위법을 인용한 것처럼 읽히는 괄호 오기",
+   "citing_quote": "「국가보위에 관한 특별조치법」 제5조제4항에 의한 동원대상지역 내의 토지의 수용ㆍ사용에 관한 특별조치령에 의하여 수용ㆍ사용된 토지의 정리에 관한 특별조치법」 제2조 및 제3조에 따른 토지는 그러하지 아니하다.",
+   "target_quote": "국방부장관은 「국가보위에 관한 특별조치법 제5조제4항에 의한 동원대상지역 내의 토지의 수용ㆍ사용에 관한 특별조치령」",
+   "target_source": "001417"
+  },
+  "N00123": {
+   "name": "고령자고용촉진법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "기간제법 제4조제1항제4호가 2008년 '고용상 연령차별금지 및 고령자고용촉진에 관한 법률'로 개명 전 법명 사용; 개명법 부칙 의제, 현행 제2조제1호 고령자 정의 동일",
+   "citing_quote": "4. 「고령자고용촉진법」 제2조제1호의 고령자와 근로계약을 체결하는 경우 5. 전문적 지식ㆍ기술의 활용이 필요한 경우와",
+   "target_quote": "\"고령자\"란 인구와 취업자의 구성 등을 고려하여 대통령령으로 정하는 연령 이상인 사람을 말한다",
+   "target_source": "000121"
+  },
+  "N00124": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "부도임대주택특별법은 제1조에서 '「임대주택법」(법률 제13499호로 개정되기 전의 것을 말한다. 이하 같다)'로 구법을 명시(민간임대주택법 부칙 ⑫로 개정); 제2조제1항의 구 임대주택법 제2조제7호 '부도등' 인용은 의도된 구법 인용",
+   "citing_quote": "① 이 법은 공공건설임대주택으로서 「임대주택법」 제2조제7호의 부도등(이하 이 조에서 \"부도등\"이라 한다)이 이 법 시행 전에 발생한 임대주택에 한하여 적용한다.",
+   "target_quote": "7. \"부도등\"이란 다음 각 목의 어느 하나에 해당하는 경우를 말한다.",
+   "target_source": "old_171027"
+  },
+  "N00125": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제3조의 구 임대주택법 제2조제8호 '부도임대주택등' 인용도 제1조 '이하 같다' 정의에 따른 의도된 구법(제13499호 개정 전) 인용",
+   "citing_quote": "국가 및 지방자치단체는 「임대주택법」 제2조제8호의 부도임대주택등(이하 \"부도임대주택\"이라 한다)의 임차인(이 법 시행 전에 경매절차에 의하여",
+   "target_quote": "8. \"부도임대주택등\"이란 부도등이 발생한 임대주택을 말한다.",
+   "target_source": "old_171027"
+  },
+  "N00126": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제6조제1항의 구 임대주택법 제30조(부도임대주택등 임차인대표회의 설립신고) 인용; 제1조 정의로 구법을 지칭하는 의도된 인용",
+   "citing_quote": "①「임대주택법」 제30조의 규정에 따라 설립 신고한 부도임대주택 등의 임차인대표회의(이하 \"임차인대표회의\"라 한다)는 주택매입사업시행자에게",
+   "target_quote": "부도임대주택등에서 제29조에 따라 구성된 임차인대표회의는 대통령령으로 정한 절차에 따라 설립신고를 하여야 한다",
+   "target_source": "old_171027"
+  },
+  "N00127": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제6조제4항의 구 임대주택법 제33조 임대주택분쟁조정위원회 인용; 제1조 정의에 따른 의도된 구법 인용",
+   "citing_quote": "이와 관련하여 분쟁이 있는 경우에는 「임대주택법」 제33조의 규정에 따라 설치된 임대주택분쟁조정위원회(이하 \"임대주택분쟁조정위원회\"라 한다)에 조정을 신청할 수 있다.",
+   "target_quote": "임대주택에 관한 학식 및 경험이 풍부한 자 등으로 임대주택분쟁조정위원회(이하 \"조정위원회\"라 한다)를 구성한다",
+   "target_source": "old_171027"
+  },
+  "N00128": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제10조제1항 후단의 구 임대주택법 제2조제2호 건설임대주택 인용; 제1조 정의에 따른 의도된 구법 인용",
+   "citing_quote": "이 경우 공공주택 외의 주택으로 공급하는 주택은 「임대주택법」 제2조제2호의 건설임대주택으로 본다. <개정 2008.3.21, 2009.3.20, 2014.1.14>",
+   "target_quote": "2. \"건설임대주택\"이란 다음 각 목의 어느 하나에 해당하는 주택을 말한다.",
+   "target_source": "old_171027"
+  },
+  "N00129": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제10조제5항의 구 임대주택법 제19조(전대 제한) 인용; 제1조 정의에 따른 의도된 구법 인용",
+   "citing_quote": "당해 부도임대주택의 임차인(「임대주택법」 제19조를 위반하지 아니한 임차인으로 동일 임대주택에의 계속 거주를 희망하는 경우에 한한다)에게 3년의 범위 이내에서",
+   "target_quote": "임대주택의 임차인은 임차권을 다른 사람에게 양도(매매, 증여, 그 밖에 권리변동이 따르는 모든 행위를 포함하되",
+   "target_source": "old_171027"
+  },
+  "N00130": {
+   "name": "임대주택법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "같은 법 제12조의 구 임대주택법 제22조(부도임대주택 경매 우선매수) 인용; 제1조 정의에 따른 의도된 구법 인용",
+   "citing_quote": "「임대주택법」 제22조의 규정에 따라 임차인(임차인대표회의가 매입요청한 경우에는 그 구성원인 임차인을 말한다)에게 부여된 우선매수할 수 있는 권리를",
+   "target_quote": "임대주택을 「민사집행법」에 따라 경매하는 경우 해당 임대주택의 임차인은 매각 기일까지",
+   "target_source": "old_171027"
+  },
+  "N00131": {
+   "name": "선박평형수 관리법",
+   "grade": "probable",
+   "class": "typo_or_variant",
+   "note": "해양환경관리법 제2조제6호가 공식 법명 '선박평형수(船舶平衡水) 관리법'에서 한자 병기를 뺀 이형 표기로 인용(띄어쓰기 '제2조제2호에  따른' 이중 공백도 있음); 현행 제2조제2호 선박평형수 정의 존재",
+   "citing_quote": "6. \"선박평형수(船舶平衡水)\"란 「선박평형수 관리법」 제2조제2호에  따른 선박평형수를 말한다. 7. \"유해액체물질\"이라 함은",
+   "target_quote": "\"선박평형수(船舶平衡水)\"란 선박의 중심을 잡기",
+   "target_source": "010601"
+  },
+  "N00132": {
+   "name": "정보격차해소에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "장애인차별금지법 제3조제3호가 2009.5.22 국가정보화 기본법(현 지능정보화 기본법)에 흡수ㆍ폐지된 정보격차해소법 제9조(정보통신기기 지원) 인용; 폐지법 부칙 제7조 의제→2020 지능정보화 기본법 부칙 제8조 의제로 이중 연결, 2020년 부칙 ⑪은 같은 조 제8호ㆍ제9호만 고침",
+   "citing_quote": "「장애인고용촉진 및 직업재활법」 제21조제1항제2호에 따른 작업보조공학기기 및 「정보격차해소에 관한 법률」 제9조에 따른 정보통신기기, 그 밖에 관계 법령에서 정하는",
+   "target_quote": "대통령령이 정하는 바에 따라 유상 또는 무상으로 정보통신기기를 지원할 수 있다",
+   "target_source": "old_83448"
+  },
+  "N00133": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "개성공업지구지원법 제12조의4는 법률 제21738호(2026.6.2) 부칙 제3조④가 새 법명으로 개정; 현행본(2026.12.8 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제24조제1항에 따른 재정적 사항에 관한 지원을 우선적으로 할 수 있다. <개정 2018.12.31, 2023.6.9>",
+   "target_quote": "제12조의4 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다",
+   "target_source": "014455"
+  },
+  "N00134": {
+   "name": "대한민국과 아메리카합중국간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "용산공원법 제20조의2의 SOFA(한미 주둔군지위협정)는 조약으로 국내 법률 아님",
+   "citing_quote": "국토교통부장관은 용산공원의 체계적인 조성을 위하여 「대한민국과 아메리카합중국간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정」 제2조에 따라 대한민국 정부에 반환 예정이거나 반환이 완료된 용산부지",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00135": {
+   "name": "하천구역편입토지 보상에 관한 특별조치법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "하천편입토지보상법 제2조는 자신이 2009.3.25 폐지한 구 하천구역편입토지보상법 제3조(2003.12.31 소멸시효 만료)로 보상청구권이 소멸한 사람을 구제하려는 의도된 구법 인용; 오류 아님",
+   "citing_quote": "제2조(적용대상) 다음 각 호의 어느 하나에 해당하는 경우 중 「하천구역편입토지 보상에 관한 특별조치법」 제3조에 따른 소멸시효의 만료로 보상청구권이 소멸되어",
+   "target_quote": "제2조의 규정에 의한 보상청구권의 소멸시효는 2003년 12월 31일에 만료된다",
+   "target_source": "old_56559"
+  },
+  "N00136": {
+   "name": "소음ㆍ진동규제법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "농업생산기반시설법 제15조제12호(인허가 의제)가 2009 개명 전 소음진동규제법 제8조 인용; 의제조항 있고 현행 제8조 배출시설 허가ㆍ신고 존재",
+   "citing_quote": "12. 「대기환경보전법」 제23조, 「물환경보전법」 제33조 및 「소음ㆍ진동규제법」 제8조에 따른 배출시설 설치의 허가 또는 신고",
+   "target_quote": "배출시설을 설치하려는 자는 대통령령으로 정하는 바에 따라 특별자치시장ㆍ특별자치도지사 또는 시장ㆍ군수ㆍ구청장",
+   "target_source": "000167"
+  },
+  "N00137": {
+   "name": "소음ㆍ진동규제법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "농외소득법 제11조 인허가 의제 목록이 구 소음진동규제법 제8조 인용; 의제조항 있음",
+   "citing_quote": "2. 「대기환경보전법」 제23조, 「물환경보전법」 제33조, 「소음ㆍ진동규제법」 제8조 및 「가축분뇨의 관리 및 이용에 관한 법률」 제11조에 따른",
+   "target_quote": "학교 또는 종합병원의 주변 등 대통령령으로 정하는 지역은",
+   "target_source": "000167"
+  },
+  "N00138": {
+   "name": "소음ㆍ진동규제법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "농외소득법 제11조(준공검사 의제)가 구 소음진동규제법 제13조(가동개시 신고) 인용; 해당 조는 2009.6.9 삭제되어 현행법에 대응규정 없음 — 의제로도 연결 불가",
+   "citing_quote": "2. 「대기환경보전법」 제30조제1항, 「물환경보전법」 제37조 및 「소음ㆍ진동규제법」 제13조에 따른 배출시설 등의 가동개시 신고",
+   "target_quote": "미리 시장ㆍ군수ㆍ구청장에게 가동개시 신고를 하여야 한다",
+   "target_source": "old_86373"
+  },
+  "N00139": {
+   "name": "국가정보화 기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "형사사법절차전자화법 제4조가 2020 지능정보화 기본법으로 전부개정ㆍ개명된 국가정보화 기본법 제6조제4항 '부문계획' 인용; 부칙 제8조 의제 있으나 현행 제6조제4항은 종합계획 내용이고 부문계획 제도는 실행계획(제7조)으로 바뀌어 대응 불명확",
+   "citing_quote": "형사사법업무 처리기관이 수립하는 「국가정보화 기본법」 제6조제4항의 국가정보화에 관한 부문계획에는 다음 각 호의 사항이 포함되어야 한다.",
+   "target_quote": "다른 법령에서 종전의 「국가정보화 기본법」 또는 그 규정을 인용한 경우",
+   "target_source": "000028"
+  },
+  "N00140": {
+   "name": "치료감호법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "디엔에이법 제13조제2항제1호 단서가 2015.12.1 '치료감호 등에 관한 법률'로 개명(법률 제13525호) 전 법명 사용; 개명법에 의제조항 없음, 현행 제7조제1호 독립청구 사유 동일",
+   "citing_quote": "다만, 죄가안됨 처분을 하면서 「치료감호법」 제7조제1호에 따라 치료감호의 독립청구를 하는 경우는 제외한다.",
+   "target_quote": "1. 피의자가 「형법」 제10조제1항에 해당하여 벌할 수 없는 경우",
+   "target_source": "009998"
+  },
+  "N00141": {
+   "name": "치료감호법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "디엔에이법 제13조제2항제3호가 개명(2015.12.1) 전 '치료감호법' 제7조제1호 인용; 의제조항 없음, 현행 치료감호 등에 관한 법률 제7조제1호 동일",
+   "citing_quote": "3. 법원의 「치료감호법」 제7조제1호에 따른 치료감호의 독립청구에 대한 청구기각 판결이 확정된 경우 ③ 디엔에이신원확인정보담당자는",
+   "target_quote": "1. 피의자가 「형법」 제10조제1항에 해당하여 벌할 수 없는 경우",
+   "target_source": "009998"
+  },
+  "N00142": {
+   "name": "일제강점하 강제동원피해 진상규명 등에 관한 특별법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "대일항쟁기강제동원법 제19조제2항은 자신이 2010.3.22 흡수ㆍ폐지한 구 일제강점하강제동원법 제12조에 따라 이미 접수된 피해신고만 조사 대상으로 한정하는 의도된 구법 인용(2012.2.29 기한); 오류 아님",
+   "citing_quote": "대일항쟁기 강제동원 피해의 조사(「일제강점하 강제동원피해 진상규명 등에 관한 특별법」 제12조에 따라 피해신고나 진상조사의 신청을 받은 것에 한한다. 이하 같다)를 완료하여야 한다.",
+   "target_quote": "피해자 또는 피해자와 친족관계에 있는 자는 피해신고를 할 수 있으며",
+   "target_source": "old_79074"
+  },
+  "N00143": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "지특법 제47조의3제1항(2015.12.31까지 취득세 경감, 기한 경과)이 신재생에너지법 제12조의2제1항 건축물인증 인용; 해당 조는 2015.1.28 삭제, 법도 2026.3.17 '재생에너지 개발ㆍ이용ㆍ보급 촉진법'으로 개명 — 의제조항(부칙 제26조) 있으나 대응규정 없음",
+   "citing_quote": "① 신축하는 업무용 건축물로서 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제12조의2제1항에 따른 신ㆍ재생에너지 이용 건축물인증을 받은 건축물에 대해서는 2015년 12월 31일까지",
+   "target_quote": "다른 법령에서 종전의 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 또는 그 규정을 인용한 경우",
+   "target_source": "000299"
+  },
+  "N00144": {
+   "name": "지역균형개발 및 지방중소기업 육성에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "지특법 제75조(2015.12.31까지 감면)가 2014.6.3 폐지된 지역균형개발법 제9조 개발촉진지구 인용; 지역개발지원법 부칙 제10조 의제ㆍ제4조제3항으로 개발촉진지구는 지역개발사업구역으로 승계(중소기업진흥법 부칙 ⑦은 제60조ㆍ제125조만 개정)",
+   "citing_quote": "「지역균형개발 및 지방중소기업 육성에 관한 법률」 제9조에 따라 개발촉진지구로 지정된 지역에서 사업시행자로 지정된 자가 같은 법에 따라 고시된 개발사업을 시행하기 위하여",
+   "target_quote": "종전의 「지역균형개발 및 지방중소기업 육성에 관한 법률」에 따라 지정ㆍ고시된 개발촉진지구, 특정지역",
+   "target_source": "012067"
+  },
+  "N00145": {
+   "name": "대한민국과 아메리카합중국 간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "지특법 제81조의2 가목의 SOFA(한미 주둔군지위협정, '아메리카합중국 간의' 띄어쓴 표기)는 조약으로 국내 법률 아님",
+   "citing_quote": "가. 「대한민국과 아메리카합중국 간의 상호방위조약 제4조에 의한 시설과 구역 및 대한민국에서의 합중국 군대의 지위에 관한 협정」 제17조에 따른 미합중국군대의 민간인 고용원 및 같은 협정 제15조에 따른 법인인 초청 계약자의 민간인 고용원",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00146": {
+   "name": "대한민국과 미합중국간의 한국노무단의 지위에 관한 협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "지특법 제81조의2 나목의 「대한민국과 미합중국간의 한국노무단의 지위에 관한 협정」은 조약으로 국내 법률 아님",
+   "citing_quote": "나. 「대한민국과 미합중국간의 한국노무단의 지위에 관한 협정」 제1조에 따른 민간인 고용원 중 주한미군기지를 따라 평택시로 이주하는 한국인 근로자 2. 감면내용",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00147": {
+   "name": "국가정보화 기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "지특법 제99조제1항제3호가 개명 전 국가정보화 기본법 제3조제6호 정보보호시스템 인용; 지능정보화 기본법 부칙 제8조 의제, 현행 정의는 제2조제15호(정보보호시스템)로 조ㆍ호 번호 바뀜",
+   "citing_quote": "3. 「국가정보화 기본법」 제3조제6호에 따른 정보보호시스템에 사용되는 설비로서 감가상각 기간이 2년 이상인 설비(이하 \"정보보호 시스템설비\"라 한다)",
+   "target_quote": "등을 방지하기 위한 관리적ㆍ기술적 수단(이하 \"정보보호시스템\"이라 한다)을 마련하는 것을 말한다",
+   "target_source": "000028"
+  },
+  "N00148": {
+   "name": "국가균형발전 특별법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "공유수면법 제13조제14호가 국가균형발전법 제17조제2항 산업위기대응특별지역 인용; 해당 조는 2021.8.17 지역산업위기대응법 제정으로 삭제되고 그 법 제10조로 이관(부칙 제3조 지정 승계), 국가균형발전법은 2023 폐지 — 2023 부칙 의제로는 대응규정 없어 연결 불가",
+   "citing_quote": "14. 「국가균형발전 특별법」 제17조제2항에 따라 지정된 산업위기대응특별지역 및 「고용정책 기본법」에 따른 고용위기지역 또는 고용재난지역에 소재한 업종",
+   "target_quote": "종전의 「국가균형발전 특별법」 제17조에 따라 지정된 산업위기대응특별지역은 이 법 제10조제1항에 따라 지정된 것으로 본다",
+   "target_source": "014138"
+  },
+  "N00149": {
+   "name": "환경기술개발 및 지원에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "물재이용법 제18조제2항제2호가 2011 개명 전 환경기술개발법 제15조제1항 '수질분야 방지시설업' 인용; 개명법 부칙 제9조 의제, 현행 제15조는 '환경전문공사업' 등록으로 용어 변경",
+   "citing_quote": "2. 「환경기술개발 및 지원에 관한 법률」 제15조제1항에 따라 수질분야 방지시설업 등록을 한 자 ③ 제1항에 따른 하ㆍ폐수처리수 재이용시설등",
+   "target_quote": "다른 법령에서 종전의 「환경기술개발 및 지원에 관한 법률」 또는 그 규정을 인용한 경우에",
+   "target_source": "001774"
+  },
+  "N00150": {
+   "name": "특수임무수행자 지원 및 단체설립에 관한 법률",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "과학벨트법 제30조제1항(2021.1.5 개정)이 2011.8.4 '특수임무유공자 예우 및 단체설립에 관한 법률'로 개명 전 법명 사용; 개명법에 의제조항 없음, 현행 제21조 채용의무 존재",
+   "citing_quote": "「특수임무수행자 지원 및 단체설립에 관한 법률」 제21조, 「장애인고용촉진 및 직업재활법」 제28조 및 「고용상 연령차별금지 및 고령자고용촉진에 관한 법률」 제12조를 적용하지 아니한다.",
+   "target_quote": "일반직공무원등의 정원에 대하여 대통령령으로 정하는 채용비율",
+   "target_source": "009631"
+  },
+  "N00151": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "과학벨트법 제35조 각 호 외의 부분은 법률 제21738호(2026.6.2) 부칙 제3조⑩이 새 법명으로 개정; 현행본(2026.11.27 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제7조에 따른 시ㆍ도 지방시대 계획과 연계하여 국제과학비즈니스벨트 외의 지역으로 확산하고 전파하기 위하여",
+   "target_quote": "제35조 각 호 외의 부분 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00152": {
+   "name": "전자거래기본법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "대규모유통업법 제6조제1항이 2012.6.1 '전자문서 및 전자거래 기본법'으로 개명(법률 제11461호) 전 법명 사용; 개명법에 의제조항 없음, 현행 제2조제1호 전자문서 정의 동일",
+   "citing_quote": "계약사항이 명시된 서면(「전자거래기본법」 제2조제1호에 따른 전자문서를 포함한다. 이하 이 법에서 같다)을 주어야 한다.",
+   "target_quote": "\"전자문서\"란 정보처리시스템에 의하여 전자적 형태로 작성ㆍ변환되거나 송신ㆍ수신 또는 저장된 정보를 말한다",
+   "target_source": "002000"
+  },
+  "N00153": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "예술인복지법 제10조의6제2항이 개명 전 기부금품법 제5조제2항 본문 인용; 의제조항 있고 현행 제5조제2항 동일",
+   "citing_quote": "② 재단은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 금품을 재단의 운영 및 제10조에 따른 사업을 지원하기 위하여 접수할 수 있다.",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00154": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "평창올림픽법 제6조의2제1항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음(대회 종료 후 존속 법률)",
+   "citing_quote": "① 조직위원회는 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 기부금품을 사업목적에 부합하는 범위에서",
+   "target_quote": "국가 또는 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는",
+   "target_source": "001021"
+  },
+  "N00155": {
+   "name": "지역균형개발 및 지방중소기업 육성에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "평창올림픽법 제57조제35호(인허가 의제)가 2014.6.3 폐지된 지역균형개발법 제38조의4ㆍ제38조의5(지역종합개발사업) 인용; 지역개발지원법 부칙 제10조 의제ㆍ제4조제3항 승계로 연결",
+   "citing_quote": "35. 「지역균형개발 및 지방중소기업 육성에 관한 법률」 제38조의4에 따른 지역종합개발사업의 시행자 지정, 같은 법 제38조의5에 따른 실시계획의 승인",
+   "target_quote": "및 그 사업시행자는 각각 이 법에 따른 지역개발사업구역 및 시행자로 본다",
+   "target_source": "012067"
+  },
+  "N00156": {
+   "name": "고문 및 그 밖의 잔혹하거나 비인도적 또는 굴욕적인 대우나 처벌의 방지에 관한 협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "난민법 제3조의 고문방지협약은 조약으로 국내 법률 아님",
+   "citing_quote": "제3조(강제송환의 금지) 난민인정자와 인도적체류자 및 난민신청자는 난민협약 제33조 및 「고문 및 그 밖의 잔혹하거나 비인도적 또는 굴욕적인 대우나 처벌의 방지에 관한 협약」",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00157": {
+   "name": "해양법에 관한 국제연합 협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "해양경비법 제13조 단서의 유엔해양법협약은 조약으로 국내 법률 아님",
+   "citing_quote": "다만, 외국선박에 대한 추적권의 행사는 「해양법에 관한 국제연합 협약」 제111조에 따른다. <개정 2014.11.19, 2017.7.26>",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00158": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "어촌특화법 제15조제5호(인허가 의제)가 2020.12.22 '섬 발전 촉진법'으로 개명 전 '도서개발 촉진법' 제6조ㆍ제7조 사업계획 인용; 의제조항 없음, 현행 제6조 사업계획 존속",
+   "citing_quote": "5. 「도서개발 촉진법」 제6조에 따른 사업계획의 수립 및 같은 법 제7조에 따른 사업계획의 확정",
+   "target_quote": "지정섬을 관할하는 시ㆍ도지사는 대통령령으로 정하는 바에 따라 사업계획을 작성하여 행정안전부장관에게 제출하여야 한다",
+   "target_source": "000998"
+  },
+  "N00159": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "화학물질등록법 제3조제9호(적용 제외)가 2015 개명 전 총포 단속법 제2조제3항 화약류 인용; 부칙 제6조 의제, 현행 제2조제3항 화약류 정의 동일",
+   "citing_quote": "9. 「총포ㆍ도검ㆍ화약류 등 단속법」 제2조제3항에 따른 화약류 10. 「군수품관리법」 제2조 및 「방위사업법」 제3조제2호에 따른 군수품",
+   "target_quote": "이 법에서 \"화약류\"란 다음 각 호의 화약, 폭약 및 화공품",
+   "target_source": "001642"
+  },
+  "N00160": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도시재생법 제27조제3항은 법률 제21738호(2026.6.2) 부칙 제3조<24>가 새 법명으로 개정; 현행본(2026.8.15 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제74조에 따른 지역균형발전특별회계 또는 「주택도시기금법」에 따른 주택도시기금에서 지원한다.",
+   "target_quote": "제27조제3항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00161": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "부마항쟁보상법 제17조제1항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있고 현행 제5조제2항 동일",
+   "citing_quote": "① 위원회는 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00162": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "지방대학법 제7조는 법률 제21738호(2026.6.2) 부칙 제3조<51>이 새 법명으로 개정; 코퍼스 현행본(2026.2.10 공포·8.11 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제6조에 따른 지방시대 종합계획, 같은 법 제7조에 따른 시ㆍ도 지방시대 계획 및 다른 법률에 따른 지역인적자원",
+   "target_quote": "제7조, 제17조제1항 및 제21조제1항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00163": {
+   "name": "문화적 표현의 다양성 보호와 증진에 관한 협약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "문화다양성법 제10조제1항의 유네스코 문화다양성협약은 조약으로 국내 법률 아님",
+   "citing_quote": "① 정부는 유네스코의 「문화적 표현의 다양성 보호와 증진에 관한 협약」 제9조에 따른 국가보고서를 작성하여 위원회의 심의를 거친 후 유네스코에 제출하여야 한다.",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00164": {
+   "name": "총포ㆍ도검ㆍ화약류 등 단속법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "해수욕장법 제22조제8호가 2015 개명 전 총포 단속법 제2조제3항제3호아목(장난감용 꽃불) 인용; 부칙 제6조 의제, 현행 제2조제3항제3호아목 동일",
+   "citing_quote": "「총포ㆍ도검ㆍ화약류 등 단속법」 제2조제3항제3호아목 장난감용 꽃불로 놀이를 하는 행위. 다만, 관리청의 허가를 받은 경우에는 그러하지 아니하다.",
+   "target_quote": "아. 장난감용 꽃불 등으로서 행정안전부령으로 정하는 것",
+   "target_source": "001642"
+  },
+  "N00165": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "지역개발지원법 제16조제7호(인허가 의제)가 2020.12.22 개명 전 '도서개발 촉진법' 제6조ㆍ제7조 인용; 섬 발전 촉진법에 의제조항 없음",
+   "citing_quote": "7. 「도서개발 촉진법」 제6조에 따른 사업계획의 수립, 같은 법 제7조에 따른 사업계획의 확정 8. 「도시개발법」 제3조에 따른 도시개발구역의 지정",
+   "target_quote": "지정섬을 관할하는 시ㆍ도지사는 대통령령으로 정하는 바에 따라 사업계획을 작성하여",
+   "target_source": "000998"
+  },
+  "N00166": {
+   "name": "지역특화발전특구에 대한 규제특례법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "농촌융복합산업법 제32조제5호가 2018.10.16 개명 전 지역특구법 제9조(특구의 지정) 인용; 개명법 부칙 제2조 의제, 현행 대응규정은 제11조(특화특구의 지정)로 조번호 바뀜",
+   "citing_quote": "4. 「물류시설의 개발 및 운영에 관한 법률」 제22조에 따른 물류단지의 지정 5. 「지역특화발전특구에 대한 규제특례법」 제9조에 따른 지역특화발전특구의 지정",
+   "target_quote": "제12조에 따른 지역특화발전특구위원회의 심의ㆍ의결을 거쳐 특화특구를 지정한다",
+   "target_source": "009641"
+  },
+  "N00167": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "환경오염피해구제법 제35조제4항(2025.10.1 개정)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "④ 기후에너지환경부장관은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항에도 불구하고 자발적으로 기탁되는 금품을 환경오염피해 구제 목적에 부합하는 범위에서",
+   "target_quote": "국가 또는 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는",
+   "target_source": "001021"
+  },
+  "N00168": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "노후거점산단법 제9조제3항제2호는 법률 제21738호(2026.6.2) 부칙 제3조<17>이 새 법명으로 개정; 현행본(2026.9.18 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "1. 「국토기본법」 제6조제2항제1호에 따른 국토종합계획 2. 「지방자치분권 및 지역균형발전에 관한 특별법」 제6조에 따른 지방시대 종합계획",
+   "target_quote": "제9조제3항제2호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00169": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "생물자원관법 제18조제1항(2019 개정)이 개명 전 기부금품법 제5조제2항 본문 인용; 의제조항 있음",
+   "citing_quote": "① 생물자원관법인은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 기부금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "다만, 다음 각 호의 어느 하나에 해당하면 이를 접수할 수 있다.",
+   "target_source": "001021"
+  },
+  "N00170": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "세월호피해지원법 제41조제1항이 개명 전 기부금품법 제5조제2항 본문 인용; 의제조항 있음",
+   "citing_quote": "① 4ㆍ16재단은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "출자ㆍ출연하여 설립된 법인ㆍ단체는 자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는",
+   "target_source": "001021"
+  },
+  "N00171": {
+   "name": "이북5도에 관한 특별조치법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "무형유산법 제36조제1항(2024 개정)이 2015.5.18 '이북5도 등에 관한 특별조치법'으로 개명 전 법명 사용; 의제조항 없음, 현행 제5조 도지사 임명 동일",
+   "citing_quote": "① 국가유산청장 및 「이북5도에 관한 특별조치법」 제5조에 따라 임명된 도지사(이하 이 조에서 \"도지사\"라 한다)는 북한지역에서 전승되던 무형유산으로서",
+   "target_quote": "제1항의 도지사는 행정안전부장관의 제청으로 국무총리를 거쳐 대통령이 임명하되 정무직으로 한다",
+   "target_source": "001097"
+  },
+  "N00172": {
+   "name": "환경분쟁 조정법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "공동주택관리법 제20조제11항(2023.10.24 신설, 시행 후행)이 구 환경분쟁 조정법 제4조 환경분쟁조정위원회 인용; 2024.3.19 개명법 부칙 ②는 당시 제4항만 고쳐 신설 제11항 누락 — 부칙 제13조 의제로 '환경분쟁조정피해구제위원회'에 연결",
+   "citing_quote": "제71조에 따른 공동주택관리 분쟁조정위원회나 「환경분쟁 조정법」 제4조에 따른 환경분쟁조정위원회에 조정을 신청할 수 있다. <신설 2023.10.24>",
+   "target_quote": "다른 법령에서 종전의 「환경분쟁 조정법」 또는 그 규정을 인용한 경우",
+   "target_source": "000170"
+  },
+  "N00173": {
+   "name": "잔류성유기오염물질 관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "환경오염시설법 제2조 사목이 2016.1.27 '잔류성오염물질 관리법'으로 개명 전 법명과 용어 '잔류성유기오염물질' 인용; 개명법 부칙 제5조 의제, 현행 제2조제1호 '잔류성오염물질'",
+   "citing_quote": "사. 「잔류성유기오염물질 관리법」 제2조제1호의 잔류성유기오염물질 아. 「토양환경보전법」 제2조제2호의 토양오염물질",
+   "target_quote": "다른 법령에서 종전의 「잔류성유기오염물질 관리법」 또는 그 규정을 인용한 경우",
+   "target_source": "010383"
+  },
+  "N00174": {
+   "name": "잔류성유기오염물질 관리법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "같은 조 자목(배출시설)도 구 법명으로 제2조제2호 인용; 의제조항 있고 현행 제2조제2호 배출시설 정의 존속",
+   "citing_quote": "자. 「잔류성유기오염물질 관리법」 제2조제2호의 배출시설 차. 「토양환경보전법」 제2조제4호의 특정토양오염관리대상시설",
+   "target_quote": "\"배출시설\"이란 잔류성오염물질을 배출하는 시설물ㆍ기계ㆍ기구 그 밖의 물체로서",
+   "target_source": "010383"
+  },
+  "N00175": {
+   "name": "항공법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "국토교통과학기술육성법 제2조제3호가 2016.3.29 항공안전법ㆍ항공사업법ㆍ공항시설법으로 분법ㆍ폐지된 항공법 제2조(정의) 인용; 3개 후속법 부칙에 각 의제조항 있으나 정의가 세 법으로 나뉘어 대응규정 특정 불가",
+   "citing_quote": "「교통안전법」 제2조, 「물류정책기본법」 제2조, 「항공법」 제2조 등에 따른 교통ㆍ물류ㆍ항공 관련 기술 4. 「철도산업발전기본법」 제3조",
+   "target_quote": "다른 법령에서 종전의 「항공법」 또는 그 규정을 인용하고 있는 경우",
+   "target_source": "012524"
+  },
+  "N00176": {
+   "name": "신용정보의 이용 및 보험에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "희귀질환관리법 제13조제4항이 '신용정보의 이용 및 보호에 관한 법률'을 '보험'으로 오기(같은 조 제2항제2호는 정확한 법명); 현행 제35조 존재",
+   "citing_quote": "다만, 명의인이 동의한 경우에는 「금융실명거래 및 비밀보장에 관한 법률」 제4조의2제1항과 「신용정보의 이용 및 보험에 관한 법률」 제35조에도 불구하고 통보하지 아니할 수 있다.",
+   "target_quote": "신용정보회사등은 개인신용정보를 이용하거나 제공한 경우 대통령령으로 정하는 바에 따라",
+   "target_source": "001540"
+  },
+  "N00177": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "문학진흥법 제30조의3제2항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "② 국립문학관 및 공립문학관은 제1항에 따른 기부 또는 기증이 있을 때에는 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00178": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "기업활력법 제2조제9호는 법률 제21738호(2026.6.2) 부칙 제3조⑮가 새 법명으로 개정; 현행본(2026.10.22 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "9. \"지역균형발전\"이란 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제2호에 따라 전국이 개성있게 골고루 잘 사는 사회를 구현하는 일련의 활동으로서",
+   "target_quote": "제2조제9호 및 제31조의3 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00179": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "기업활력법 제31조의3도 같은 부칙 제3조⑮로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제24조에 따라 기업이 지방으로 이전하는 경우, 국가와 지방자치단체는 자금지원 등 행정적ㆍ재정적 지원을 할 수 있다.",
+   "target_quote": "각각 \"「지방자치분권 및 균형성장에 관한 특별법」\"으로 한다",
+   "target_source": "014455"
+  },
+  "N00180": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "북한인권법 제11조제2항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "② 재단은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 사용목적에 부합하는 범위에서 통일부장관의 승인을 받아",
+   "target_quote": "국가 또는 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는",
+   "target_source": "001021"
+  },
+  "N00181": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "서민금융법 제37조제1항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "① 진흥원은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 제24조제1항 각 호의 업무를 위하여",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00182": {
+   "name": "대한민국과 아메리카합중국 간의 상호방위조약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "항공사업법 제58조의 「대한민국과 아메리카합중국 간의 상호방위조약」은 조약으로 국내 법률 아님",
+   "citing_quote": "외국 국적을 가진 항공기(「대한민국과 아메리카합중국 간의 상호방위조약」 제4조에 따라 아메리카합중국정부가 사용하는 항공기와 이에 관련된 항공업무에 종사하는 사람은 제외한다)로 「항공안전법」 제100조제1항",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00183": {
+   "name": "대한민국과 아메리카합중국 간의 상호방위조약",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "항공안전법 제3조제3항의 한미상호방위조약은 조약으로 국내 법률 아님",
+   "citing_quote": "③ 「대한민국과 아메리카합중국 간의 상호방위조약」 제4조에 따라 아메리카합중국이 사용하는 항공기와 이에 관련된 항공업무에 종사하는 사람에 대하여는 제2항을 준용한다.",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00184": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "동물원수족관법 제26조제1항이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "출자ㆍ출연하여 설립된 동물원ㆍ수족관은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 보유동물의 보전ㆍ증식",
+   "target_quote": "국가 또는 지방자치단체 및 그 소속 기관ㆍ공무원과 국가 또는 지방자치단체에서 출자ㆍ출연하여 설립된 법인ㆍ단체는",
+   "target_source": "001021"
+  },
+  "N00185": {
+   "name": "정신보건법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "수중레저법 제21조제3항제1호(2016.12 제정, 2023 개정)가 이미 공포된 정신건강복지법(2017.5.30 시행) 대신 구 정신보건법 제3조제1호 인용; 신법 부칙 제7조 경과조치 목록에는 없고 부칙 제21조 의제로 현행 제3조제1호 정신질환자에 연결",
+   "citing_quote": "「정신보건법」 제3조제1호에 따른 정신질환자로 의심되는 사람으로서 자신 또는 타인의 안전을 해할 위험이 크다고 인정되는 사람[보호자가 동승(同乘)하는 경우에는 제외한다]",
+   "target_quote": "다른 법령에서 종전의 「정신보건법」 또는 그 규정을 인용하고 있는 경우에",
+   "target_source": "000222"
+  },
+  "N00186": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "소규모주택정비법 제33조제3항제7호나목4)는 법률 제21738호(2026.6.2) 부칙 제3조<30>이 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "3) 국가, 지방자치단체 및 토지주택공사등 4) 「지방자치분권 및 지역균형발전에 관한 특별법」 제25조에 따른 공공기관지방이전 및 혁신도시",
+   "target_quote": "제33조제3항제7호나목4) 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00187": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "생활화학제품법 제48조의14제4항(2025.10.1 개정)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음",
+   "citing_quote": "④ 기후에너지환경부장관은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항에도 불구하고 자발적으로 기탁되는 금품을 살생물제품피해 구제 목적에 부합하는 범위에서",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00188": {
+   "name": "국가정보화 기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "기계설비법 제7조제3항이 2020 개명 전 국가정보화 기본법 제6조ㆍ제7조(기본계획ㆍ시행계획) 인용; 지능정보화 기본법 부칙 제8조 의제, 현행 제6조 종합계획ㆍ제7조 실행계획에 대응",
+   "citing_quote": "③ 국토교통부장관은 정보체계를 구축하는 경우 「국가정보화 기본법」 제6조 및 제7조에 따른 국가정보화 기본계획 및 국가정보화 시행계획과 연계되도록 하여야 한다.",
+   "target_quote": "정부는 지능정보사회 정책의 효율적ㆍ체계적 추진을 위하여 지능정보사회 종합계획",
+   "target_source": "000028"
+  },
+  "N00189": {
+   "name": "국가정보화 기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "물산업진흥법 제7조제3항(2025.10.1 개정 때도 미수정)이 구 국가정보화 기본법 제6조ㆍ제7조 인용; 의제조항으로 현행 제6조ㆍ제7조에 대응",
+   "citing_quote": "③ 기후에너지환경부장관은 정보시스템을 구축하는 경우 「국가정보화 기본법」 제6조 및 제7조에 따른 국가정보화 기본계획 및 국가정보화 시행계획과 연계되도록 하여야 한다.",
+   "target_quote": "종합계획에 따라 매년 지능정보사회 실행계획(이하 \"실행계획\"이라 한다)을 수립ㆍ시행하여야 한다",
+   "target_source": "000028"
+  },
+  "N00190": {
+   "name": "저탄소 녹색성장 기본법",
+   "grade": "certain",
+   "class": "renamed_deemed",
+   "note": "대기관리권역법 제11조제2호가 2021 폐지된 저탄소법 제41조 에너지기본계획 인용; 탄소중립기본법 부칙 제10조 의제는 대응규정 있을 때만 작동하나 에너지기본계획 규정 없음",
+   "citing_quote": "1. 「국토의 계획 및 이용에 관한 법률」 제11조에 따른 광역도시계획 2. 「저탄소 녹색성장 기본법」 제41조에 따른 에너지기본계획",
+   "target_quote": "정부는 에너지정책의 기본원칙에 따라 20년을 계획기간으로 하는 에너지기본계획",
+   "target_source": "old_211627"
+  },
+  "N00191": {
+   "name": "화재예방, 소방시설 설치ㆍ유지 및 안전관리에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "교육시설안전법 제10조의2제1항이 2021.11.30 소방시설법(전부개정ㆍ개명)과 화재예방법으로 분법된 구 화재예방ㆍ소방시설법 제2조제1항제1호ㆍ제2호 인용; 소방시설법 부칙 제15조 의제, 현행 소방시설법 제2조제1항제1호ㆍ제2호(소방시설ㆍ소방시설등) 대응",
+   "citing_quote": "① 교육부장관은 소방청장과 협의하여 교육시설에서의 소방시설(「화재예방, 소방시설 설치ㆍ유지 및 안전관리에 관한 법률」 제2조제1항제1호 및 제2호의 소방시설 및 소방시설등을 말한다. 이하 같다)의 설치",
+   "target_quote": "\"소방시설\"이란 소화설비, 경보설비, 피난구조설비, 소화용수설비, 그 밖에 소화활동설비로서",
+   "target_source": "009503"
+  },
+  "N00192": {
+   "name": "국가정보화 기본법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "지능형해상교통정보법 제2조제2호가 개명 전 국가정보화 기본법 제3조제1호 '정보' 인용; 지능정보화 기본법 부칙 제8조 의제, 현행 정의는 제2조제1호로 조번호 바뀜",
+   "citing_quote": "2. \"해상교통정보\"란 해상교통의 관리에 필요한 다음 각 목의 정보로서 「국가정보화 기본법」 제3조제1호에 따른 정보를 말한다.",
+   "target_quote": "\"정보\"란 광(光) 또는 전자적 방식으로 처리되는 부호, 문자, 음성, 음향 및 영상 등으로 표현된",
+   "target_source": "000028"
+  },
+  "N00193": {
+   "name": "대한민국과 미합중국간의 한국노무단의 지위에 관한 협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "주한미군한국인근로자법 제2조제2호의 한국노무단 지위협정은 조약으로 국내 법률 아님",
+   "citing_quote": "2. 「대한민국과 미합중국간의 한국노무단의 지위에 관한 협정」 제1조에 따른 고용원 제2조(정의) 이 법에서 \"주한미군 소속 한국인 근로자\"란",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00194": {
+   "name": "내수면어업개발촉진법",
+   "grade": "excluded",
+   "class": "intentional_old_version",
+   "note": "가두리양식손실보상법 제3조는 '법률 제2835호 「내수면어업개발촉진법」'으로 공포번호까지 특정해 과거 면허를 받은 사람을 대상으로 하는 의도된 구법 인용; 오류 아님",
+   "citing_quote": "이 법에 따른 보상대상자는 가두리양식어업을 하기 위하여 법률 제2835호 「내수면어업개발촉진법」 제7조제1항제1호의 양식어업에 관한 면허를 받은 자로서",
+   "target_quote": "공유수면 또는 개발지역으로 지정된 사유수면에서 일정한 수면을 구획 기타 시설을 하여 수산동식물을 양식하는 어업",
+   "target_source": "old_1426"
+  },
+  "N00195": {
+   "name": "도서개발 촉진법",
+   "grade": "certain",
+   "class": "renamed_no_deeming",
+   "note": "역사문화권법 제17조제6호(인허가 의제)가 2020.12.22 개명 전 '도서개발 촉진법' 제6조ㆍ제7조 인용; 섬 발전 촉진법에 의제조항 없음",
+   "citing_quote": "6. 「도서개발 촉진법」 제6조에 따른 사업계획의 수립 및 같은 법 제7조에 따른 사업계획의 확정 7. 「도시개발법」 제3조에 따른 도시개발구역의 지정",
+   "target_quote": "지정섬을 관할하는 시ㆍ도지사는 대통령령으로 정하는 바에 따라 사업계획을 작성하여",
+   "target_source": "000998"
+  },
+  "N00196": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "생활물류법 제29조제2항제2호는 법률 제21738호(2026.6.2) 부칙 제3조<34>가 새 법명으로 개정; 현행본(2026.6.3 시행, 그 전 공포) 반영 누락(시행일 역전)",
+   "citing_quote": "2. 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조에 따른 성장촉진지역, 특수상황지역 및 농산어촌에서 시행되는 사업으로서 지역 간 생활물류시설의 불균형을",
+   "target_quote": "제29조제2항제2호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00197": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "탄소중립기본법 제2조제9호는 수소법 개정법률 제21467호(2026.3.17 공포·9.18 시행) 부칙 ⑥이 '재생에너지 개발ㆍ이용ㆍ보급 촉진법'ㆍ수소법 인용으로 교체(연혁본 확인); 코퍼스 현행본(제21122호, 2026.5.12 시행)이 이후 시행 버전보다 오래됨",
+   "citing_quote": "9. \"신ㆍ재생에너지\"란 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제1호 및 제2호에 따른 신에너지 및 재생에너지를 말한다.",
+   "target_quote": "\"신ㆍ재생에너지\"란 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제2호에 따른 재생에너지와",
+   "target_source": "old_284347"
+  },
+  "N00198": {
+   "name": "근로자직업능력 개발법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "국가첨단전략산업법 제38조제3항이 2021 '국민 평생 직업능력 개발법'으로 개명 전 법명 사용; 개명법 부칙 제3조 의제, 현행 제38조 훈련기준 동일",
+   "citing_quote": "「근로자직업능력 개발법」 제38조에 따른 훈련기준에 따라 실시되는 훈련과정으로 같은 법 제19조제1항 또는 제24조제1항에 따라 인정받은 경우 훈련비용의 지원 등에 있어서",
+   "target_quote": "훈련의 대상이 되는 직종별로 훈련의 목표, 교과 내용 및 시설ㆍ장비와 교사 등에 관한 훈련기준을 정할 수 있다",
+   "target_source": "000117"
+  },
+  "N00199": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "전북특별자치도법 제103조제1항은 법률 제21738호(2026.6.2) 부칙 제3조<45>가 새 법명으로 개정; 현행본(2026.11.13 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "① 「지방자치분권 및 지역균형발전에 관한 특별법」 제45조제2항에도 불구하고 도지사는 관할 시장ㆍ군수의 의견을 들어 둘 이상의 시ㆍ군의 통합을",
+   "target_quote": "제103조제1항ㆍ제2항 및 제116조 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00200": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "같은 조 제2항도 같은 부칙 제3조<45>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "② 「지방자치분권 및 지역균형발전에 관한 특별법」 제54조에서 대통령령으로 정하도록 한 사항은 도조례로 정할 수 있다. 제103조(통합 지방자치단체 특례)",
+   "target_quote": "전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법 일부를 다음과 같이 개정한다.",
+   "target_source": "014455"
+  },
+  "N00201": {
+   "name": "문화재보호법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "농촌공간재구조화법 제31조제11호(인허가 의제)가 2023.8.8 '문화유산의 보존 및 활용에 관한 법률'로 개명 전 문화재보호법 제35조제1항제1ㆍ2ㆍ4호 허가 인용; 부칙 제10조 의제(공포 후 미시행 법령 포함), 현행 제35조 허가사항 존속",
+   "citing_quote": "11. 「문화재보호법」 제35조제1항제1호ㆍ제2호ㆍ제4호에 따른 허가 및 같은 법 제66조 단서에 따른 국유지 사용허가 12. 「사도법」 제4조에 따른 사도(私道)의 개설허가",
+   "target_quote": "다른 법령(이 법 시행 전에 공포되었으나 시행일이 도래하지 아니한 법령을 포함한다)에서 종전의 「문화재보호법」",
+   "target_source": "001607"
+  },
+  "N00202": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "농촌공간재구조화법 제42조제2항은 법률 제21738호(2026.6.2) 부칙 제3조<20>이 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제12호에 따른 인구감소지역을 우선 지원한다. <개정 2023.6.9> 제42조(농촌공간 재구조화 및 재생 사업에 대한 지원)",
+   "target_quote": "제42조제2항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00203": {
+   "name": "저출산ㆍ고령사회기본법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "지방자치분권균형성장법 제6조제4항은 인구전략기본법(법률 제21777호, 2026.6.9 공포·9.10 시행) 부칙 ⑧이 '「인구전략기본법」 제32조에 따른 인구전략 기본계획'으로 개정(연혁본 확인); 코퍼스본(2026.6.2 시행)이 이후 시행 버전보다 오래됨",
+   "citing_quote": "「국토기본법」 제6조에 따른 국토계획, 「저출산ㆍ고령사회기본법」 제20조에 따른 저출산ㆍ고령사회기본계획 및 「기후위기 대응을 위한 탄소중립ㆍ녹색성장 기본법」",
+   "target_quote": "「국토기본법」 제6조에 따른 국토계획, 「인구전략기본법」 제32조에 따른 인구전략 기본계획",
+   "target_source": "old_286737"
+  },
+  "N00204": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "미술진흥법 제28조제1항(2023.7.25 제정)이 개명 전 기부금품법 제5조제2항 인용; 의제조항 있음(제정 당시 이미 구법명이었으나 2024.3 개명 전이라 정확했던 인용)",
+   "citing_quote": "① 미술진흥 전담기관은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 각 호 외의 부분 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00205": {
+   "name": "파리협정",
+   "grade": "excluded",
+   "class": "not_an_act",
+   "note": "개도국산림지원법 제1조의 「파리협정」은 조약으로 국내 법률 아님",
+   "citing_quote": "제1조(목적) 이 법은 「파리협정」 제5조에서 장려하는 개발도상국에서의 산림전용과 산림황폐화 방지를 통한 온실가스 배출 감축 관련 활동, 산림 보전,",
+   "target_quote": "",
+   "target_source": ""
+  },
+  "N00206": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도심융합특구법 제7조제5항은 법률 제21738호(2026.6.2) 부칙 제3조<25>가 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "이를 「지방자치분권 및 지역균형발전에 관한 특별법」 제62조에 따른 지방시대위원회에 보고하여야 한다.",
+   "target_quote": "제7조제5항 및 제24조제2항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00207": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "도심융합특구법 제24조제2항도 같은 부칙 제3조<25>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "② 국가와 지방자치단체는 효과적인 도심융합특구의 조성 및 지원을 위하여 「지방자치분권 및 지역균형발전에 관한 특별법」 제31조에 따른 지역발전투자협약을 체결할 수 있다.",
+   "target_quote": "도심융합특구 조성 및 육성에 관한 특별법 일부를 다음과 같이 개정한다.",
+   "target_source": "014455"
+  },
+  "N00208": {
+   "name": "입양특례법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "보호출산법 제13조제1항이 2025.7.19 '국내입양에 관한 특별법'으로 전부개정ㆍ개명된 입양특례법 제11조제1항(입양 허가) 인용; 신법 부칙 제19조 의제, 대응규정은 제21조(가정법원의 입양허가)로 조번호 바뀜(현행 제11조는 시행계획)",
+   "citing_quote": "「입양특례법」 제11조제1항에 따른 허가 전까지 신청을 철회할 수 있다. 제9조의 신청인이 제9조에 따른 신청을 철회한 경우",
+   "target_quote": "다른 법령에서 「입양특례법」 또는 그 규정을 인용한 경우에",
+   "target_source": "001171"
+  },
+  "N00209": {
+   "name": "입양특례법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "보호출산법 제13조제2항이 구 입양특례법 제16조(입양의 취소) 인용; 부칙 제19조 의제, 대응규정은 제28조(입양의 취소)이고 현행 제16조는 입양 동의라 번호 불일치",
+   "citing_quote": "② 「입양특례법」 제16조에 따른 입양 취소 판결이 확정된 때에는 제1항에 따른 철회가 이루어진 것으로 본다. 다만, 생부의 입양 취소 청구에 따른 판결이",
+   "target_quote": "입양의 사실을 안 날부터 6개월 이내에 가정법원에 입양의 취소를 청구할 수 있다",
+   "target_source": "001171"
+  },
+  "N00210": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "노후계획도시법 제21조제2항은 법률 제21738호(2026.6.2) 부칙 제3조<18>이 새 법명으로 개정; 현행본(2026.8.4 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제74조에 따른 지역균형발전특별회계, 「도시 및 주거환경정비법」 제126조에 따른 도시ㆍ주거환경정비기금",
+   "target_quote": "제21조제2항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00211": {
+   "name": "벤처기업육성에 관한 특별조치법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "그린바이오법 제12조가 2024 '벤처기업육성에 관한 특별법'으로 개명 전 특별조치법 제2조제1항 인용; 개명법 부칙 의제, 현행 제2조제1항 벤처기업 정의 동일",
+   "citing_quote": "그린바이오산업 관련 벤처기업(「벤처기업육성에 관한 특별조치법」 제2조제1항의 벤처기업을 말한다)에 대하여 다음 각 호의 지원을 할 수 있다.",
+   "target_quote": "다른 법령에서 종전의 「벤처기업육성에 관한 특별조치법」의 규정을 인용한 경우에는",
+   "target_source": "001471"
+  },
+  "N00212": {
+   "name": "해사안전법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "자율운항선박법 제2조제3항(2024.1.2 제정)이 2023.7.25 해사안전기본법ㆍ해상교통안전법으로 분법(2024.1.26 시행)된 해사안전법 제2조 정의 인용; 두 후속법 부칙에 의제 있으나 정의가 양 법으로 나뉘어 대응규정 특정 불명확(제정 시점상 의제 적용 여부도 논란)",
+   "citing_quote": "「선박안전법」 제2조, 「해사안전법」 제2조 및 「지능형 해상교통정보서비스의 제공 및 이용 활성화에 관한 법률」 제2조 등 관련 법령에서 정하는 용어의 예에 따른다.",
+   "target_quote": "다른 법령에서 종전의 「해사안전법」 또는 그 법의 규정을 인용하고 있는 경우",
+   "target_source": "014483"
+  },
+  "N00213": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "미래차부품법 제26조제2항은 법률 제21738호(2026.6.2) 부칙 제3조<27>이 새 법명으로 개정; 현행본(2026.7.1 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제24조에 따른 재정적 지원의 요건을 달리 정할 수 있다.",
+   "target_quote": "제26조제2항 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00214": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "우주항공청법 제17조제5항(2026.3.31 개정)이 2024 개명 전 기부금품법 제5조제3항제2호(행정안전부 기부심사위원회) 인용; 개명법 부칙 의제, 현행 제5조제3항 기부심사위원회 존속",
+   "citing_quote": "⑤ 우주항공청장은 제2항제5호에 따른 기부금품의 접수 여부에 대하여 「기부금품의 모집 및 사용에 관한 법률」 제5조제3항제2호에 따라 행정안전부에 설치된 기부심사위원회의 심사를 거쳐야 한다.",
+   "target_quote": "기부심사위원회(이하 이 조에서 \"위원회\"라 한다)를 구성ㆍ운영할 수 있다",
+   "target_source": "001021"
+  },
+  "N00215": {
+   "name": "철도의 건설 및 유지관리에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "철도지하화법 제14조제4항(2024.1.30 제정)이 '철도의 건설 및 철도시설 유지관리에 관한 법률'을 '철도시설'을 뺀 존재한 적 없는 법명으로 오기; 현행 제2조제6호 철도시설 정의 존재",
+   "citing_quote": "④ 철도지하화사업으로 조성 또는 설치되는 「철도의 건설 및 유지관리에 관한 법률」 제2조제6호의 철도시설은 준공과 동시에 국가에 귀속된다.",
+   "target_quote": "6. \"철도시설\"이란 다음 각 목의 어느 하나에 해당하는 시설(부지를 포함한다)을 말한다.",
+   "target_source": "009847"
+  },
+  "N00216": {
+   "name": "문화유산 보존 및 활용에 관한 법률",
+   "grade": "certain",
+   "class": "typo_or_variant",
+   "note": "국가유산영향진단법 제3조제3호가 '문화유산의 보존 및 활용에 관한 법률'에서 '의'를 빠뜨린 법명 오기(다음 호 제4호는 정확한 법명); 현행 제2조제7항 역사문화환경 정의 존재",
+   "citing_quote": "3. \"역사문화환경\"이란 「문화유산 보존 및 활용에 관한 법률」 제2조제7항 및 「자연유산의 보존 및 활용에 관한 법률」 제2조제8호에 따른 역사문화환경을 말한다.",
+   "target_quote": "이 법에서 \"역사문화환경\"이란 문화유산 주변의 자연경관이나 역사적ㆍ문화적인 가치가 뛰어난 공간으로서",
+   "target_source": "001607"
+  },
+  "N00217": {
+   "name": "기부금품의 모집 및 사용에 관한 법률",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "이태원참사특별법 제72조제1항(2026.9.15 개정본)이 개명 전 기부금품법 제5조제2항 본문 인용; 개명법 부칙 의제, 현행 제5조제2항 동일",
+   "citing_quote": "① 제71조에 따른 재단은 「기부금품의 모집 및 사용에 관한 법률」 제5조제2항 본문에도 불구하고 자발적으로 기탁되는 금품을 사업목적에 부합하는 범위에서 접수할 수 있다.",
+   "target_quote": "자발적으로 기탁하는 금품이라도 법령에 다른 규정이 있는 경우 외에는 이를 접수할 수 없다",
+   "target_source": "001021"
+  },
+  "N00218": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "부산해양수도이전기관법 제2조제1호는 법률 제21738호(2026.6.2) 부칙 제3조<29>가 새 법명으로 개정; 코퍼스본(2025.12.4 시행)이 이후 버전보다 오래됨",
+   "citing_quote": "1. \"공공기관\"이란 「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제14호의 기관을 말한다. 2. \"이전기관\"이란 공공기관 중",
+   "target_quote": "제2조제1호 중 \"「지방자치분권 및 지역균형발전에 관한 특별법」\"을",
+   "target_source": "014455"
+  },
+  "N00219": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "반도체특별법 제11조제5항 후단은 법률 제21738호(2026.6.2) 부칙 제3조<28>이 새 법명으로 개정; 현행본(2026.9.18 시행) 반영 누락(시행일 역전)",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제2조제13호에 따른 기회발전특구 및 「연구개발특구의 육성에 관한 특별법」 제2조제1호에 따른 연구개발특구와 중복하여",
+   "target_quote": "제11조제5항 각 호 외의 부분 후단, 제15조제3항 및 제40조제2호 중",
+   "target_source": "014455"
+  },
+  "N00220": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "반도체특별법 제15조제3항도 같은 부칙 제3조<28>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "「지방자치분권 및 지역균형발전에 관한 특별법」 제86조 등 관련 법령에서 정하는 바에 따라 보조금의 지급 등 필요한 지원을 할 수 있다.",
+   "target_quote": "법률 제21337호 반도체산업 경쟁력 강화 및 지원에 관한 특별법 일부를 다음과 같이 개정한다.",
+   "target_source": "014455"
+  },
+  "N00221": {
+   "name": "지방자치분권 및 지역균형발전에 관한 특별법",
+   "grade": "excluded",
+   "class": "already_amended",
+   "note": "반도체특별법 제40조제2호도 같은 부칙 제3조<28>로 개정 완료; 현행본 반영 누락",
+   "citing_quote": "2. 「지방자치분권 및 지역균형발전에 관한 특별법」 제74조에 따른 지역균형발전특별회계 3. 그 밖에 대통령령으로 정하는 특별회계",
+   "target_quote": "제11조제5항 각 호 외의 부분 후단, 제15조제3항 및 제40조제2호 중",
+   "target_source": "014455"
+  },
+  "N00222": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "전남광주통합특별시법(2026.3.5 제정) 제227조제1항 후단이 2026.3.17 공포·9.18 시행으로 '재생에너지 개발ㆍ이용ㆍ보급 촉진법'으로 개명된 신재생에너지법 제7조(사전협의) 인용; 이후 2026.9.8ㆍ10.13 개정본도 미수정, 개명법 부칙 제26조 의제로 현행 제7조에 연결",
+   "citing_quote": "이 경우 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제7조에 따라 미리 기후에너지환경부장관과 협의하여야 한다.",
+   "target_quote": "재생에너지 기술개발 및 이용ㆍ보급에 관한 계획을 수립ㆍ시행하려면 대통령령으로 정하는 바에 따라 미리 기후에너지환경부장관과 협의하여야 한다",
+   "target_source": "000299"
+  },
+  "N00223": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "통합특별시법 제229조제1항이 개명 전 신재생에너지법 제2조제2호 재생에너지 인용(같은 조 제2항은 '신에너지 및 재생에너지'를 그대로 사용 — 신에너지 개념은 개명법에서 삭제); 부칙 제26조 의제, 현행 제2조제2호 재생에너지 정의 존속",
+   "citing_quote": "기후에너지환경부장관의 권한(「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제2호에 따른 재생에너지 중 2만킬로와트 이하인 태양광 및 풍력의 발전사업에 관한 것에 한정한다)은",
+   "target_quote": "\"재생에너지\"란 햇빛ㆍ물ㆍ지열(地熱)ㆍ강수(降水)ㆍ생물유기체 등을 포함하는",
+   "target_source": "000299"
+  },
+  "N00224": {
+   "name": "신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "grade": "probable",
+   "class": "renamed_deemed",
+   "note": "통합특별시법 제233조제1항(수상태양광)이 개명 전 신재생에너지법 제2조제2호 재생에너지 인용; 부칙 제26조 의제, 현행 제2조제2호 동일",
+   "citing_quote": "① 국가는 통합특별시 관할구역 내에서 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제2호에 따른 재생에너지 중 수상태양광의 기술개발 및 이용ㆍ보급을 장려하고",
+   "target_quote": "다른 법령에서 종전의 「신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법」 또는 그 규정을 인용한 경우",
+   "target_source": "000299"
+  }
+ }
+}

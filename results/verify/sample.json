@@ -1,0 +1,3429 @@
+{
+  "seed": 20261210,
+  "as_of": "2026-12-10",
+  "population_articles": 41468,
+  "selection": "현행 법률을 API 색인 순으로, 본칙 조문을 API 순으로 순회. 시행 중이고 「법령명」 제N조 또는 내부 제N조 인용을 포함한 조문으로 모집단을 구성하고 random.seed(20261210) 뒤 random.sample로 60개를 비복원 추출.",
+  "counting_unit": "명백한 오류가 있는 인용 한 곳을 한 건으로 계산. 같은 인용에서 복수 문제가 겹치면 한 건으로 기록.",
+  "articles": [
+    {
+      "sample_no": 1,
+      "citing_id": "001707",
+      "citing_title": "출입국관리법",
+      "citing_art": "제80조",
+      "article_quote": "항에 따른 조사를 하기 위하여 필요하면 제1항이나 제2항에 따른 신고ㆍ등록 또는 신청을 한 자나 그 밖의 관계인을 출석하게 하여 질문을 하거나 문서 및 그 밖의 자료를 제출할 것을 요구할 수 있다.",
+      "references": [
+        {
+          "reference": "제19조",
+          "target_id": "001707",
+          "target_provision": "제19조",
+          "status": "current",
+          "evidence": "외국인 고용 신고"
+        },
+        {
+          "reference": "제31조",
+          "target_id": "001707",
+          "target_provision": "제31조",
+          "status": "current",
+          "evidence": "외국인등록"
+        },
+        {
+          "reference": "제35조",
+          "target_id": "001707",
+          "target_provision": "제35조",
+          "status": "current",
+          "evidence": "등록사항 변경신고"
+        },
+        {
+          "reference": "제36조",
+          "target_id": "001707",
+          "target_provision": "제36조",
+          "status": "current",
+          "evidence": "체류지 변경신고"
+        },
+        {
+          "reference": "제9조",
+          "target_id": "001707",
+          "target_provision": "제9조",
+          "status": "current",
+          "evidence": "사증발급인정서"
+        },
+        {
+          "reference": "제20조",
+          "target_id": "001707",
+          "target_provision": "제20조",
+          "status": "current",
+          "evidence": "체류자격 외 활동허가"
+        },
+        {
+          "reference": "제21조",
+          "target_id": "001707",
+          "target_provision": "제21조",
+          "status": "current",
+          "evidence": "근무처 변경ㆍ추가 허가"
+        },
+        {
+          "reference": "제24조",
+          "target_id": "001707",
+          "target_provision": "제24조",
+          "status": "current",
+          "evidence": "체류자격 변경허가"
+        },
+        {
+          "reference": "제25조",
+          "target_id": "001707",
+          "target_provision": "제25조",
+          "status": "current",
+          "evidence": "체류기간 연장허가"
+        },
+        {
+          "reference": "제23조",
+          "target_id": "001707",
+          "target_provision": "제23조",
+          "status": "current",
+          "evidence": "체류자격 부여"
+        },
+        {
+          "reference": "제1항이나 제2항",
+          "target_id": "001707",
+          "target_provision": "제80조제1항ㆍ제2항",
+          "status": "current",
+          "evidence": "조사의 사유와 대상"
+        }
+      ],
+      "note": "사실조사 대상 신고ㆍ등록과 허가의 근거 조문이 각각 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 2,
+      "citing_id": "011724",
+      "citing_title": "새만금사업 추진 및 지원에 관한 특별법",
+      "citing_art": "제11조의2",
+      "article_quote": "기관의 장과 협의한 후 새만금위원회의 심의를 받아야 하며, 통합계획 중 「환경영향평가법」 제2조제1호에 따른 전략환경영향평가의 대상이 되는 사항이 포함되어 있는 경우에는 같은 법 제50조에 따른다.",
+      "references": [
+        {
+          "reference": "제9조",
+          "target_id": "011724",
+          "target_provision": "제9조",
+          "status": "current",
+          "evidence": "용도별 개발기본계획 승인"
+        },
+        {
+          "reference": "제11조",
+          "target_id": "011724",
+          "target_provision": "제11조",
+          "status": "current",
+          "evidence": "용도별 개발실시계획 승인"
+        },
+        {
+          "reference": "제9조제1항",
+          "target_id": "011724",
+          "target_provision": "제9조제1항",
+          "status": "current",
+          "evidence": "개발계획 기재 사항"
+        },
+        {
+          "reference": "제11조제2항",
+          "target_id": "011724",
+          "target_provision": "제11조제2항",
+          "status": "current",
+          "evidence": "실시계획 기재 사항"
+        },
+        {
+          "reference": "제4조",
+          "target_id": "011724",
+          "target_provision": "제4조",
+          "status": "current",
+          "evidence": "다른 계획과의 관계"
+        },
+        {
+          "reference": "제14조",
+          "target_id": "011724",
+          "target_provision": "제14조",
+          "status": "current",
+          "evidence": "매립목적 변경ㆍ매립권리의 실시계획 특례"
+        },
+        {
+          "reference": "제17조",
+          "target_id": "011724",
+          "target_provision": "제17조",
+          "status": "current",
+          "evidence": "실시계획 승인에 따른 인ㆍ허가 의제"
+        },
+        {
+          "reference": "제18조",
+          "target_id": "011724",
+          "target_provision": "제18조",
+          "status": "current",
+          "evidence": "실시계획 고시와 토지 수용ㆍ사용"
+        },
+        {
+          "reference": "제20조",
+          "target_id": "011724",
+          "target_provision": "제20조",
+          "status": "current",
+          "evidence": "준공검사"
+        },
+        {
+          "reference": "제22조",
+          "target_id": "011724",
+          "target_provision": "제22조",
+          "status": "current",
+          "evidence": "조성토지 공급"
+        },
+        {
+          "reference": "제25조",
+          "target_id": "011724",
+          "target_provision": "제25조",
+          "status": "current",
+          "evidence": "공공시설 귀속과 실시계획승인서"
+        },
+        {
+          "reference": "제36조의4",
+          "target_id": "011724",
+          "target_provision": "제36조의4",
+          "status": "current",
+          "evidence": "제3항이 실시계획 승인 전 공사의 매립면허권 현물출자를 규정"
+        },
+        {
+          "reference": "제47조",
+          "target_id": "011724",
+          "target_provision": "제47조",
+          "status": "current",
+          "evidence": "실시계획의 체육시설 기준"
+        },
+        {
+          "reference": "「환경영향평가법」 제2조제1호",
+          "target_id": "002016",
+          "target_provision": "제2조제1호",
+          "status": "current",
+          "evidence": "전략환경영향평가 정의"
+        },
+        {
+          "reference": "같은 법 제50조",
+          "target_id": "002016",
+          "target_provision": "제50조",
+          "status": "current",
+          "evidence": "개발계획ㆍ사업계획 통합 환경평가 특례"
+        }
+      ],
+      "note": "실시계획의 효과와 절차를 통합계획에 준용한다. 자본금 조문의 제3항도 실시계획 승인 시점을 직접 사용한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 3,
+      "citing_id": "010162",
+      "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+      "citing_art": "제426조의2",
+      "article_quote": "정기관의 장의 권한은 도지사의 권한으로 한다.\n② 「부동산 거래신고 등에 관한 법률」 제10조제1항 각 호 외의 부분 및 같은 조 제3항에서 대통령령으로 정하도록 한 사항은 도조례로 정할 수 있다.",
+      "references": [
+        {
+          "reference": "「부동산 거래신고 등에 관한 법률」 제10조제1항부터 제3항까지 및 제6항",
+          "target_id": "012480",
+          "target_provision": "제10조제1항ㆍ제2항ㆍ제3항ㆍ제6항",
+          "status": "current",
+          "evidence": "토지거래허가구역의 지정, 심의, 공고, 해제ㆍ축소"
+        },
+        {
+          "reference": "「부동산 거래신고 등에 관한 법률」 제10조제1항 각 호 외의 부분",
+          "target_id": "012480",
+          "target_provision": "제10조제1항 본문",
+          "status": "current",
+          "evidence": "대통령령에 위임된 허가구역과 지정 사항"
+        },
+        {
+          "reference": "같은 조 제3항",
+          "target_id": "012480",
+          "target_provision": "제10조제3항",
+          "status": "current",
+          "evidence": "공고 내용의 대통령령 위임"
+        }
+      ],
+      "note": "도지사 권한과 도조례 위임이 각각 존재하는 항을 가리킨다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 4,
+      "citing_id": "001732",
+      "citing_title": "전파법",
+      "citing_art": "제18조의9",
+      "article_quote": " 경우 이해관계자 또는 전문가 등을 정책협의회의 회의에 출석시켜 의견을 들을 수 있다.\n④ 제1항부터 제3항까지에서 규정한 사항 외에 정책협의회의 구성 및 운영에 필요한 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제18조의6제3항 및 제4항",
+          "target_id": "001732",
+          "target_provision": "제18조의6제3항ㆍ제4항",
+          "status": "current",
+          "evidence": "이용계획서 적정성 평가와 정책협의회 협의ㆍ조정"
+        },
+        {
+          "reference": "제1항부터 제3항까지",
+          "target_id": "001732",
+          "target_provision": "제18조의9제1항ㆍ제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "정책협의회 설치ㆍ구성ㆍ회의"
+        }
+      ],
+      "note": "공공용 주파수 평가와 협의회의 근거 및 내부 범위가 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 5,
+      "citing_id": "001532",
+      "citing_title": "보험업법",
+      "citing_art": "제180조",
+      "article_quote": "(「민법」의 준용) 보험협회, 보험요율 산출기관 및 제178조에 따른 보험 관계 단체에 관하여는 이 법 또는 이 법에 따른 명령에 특별한 규정이 없으면 「민법」 중 사단법인에 관한 규정을 준용한다.",
+      "references": [
+        {
+          "reference": "제178조",
+          "target_id": "001532",
+          "target_provision": "제178조",
+          "status": "current",
+          "evidence": "그 밖의 보험 관계 단체와 그 법인격"
+        },
+        {
+          "reference": "「민법」 중 사단법인에 관한 규정",
+          "target_id": "001706",
+          "target_provision": "사단법인 규정",
+          "status": "current",
+          "evidence": "제32조ㆍ제40조ㆍ제68조에서 설립ㆍ정관ㆍ총회 규정 확인"
+        }
+      ],
+      "note": "보험 관계 단체의 근거와 민법의 사단법인 준용 대상이 확인된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 6,
+      "citing_id": "000130",
+      "citing_title": "남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률",
+      "citing_art": "제27조",
+      "article_quote": "⑤ 노동위원회는 차별적 처우등 시정사무에 관한 전문적인 조사ㆍ연구업무를 수행하기 위하여 전문위원을 둘 수 있다. 이 경우 전문위원의 수ㆍ자격 및 보수 등에 관하여 필요한 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제26조",
+          "target_id": "000130",
+          "target_provision": "제26조",
+          "status": "current",
+          "evidence": "차별적 처우 등의 시정신청"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "000130",
+          "target_provision": "제27조제1항",
+          "status": "current",
+          "evidence": "조사와 당사자 심문"
+        },
+        {
+          "reference": "제1항 및 제2항",
+          "target_id": "000130",
+          "target_provision": "제27조제1항ㆍ제2항",
+          "status": "current",
+          "evidence": "당사자 심문과 증인 질문"
+        },
+        {
+          "reference": "제1항부터 제3항까지",
+          "target_id": "000130",
+          "target_provision": "제27조제1항ㆍ제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "조사ㆍ심문 및 증거 제출 기회"
+        }
+      ],
+      "note": "시정신청 이후의 조사ㆍ심문 절차와 같은 조 내 연결이 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 7,
+      "citing_id": "014071",
+      "citing_title": "인신매매등방지 및 피해자보호 등에 관한 법률",
+      "citing_art": "제36조",
+      "article_quote": " 이행하지 아니한 경우\n5. 그 밖에 대통령령으로 정하는 사유에 해당하는 경우\n② 제1항에 따른 지정 취소 또는 업무 정지의 기준은 그 처분의 사유와 위반의 정도 등을 고려하여 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제33조제2항",
+          "target_id": "014071",
+          "target_provision": "제33조제2항",
+          "status": "current",
+          "evidence": "민간 지원시설 지정"
+        },
+        {
+          "reference": "제1호",
+          "target_id": "014071",
+          "target_provision": "제36조제1항제1호",
+          "status": "current",
+          "evidence": "거짓 등 부정 지정에 대한 필요적 취소"
+        },
+        {
+          "reference": "제33조제6항",
+          "target_id": "014071",
+          "target_provision": "제33조제6항",
+          "status": "current",
+          "evidence": "지정 기준 위임"
+        },
+        {
+          "reference": "제39조",
+          "target_id": "014071",
+          "target_provision": "제39조",
+          "status": "current",
+          "evidence": "영리목적 운영 금지"
+        },
+        {
+          "reference": "제45조제3항",
+          "target_id": "014071",
+          "target_provision": "제45조제3항",
+          "status": "current",
+          "evidence": "운영기준 미달 시 시정조치 명령"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "014071",
+          "target_provision": "제36조제1항",
+          "status": "current",
+          "evidence": "지정 취소ㆍ업무 정지"
+        }
+      ],
+      "note": "지원시설 지정, 영리 운영 금지, 시정명령이 각각 해당 취소ㆍ정지 사유에 대응한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 8,
+      "citing_id": "009511",
+      "citing_title": "선박 및 해상구조물에 대한 위해행위의 처벌 등에 관한 법률",
+      "citing_art": "제11조",
+      "article_quote": "제11조(미수범) 제5조제1항ㆍ제2항(폭행은 제외한다), 제6조제1항 및 제7조부터 제10조까지에 규정된 죄의 미수범은 처벌한다.",
+      "references": [
+        {
+          "reference": "제5조제1항ㆍ제2항(폭행은 제외한다)",
+          "target_id": "009511",
+          "target_provision": "제5조제1항ㆍ제2항",
+          "status": "current",
+          "evidence": "살인과 상해ㆍ폭행ㆍ협박 중 폭행 제외"
+        },
+        {
+          "reference": "제6조제1항",
+          "target_id": "009511",
+          "target_provision": "제6조제1항",
+          "status": "current",
+          "evidence": "선박 납치"
+        },
+        {
+          "reference": "제7조부터 제10조까지",
+          "target_id": "009511",
+          "target_provision": "제7조ㆍ제8조ㆍ제9조ㆍ제10조",
+          "status": "current",
+          "evidence": "해당 본죄 규정 4개 존재"
+        }
+      ],
+      "note": "미수범 처벌의 대상이 되는 각 본죄가 현행 본칙에 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 9,
+      "citing_id": "001463",
+      "citing_title": "산업집적활성화 및 공장설립에 관한 법률",
+      "citing_art": "제41조",
+      "article_quote": "수 있다.\n② 관리기관은 제1항에 따라 산업용지의 전부 또는 일부를 환수하기 전에 입주기업체 또는 지원기관에 입주계약에 의한 용도에 사용하도록 대통령령으로 정하는 바에 따라 시정명령을 하여야 한다.",
+      "references": [
+        {
+          "reference": "제39조제5항 본문",
+          "target_id": "001463",
+          "target_provision": "제39조제5항 본문",
+          "status": "current",
+          "evidence": "산업용지 취득가액에 이자 및 비용을 합산하는 가격 기준"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001463",
+          "target_provision": "제41조제1항",
+          "status": "current",
+          "evidence": "산업용지 환수"
+        }
+      ],
+      "note": "제39조의 가격 기준과 같은 조 제1항의 환수 권한이 시정명령 절차에 이어진다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 10,
+      "citing_id": "011329",
+      "citing_title": "국제과학비즈니스벨트 조성 및 지원에 관한 특별법",
+      "citing_art": "제30조",
+      "article_quote": " 「파견근로자 보호 등에 관한 법률」 제5조 및 제6조에도 불구하고 위원회의 심의ㆍ의결을 거친 전문업종에 한하여 근로자파견대상업무를 확대하거나 파견기간을 연장할 수 있다. <개정 2019.4.30>",
+      "references": [
+        {
+          "reference": "「국가유공자 등 예우 및 지원에 관한 법률」 제33조의2",
+          "target_id": "001713",
+          "target_provision": "제33조의2",
+          "status": "current",
+          "evidence": "기업체 등의 우선고용 의무"
+        },
+        {
+          "reference": "「5ㆍ18민주유공자예우 및 단체설립에 관한 법률」 제24조의2",
+          "target_id": "009289",
+          "target_provision": "제24조의2",
+          "status": "current",
+          "evidence": "기업체 등의 우선고용의무"
+        },
+        {
+          "reference": "「특수임무수행자 지원 및 단체설립에 관한 법률」 제21조",
+          "target_id": "009631",
+          "target_provision": "제21조",
+          "status": "old_title",
+          "evidence": "2011년 법률 제11029호로 제명이 바뀌었다. 현행 제21조는 국가기관 채용, 기업체 우선고용은 제21조의3이다."
+        },
+        {
+          "reference": "「장애인고용촉진 및 직업재활법」 제28조",
+          "target_id": "001763",
+          "target_provision": "제28조",
+          "status": "current",
+          "evidence": "장애인 의무고용"
+        },
+        {
+          "reference": "「고용상 연령차별금지 및 고령자고용촉진에 관한 법률」 제12조",
+          "target_id": "000121",
+          "target_provision": "제12조",
+          "status": "current",
+          "evidence": "고령자 고용 노력 의무"
+        },
+        {
+          "reference": "「근로기준법」 제55조",
+          "target_id": "001872",
+          "target_provision": "제55조",
+          "status": "current",
+          "evidence": "유급휴일"
+        },
+        {
+          "reference": "「파견근로자 보호 등에 관한 법률」 제5조 및 제6조",
+          "target_id": "000122",
+          "target_provision": "제5조ㆍ제6조",
+          "status": "current",
+          "evidence": "파견 대상과 기간"
+        }
+      ],
+      "note": "특수임무유공자법의 옛 제명이 남았다. 열거 구조상 제21조의3을 의도했을 가능성도 있으나, 확인된 제명 오류와 같은 인용으로 기록한다.",
+      "errors": [
+        {
+          "reference": "「특수임무수행자 지원 및 단체설립에 관한 법률」 제21조",
+          "target_id": "009631",
+          "target_provision": "제21조",
+          "type": "outdated_title",
+          "note": "제정 후 개정으로 현재 제명은 「특수임무유공자 예우 및 단체설립에 관한 법률」이다. 제21조는 국가기관 채용 의무로, 기업체의 우선고용 의무는 제21조의3에 있다.",
+          "pipeline": {
+            "caught": true,
+            "source": "api_unresolved.json",
+            "verdict": "unresolved",
+            "reason": "옛 제명으로 현행 법령을 찾지 못해 동일한 인용을 미해결 목록에 올렸다."
+          }
+        }
+      ],
+      "pipeline_reports": [
+        {
+          "source": "api_unresolved.json",
+          "verdict": "unresolved",
+          "id": null,
+          "target_name": "특수임무수행자 지원 및 단체설립에 관한 법률",
+          "art_str": "제21조",
+          "para": 0,
+          "snippet": "주유공자예우 및 단체설립에 관한 법률」 제24조의2, 「특수임무수행자 지원 및 단체설립에 관한 법률」 제21조, 「장애인고용촉진 및 직업재활법」 "
+        }
+      ]
+    },
+    {
+      "sample_no": 11,
+      "citing_id": "002044",
+      "citing_title": "아동ㆍ청소년의 성보호에 관한 법률",
+      "citing_art": "제58조",
+      "article_quote": "당 아동ㆍ청소년 관련기관등의 폐쇄, 등록ㆍ허가 등의 취소를 요구할 수 있다. <개정 2020.2.18>\n④ 제3항에 따른 폐쇄, 등록ㆍ허가 등의 취소요구에 대하여는 대통령령으로 정하는 바에 따른다.",
+      "references": [
+        {
+          "reference": "제57조제1항 각 호",
+          "target_id": "002044",
+          "target_provision": "제57조제1항 각 호",
+          "status": "current",
+          "evidence": "기관별 중앙행정기관 점검 권한"
+        },
+        {
+          "reference": "같은 조 제2항",
+          "target_id": "002044",
+          "target_provision": "제57조제2항",
+          "status": "current",
+          "evidence": "관계 중앙행정기관이 직접 설치ㆍ운영하는 기관 점검"
+        },
+        {
+          "reference": "제56조제1항",
+          "target_id": "002044",
+          "target_provision": "제56조제1항",
+          "status": "current",
+          "evidence": "취업제한 기간 및 운영ㆍ취업 금지"
+        },
+        {
+          "reference": "제2항의 폐쇄요구",
+          "target_id": "002044",
+          "target_provision": "제58조제2항",
+          "status": "current",
+          "evidence": "시설 운영자에 대한 폐쇄 요구"
+        },
+        {
+          "reference": "제3항",
+          "target_id": "002044",
+          "target_provision": "제58조제3항",
+          "status": "current",
+          "evidence": "관계 행정기관에 대한 폐쇄ㆍ등록ㆍ허가 취소 요구"
+        }
+      ],
+      "note": "반복되는 점검 권한과 취업제한 기간, 폐쇄 요구의 후속 절차가 현행 본문과 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 12,
+      "citing_id": "013572",
+      "citing_title": "첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률",
+      "citing_art": "제23조",
+      "article_quote": ".\n⑩ 제1항부터 제3항까지의 규정에 따른 제조업허가, 품목허가 및 위탁제조판매업신고의 대상ㆍ기준ㆍ절차ㆍ방법과 제7항에 따른 변경허가 및 변경신고의 절차ㆍ방법 등에 필요한 사항은 총리령으로 정한다.",
+      "references": [
+        {
+          "reference": "「약사법」 제31조제1항",
+          "target_id": "001783",
+          "target_provision": "제31조제1항",
+          "status": "current",
+          "evidence": "의약품 제조업 허가"
+        },
+        {
+          "reference": "「약사법」 제31조제2항",
+          "target_id": "001783",
+          "target_provision": "제31조제2항",
+          "status": "current",
+          "evidence": "제조판매품목 허가"
+        },
+        {
+          "reference": "「의료기기법」",
+          "target_id": "009514",
+          "target_provision": "제조ㆍ품목 허가ㆍ인증ㆍ신고 규정",
+          "status": "current",
+          "evidence": "제6조의 제도와 일치"
+        },
+        {
+          "reference": "「약사법」 제31조제3항",
+          "target_id": "001783",
+          "target_provision": "제31조제3항",
+          "status": "current",
+          "evidence": "위탁제조판매업 신고와 품목허가"
+        },
+        {
+          "reference": "제2항 및 제3항",
+          "target_id": "013572",
+          "target_provision": "제23조제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "품목허가"
+        },
+        {
+          "reference": "제1항부터 제3항까지",
+          "target_id": "013572",
+          "target_provision": "제23조제1항ㆍ제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "제조ㆍ품목 허가와 위탁제조판매 신고"
+        },
+        {
+          "reference": "「정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률」 제3조제1호",
+          "target_id": "000222",
+          "target_provision": "제3조제1호",
+          "status": "current",
+          "evidence": "정신질환자 정의"
+        },
+        {
+          "reference": "「약사법」",
+          "target_id": "001783",
+          "target_provision": "약사에 관한 위반 및 제조업 허가취소",
+          "status": "current",
+          "evidence": "제31조 및 제76조 존재"
+        },
+        {
+          "reference": "「마약류 관리에 관한 법률」",
+          "target_id": "002025",
+          "target_provision": "마약류 위반죄",
+          "status": "current",
+          "evidence": "제58조 등 벌칙 존재"
+        },
+        {
+          "reference": "「보건범죄 단속에 관한 특별조치법」",
+          "target_id": "001144",
+          "target_provision": "보건범죄",
+          "status": "current",
+          "evidence": "제3조 부정의약품 제조 등의 처벌 존재"
+        },
+        {
+          "reference": "「의료법」",
+          "target_id": "001788",
+          "target_provision": "의료법 위반과 면허취소",
+          "status": "current",
+          "evidence": "현행 법률 및 제65조 확인"
+        },
+        {
+          "reference": "「형법」 제347조",
+          "target_id": "001692",
+          "target_provision": "제347조",
+          "status": "current",
+          "evidence": "사기죄를 약제비 거짓 청구로 한정해 인용"
+        },
+        {
+          "reference": "제4호",
+          "target_id": "013572",
+          "target_provision": "제23조제6항제4호",
+          "status": "current",
+          "evidence": "결격 사유가 되는 범죄 열거"
+        },
+        {
+          "reference": "제42조",
+          "target_id": "013572",
+          "target_provision": "제42조제2항",
+          "status": "current",
+          "evidence": "제조업 허가 취소와 위탁제조판매업소 폐쇄"
+        },
+        {
+          "reference": "제1호 또는 제3호",
+          "target_id": "013572",
+          "target_provision": "제23조제6항제1호ㆍ제3호",
+          "status": "current",
+          "evidence": "정신질환자 또는 중독자"
+        },
+        {
+          "reference": "제2호",
+          "target_id": "013572",
+          "target_provision": "제23조제6항제2호",
+          "status": "current",
+          "evidence": "성년후견ㆍ한정후견 결격"
+        },
+        {
+          "reference": "「약사법」 제31조제9항",
+          "target_id": "001783",
+          "target_provision": "제31조제9항",
+          "status": "current",
+          "evidence": "변경허가ㆍ변경신고"
+        },
+        {
+          "reference": "제3항 또는 제7항",
+          "target_id": "013572",
+          "target_provision": "제23조제3항ㆍ제7항",
+          "status": "current",
+          "evidence": "위탁제조판매 신고와 변경신고"
+        },
+        {
+          "reference": "제7항",
+          "target_id": "013572",
+          "target_provision": "제23조제7항",
+          "status": "current",
+          "evidence": "변경허가 및 변경신고"
+        }
+      ],
+      "note": "제조업허가, 신고, 결격사유와 변경절차의 인용이 연결된다. 제6항제7호의 삭제는 다른 항의 인용 대상이 아니다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 13,
+      "citing_id": "000141",
+      "citing_title": "근로자참여 및 협력증진에 관한 법률",
+      "citing_art": "제27조",
+      "article_quote": "의 경우에는 협의회가 그 위원 중에서 선임하고, 협의회가 설치되어 있지 아니한 사업이나 사업장의 경우에는 사용자가 위촉한다.\n② 위원의 임기에 관하여는 협의회 위원의 임기에 관한 제8조를 준용한다.",
+      "references": [
+        {
+          "reference": "제8조",
+          "target_id": "000141",
+          "target_provision": "제8조",
+          "status": "current",
+          "evidence": "협의회 위원 임기 3년 및 보궐 임기"
+        }
+      ],
+      "note": "고충처리위원 임기에 노사협의회 위원 임기 규정을 준용한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 14,
+      "citing_id": "001519",
+      "citing_title": "농업협동조합법",
+      "citing_art": "제7조",
+      "article_quote": "공직선거에서 특정 정당을 지지하거나 특정인을 당선되도록 하거나 당선되지 아니하도록 하는 행위를 하여서는 아니 된다.\n② 누구든지 조합등과 중앙회를 이용하여 제1항에 따른 행위를 하여서는 아니 된다.",
+      "references": [
+        {
+          "reference": "제112조의3",
+          "target_id": "001519",
+          "target_provision": "제112조의3",
+          "status": "current",
+          "evidence": "조합공동사업법인의 법인격과 명칭"
+        },
+        {
+          "reference": "제138조",
+          "target_id": "001519",
+          "target_provision": "제138조",
+          "status": "current",
+          "evidence": "품목조합연합회의 설립"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001519",
+          "target_provision": "제7조제1항",
+          "status": "current",
+          "evidence": "공직선거 관여 금지 행위"
+        }
+      ],
+      "note": "금지 의무를 지는 두 단체와 이용해서는 안 되는 행위가 정확히 연결된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 15,
+      "citing_id": "000179",
+      "citing_title": "재해구호법",
+      "citing_art": "제17조",
+      "article_quote": "허가 또는 변경허가를 하는 경우에는 행정안전부령으로 정하는 사항을 적은 허가증을 신청인에게 발급하여야 한다. <개정 2012.10.22, 2013.3.23, 2014.11.19, 2017.7.26>",
+      "references": [
+        {
+          "reference": "제4항",
+          "target_id": "000179",
+          "target_provision": "제17조제4항",
+          "status": "current",
+          "evidence": "모집계획서 변경허가"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "000179",
+          "target_provision": "제17조제1항",
+          "status": "current",
+          "evidence": "모집허가"
+        },
+        {
+          "reference": "제23조제1항",
+          "target_id": "000179",
+          "target_provision": "제23조제1항",
+          "status": "current",
+          "evidence": "모집허가 취소"
+        },
+        {
+          "reference": "이 항 제1호 또는 제2호",
+          "target_id": "000179",
+          "target_provision": "제17조제5항제1호ㆍ제2호",
+          "status": "current",
+          "evidence": "후견 및 미복권 파산 결격사유"
+        },
+        {
+          "reference": "제1호부터 제5호까지",
+          "target_id": "000179",
+          "target_provision": "제17조제5항제1호ㆍ제2호ㆍ제3호ㆍ제4호ㆍ제5호",
+          "status": "current",
+          "evidence": "법인ㆍ단체 대표자와 임원의 결격 범위"
+        },
+        {
+          "reference": "제5항 각 호",
+          "target_id": "000179",
+          "target_provision": "제17조제5항 각 호",
+          "status": "current",
+          "evidence": "허가 신청자의 결격사유"
+        },
+        {
+          "reference": "제1항 또는 제4항",
+          "target_id": "000179",
+          "target_provision": "제17조제1항ㆍ제4항",
+          "status": "current",
+          "evidence": "허가 또는 변경허가 후 허가증 발급"
+        }
+      ],
+      "note": "허가ㆍ변경ㆍ취소를 잇는 조문은 유효하고, 삭제된 제2항ㆍ제3항을 참조하는 문구는 없다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 16,
+      "citing_id": "000820",
+      "citing_title": "체육시설의 설치ㆍ이용에 관한 법률",
+      "citing_art": "제11조",
+      "article_quote": "의 건전한 육성을 위하여 필요하다고 인정하면 대통령령으로 정하는 바에 따라 체육시설의 이용 및 운영에 지장이 없는 범위에서 시설물의 설치 및 부지 면적을 제한할 수 있다. <개정 2008.2.29>",
+      "references": [
+        {
+          "reference": "제10조",
+          "target_id": "000820",
+          "target_provision": "제10조",
+          "status": "current",
+          "evidence": "등록ㆍ신고 체육시설업의 구분과 종류"
+        }
+      ],
+      "note": "시설물과 부지 면적 제한의 적용 대상인 체육시설업이 제10조에 규정돼 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 17,
+      "citing_id": "010380",
+      "citing_title": "학교안전사고 예방 및 보상에 관한 법률",
+      "citing_art": "제12조",
+      "article_quote": " 학교장은 학교안전공제의 가입자가 된다. 다만, 「초ㆍ중등교육법」 제60조의2의 규정에 따른 외국인학교의 학교장은 제15조의 규정에 따른 학교안전공제회의 승인을 얻어 학교안전공제에 가입할 수 있다.",
+      "references": [
+        {
+          "reference": "제2조제1호",
+          "target_id": "010380",
+          "target_provision": "제2조제1호",
+          "status": "current",
+          "evidence": "학교 정의"
+        },
+        {
+          "reference": "「초ㆍ중등교육법」 제60조의2",
+          "target_id": "000900",
+          "target_provision": "제60조의2",
+          "status": "current",
+          "evidence": "외국인학교"
+        },
+        {
+          "reference": "제15조",
+          "target_id": "010380",
+          "target_provision": "제15조",
+          "status": "current",
+          "evidence": "학교안전공제회 설립"
+        }
+      ],
+      "note": "학교장의 당연가입과 외국인학교장의 승인 가입을 구분하는 근거가 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 18,
+      "citing_id": "001592",
+      "citing_title": "공인회계사법",
+      "citing_art": "제30조",
+      "article_quote": ".29, 2017.10.31>\n③금융위원회는 필요하다고 인정하는 경우에는 제2항의 규정에 의한 재무제표가 적정하게 작성되었는지 여부를 검사할 수 있다. <개정 2001.3.28, 2008.2.29>",
+      "references": [
+        {
+          "reference": "「주식회사 등의 외부감사에 관한 법률」 제5조",
+          "target_id": "001701",
+          "target_provision": "제5조",
+          "status": "current",
+          "evidence": "회계처리기준"
+        },
+        {
+          "reference": "「주식회사 등의 외부감사에 관한 법률」 제2조제2호",
+          "target_id": "001701",
+          "target_provision": "제2조제2호",
+          "status": "current",
+          "evidence": "재무제표 정의"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "001592",
+          "target_provision": "제30조제2항",
+          "status": "current",
+          "evidence": "제출할 재무제표"
+        }
+      ],
+      "note": "인용 번호는 모두 맞는다. 제2항 본문에 붙여 쓴 어절 세 곳이 있다.",
+      "errors": [
+        {
+          "reference": "재무제표를작성하여",
+          "type": "spacing_typo",
+          "note": "‘재무제표를 작성하여’로 띄어 쓸 자리다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "종료후",
+          "type": "spacing_typo",
+          "note": "‘종료 후’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "3월이내에",
+          "type": "spacing_typo",
+          "note": "‘3월 이내에’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 19,
+      "citing_id": "001205",
+      "citing_title": "중재법",
+      "citing_art": "제31조",
+      "article_quote": "항에 따라 화해 내용을 중재판정의 형식으로 적을 때에는 제32조에 따라 작성되어야 하며, 중재판정임이 명시되어야 한다.\n③ 화해 중재판정은 해당 사건의 본안에 관한 중재판정과 동일한 효력을 가진다.",
+      "references": [
+        {
+          "reference": "제1항",
+          "target_id": "001205",
+          "target_provision": "제31조제1항",
+          "status": "current",
+          "evidence": "화해 내용을 중재판정 형식으로 작성"
+        },
+        {
+          "reference": "제32조",
+          "target_id": "001205",
+          "target_provision": "제32조",
+          "status": "current",
+          "evidence": "중재판정의 서면 작성과 기재 사항"
+        }
+      ],
+      "note": "화해 중재판정의 작성 규정이 제32조와 연결되고 제32조제2항도 화해판정의 이유 기재 예외를 둔다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 20,
+      "citing_id": "011442",
+      "citing_title": "치매관리법",
+      "citing_art": "제13조의2",
+      "article_quote": " 포함된 자료를 처리할 수 있다. 이 경우 보건복지부장관은 「개인정보 보호법」에 따라 해당 정보를 보호하여야 한다.\n③ 제1항에 따른 시스템의 구축ㆍ운영 등에 필요한 사항은 보건복지부령으로 정한다.",
+      "references": [
+        {
+          "reference": "제17조",
+          "target_id": "011442",
+          "target_provision": "제17조",
+          "status": "current",
+          "evidence": "치매안심센터의 설치ㆍ업무"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "011442",
+          "target_provision": "제13조의2제1항",
+          "status": "current",
+          "evidence": "치매정보시스템의 구축ㆍ운영"
+        },
+        {
+          "reference": "「개인정보 보호법」 제23조",
+          "target_id": "011357",
+          "target_provision": "제23조",
+          "status": "current",
+          "evidence": "건강 정보를 포함한 민감정보 처리 제한"
+        },
+        {
+          "reference": "같은 법 제24조",
+          "target_id": "011357",
+          "target_provision": "제24조",
+          "status": "current",
+          "evidence": "고유식별정보 처리 제한"
+        },
+        {
+          "reference": "「개인정보 보호법」",
+          "target_id": "011357",
+          "target_provision": "정보 보호 관련 규정",
+          "status": "current",
+          "evidence": "현행 보호법, 제23조제2항ㆍ제24조제3항의 안전성 조치 확인"
+        }
+      ],
+      "note": "센터 업무와 개인정보 처리의 근거가 현행 조문에 있고, 주민등록번호를 포함한다는 범위도 본문에 따로 명시돼 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 21,
+      "citing_id": "001725",
+      "citing_title": "공직선거법",
+      "citing_art": "제73조",
+      "article_quote": ")제2항의 규정은 경력방송에 이를 준용한다. <개정 2000.2.16>\n⑤경력방송 원고의 관할선거구선거관리위원회에의 제출 및 경력방송실시의 통보 기타 필요한 사항은 중앙선거관리위원회규칙으로 정한다.",
+      "references": [
+        {
+          "reference": "제1항",
+          "target_id": "001725",
+          "target_provision": "제73조제1항",
+          "status": "current",
+          "evidence": "한국방송공사의 후보자 경력방송"
+        },
+        {
+          "reference": "제71조(候補者 등의 放送演說)제12항",
+          "target_id": "001725",
+          "target_provision": "제71조제12항",
+          "status": "current",
+          "evidence": "유선방송 등의 중계와 후보자 간 공평 원칙"
+        },
+        {
+          "reference": "제72조(放送施設主管 候補者演說의 放送)제2항",
+          "target_id": "001725",
+          "target_provision": "제72조제2항",
+          "status": "current",
+          "evidence": "청각장애선거인을 위한 한국수어 또는 자막"
+        }
+      ],
+      "note": "경력방송의 횟수와 중계ㆍ접근성 준용 근거가 맞는다. 일부 어절이 붙어 있다.",
+      "errors": [
+        {
+          "reference": "선거운동기간중",
+          "type": "spacing_typo",
+          "note": "‘선거운동기간 중’으로 띄어 쓰는 자리다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "범위안에서",
+          "type": "spacing_typo",
+          "note": "‘범위 안에서’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "대통령선거각 8회",
+          "type": "spacing_typo",
+          "note": "‘대통령선거 각 8회’로 방송별 횟수를 표시한다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "선거각 2회",
+          "type": "spacing_typo",
+          "note": "제2호에서 ‘선거 각 2회’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        },
+        {
+          "reference": "시ㆍ도지사선거각 3회",
+          "type": "spacing_typo",
+          "note": "‘시ㆍ도지사선거 각 3회’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 22,
+      "citing_id": "000729",
+      "citing_title": "보조금 관리에 관한 법률",
+      "citing_art": "제22조",
+      "article_quote": " 간접보조금을 다른 용도에 사용하여서는 아니 된다.\n③ 제1항 및 제2항에도 불구하고 제31조제4항에 따라 보조금 초과액을 반납하지 아니하고 활용하는 경우에는 유사한 목적의 사업에 사용할 수 있다.",
+      "references": [
+        {
+          "reference": "제1항 및 제2항",
+          "target_id": "000729",
+          "target_provision": "제22조제1항ㆍ제2항",
+          "status": "current",
+          "evidence": "보조금ㆍ간접보조금 목적 외 사용 금지"
+        },
+        {
+          "reference": "제31조제4항",
+          "target_id": "000729",
+          "target_provision": "제31조제4항",
+          "status": "current",
+          "evidence": "절감한 보조금 초과액의 유사 목적 사업 활용"
+        }
+      ],
+      "note": "목적 외 사용 금지의 예외가 보조금 반환 조항의 초과액 활용 조건과 일치한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 23,
+      "citing_id": "010434",
+      "citing_title": "전자장치 부착 등에 관한 법률",
+      "citing_art": "제31조의4",
+      "article_quote": " 보석조건을 변경하거나 보석을 취소하는 경우 이를 지체 없이 보호관찰소의 장에게 통지하여야 한다.\n④ 제1항부터 제3항까지의 규정에 따른 통지의 절차 및 방법 등에 관한 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제31조의2제1항",
+          "target_id": "010434",
+          "target_provision": "제31조의2제1항",
+          "status": "current",
+          "evidence": "보석조건으로 전자장치 부착 명령"
+        },
+        {
+          "reference": "「형사소송법」에 따른 다른 보석조건",
+          "target_id": "001671",
+          "target_provision": "제98조",
+          "status": "current",
+          "evidence": "주거 제한 등 보석의 조건"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "010434",
+          "target_provision": "제31조의4제2항",
+          "status": "current",
+          "evidence": "위반사항을 법원과 검사에 통지"
+        },
+        {
+          "reference": "「형사소송법」 제102조",
+          "target_id": "001671",
+          "target_provision": "제102조",
+          "status": "current",
+          "evidence": "보석조건 변경 및 보석 취소"
+        },
+        {
+          "reference": "제1항부터 제3항까지",
+          "target_id": "010434",
+          "target_provision": "제31조의4제1항ㆍ제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "정기 통지ㆍ위반 통지ㆍ변경 통지"
+        }
+      ],
+      "note": "전자장치 부착, 다른 보석조건, 변경ㆍ취소의 근거가 정확히 이어진다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 24,
+      "citing_id": "001585",
+      "citing_title": "국세징수법",
+      "citing_art": "제99조",
+      "article_quote": "④ 배분기일에 출석하지 아니한 채권자는 배분계산서 원안과 같이 배분을 실시하는 데에 동의한 것으로 보고, 그가 다른 체납자등이 제기한 이의에 관계된 경우 그 이의제기에 동의하지 아니한 것으로 본다.",
+      "references": [
+        {
+          "reference": "제98조제1항",
+          "target_id": "001585",
+          "target_provision": "제98조제1항",
+          "status": "current",
+          "evidence": "배분계산서 원안 작성과 비치"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001585",
+          "target_provision": "제99조제1항",
+          "status": "current",
+          "evidence": "배분기일 출석자의 이의제기"
+        },
+        {
+          "reference": "제1항 및 제2항",
+          "target_id": "001585",
+          "target_provision": "제99조제1항ㆍ제2항",
+          "status": "current",
+          "evidence": "출석 또는 불출석 이의제기"
+        }
+      ],
+      "note": "배분계산서 원안과 출석 여부별 이의제기 절차의 인용이 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 25,
+      "citing_id": "012154",
+      "citing_title": "수산업ㆍ어촌 공익기능 증진을 위한 직접지불제도 운영에 관한 법률",
+      "citing_art": "제18조의4",
+      "article_quote": "의 합이 대통령령으로 정하는 금액 미만일 것\n② 어선원 직접지불금을 신청하는 사람은 세대 단위로 어선원 직접지불금을 신청하여야 하며, 신청한 사람이 속한 세대 내 구성원이 중복하여 신청할 수 없다.",
+      "references": [
+        {
+          "reference": "「어선원 및 어선 재해보상보험법」 제2조제1항제4호",
+          "target_id": "009486",
+          "target_provision": "제2조제1항제4호",
+          "status": "current",
+          "evidence": "어선 소유자 정의"
+        },
+        {
+          "reference": "「어선원 및 어선 재해보상보험법」 제2조제1항제3호",
+          "target_id": "009486",
+          "target_provision": "제2조제1항제3호",
+          "status": "current",
+          "evidence": "가족어선원 정의"
+        },
+        {
+          "reference": "같은 법 제2조제1항제4호",
+          "target_id": "009486",
+          "target_provision": "제2조제1항제4호",
+          "status": "current",
+          "evidence": "직접지불금 대상에서 제외되는 어선 소유자"
+        }
+      ],
+      "note": "어선 소유자와 가족어선원 정의는 맞는다. 소득 요건의 연도 표기에 오기가 있다.",
+      "errors": [
+        {
+          "reference": "직전년도",
+          "type": "wording_typo",
+          "note": "‘직전 연도’에 해당하며, ‘년도’는 해를 뜻하는 말이 수 뒤에 붙을 때 쓰는 형태다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 26,
+      "citing_id": "001478",
+      "citing_title": "염업조합법",
+      "citing_art": "제59조",
+      "article_quote": " 후에 행하여진 범죄는 그 행위가 있는 날부터 6개월)을 경과함으로써 완성한다. 다만, 범인이 도피한 때나 범인이 공범 또는 범죄의 증명에 필요한 참고인을 도피시킨 때에는 그 기간은 3년으로 한다.",
+      "references": [
+        {
+          "reference": "제28조제1항 각 호",
+          "target_id": "001478",
+          "target_provision": "제28조제1항 각 호",
+          "status": "current",
+          "evidence": "조합 선거 관련 금지 행위"
+        },
+        {
+          "reference": "제28조제2항",
+          "target_id": "001478",
+          "target_provision": "제28조제2항",
+          "status": "current",
+          "evidence": "호별 방문과 특정 장소 집합 금지"
+        },
+        {
+          "reference": "제28조제4항",
+          "target_id": "001478",
+          "target_provision": "제28조제4항",
+          "status": "current",
+          "evidence": "정관으로 정하는 방법 외 선거운동 금지"
+        },
+        {
+          "reference": "제29조제2항",
+          "target_id": "001478",
+          "target_provision": "제29조제2항",
+          "status": "current",
+          "evidence": "선거 조사에 공직선거법 제272조의2 준용"
+        },
+        {
+          "reference": "「공직선거법」 제272조의2제3항",
+          "target_id": "001725",
+          "target_provision": "제272조의2제3항",
+          "status": "current",
+          "evidence": "출입 방해 금지와 자료제출 응답 의무"
+        },
+        {
+          "reference": "제28조제3항",
+          "target_id": "001478",
+          "target_provision": "제28조제3항",
+          "status": "current",
+          "evidence": "거짓 사실 공표와 후보자 비방 금지"
+        },
+        {
+          "reference": "제1항부터 제3항까지",
+          "target_id": "001478",
+          "target_provision": "제59조제1항ㆍ제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "공소시효의 대상 죄"
+        }
+      ],
+      "note": "각 항의 벌칙이 조합 선거운동 제한과 조사 규정에 대응한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 27,
+      "citing_id": "000222",
+      "citing_title": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률",
+      "citing_art": "제17조의2",
+      "article_quote": " 지도할 수 있는 1급 정신건강전문요원을 1명 이상 위촉하여야 한다.\n4. 그 밖에 보건복지부령으로 정하는 요건을 갖춘 시설이나 기관\n② 제1항에 따른 지정에 필요한 사항은 보건복지부령으로 정한다.",
+      "references": [
+        {
+          "reference": "「전공의의 수련환경 개선 및 지위 향상을 위한 법률」 제13조제1항",
+          "target_id": "012413",
+          "target_provision": "제13조제1항",
+          "status": "current",
+          "evidence": "수련병원등 지정"
+        },
+        {
+          "reference": "「자살예방 및 생명존중문화 조성을 위한 법률」 제13조제1항",
+          "target_id": "011365",
+          "target_provision": "제13조제1항",
+          "status": "current",
+          "evidence": "자살예방센터 설치"
+        },
+        {
+          "reference": "제1호 및 제2호",
+          "target_id": "000222",
+          "target_provision": "제17조의2제1항제1호ㆍ제2호",
+          "status": "current",
+          "evidence": "공립ㆍ국립 정신의료기관 또는 지정 수련병원"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "000222",
+          "target_provision": "제17조의2제1항",
+          "status": "current",
+          "evidence": "수련기관 지정 대상"
+        }
+      ],
+      "note": "각 시설의 설치ㆍ지정 근거와 개방병동 요건에서 제외하는 호가 모두 확인된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 28,
+      "citing_id": "009367",
+      "citing_title": "가맹사업거래의 공정화에 관한 법률",
+      "citing_art": "제12조의5",
+      "article_quote": "22조제1항에 따른 분쟁조정의 신청\n2. 제32조의2에 따른 공정거래위원회의 서면실태조사에 대한 협조\n3. 제32조의3제1항에 따른 신고 및 같은 조 제2항에 따른 공정거래위원회의 조사에 대한 협조",
+      "references": [
+        {
+          "reference": "제22조제1항",
+          "target_id": "009367",
+          "target_provision": "제22조제1항",
+          "status": "current",
+          "evidence": "분쟁조정 신청"
+        },
+        {
+          "reference": "제32조의2",
+          "target_id": "009367",
+          "target_provision": "제32조의2",
+          "status": "current",
+          "evidence": "서면실태조사"
+        },
+        {
+          "reference": "제32조의3제1항",
+          "target_id": "009367",
+          "target_provision": "제32조의3제1항",
+          "status": "current",
+          "evidence": "법 위반행위 신고"
+        },
+        {
+          "reference": "같은 조 제2항",
+          "target_id": "009367",
+          "target_provision": "제32조의3제2항",
+          "status": "current",
+          "evidence": "공정거래위원회의 신고 등 조사"
+        }
+      ],
+      "note": "보복조치 금지의 보호 대상인 신청ㆍ협조ㆍ신고 근거가 맞는다.",
+      "errors": [
+        {
+          "reference": "아니된다",
+          "type": "spacing_typo",
+          "note": "‘아니 된다’의 띄어쓰기가 빠졌다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 29,
+      "citing_id": "010200",
+      "citing_title": "영화 및 비디오물의 진흥에 관한 법률",
+      "citing_art": "제3조의9",
+      "article_quote": "원 등 영화ㆍ비디오물산업에 관한 재정지원(「문화산업진흥 기본법」 제8조 및 제9조에 따라 같은 법상의 지원을 받은 투자조합의 문화산업에 대한 투자를 포함한다)으로 수행되는 사업에서 배제할 수 있다.",
+      "references": [
+        {
+          "reference": "제3조의4",
+          "target_id": "010200",
+          "target_provision": "제3조의4",
+          "status": "current",
+          "evidence": "근로조건 명시"
+        },
+        {
+          "reference": "제3조의5제1항",
+          "target_id": "010200",
+          "target_provision": "제3조의5제1항",
+          "status": "current",
+          "evidence": "표준계약서 작성ㆍ사용 권장"
+        },
+        {
+          "reference": "제23조",
+          "target_id": "010200",
+          "target_provision": "제23조",
+          "status": "current",
+          "evidence": "영화발전기금 설치"
+        },
+        {
+          "reference": "「문화산업진흥 기본법」 제8조 및 제9조",
+          "target_id": "001983",
+          "target_provision": "제8조ㆍ제9조",
+          "status": "current",
+          "evidence": "투자회사 지원과 투자조합 구성"
+        }
+      ],
+      "note": "임금ㆍ근로조건 제재의 적용 대상과 영화발전기금 및 투자조합 지원의 근거가 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 30,
+      "citing_id": "001455",
+      "citing_title": "특허법",
+      "citing_art": "제229조의2",
+      "article_quote": "없이 제224조의3제1항에 따른 비밀유지명령을 위반한 자는 5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다.\n② 제1항의 죄는 비밀유지명령을 신청한 자의 고소가 없으면 공소를 제기할 수 없다.",
+      "references": [
+        {
+          "reference": "제224조의3제1항",
+          "target_id": "001455",
+          "target_provision": "제224조의3제1항",
+          "status": "current",
+          "evidence": "법원의 비밀유지명령"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001455",
+          "target_provision": "제229조의2제1항",
+          "status": "current",
+          "evidence": "비밀유지명령 위반죄"
+        }
+      ],
+      "note": "위반죄의 명령 근거와 고소 요건의 적용 대상이 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 31,
+      "citing_id": "000191",
+      "citing_title": "영유아보육법",
+      "citing_art": "제8조",
+      "article_quote": "등에 위탁할 수 있다. <개정 2024.2.13, 2026.5.19>\n⑦ 진흥원에 관하여 이 법과 「공공기관의 운영에 관한 법률」에서 정한 사항 외에는 「민법」 중 재단법인에 관한 규정을 준용한다.",
+      "references": [
+        {
+          "reference": "「유아교육법」 제2조",
+          "target_id": "009621",
+          "target_provision": "제2조제2호",
+          "status": "current",
+          "evidence": "유치원 정의"
+        },
+        {
+          "reference": "제22조제1항",
+          "target_id": "000191",
+          "target_provision": "제22조제1항",
+          "status": "current",
+          "evidence": "원장ㆍ보육교사 자격 검정과 자격증 교부"
+        },
+        {
+          "reference": "제23조 및 제23조의2",
+          "target_id": "000191",
+          "target_provision": "제23조ㆍ제23조의2",
+          "status": "current",
+          "evidence": "어린이집 원장과 보육교사 보수교육"
+        },
+        {
+          "reference": "제25조의2",
+          "target_id": "000191",
+          "target_provision": "제25조의2",
+          "status": "current",
+          "evidence": "부모모니터링단"
+        },
+        {
+          "reference": "제30조",
+          "target_id": "000191",
+          "target_provision": "제30조",
+          "status": "current",
+          "evidence": "어린이집 평가"
+        },
+        {
+          "reference": "제30조의2",
+          "target_id": "000191",
+          "target_provision": "제30조의2",
+          "status": "current",
+          "evidence": "공공형어린이집 지정"
+        },
+        {
+          "reference": "제41조",
+          "target_id": "000191",
+          "target_provision": "제41조",
+          "status": "current",
+          "evidence": "지도와 명령"
+        },
+        {
+          "reference": "제42조",
+          "target_id": "000191",
+          "target_provision": "제42조",
+          "status": "current",
+          "evidence": "보고와 검사"
+        },
+        {
+          "reference": "제26조",
+          "target_id": "000191",
+          "target_provision": "제26조",
+          "status": "current",
+          "evidence": "취약보육"
+        },
+        {
+          "reference": "제26조의2",
+          "target_id": "000191",
+          "target_provision": "제26조의2",
+          "status": "current",
+          "evidence": "시간제보육 서비스"
+        },
+        {
+          "reference": "제2항제9호",
+          "target_id": "000191",
+          "target_provision": "제8조제2항제9호",
+          "status": "current",
+          "evidence": "영유아 보육ㆍ교육 관련 교육 및 홍보"
+        },
+        {
+          "reference": "「공공기관의 운영에 관한 법률」",
+          "target_id": "010375",
+          "target_provision": "공공기관 운영 규정",
+          "status": "current",
+          "evidence": "현행 기본법 및 제4조의 지정 근거 확인"
+        },
+        {
+          "reference": "「민법」 중 재단법인에 관한 규정",
+          "target_id": "001706",
+          "target_provision": "재단법인 규정",
+          "status": "current",
+          "evidence": "제32조 및 제43조에서 설립ㆍ정관 규정 확인"
+        }
+      ],
+      "note": "진흥원의 각 지원 업무가 현행 개별 제도에 대응하며, 위탁 대상인 교육ㆍ홍보 업무도 제2항제9호에 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 32,
+      "citing_id": "001565",
+      "citing_title": "소득세법",
+      "citing_art": "제104조",
+      "article_quote": ", 대통령령으로 정하는 장기임대주택 등은 제외한다.\n⑧ 그 밖에 양도소득 산출세액의 계산에 필요한 사항은 대통령령으로 정한다. <개정 2014.12.23, 2016.12.20, 2017.12.19>",
+      "references": [
+        {
+          "reference": "제94조제1항제1호ㆍ제2호 및 제4호",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제1호ㆍ제2호ㆍ제4호",
+          "status": "current",
+          "evidence": "토지ㆍ건물, 부동산 권리와 기타자산"
+        },
+        {
+          "reference": "제55조제1항",
+          "target_id": "001565",
+          "target_provision": "제55조제1항",
+          "status": "current",
+          "evidence": "기본 세율표"
+        },
+        {
+          "reference": "제94조제1항제1호 및 제2호",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제1호ㆍ제2호",
+          "status": "current",
+          "evidence": "토지ㆍ건물 및 부동산에 관한 권리"
+        },
+        {
+          "reference": "제104조의3",
+          "target_id": "001565",
+          "target_provision": "제104조의3",
+          "status": "current",
+          "evidence": "비사업용 토지의 범위"
+        },
+        {
+          "reference": "제94조제1항제4호다목 및 라목",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제4호다목ㆍ라목",
+          "status": "current",
+          "evidence": "부동산 비중과 관련된 기타자산"
+        },
+        {
+          "reference": "제94조제1항제3호가목 및 나목",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제3호가목ㆍ나목",
+          "status": "current",
+          "evidence": "상장ㆍ비상장법인 주식등"
+        },
+        {
+          "reference": "제94조제1항제3호다목",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제3호다목",
+          "status": "current",
+          "evidence": "외국법인 발행 또는 외국 시장 상장 주식등"
+        },
+        {
+          "reference": "제94조제1항제5호",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제5호",
+          "status": "current",
+          "evidence": "파생상품등"
+        },
+        {
+          "reference": "제94조제1항제6호",
+          "target_id": "001565",
+          "target_provision": "제94조제1항제6호",
+          "status": "current",
+          "evidence": "신탁 수익권"
+        },
+        {
+          "reference": "제1항제2호ㆍ제3호 및 제11호가목",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제2호ㆍ제3호ㆍ제11호가목",
+          "status": "current",
+          "evidence": "보유기간별 부동산ㆍ대주주 주식 세율"
+        },
+        {
+          "reference": "제97조의2제1항",
+          "target_id": "001565",
+          "target_provision": "제97조의2제1항",
+          "status": "current",
+          "evidence": "배우자ㆍ직계존비속에게서 증여받은 자산의 필요경비 특례"
+        },
+        {
+          "reference": "제1항제10호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제10호",
+          "status": "current",
+          "evidence": "미등기양도자산 세율"
+        },
+        {
+          "reference": "제3호(같은 호 단서에 해당하는 경우를 포함한다)",
+          "target_id": "001565",
+          "target_provision": "제104조제4항제3호",
+          "status": "current",
+          "evidence": "지정지역 비사업용 토지와 계약금 예외"
+        },
+        {
+          "reference": "제1항제8호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제8호",
+          "status": "current",
+          "evidence": "비사업용 토지의 단계별 세율"
+        },
+        {
+          "reference": "제1항제2호 또는 제3호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제2호ㆍ제3호",
+          "status": "current",
+          "evidence": "2년 미만 보유 세율"
+        },
+        {
+          "reference": "제104조의2제2항",
+          "target_id": "001565",
+          "target_provision": "제104조의2제2항",
+          "status": "current",
+          "evidence": "지정지역에 있는 부동산의 범위"
+        },
+        {
+          "reference": "제2호의 금액",
+          "target_id": "001565",
+          "target_provision": "제104조제5항제2호",
+          "status": "current",
+          "evidence": "자산별 산출세액 합계"
+        },
+        {
+          "reference": "제1항제8호 및 제9호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제8호ㆍ제9호",
+          "status": "current",
+          "evidence": "동일한 세율표가 적용되는 자산"
+        },
+        {
+          "reference": "제1항부터 제4항까지 및 제7항",
+          "target_id": "001565",
+          "target_provision": "제104조제1항ㆍ제2항ㆍ제3항ㆍ제4항ㆍ제7항",
+          "status": "current",
+          "evidence": "자산별 세율과 보유기간ㆍ미등기 기준"
+        },
+        {
+          "reference": "제1항 각 호, 제4항 각 호 및 제7항 각 호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항ㆍ제4항ㆍ제7항 각 호",
+          "status": "current",
+          "evidence": "각 자산에 적용되는 세율 항목을 지정"
+        },
+        {
+          "reference": "제1항제13호",
+          "target_id": "001565",
+          "target_provision": "제104조제1항제13호",
+          "status": "current",
+          "evidence": "파생상품등 기본 세율"
+        },
+        {
+          "reference": "제3호 및 제4호",
+          "target_id": "001565",
+          "target_provision": "제104조제7항제3호ㆍ제4호",
+          "status": "current",
+          "evidence": "3주택 이상 및 주택ㆍ입주권ㆍ분양권 합산 유형"
+        },
+        {
+          "reference": "「주택법」 제63조의2제1항제1호",
+          "target_id": "001809",
+          "target_provision": "제63조의2제1항제1호",
+          "status": "current",
+          "evidence": "분양 과열 조정대상지역"
+        }
+      ],
+      "note": "양도자산 유형과 기본ㆍ가산세율 연결이 맞는다. 제1항제13호에서 자산 명칭과 세율 문구 사이 구분이 빠졌다.",
+      "errors": [
+        {
+          "reference": "파생상품등양도소득과세표준",
+          "type": "spacing_typo",
+          "note": "원문 API 제1항제13호에서 과세자산 ‘파생상품등’과 세율 문구 ‘양도소득과세표준의 100분의 20’이 붙어 있다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 33,
+      "citing_id": "010513",
+      "citing_title": "자본시장과 금융투자업에 관한 법률",
+      "citing_art": "제448조의2",
+      "article_quote": "을 부과받은 자에 대하여 그 과징금을 감경 또는 면제할 수 있다.\n③ 제2항에 따라 과징금이 감경 또는 면제되는 자의 범위와 감경 또는 면제의 기준ㆍ정도 등에 관한 세부 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제173조의2제2항",
+          "target_id": "010513",
+          "target_provision": "제173조의2제2항",
+          "status": "current",
+          "evidence": "파생상품 보유 관련 정보의 이용ㆍ누설 금지"
+        },
+        {
+          "reference": "제174조",
+          "target_id": "010513",
+          "target_provision": "제174조",
+          "status": "current",
+          "evidence": "미공개중요정보 이용 금지"
+        },
+        {
+          "reference": "제176조",
+          "target_id": "010513",
+          "target_provision": "제176조",
+          "status": "current",
+          "evidence": "시세조종 금지"
+        },
+        {
+          "reference": "제178조",
+          "target_id": "010513",
+          "target_provision": "제178조",
+          "status": "current",
+          "evidence": "부정거래 금지"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "010513",
+          "target_provision": "제448조의2제1항",
+          "status": "current",
+          "evidence": "자수ㆍ증언 등에 따른 형벌 감면"
+        },
+        {
+          "reference": "제429조의2제1항",
+          "target_id": "010513",
+          "target_provision": "제429조의2제1항",
+          "status": "current",
+          "evidence": "불공정거래행위 과징금"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "010513",
+          "target_provision": "제448조의2제2항",
+          "status": "current",
+          "evidence": "금융위원회의 과징금 감면"
+        }
+      ],
+      "note": "자수ㆍ협조에 따른 감면이 대상 행위와 현행 과징금 근거에 연결된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 34,
+      "citing_id": "001461",
+      "citing_title": "산업기술혁신 촉진법",
+      "citing_art": "제34조의2",
+      "article_quote": ".10.1>\n④ 제1항에 따른 연구인력지원사업의 지원 방법ㆍ대상ㆍ절차 및 기간 등 필요한 사항과 제2항에 따른 정부출연연구기관에 대한 자금의 지원방법 및 기준 등에 관한 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」 제18조제1항제2호",
+          "target_id": "009761",
+          "target_provision": "종전 제18조제1항제2호 → 현행 제18조제1항",
+          "status": "legacy_deemed",
+          "evidence": "2014년 법률 제12674호 부칙 제6조가 종전 산업기술연구회 인용을 국가과학기술연구회 인용으로 본다."
+        },
+        {
+          "reference": "「중소기업기본법」 제2조제1항",
+          "target_id": "001477",
+          "target_provision": "제2조제1항",
+          "status": "current",
+          "evidence": "중소기업 범위"
+        },
+        {
+          "reference": "「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」 제2조제1호",
+          "target_id": "011992",
+          "target_provision": "제2조제1호",
+          "status": "current",
+          "evidence": "중견기업 정의"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "001461",
+          "target_provision": "제34조의2제2항",
+          "status": "current",
+          "evidence": "정부 연구인력지원사업 자금 지원"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001461",
+          "target_provision": "제34조의2제1항",
+          "status": "current",
+          "evidence": "정부출연연구기관의 파견사업"
+        }
+      ],
+      "note": "산업기술연구회의 옛 번호와 명칭이 남아 있지만 인용 간주를 명시한 부칙이 있다. 작동하지 않는 인용으로 집계할 근거는 없다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 35,
+      "citing_id": "009626",
+      "citing_title": "이러닝(전자학습)산업 발전 및 이러닝 활용 촉진에 관한 법률",
+      "citing_art": "제22조",
+      "article_quote": "를 공개하여야 한다.\n③ 공공기관의 장은 공공정보를 이러닝콘텐츠 개발 등의 방법으로 활용하기 위하여 대통령령으로 정하는 바에 따라 공공정보에 대한 이용 조건ㆍ방법 등을 정하고 이를 공개하여야 한다.",
+      "references": [
+        {
+          "reference": "「공공기관의 정보공개에 관한 법률」 제9조",
+          "target_id": "001357",
+          "target_provision": "제9조",
+          "status": "current",
+          "evidence": "비공개 대상 정보와 예외"
+        }
+      ],
+      "note": "공개 의무의 예외로 둔 비공개 정보 범위가 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 36,
+      "citing_id": "001565",
+      "citing_title": "소득세법",
+      "citing_art": "제156조의4",
+      "article_quote": ".12.31>\n③ 제2항에 따른 경정의 청구를 받은 세무서장은 그 청구를 받은 날부터 6개월 이내에 과세표준과 세액을 경정하거나 경정하여야 할 이유가 없다는 뜻을 그 청구를 한 자에게 알려야 한다.",
+      "references": [
+        {
+          "reference": "제156조",
+          "target_id": "001565",
+          "target_provision": "제156조",
+          "status": "current",
+          "evidence": "비거주자 국내원천소득 원천징수"
+        },
+        {
+          "reference": "제156조의3",
+          "target_id": "001565",
+          "target_provision": "제156조의3",
+          "status": "current",
+          "evidence": "비거주자 채권등의 원천징수"
+        },
+        {
+          "reference": "제156조의6",
+          "target_id": "001565",
+          "target_provision": "제156조의6",
+          "status": "current",
+          "evidence": "조세조약 제한세율에 관한 원천징수 절차"
+        },
+        {
+          "reference": "제119조제1호, 제2호, 같은 조 제9호나목, 같은 조 제10호 또는 제11호",
+          "target_id": "001565",
+          "target_provision": "제119조제1호ㆍ제2호ㆍ제9호나목ㆍ제10호ㆍ제11호",
+          "status": "current",
+          "evidence": "이자ㆍ배당ㆍ부동산주식ㆍ사용료ㆍ유가증권 소득"
+        },
+        {
+          "reference": "제156조의2",
+          "target_id": "001565",
+          "target_provision": "제156조의2",
+          "status": "current",
+          "evidence": "조세조약상 비과세ㆍ면제 적용 신청"
+        },
+        {
+          "reference": "제156조제1항 각 호",
+          "target_id": "001565",
+          "target_provision": "제156조제1항 각 호",
+          "status": "current",
+          "evidence": "소득별 원천징수 세율"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001565",
+          "target_provision": "제156조의4제1항",
+          "status": "current",
+          "evidence": "특정지역 소득 및 우선 원천징수"
+        },
+        {
+          "reference": "「국세기본법」 제82조",
+          "target_id": "001586",
+          "target_provision": "제82조",
+          "status": "current",
+          "evidence": "납세관리인"
+        },
+        {
+          "reference": "「국세기본법」 제45조의2제2항 각 호",
+          "target_id": "001586",
+          "target_provision": "제45조의2제2항 각 호",
+          "status": "current",
+          "evidence": "후발 사유에 따른 경정 청구"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "001565",
+          "target_provision": "제156조의4제2항",
+          "status": "current",
+          "evidence": "경정 청구 대상과 기한"
+        }
+      ],
+      "note": "특례의 원천징수 대상 소득과 세율, 경정 청구에 관한 인용이 이어진다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 37,
+      "citing_id": "009620",
+      "citing_title": "학교폭력예방 및 대책에 관한 법률",
+      "citing_art": "제21조의2",
+      "article_quote": "육자치에 관한 법률」 제35조에도 불구하고 이 법에 따른 고등학교에서의 학교폭력 피해학생 보호, 가해학생 선도ㆍ교육 및 피해학생과 가해학생 간의 분쟁조정 등에 관한 사무를 위임받아 수행할 수 있다.",
+      "references": [
+        {
+          "reference": "「지방교육자치에 관한 법률」 제35조",
+          "target_id": "000898",
+          "target_provision": "제35조",
+          "status": "current",
+          "evidence": "교육장의 위임 사무 범위"
+        }
+      ],
+      "note": "고등학교 학교폭력 사무를 위임받을 특례가 교육장의 일반 분장 사무에 대한 예외로 적혀 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 38,
+      "citing_id": "001015",
+      "citing_title": "유선 및 도선 사업법",
+      "citing_art": "제3조의2",
+      "article_quote": "일반관광유람선업의 등록을 한 것으로 본다.\n④ 제2항에 따른 협의를 한 관할관청은 유선사업의 면허를 발급하거나 신고를 수리한 경우 그 결과를 지체 없이 해당 관계 행정기관의 장에게 통보하여야 한다.",
+      "references": [
+        {
+          "reference": "「관광진흥법」 제3조제1항제3호",
+          "target_id": "001744",
+          "target_provision": "제3조제1항제3호",
+          "status": "current",
+          "evidence": "관광객 이용시설업"
+        },
+        {
+          "reference": "「관광진흥법」 제4조",
+          "target_id": "001744",
+          "target_provision": "제4조",
+          "status": "current",
+          "evidence": "관광사업 등록"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001015",
+          "target_provision": "제3조의2제1항",
+          "status": "current",
+          "evidence": "유선사업 면허ㆍ신고 및 관광업 관련 등록 서류"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "001015",
+          "target_provision": "제3조의2제2항",
+          "status": "current",
+          "evidence": "관광업 등록기관과 협의"
+        },
+        {
+          "reference": "「관광진흥법」 제4조제1항",
+          "target_id": "001744",
+          "target_provision": "제4조제1항",
+          "status": "current",
+          "evidence": "관광객 이용시설업 등록 의무"
+        }
+      ],
+      "note": "일반관광유람선업 등록 의제는 관광객 이용시설업의 현행 등록 조문과 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 39,
+      "citing_id": "000899",
+      "citing_title": "고등교육법",
+      "citing_art": "제11조",
+      "article_quote": " 제10항의 등록금 인상률의 산정방법 및 제11항의 행정적ㆍ재정적 제재 등 필요한 사항은 교육부령으로 정한다. <개정 2011.9.15, 2013.3.23, 2019.12.3, 2020.10.20>",
+      "references": [
+        {
+          "reference": "「여신전문금융업법」 제2조",
+          "target_id": "000536",
+          "target_provision": "제2조제3호ㆍ제6호ㆍ제8호",
+          "status": "current",
+          "evidence": "신용카드ㆍ직불카드ㆍ선불카드 정의"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "000899",
+          "target_provision": "제11조제1항",
+          "status": "current",
+          "evidence": "등록금의 징수"
+        },
+        {
+          "reference": "제30조",
+          "target_id": "000899",
+          "target_provision": "제30조",
+          "status": "current",
+          "evidence": "대학원대학"
+        },
+        {
+          "reference": "제29조",
+          "target_id": "000899",
+          "target_provision": "제29조",
+          "status": "current",
+          "evidence": "대학원 학위과정과 연구과정"
+        },
+        {
+          "reference": "제29조의3",
+          "target_id": "000899",
+          "target_provision": "제29조의3",
+          "status": "current",
+          "evidence": "학위과정의 통합"
+        },
+        {
+          "reference": "「재난 및 안전관리 기본법」 제3조제1호",
+          "target_id": "009640",
+          "target_provision": "제3조제1호",
+          "status": "current",
+          "evidence": "재난 정의"
+        },
+        {
+          "reference": "제3항",
+          "target_id": "000899",
+          "target_provision": "제11조제3항",
+          "status": "current",
+          "evidence": "등록금심의위원회"
+        },
+        {
+          "reference": "「교육관련기관의 정보공개에 관한 특례법」 제6조제1항제8호의2",
+          "target_id": "010452",
+          "target_provision": "제6조제1항제8호의2",
+          "status": "current",
+          "evidence": "등록금과 학생 1인당 교육비의 산정근거"
+        },
+        {
+          "reference": "제7조의2제1항",
+          "target_id": "000899",
+          "target_provision": "제7조의2제1항",
+          "status": "current",
+          "evidence": "재정 연도별 지원계획"
+        },
+        {
+          "reference": "제4항",
+          "target_id": "000899",
+          "target_provision": "제11조제4항",
+          "status": "current",
+          "evidence": "재난에 따른 등록금 면제ㆍ감액"
+        },
+        {
+          "reference": "제10항",
+          "target_id": "000899",
+          "target_provision": "제11조제10항",
+          "status": "current",
+          "evidence": "등록금 인상률 제한"
+        },
+        {
+          "reference": "제11항",
+          "target_id": "000899",
+          "target_provision": "제11조제11항",
+          "status": "current",
+          "evidence": "인상률 위반 시 제재"
+        }
+      ],
+      "note": "카드 결제, 입학금 예외, 등록금 산정자료, 재난 시 등록금 조정의 참조 대상이 확인된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 40,
+      "citing_id": "011633",
+      "citing_title": "식물신품종 보호법",
+      "citing_art": "제137조",
+      "article_quote": "하거나 선서, 진술, 증언, 감정 또는 통역을 거부한 사람\n② 제1항에 따른 과태료는 대통령령으로 정하는 바에 따라 농림축산식품부장관 또는 해양수산부장관이 부과ㆍ징수한다. <개정 2013.3.23>",
+      "references": [
+        {
+          "reference": "제62조제2항",
+          "target_id": "011633",
+          "target_provision": "제62조제2항",
+          "status": "current",
+          "evidence": "상속 및 일반승계 신고 의무"
+        },
+        {
+          "reference": "제81조",
+          "target_id": "011633",
+          "target_provision": "제81조",
+          "status": "current",
+          "evidence": "품종보호권 실시 보고"
+        },
+        {
+          "reference": "제98조",
+          "target_id": "011633",
+          "target_provision": "제98조제1항",
+          "status": "current",
+          "evidence": "품종보호 심판의 특허법ㆍ민사소송법 준용"
+        },
+        {
+          "reference": "「민사소송법」 제143조",
+          "target_id": "001700",
+          "target_provision": "제143조",
+          "status": "current",
+          "evidence": "통역인에 감정인 규정 준용"
+        },
+        {
+          "reference": "제259조",
+          "target_id": "001700",
+          "target_provision": "제259조",
+          "status": "wrong_subject",
+          "evidence": "민사소송법 제259조에는 중복된 소제기의 금지만 있고 선서나 거짓 진술에 관한 내용이 없다."
+        },
+        {
+          "reference": "제299조",
+          "target_id": "001700",
+          "target_provision": "제299조제2항",
+          "status": "current",
+          "evidence": "소명을 대신하는 당사자 등의 선서"
+        },
+        {
+          "reference": "제367조",
+          "target_id": "001700",
+          "target_provision": "제367조",
+          "status": "current",
+          "evidence": "당사자신문 시 선서"
+        },
+        {
+          "reference": "「특허법」 제157조",
+          "target_id": "001455",
+          "target_provision": "제157조",
+          "status": "current",
+          "evidence": "심판의 증거조사ㆍ보전과 민사소송법 준용"
+        },
+        {
+          "reference": "「특허법」 제154조 또는 제157조",
+          "target_id": "001455",
+          "target_provision": "제154조ㆍ제157조",
+          "status": "current",
+          "evidence": "심판 심리와 증거조사의 근거"
+        }
+      ],
+      "note": "제1항제3호의 민사소송법 제259조는 존재하지만 선서와 관계없는 조문이다. 제98조제1항에도 같은 번호가 적혀 있다.",
+      "errors": [
+        {
+          "reference": "제259조",
+          "target_id": "001700",
+          "target_provision": "제259조",
+          "type": "wrong_article_number",
+          "note": "제259조는 ‘중복된 소제기의 금지’다. 유사 과태료인 특허법 제232조제1항제1호는 선서에 관한 민사소송법 제299조제2항과 제367조를 인용한다. 식물신품종 보호법 제98조에도 번호가 반복되지만 표본 밖이어서 건수에는 넣지 않았다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "외부 추출기가 법령명 뒤 첫 번호인 제143조까지만 가져가고, 뒤의 제259조를 같은 법률의 인용으로 추출하지 않았다. 제259조는 존재하므로 번호 존재 검사만으로는 선서와 무관하다는 점을 잡을 수 없다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 41,
+      "citing_id": "001867",
+      "citing_title": "에너지이용 합리화법",
+      "citing_art": "제33조",
+      "article_quote": "제66조제1항에 따른 보고를 하지 아니하거나 거짓으로 보고한 경우 또는 같은 항에 따른 검사를 거부ㆍ방해 또는 기피한 경우\n6. 정당한 사유 없이 3년 이상 계속하여 에너지진단업무 실적이 없는 경우",
+      "references": [
+        {
+          "reference": "제1호",
+          "target_id": "001867",
+          "target_provision": "제33조제1호",
+          "status": "current",
+          "evidence": "부정 지정에 대한 필요적 취소"
+        },
+        {
+          "reference": "제32조제7항",
+          "target_id": "001867",
+          "target_provision": "제32조제7항",
+          "status": "current",
+          "evidence": "진단기관 평가"
+        },
+        {
+          "reference": "제32조제8항",
+          "target_id": "001867",
+          "target_provision": "제32조제8항",
+          "status": "current",
+          "evidence": "진단기관 지정기준"
+        },
+        {
+          "reference": "제66조제1항",
+          "target_id": "001867",
+          "target_provision": "제66조제1항",
+          "status": "current",
+          "evidence": "보고 명령 및 검사"
+        },
+        {
+          "reference": "같은 항",
+          "target_id": "001867",
+          "target_provision": "제66조제1항",
+          "status": "current",
+          "evidence": "검사 권한"
+        }
+      ],
+      "note": "진단기관의 평가ㆍ지정ㆍ보고ㆍ검사 근거가 각 취소ㆍ정지 사유에 대응한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 42,
+      "citing_id": "010062",
+      "citing_title": "항공ㆍ철도 사고조사에 관한 법률",
+      "citing_art": "제34조",
+      "article_quote": " 따른 분야별 관계 전문가\n2. 제23조제2항에 따른 관계 전문가 또는 전문기관의 임직원\n3. 제33조의2에 따라 위원회가 위탁한 업무에 종사하는 한국교통안전공단 또는 항공 관련 기관ㆍ단체의 임직원",
+      "references": [
+        {
+          "reference": "「형법」 제129조부터 제132조까지",
+          "target_id": "001692",
+          "target_provision": "제129조ㆍ제130조ㆍ제131조ㆍ제132조",
+          "status": "current",
+          "evidence": "수뢰 관련 네 조문"
+        },
+        {
+          "reference": "제20조제1항",
+          "target_id": "010062",
+          "target_provision": "제20조제1항",
+          "status": "current",
+          "evidence": "전문가를 포함한 항공ㆍ철도사고조사단"
+        },
+        {
+          "reference": "제23조제2항",
+          "target_id": "010062",
+          "target_provision": "제23조제2항",
+          "status": "current",
+          "evidence": "시험ㆍ검사 의뢰를 받는 전문가ㆍ전문기관"
+        },
+        {
+          "reference": "제33조의2",
+          "target_id": "010062",
+          "target_provision": "제33조의2",
+          "status": "current",
+          "evidence": "한국교통안전공단 등 위탁"
+        }
+      ],
+      "note": "공무원으로 의제되는 전문가ㆍ전문기관ㆍ위탁 종사자의 근거와 형법 범위가 확인된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 43,
+      "citing_id": "009290",
+      "citing_title": "민사집행법",
+      "citing_art": "제161조",
+      "article_quote": " 것으로 보고 배당표를 바꾸어야 한다.\n④제2항 및 제3항의 배당표변경에 따른 추가 배당기일에 제151조의 규정에 따라 이의할 때에는 종전의 배당기일에서 주장할 수 없었던 사유만을 주장할 수 있다.",
+      "references": [
+        {
+          "reference": "제160조제1항",
+          "target_id": "009290",
+          "target_provision": "제160조제1항",
+          "status": "current",
+          "evidence": "배당액 공탁"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "009290",
+          "target_provision": "제161조제1항",
+          "status": "current",
+          "evidence": "공탁사유 소멸 시 지급ㆍ배당"
+        },
+        {
+          "reference": "제160조제1항제1호 내지 제4호",
+          "target_id": "009290",
+          "target_provision": "제160조제1항제1호ㆍ제2호ㆍ제3호ㆍ제4호",
+          "status": "current",
+          "evidence": "조건ㆍ기한, 가압류 등 배당액 공탁 사유"
+        },
+        {
+          "reference": "제160조제1항제5호",
+          "target_id": "009290",
+          "target_provision": "제160조제1항제5호",
+          "status": "current",
+          "evidence": "배당이의의 소 제기에 따른 공탁"
+        },
+        {
+          "reference": "제160조제1항제6호",
+          "target_id": "009290",
+          "target_provision": "제160조제1항제6호",
+          "status": "current",
+          "evidence": "저당물 매각에 관한 배당 공탁 청구"
+        },
+        {
+          "reference": "제160조제2항",
+          "target_id": "009290",
+          "target_provision": "제160조제2항",
+          "status": "current",
+          "evidence": "불출석 채권자 배당액 공탁"
+        },
+        {
+          "reference": "제2항 및 제3항",
+          "target_id": "009290",
+          "target_provision": "제161조제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "배당표 변경"
+        },
+        {
+          "reference": "제151조",
+          "target_id": "009290",
+          "target_provision": "제151조",
+          "status": "current",
+          "evidence": "배당표에 대한 이의"
+        }
+      ],
+      "note": "추가 배당의 단계별 조건, 공탁 사유 및 배당표에 이의할 절차가 각각 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 44,
+      "citing_id": "011215",
+      "citing_title": "동산ㆍ채권 등의 담보에 관한 법률",
+      "citing_art": "제61조",
+      "article_quote": "에서 동산담보권에 관한 제2장과 「민법」 제352조를 준용한다. 다만, 제21조제2항과 지식재산권에 관하여 규율하는 개별 법률에서 다르게 정한 경우에는 그러하지 아니하다. <개정 2011.5.19>",
+      "references": [
+        {
+          "reference": "제2장",
+          "target_id": "011215",
+          "target_provision": "제2장 동산담보권",
+          "status": "current",
+          "evidence": "장 표제와 제3조 담보권 설정 관련 본문 확인"
+        },
+        {
+          "reference": "「민법」 제352조",
+          "target_id": "001706",
+          "target_provision": "제352조",
+          "status": "current",
+          "evidence": "질권설정자의 권리처분 제한"
+        },
+        {
+          "reference": "제21조제2항",
+          "target_id": "011215",
+          "target_provision": "제21조제2항",
+          "status": "current",
+          "evidence": "동산담보권의 직접 변제ㆍ매각 특례"
+        }
+      ],
+      "note": "지식재산권담보에 준용할 일반 규정과 직접실행 방법의 예외가 현행에 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 45,
+      "citing_id": "001626",
+      "citing_title": "군무원인사법",
+      "citing_art": "제11조",
+      "article_quote": "부에 등록된 후에는 다음 각 호의 기간은 제2항의 기간에 넣어 계산하지 아니한다.\n1. 「병역법」이나 그 밖의 법률에 따라 징집 또는 소집된 기간\n2. 대통령령으로 정하는 사유로 임용되지 못한 기간",
+      "references": [
+        {
+          "reference": "제8조",
+          "target_id": "001626",
+          "target_provision": "제8조",
+          "status": "current",
+          "evidence": "군무원 시험 실시기관과 위임ㆍ위탁"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "001626",
+          "target_provision": "제11조제1항",
+          "status": "current",
+          "evidence": "채용시험 합격자 명부 등록"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "001626",
+          "target_provision": "제11조제2항",
+          "status": "current",
+          "evidence": "공개경쟁시험 명부의 2년 유효기간"
+        },
+        {
+          "reference": "「병역법」",
+          "target_id": "001622",
+          "target_provision": "현역병 입영ㆍ사회복무요원 소집",
+          "status": "current",
+          "evidence": "제16조 및 제29조 확인"
+        }
+      ],
+      "note": "시험 실시기관과 등록ㆍ유효기간, 징집ㆍ소집 기간을 빼는 기준이 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 46,
+      "citing_id": "001732",
+      "citing_title": "전파법",
+      "citing_art": "제58조의13",
+      "article_quote": "에 관한 사항\n2. 제71조의2제2항에 따른 관련 자료 또는 해당 기자재의 제출\n③ 국내대리인이 제2항 각 호와 관련하여 이 법을 위반한 경우에는 적합성평가를 받은 자가 그 행위를 한 것으로 본다.",
+      "references": [
+        {
+          "reference": "제1항",
+          "target_id": "001732",
+          "target_provision": "제58조의13제1항",
+          "status": "current",
+          "evidence": "국내대리인 서면 지정"
+        },
+        {
+          "reference": "제71조의2제2항",
+          "target_id": "001732",
+          "target_provision": "제71조의2제2항",
+          "status": "current",
+          "evidence": "관련 자료ㆍ기자재 제출 요구"
+        },
+        {
+          "reference": "제2항 각 호",
+          "target_id": "001732",
+          "target_provision": "제58조의13제2항제1호ㆍ제2호",
+          "status": "current",
+          "evidence": "국내대리인 대리 사항"
+        }
+      ],
+      "note": "적합성평가 국내대리인의 지정과 제출 의무가 서로 연결된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 47,
+      "citing_id": "001587",
+      "citing_title": "사회기반시설에 대한 민간투자법",
+      "citing_art": "제42조",
+      "article_quote": "제42조(겸업 제한) 투융자집합투자기구는 자산을 제43조에 따라 투자하는 것 외의 업무를 수행할 수 없다.",
+      "references": [
+        {
+          "reference": "제43조",
+          "target_id": "001587",
+          "target_provision": "제43조",
+          "status": "current",
+          "evidence": "투융자집합투자기구의 자산운용 범위"
+        }
+      ],
+      "note": "겸업 제한이 허용되는 자산투자 범위를 정하는 현행 제43조를 가리킨다.",
+      "errors": [],
+      "short_article": true,
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 48,
+      "citing_id": "014096",
+      "citing_title": "스포츠클럽법",
+      "citing_art": "제10조",
+      "article_quote": " 기숙사를 운영할 수 있다. 이 경우 필요한 사항은 문화체육관광부령으로 정한다.\n⑥ 국가와 지방자치단체는 제3항에 따른 방역조치, 제5항에 따른 기숙사 운영 등에 필요한 행정적 지원을 할 수 있다.",
+      "references": [
+        {
+          "reference": "「감염병의 예방 및 관리에 관한 법률」",
+          "target_id": "001792",
+          "target_provision": "방역조치 규정",
+          "status": "current",
+          "evidence": "제49조에서 감염병 예방 조치 확인"
+        },
+        {
+          "reference": "「청소년 보호법」 제2조",
+          "target_id": "000815",
+          "target_provision": "제2조제1호",
+          "status": "current",
+          "evidence": "청소년 정의"
+        },
+        {
+          "reference": "제6조",
+          "target_id": "014096",
+          "target_provision": "제6조",
+          "status": "current",
+          "evidence": "스포츠클럽 등록"
+        },
+        {
+          "reference": "제3항",
+          "target_id": "014096",
+          "target_provision": "제10조제3항",
+          "status": "current",
+          "evidence": "방역조치 협조"
+        },
+        {
+          "reference": "제5항",
+          "target_id": "014096",
+          "target_provision": "제10조제5항",
+          "status": "current",
+          "evidence": "비거주 회원 선수의 기숙사 운영"
+        }
+      ],
+      "note": "등록, 방역ㆍ청소년 범위, 기숙사 지원의 참조 근거가 현행에 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 49,
+      "citing_id": "000117",
+      "citing_title": "국민 평생 직업능력 개발법",
+      "citing_art": "제34조",
+      "article_quote": " 따른 성폭력범죄로 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 사람\n6. 제35조제1항제1호ㆍ제3호 또는 제4호에 따라 자격이 취소된 후 3년이 지나지 아니한 사람",
+      "references": [
+        {
+          "reference": "제33조",
+          "target_id": "000117",
+          "target_provision": "제33조",
+          "status": "current",
+          "evidence": "직업능력개발훈련교사"
+        },
+        {
+          "reference": "「성폭력범죄의 처벌 등에 관한 특례법」 제2조",
+          "target_id": "011187",
+          "target_provision": "제2조",
+          "status": "current",
+          "evidence": "성폭력범죄 정의"
+        },
+        {
+          "reference": "제35조제1항제1호ㆍ제3호 또는 제4호",
+          "target_id": "000117",
+          "target_provision": "제35조제1항제1호ㆍ제3호ㆍ제4호",
+          "status": "current",
+          "evidence": "부정 발급, 훈련 방해, 자격증 대여로 인한 취소 사유"
+        }
+      ],
+      "note": "훈련교사 자격과 자격취소 결격사유, 범죄 정의의 조문 번호가 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 50,
+      "citing_id": "000888",
+      "citing_title": "사립학교법",
+      "citing_art": "제24조의2",
+      "article_quote": "없이 관할청에 통보하여야 한다.\n④ 관할청은 제3항에 따른 심의 결과에 따라야 한다. 다만, 심의 결과에 이의가 있는 경우에는 조정위원회에 재심을 요청할 수 있고, 그 재심 결과를 수용하여야 한다.",
+      "references": [
+        {
+          "reference": "제25조",
+          "target_id": "000888",
+          "target_provision": "제25조",
+          "status": "current",
+          "evidence": "임시이사의 선임"
+        },
+        {
+          "reference": "제25조의2",
+          "target_id": "000888",
+          "target_provision": "제25조의2",
+          "status": "current",
+          "evidence": "임시이사의 해임"
+        },
+        {
+          "reference": "제25조의3",
+          "target_id": "000888",
+          "target_provision": "제25조의3",
+          "status": "current",
+          "evidence": "임시이사가 선임된 학교법인의 정상화"
+        },
+        {
+          "reference": "제2항 각 호",
+          "target_id": "000888",
+          "target_provision": "제24조의2제2항제1호ㆍ제2호ㆍ제3호ㆍ제4호",
+          "status": "current",
+          "evidence": "조정위원회의 심의사항"
+        },
+        {
+          "reference": "제3항",
+          "target_id": "000888",
+          "target_provision": "제24조의2제3항",
+          "status": "current",
+          "evidence": "관할청에 심의 결과 통보"
+        }
+      ],
+      "note": "사학분쟁조정위원회의 선임ㆍ해임ㆍ정상화 심의와 관할청 통보 절차가 현행에 대응한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 51,
+      "citing_id": "009282",
+      "citing_title": "낙동강수계 물관리 및 주민지원 등에 관한 법률",
+      "citing_art": "제44조",
+      "article_quote": "는 1천만원 이하의 벌금에 처한다.\n1. 제18조제5항에 따른 설치ㆍ개선명령을 이행하지 아니한 자\n2. 삭제<2017.11.28>\n3. 제20조제3항에 따른 시설의 개선명령 등을 이행하지 아니한 자",
+      "references": [
+        {
+          "reference": "제5조제1항",
+          "target_id": "009282",
+          "target_provision": "제5조제1항",
+          "status": "current",
+          "evidence": "수변구역 내 시설 설치 제한"
+        },
+        {
+          "reference": "제5조제2항",
+          "target_id": "009282",
+          "target_provision": "제5조제2항",
+          "status": "current",
+          "evidence": "수변구역 시설 설치허가"
+        },
+        {
+          "reference": "제12조제8항",
+          "target_id": "009282",
+          "target_provision": "제12조제8항",
+          "status": "current",
+          "evidence": "조업정지와 폐쇄 명령"
+        },
+        {
+          "reference": "제18조제6항",
+          "target_id": "009282",
+          "target_provision": "제18조제6항",
+          "status": "current",
+          "evidence": "제12조제7항부터 제9항까지 준용"
+        },
+        {
+          "reference": "제18조제5항",
+          "target_id": "009282",
+          "target_provision": "제18조제5항",
+          "status": "current",
+          "evidence": "시설 설치ㆍ개선명령"
+        },
+        {
+          "reference": "제20조제3항",
+          "target_id": "009282",
+          "target_provision": "제20조제3항",
+          "status": "current",
+          "evidence": "관거 등 시설 개선명령"
+        }
+      ],
+      "note": "벌칙이 수변구역의 행위 제한과 각 명령에 대응한다. 삭제된 제2항제2호의 인용은 없다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 52,
+      "citing_id": "001998",
+      "citing_title": "장기등 이식에 관한 법률",
+      "citing_art": "제53조",
+      "article_quote": "제6항을 위반하여 등록을 말소하지 아니한 자\n2. 제30조를 위반하여 기록의 열람 또는 사본의 제공 요구에 따르지 아니한 자\n3. 제37조제1항 또는 제3항에 따른 신고 또는 통보를 하지 아니한 자",
+      "references": [
+        {
+          "reference": "제3조제3항",
+          "target_id": "001998",
+          "target_provision": "제3조제3항",
+          "status": "current",
+          "evidence": "장기등기증자 불이익에 대한 시정 요구"
+        },
+        {
+          "reference": "제28조제1항",
+          "target_id": "001998",
+          "target_provision": "제28조제1항",
+          "status": "current",
+          "evidence": "사후 경과의 기록 작성"
+        },
+        {
+          "reference": "제29조제2항",
+          "target_id": "001998",
+          "target_provision": "제29조제2항",
+          "status": "current",
+          "evidence": "사후 경과 기록 보존"
+        },
+        {
+          "reference": "제14조제3항",
+          "target_id": "001998",
+          "target_provision": "제14조제3항",
+          "status": "current",
+          "evidence": "장기등기증자 등록 결과 통지"
+        },
+        {
+          "reference": "제15조제2항",
+          "target_id": "001998",
+          "target_provision": "제15조제2항",
+          "status": "current",
+          "evidence": "기증희망 등록 결과 통지"
+        },
+        {
+          "reference": "제17조제1항",
+          "target_id": "001998",
+          "target_provision": "제17조제1항",
+          "status": "current",
+          "evidence": "뇌사추정자의 통지ㆍ신고"
+        },
+        {
+          "reference": "제23조",
+          "target_id": "001998",
+          "target_provision": "제23조",
+          "status": "current",
+          "evidence": "적출 시 동의ㆍ승인ㆍ본인 확인과 설명"
+        },
+        {
+          "reference": "제26조제1항 후단 또는 제2항 후단",
+          "target_id": "001998",
+          "target_provision": "제26조제1항 후단ㆍ제2항 후단",
+          "status": "current",
+          "evidence": "선정 사실ㆍ결과를 기증자나 대상자 및 가족ㆍ유족에 통지"
+        },
+        {
+          "reference": "제37조제4항",
+          "target_id": "001998",
+          "target_provision": "제37조제4항",
+          "status": "current",
+          "evidence": "업무 종료 등에 따른 관련 자료 이관"
+        },
+        {
+          "reference": "제34조제1항",
+          "target_id": "001998",
+          "target_provision": "제34조제1항",
+          "status": "current",
+          "evidence": "업무에 관한 명령, 보고 및 서류 제출"
+        },
+        {
+          "reference": "같은 조 제2항",
+          "target_id": "001998",
+          "target_provision": "제34조제2항",
+          "status": "current",
+          "evidence": "관계 공무원의 조사"
+        },
+        {
+          "reference": "제39조",
+          "target_id": "001998",
+          "target_provision": "제39조",
+          "status": "current",
+          "evidence": "기관 명칭 사용 금지"
+        },
+        {
+          "reference": "제14조제5항 또는 제15조제6항",
+          "target_id": "001998",
+          "target_provision": "제14조제5항ㆍ제15조제6항",
+          "status": "current",
+          "evidence": "의사 철회 시 기증자ㆍ기증희망 등록 말소"
+        },
+        {
+          "reference": "제30조",
+          "target_id": "001998",
+          "target_provision": "제30조",
+          "status": "current",
+          "evidence": "기록 열람과 사본 제공"
+        },
+        {
+          "reference": "제37조제1항 또는 제3항",
+          "target_id": "001998",
+          "target_provision": "제37조제1항ㆍ제3항",
+          "status": "current",
+          "evidence": "폐업ㆍ업무 종료 신고 및 통보"
+        }
+      ],
+      "note": "과태료 각 항의 위반 행위가 기록, 등록, 신고, 통지 및 기관 명칭에 관한 현행 의무와 연결된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 53,
+      "citing_id": "014291",
+      "citing_title": "강원특별자치도 설치 및 미래산업글로벌도시 조성을 위한 특별법",
+      "citing_art": "제12조",
+      "article_quote": "(지원위원회 심의결과의 조치 등) 지원위원회는 제11조제1항 각 호의 사항에 대한 심의 결과를 관계 중앙행정기관의 장에게 통보하고, 통보를 받은 관계 중앙행정기관의 장은 필요한 조치를 하여야 한다.",
+      "references": [
+        {
+          "reference": "제11조제1항 각 호",
+          "target_id": "014291",
+          "target_provision": "제11조제1항 각 호",
+          "status": "current",
+          "evidence": "강원특별자치도 지원위원회가 심의할 사항"
+        }
+      ],
+      "note": "관계 중앙행정기관에 통보할 심의 결과의 대상이 맞는다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 54,
+      "citing_id": "001525",
+      "citing_title": "외국환거래법",
+      "citing_art": "제22조",
+      "article_quote": " 업무와 관련하여 알게 된 정보를 「금융실명거래 및 비밀보장에 관한 법률」 제4조에서 정하는 경우를 제외하고는 이 법에서 정하는 용도가 아닌 용도로 사용하거나 다른 사람에게 누설하여서는 아니 된다.",
+      "references": [
+        {
+          "reference": "「금융실명거래 및 비밀보장에 관한 법률」 제4조",
+          "target_id": "000549",
+          "target_provision": "제4조",
+          "status": "current",
+          "evidence": "금융거래 정보의 비밀보장과 예외"
+        }
+      ],
+      "note": "외국환 업무에서 알게 된 정보의 비밀보장 예외가 금융거래정보 규정에 연결된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 55,
+      "citing_id": "001445",
+      "citing_title": "정보통신공사업법",
+      "citing_art": "제2조",
+      "article_quote": "\"란 「국가기술자격법」에 따라 정보통신 관련 분야의 기술자격을 취득한 사람과 정보통신설비에 관한 기술 또는 기능을 가진 사람으로서 제39조에 따라 과학기술정보통신부장관의 인정을 받은 사람을 말한다.",
+      "references": [
+        {
+          "reference": "「엔지니어링산업 진흥법」 제21조제1항",
+          "target_id": "000758",
+          "target_provision": "제21조제1항",
+          "status": "current",
+          "evidence": "엔지니어링사업자 신고"
+        },
+        {
+          "reference": "「기술사법」 제6조",
+          "target_id": "000755",
+          "target_provision": "제6조",
+          "status": "current",
+          "evidence": "기술사사무소 개설등록"
+        },
+        {
+          "reference": "「건축사법」 제23조제1항",
+          "target_id": "000254",
+          "target_provision": "제23조제1항",
+          "status": "current",
+          "evidence": "건축사사무소 개설신고"
+        },
+        {
+          "reference": "「건축법」 제2조제1항제4호",
+          "target_id": "001823",
+          "target_provision": "제2조제1항제4호",
+          "status": "current",
+          "evidence": "전화ㆍ초고속 정보통신ㆍ홈네트워크ㆍ공동시청ㆍ유선방송 설비를 포함하는 건축설비"
+        },
+        {
+          "reference": "제8조",
+          "target_id": "001445",
+          "target_provision": "제8조제4항ㆍ제5항",
+          "status": "current",
+          "evidence": "감리원 신청 및 인정"
+        },
+        {
+          "reference": "「국가기술자격법」",
+          "target_id": "000135",
+          "target_provision": "국가기술자격 취득 규정",
+          "status": "current",
+          "evidence": "제10조의 기술자격 취득 근거 확인"
+        },
+        {
+          "reference": "제39조",
+          "target_id": "001445",
+          "target_provision": "제39조",
+          "status": "current",
+          "evidence": "정보통신기술자의 인정"
+        }
+      ],
+      "note": "정보통신공사에 관여하는 용역업자, 감리원, 정보통신기술자의 법적 근거가 일치한다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 56,
+      "citing_id": "000169",
+      "citing_title": "자연환경보전법",
+      "citing_art": "제45조의7",
+      "article_quote": "상 대여받은 경우 이 법의 목적에 적합하게 사용ㆍ관리하여야 한다.\n⑥ 제1항부터 제5항까지에 따른 기부 및 사용ㆍ관리 절차 및 방법, 자연환경복원 실적 인정 등에 필요한 사항은 대통령령으로 정한다.",
+      "references": [
+        {
+          "reference": "제1항제2호",
+          "target_id": "000169",
+          "target_provision": "제45조의7제1항제2호",
+          "status": "current",
+          "evidence": "민간이 직접 복원 후 기부하는 방식"
+        },
+        {
+          "reference": "제45조의4 및 제45조의5",
+          "target_id": "000169",
+          "target_provision": "제45조의4ㆍ제45조의5",
+          "status": "current",
+          "evidence": "복원사업계획 수립 및 추진실적 보고ㆍ평가"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "000169",
+          "target_provision": "제45조의7제1항",
+          "status": "current",
+          "evidence": "민간의 복원사업 참여 방식"
+        },
+        {
+          "reference": "제1항부터 제5항까지",
+          "target_id": "000169",
+          "target_provision": "제45조의7제1항ㆍ제2항ㆍ제3항ㆍ제4항ㆍ제5항",
+          "status": "current",
+          "evidence": "사업 참여 및 기부ㆍ지원ㆍ실적관리"
+        },
+        {
+          "reference": "환경부령",
+          "target_id": "001720",
+          "target_provision": "법률 제21065호 부칙의 제45조의7제1항제3호 개정",
+          "status": "snapshot_stale",
+          "evidence": "기후에너지환경부령으로 바꾸는 시행된 타법개정이 원문 파일에 미반영."
+        },
+        {
+          "reference": "환경부장관",
+          "target_id": "001720",
+          "target_provision": "법률 제21065호 부칙의 제45조의7제3항ㆍ제4항 개정",
+          "status": "snapshot_stale",
+          "evidence": "기후에너지환경부장관으로 바꾸는 시행된 타법개정이 원문 파일 두 곳에 미반영."
+        }
+      ],
+      "note": "내부 인용은 맞는다. 제1항제3호와 제3항ㆍ제4항의 옛 기관 명칭 세 곳은 정부조직법 부칙의 직접 개정이 로컬 파일에 반영되지 않은 사례다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 57,
+      "citing_id": "001788",
+      "citing_title": "의료법",
+      "citing_art": "제80조의3",
+      "article_quote": "59조제1항, 제61조, 제66조, 제68조, 제84조, 제87조, 제87조의2, 제88조, 제88조의2 및 제91조를 준용하며, 이 경우 \"면허\"는 \"자격\"으로, \"면허증\"은 \"자격증\"으로 본다.",
+      "references": [
+        {
+          "reference": "제12조",
+          "target_id": "001788",
+          "target_provision": "제12조",
+          "status": "current",
+          "evidence": "의료기술과 의료행위 보호"
+        },
+        {
+          "reference": "제16조",
+          "target_id": "001788",
+          "target_provision": "제16조",
+          "status": "current",
+          "evidence": "의료기관 세탁물 처리"
+        },
+        {
+          "reference": "제19조",
+          "target_id": "001788",
+          "target_provision": "제19조",
+          "status": "current",
+          "evidence": "정보 누설 금지"
+        },
+        {
+          "reference": "제20조",
+          "target_id": "001788",
+          "target_provision": "제20조",
+          "status": "current",
+          "evidence": "태아 성 감별 목적 진찰ㆍ검사 및 도움 금지"
+        },
+        {
+          "reference": "제22조",
+          "target_id": "001788",
+          "target_provision": "제22조",
+          "status": "current",
+          "evidence": "진료기록부"
+        },
+        {
+          "reference": "제23조",
+          "target_id": "001788",
+          "target_provision": "제23조",
+          "status": "current",
+          "evidence": "전자의무기록"
+        },
+        {
+          "reference": "제59조제1항",
+          "target_id": "001788",
+          "target_provision": "제59조제1항",
+          "status": "current",
+          "evidence": "필요한 지도ㆍ명령"
+        },
+        {
+          "reference": "제61조",
+          "target_id": "001788",
+          "target_provision": "제61조",
+          "status": "current",
+          "evidence": "보고와 업무 검사"
+        },
+        {
+          "reference": "제66조",
+          "target_id": "001788",
+          "target_provision": "제66조",
+          "status": "current",
+          "evidence": "자격정지"
+        },
+        {
+          "reference": "제68조",
+          "target_id": "001788",
+          "target_provision": "제68조",
+          "status": "current",
+          "evidence": "행정처분 기준"
+        },
+        {
+          "reference": "제84조",
+          "target_id": "001788",
+          "target_provision": "제84조",
+          "status": "current",
+          "evidence": "청문"
+        },
+        {
+          "reference": "제87조",
+          "target_id": "001788",
+          "target_provision": "제87조",
+          "status": "current",
+          "evidence": "의료기관 불법 개설ㆍ운영 벌칙"
+        },
+        {
+          "reference": "제87조의2",
+          "target_id": "001788",
+          "target_provision": "제87조의2",
+          "status": "current",
+          "evidence": "의료법 위반 벌칙"
+        },
+        {
+          "reference": "제88조",
+          "target_id": "001788",
+          "target_provision": "제88조",
+          "status": "current",
+          "evidence": "의료법 위반 벌칙"
+        },
+        {
+          "reference": "제88조의2",
+          "target_id": "001788",
+          "target_provision": "제88조의2",
+          "status": "current",
+          "evidence": "태아 성 감별 금지 등 위반 벌칙"
+        },
+        {
+          "reference": "제91조",
+          "target_id": "001788",
+          "target_provision": "제91조",
+          "status": "current",
+          "evidence": "양벌규정"
+        }
+      ],
+      "note": "준용하는 16개 조문 또는 항이 모두 현행에 있다. 제20조도 제2항만 삭제됐고 제1항은 남아 있다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 58,
+      "citing_id": "014391",
+      "citing_title": "전북특별자치도 설치 및 글로벌생명경제도시 조성을 위한 특별법",
+      "citing_art": "제57조",
+      "article_quote": "따른 생활환경보호구역, 경관보호구역, 수원함양보호구역 및 재해방지보호구역에 한정한다.\n⑥ 산악관광사업에 대하여는 「궤도운송법」 제4조의2제1항에 따른 국토교통부장관의 권한은 도지사의 권한으로 한다.",
+      "references": [
+        {
+          "reference": "「산지관리법」 제12조 및 제18조",
+          "target_id": "009412",
+          "target_provision": "제12조ㆍ제18조",
+          "status": "current",
+          "evidence": "보전산지 행위 제한과 산지전용허가기준"
+        },
+        {
+          "reference": "「백두대간 보호에 관한 법률」 제7조제2항",
+          "target_id": "009588",
+          "target_provision": "제7조제2항",
+          "status": "current",
+          "evidence": "완충구역 행위제한 기준"
+        },
+        {
+          "reference": "「궤도운송법」 제2조",
+          "target_id": "000096",
+          "target_provision": "제2조제1호",
+          "status": "current",
+          "evidence": "궤도 정의"
+        },
+        {
+          "reference": "「백두대간 보호에 관한 법률」 제7조제1항제4호의2",
+          "target_id": "009588",
+          "target_provision": "제7조제1항제4호의2",
+          "status": "current",
+          "evidence": "등산로 또는 탐방로 설치ㆍ정비"
+        },
+        {
+          "reference": "「백두대간 보호에 관한 법률」 제7조제2항제2호",
+          "target_id": "009588",
+          "target_provision": "제7조제2항제2호",
+          "status": "current",
+          "evidence": "수목원ㆍ자연휴양림 등 산림공익시설"
+        },
+        {
+          "reference": "「자연공원법」 제18조제2항제1호나목",
+          "target_id": "001837",
+          "target_provision": "제18조제2항제1호나목",
+          "status": "current",
+          "evidence": "최소한의 공원시설과 공원사업"
+        },
+        {
+          "reference": "「자연공원법」 제18조제2항 각 호 외의 부분 단서",
+          "target_id": "001837",
+          "target_provision": "제18조제2항 단서",
+          "status": "current",
+          "evidence": "허용행위 기준의 특별 위임"
+        },
+        {
+          "reference": "제23조제1항 각 호 외의 부분 본문ㆍ단서",
+          "target_id": "001837",
+          "target_provision": "제23조제1항 본문ㆍ단서",
+          "status": "current",
+          "evidence": "공원구역 행위허가 및 신고ㆍ제외"
+        },
+        {
+          "reference": "같은 조 제4항 전단ㆍ후단",
+          "target_id": "001837",
+          "target_provision": "제23조제4항",
+          "status": "current",
+          "evidence": "관계 행정기관과 협의 및 공원위원회 심의"
+        },
+        {
+          "reference": "「산림보호법」 제11조제1항제1호",
+          "target_id": "011019",
+          "target_provision": "제11조제1항제1호",
+          "status": "current",
+          "evidence": "산림보호구역 지정해제"
+        },
+        {
+          "reference": "「산림문화ㆍ휴양에 관한 법률」 제14조제2항 및 제3항",
+          "target_id": "010004",
+          "target_provision": "제14조제2항ㆍ제3항",
+          "status": "current",
+          "evidence": "자연휴양림조성계획 승인과 통보"
+        },
+        {
+          "reference": "「산림문화ㆍ휴양에 관한 법률」 제20조",
+          "target_id": "010004",
+          "target_provision": "제20조",
+          "status": "current",
+          "evidence": "산림욕장ㆍ치유의 숲ㆍ야영장ㆍ레포츠시설"
+        },
+        {
+          "reference": "「수목원ㆍ정원의 조성 및 진흥에 관한 법률」 제7조",
+          "target_id": "009201",
+          "target_provision": "제7조",
+          "status": "current",
+          "evidence": "수목원조성계획 승인"
+        },
+        {
+          "reference": "제4항",
+          "target_id": "014391",
+          "target_provision": "제57조제4항",
+          "status": "current",
+          "evidence": "산림보호구역 지정해제 특례"
+        },
+        {
+          "reference": "「산림보호법」 제7조제1항제1호부터 제4호까지",
+          "target_id": "011019",
+          "target_provision": "제7조제1항제1호ㆍ제2호ㆍ제3호ㆍ제4호",
+          "status": "current",
+          "evidence": "생활환경ㆍ경관ㆍ수원함양ㆍ재해방지보호구역"
+        },
+        {
+          "reference": "「궤도운송법」 제4조의2제1항",
+          "target_id": "000096",
+          "target_provision": "제4조의2제1항",
+          "status": "current",
+          "evidence": "산악벽지형 궤도사업 승인 권한"
+        }
+      ],
+      "note": "산지ㆍ완충구역ㆍ공원ㆍ궤도 특례의 참조 번호가 맞는다. 제4항제3호의 수목원 표기에 공백이 들어갔다.",
+      "errors": [
+        {
+          "reference": "수 목원에 필요한 시설",
+          "type": "spacing_typo",
+          "note": "제4항제3호의 ‘수 목원’은 단어 중간이 갈라진 오기다. 인용한 제7조와 해당 법률 제명 모두 ‘수목원’으로 적는다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 59,
+      "citing_id": "010723",
+      "citing_title": "도청이전을 위한 도시건설 및 지원에 관한 특별법",
+      "citing_art": "제31조의2",
+      "article_quote": "상으로 대부하는 경우 「국유재산법」 제18조제1항 및 제46조제1항에도 불구하고 해당 부동산의 대부기간을 50년 이내로 할 수 있으며, 영구시설물을 축조하게 할 수 있다. <신설 2016.3.22>",
+      "references": [
+        {
+          "reference": "「지방자치법」(법률 제4789호로 개정되기 전의 것을 말한다)",
+          "target_id": "001656",
+          "target_provision": "법률 제4789호 개정 전 지방자치법",
+          "status": "historical_intentional",
+          "evidence": "직할시 설치의 역사적 근거임을 본문이 명시한다. 그 버전의 전문은 현행 로컬 파일에 없다."
+        },
+        {
+          "reference": "「감정평가 및 감정평가사에 관한 법률」",
+          "target_id": "012481",
+          "target_provision": "제2조제4호",
+          "status": "current",
+          "evidence": "감정평가법인등 정의"
+        },
+        {
+          "reference": "제1항",
+          "target_id": "010723",
+          "target_provision": "제31조의2제1항",
+          "status": "current",
+          "evidence": "종전 도청 청사와 부지 매입"
+        },
+        {
+          "reference": "「국유재산법」",
+          "target_id": "001598",
+          "target_provision": "국유재산 처분ㆍ대부 규정",
+          "status": "current",
+          "evidence": "현행 국유재산법 및 구체 조항 제18조ㆍ제46조 확인"
+        },
+        {
+          "reference": "제2항",
+          "target_id": "010723",
+          "target_provision": "제31조의2제2항",
+          "status": "current",
+          "evidence": "무상 양여 또는 대부"
+        },
+        {
+          "reference": "「국유재산법」 제18조제1항 및 제46조제1항",
+          "target_id": "001598",
+          "target_provision": "제18조제1항ㆍ제46조제1항",
+          "status": "current",
+          "evidence": "영구시설물 축조 제한과 일반재산 대부기간"
+        }
+      ],
+      "note": "직할시 설치를 특정하는 옛 법 인용은 명시적이다. 국유재산 이용 예외의 현행 근거가 확인된다.",
+      "errors": [],
+      "pipeline_reports": []
+    },
+    {
+      "sample_no": 60,
+      "citing_id": "010165",
+      "citing_title": "대ㆍ중소기업 상생협력 촉진에 관한 법률",
+      "citing_art": "제2조",
+      "article_quote": "\"이란 주요 원재료의 가격 또는 주요 에너지경비가 위탁기업과 수탁기업이 100분의 10 이내의 범위에서 협의하여 정한 비율 이상 변동하는 경우 그 변동분에 연동하여 납품대금을 조정하는 것을 말한다.",
+      "references": [
+        {
+          "reference": "「중소기업기본법」 제2조",
+          "target_id": "001477",
+          "target_provision": "제2조",
+          "status": "current",
+          "evidence": "중소기업 범위"
+        },
+        {
+          "reference": "「은행법」",
+          "target_id": "001549",
+          "target_provision": "은행 정의ㆍ설립 규정",
+          "status": "current",
+          "evidence": "제2조제1항제2호의 은행 정의 확인"
+        },
+        {
+          "reference": "「상호저축은행법」",
+          "target_id": "001539",
+          "target_provision": "상호저축은행ㆍ중앙회 규정",
+          "status": "current",
+          "evidence": "현행 법률과 제25조의 중앙회 설립 확인"
+        },
+        {
+          "reference": "「농업협동조합법」",
+          "target_id": "001519",
+          "target_provision": "농업협동조합ㆍ중앙회ㆍ농협은행 규정",
+          "status": "current",
+          "evidence": "제2조, 제115조 및 제161조의11 확인"
+        },
+        {
+          "reference": "「수산업협동조합법」",
+          "target_id": "001487",
+          "target_provision": "수산업협동조합ㆍ중앙회ㆍ수협은행 규정",
+          "status": "current",
+          "evidence": "현행 조합ㆍ중앙회 장과 제141조의4 확인"
+        },
+        {
+          "reference": "「새마을금고법」",
+          "target_id": "001645",
+          "target_provision": "금고ㆍ중앙회 규정",
+          "status": "current",
+          "evidence": "제2조 및 제54조 확인"
+        },
+        {
+          "reference": "제4호",
+          "target_id": "010165",
+          "target_provision": "제2조제4호",
+          "status": "current",
+          "evidence": "수탁ㆍ위탁거래 정의"
+        },
+        {
+          "reference": "「중소기업협동조합법」 제3조",
+          "target_id": "001482",
+          "target_provision": "제3조",
+          "status": "current",
+          "evidence": "중소기업협동조합의 종류"
+        },
+        {
+          "reference": "「조세특례제한법」 제7조의2제3항제5호부터 제7호까지",
+          "target_id": "001584",
+          "target_provision": "제7조의2제3항제5호ㆍ제6호ㆍ제7호",
+          "status": "current",
+          "evidence": "기업구매전용카드, 외상매출채권 담보대출, 구매 론 정의"
+        },
+        {
+          "reference": "「국가재정법」 제6조",
+          "target_id": "010301",
+          "target_provision": "제6조제2항",
+          "status": "current",
+          "evidence": "중앙관서 정의"
+        },
+        {
+          "reference": "「지방자치법」 제2조",
+          "target_id": "001656",
+          "target_provision": "제2조",
+          "status": "current",
+          "evidence": "지방자치단체 종류"
+        },
+        {
+          "reference": "「지방교육자치에 관한 법률」",
+          "target_id": "000898",
+          "target_provision": "시ㆍ도 교육청 관련 규정",
+          "status": "current",
+          "evidence": "제18조의 시ㆍ도 교육ㆍ학예 집행기관 확인"
+        },
+        {
+          "reference": "제22조제6항",
+          "target_id": "010165",
+          "target_provision": "제22조제6항",
+          "status": "current",
+          "evidence": "중앙관서ㆍ지방자치단체의 상생결제 납품대금 지급"
+        },
+        {
+          "reference": "「에너지법」 제2조제1호 및 제3호",
+          "target_id": "010164",
+          "target_provision": "제2조제1호ㆍ제3호",
+          "status": "current",
+          "evidence": "에너지와 신ㆍ재생에너지 정의"
+        }
+      ],
+      "note": "금융회사, 어음대체결제, 공공부문 상생결제, 에너지의 외부 정의가 현행에 있다. 제3호의 의존명사 띄어쓰기에 오기가 있다.",
+      "errors": [
+        {
+          "reference": "중소기업 상호간",
+          "type": "spacing_typo",
+          "note": "서로의 관계를 나타내는 ‘간’은 앞말과 띄어 ‘중소기업 상호 간’으로 적는다.",
+          "pipeline": {
+            "caught": false,
+            "reason": "비교한 두 파일은 조문 인용 점검 결과다. 본문 어절이나 표기를 검사하는 결과가 없어 이 오기는 보고되지 않았다."
+          }
+        }
+      ],
+      "pipeline_reports": []
+    }
+  ],
+  "comparison": {
+    "blind_articles_sha256": "ded4ec955335abf69885e43349b16a6415011deec25bd78dc5216e0ac9f27a30",
+    "pipeline_files": [
+      "api_findings.json",
+      "api_unresolved.json"
+    ],
+    "pipeline_reports_in_sample": {
+      "api_findings.json": 0,
+      "api_unresolved.json": 1
+    },
+    "matched_unresolved_counts_as_caught": true,
+    "all_errors": {
+      "found": 15,
+      "caught": 1,
+      "missed": 14,
+      "estimated_miss_rate": 0.9333333333333333
+    },
+    "reference_errors": {
+      "found": 2,
+      "caught": 1,
+      "missed": 1,
+      "estimated_miss_rate": 0.5
+    },
+    "wording_errors": {
+      "found": 13,
+      "caught": 0,
+      "missed": 13,
+      "estimated_miss_rate": 1.0
+    },
+    "articles_with_errors": 9,
+    "articles_with_misses": 8,
+    "interpretation": "미검출률은 사람이 발견한 오류 중 두 자동 결과 파일에 대응 항목이 없는 비율이다. 본문 오기는 별도 수치도 함께 제시한다. 인용 오류가 2건인 표본이라 미검출률 추정에는 불확실성이 크다.",
+    "other_observations": [
+      {
+        "sample_no": 34,
+        "type": "outdated_but_deemed",
+        "observed": "산업기술혁신 촉진법 제34조의2제1항에 종전 산업기술연구회와 제18조제1항제2호가 남아 있다.",
+        "reason": "법률 제12674호 부칙 제6조가 국가과학기술연구회 인용으로 보므로 현행 인용 오류에서는 제외했다. 자동 검사에는 제18조제1항까지만 추출돼 제2호와 기관명 변경이 표시되지 않는다."
+      },
+      {
+        "sample_no": 56,
+        "type": "local_snapshot_mismatch",
+        "observed": "자연환경보전법 제45조의7제1항제3호와 제3항ㆍ제4항의 환경부령ㆍ환경부장관 표기.",
+        "reason": "정부조직법 법률 제21065호 부칙이 해당 부분을 직접 개정했으므로 법령 오류 집계에서는 제외했다. 로컬 API 조문에 개정이 반영되지 않았다."
+      }
+    ]
+  }
+}

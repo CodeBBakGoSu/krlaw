@@ -1,0 +1,67 @@
+{
+ "by_family": {
+  "reference": 557,
+  "outdated": 349,
+  "wording": 604,
+  "logic": 761,
+  "numbering": 25
+ },
+ "by_basis": {
+  "proved": 498,
+  "mechanical": 147,
+  "reading": 1651
+ },
+ "by_grade": {
+  "certain": 143,
+  "probable": 117,
+  "candidate": 2036
+ },
+ "family_x_basis": {
+  "reference/proved": 60,
+  "outdated/proved": 58,
+  "outdated/mechanical": 131,
+  "wording/mechanical": 16,
+  "logic/proved": 380,
+  "reference/reading": 497,
+  "outdated/reading": 160,
+  "logic/reading": 381,
+  "wording/reading": 588,
+  "numbering/reading": 25
+ },
+ "proved_by_grade": {
+  "certain": 98,
+  "probable": 20,
+  "candidate": 380
+ },
+ "proved_by_class": {
+  "articleDeleted": 86,
+  "paraDeleted": 18,
+  "articleMissing": 8,
+  "paraMissing": 6,
+  "penaltyWithoutRule": 368,
+  "penaltyOnDeleted": 12
+ },
+ "fix_scheduled": 7,
+ "proved_by_verdict": {
+  "broken": 60,
+  "stale_saved": 38,
+  "not_yet": 20,
+  "stale_inert": 20,
+  "data_issue": 10,
+  "ambiguous": 1,
+  "": 368,
+  "articleDeleted": 7,
+  "paraDeleted": 5
+ },
+ "names_by_verdict": {
+  "renamed_deemed": 106,
+  "renamed_no_deeming": 21,
+  "not_yet_in_force": 9,
+  "typo_or_variant": 11,
+  "not_an_act": 17,
+  "already_amended": 45,
+  "repealed": 4,
+  "intentional_old_version": 11
+ },
+ "excluded": 113
+}

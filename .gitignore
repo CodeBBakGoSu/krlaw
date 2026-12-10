@@ -1,0 +1,11 @@
+/.lake/
+# Raw law.go.kr / legalize-kr downloads (large; re-fetch with scripts/bulk_api.py, scripts/fetch.py)
+/data/api/
+/data/legalize-kr/
+# Per-worker slices, already merged into data/norm/<id>.json
+/data/norm/parts/
+# Second-reading verdicts still being written
+/results/verify/second/s[0-9][0-9].json
+__pycache__/
+*.pyc
+.env
