@@ -9,6 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
+/* Hallmark · checked: 2026-12-10 · genre: editorial (inferred)
+ * floor: 0 FAIL · fixed: 17 (7a, 34, 48, 49a) · also: 26b, 29, 39b, 49b, F3, F15, F16, F26 · structural: printed in the handoff
+ * finish-review: subagent · 4 findings · 2 defects resolved · 2 layout printed (9/59 section rhythm, 78 head size)
+ * built: the project · redesign: polish · v2.0.0 */
 /*
   Design: a proofread statute book.
   Law text is set in Myeongjo (the face of the printed 법전); the interface is plain sans.
@@ -16,23 +20,26 @@
 */
 :root{
   --paper:#fbfbfa; --ink:#1b2230; --muted:#5b6474; --rule:#dcdfe5; --wash:#f1f2f4;
-  --pen:#c4161c; --pen-wash:#fbeaea; --pencil:#7a8494;
+  --pen:#c4161c; --pen-deep:#9e1116; --pen-wash:#fbeaea; --pencil:#7a8494;
+  --text-2:#2c3445; --sheet:#fefefd; --on-ink:#fbfbfa; --ink-press:#2c3445;
+  --gap:40px;
   --serif:"Noto Serif KR","AppleMyungjo","Batang",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
   --col:720px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip;scrollbar-color:var(--rule) var(--paper)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;
-  word-break:keep-all;-webkit-font-smoothing:antialiased}
+  word-break:keep-all;-webkit-font-smoothing:antialiased;overflow-x:clip;caret-color:var(--pen)}
+::selection{background:var(--pen-wash);color:var(--ink)}
 a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
 a:hover{text-decoration-color:var(--pen)}
 :focus-visible{outline:2px solid var(--pen);outline-offset:2px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
 
 /* nav */
-nav.top{position:sticky;top:0;z-index:10;background:rgba(251,251,250,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
 nav.top .wrap{display:flex;align-items:center;gap:22px;height:50px;overflow-x:auto;white-space:nowrap}
 nav.top .name{font-family:var(--serif);font-weight:800;font-size:17px;text-decoration:none}
 nav.top a{font-size:14px;color:var(--muted);text-decoration:none}
@@ -41,8 +48,8 @@ nav.top .end{margin-left:auto}
 
 /* hero: a statute specimen with a proofreader's mark */
 header.hero{padding:80px 0 56px}
-h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,54px);line-height:1.25;letter-spacing:-.02em;margin:0 0 40px;max-width:16em}
-.specimen{display:grid;grid-template-columns:minmax(0,var(--col)) 260px;gap:0 40px;align-items:start}
+h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,54px);line-height:1.25;letter-spacing:-.02em;margin:0 0 40px;max-width:16em;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+.specimen{display:grid;grid-template-columns:minmax(0,var(--col)) 260px;gap:0 var(--gap);align-items:start}
 .statute{font-family:var(--serif);font-size:clamp(18px,2.2vw,22px);line-height:1.9;margin:0}
 .statute .law{display:block;font-size:14px;font-family:var(--sans);color:var(--muted);margin-bottom:6px}
 .statute .art{font-weight:800}
@@ -50,7 +57,7 @@ h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,54px);lin
 .margin{position:relative;border-left:2px solid var(--pen);padding:2px 0 2px 16px;color:var(--pen);font-size:15px;line-height:1.6;margin-top:46px}
 .margin b{display:block;font-family:var(--serif);font-size:17px}
 .margin span{color:var(--ink)}
-.lede{font-size:18px;max-width:var(--col);margin:48px 0 0;color:#2c3445}
+.lede{font-size:18px;max-width:var(--col);margin:48px 0 0;color:var(--text-2)}
 .figures{display:flex;flex-wrap:wrap;gap:12px 44px;margin:36px 0 0;padding:0;list-style:none}
 .figures li{font-size:14px;color:var(--muted)}
 .figures b{display:block;font-family:var(--serif);font-size:30px;font-weight:800;color:var(--ink);line-height:1.2;font-variant-numeric:tabular-nums}
@@ -60,14 +67,14 @@ h1{font-family:var(--serif);font-weight:800;font-size:clamp(32px,5.2vw,54px);lin
 
 /* sections */
 section{padding:72px 0;border-top:1px solid var(--rule)}
-h2{font-family:var(--serif);font-weight:800;font-size:28px;letter-spacing:-.01em;line-height:1.35;margin:0 0 10px}
+h2{font-family:var(--serif);font-weight:800;font-size:28px;letter-spacing:-.01em;line-height:1.35;margin:0 0 12px;text-wrap:balance}
 .sub{color:var(--muted);margin:0 0 32px;max-width:var(--col)}
 
 /* cases: an index of articles, not cards */
 .cases{margin:0;padding:0;list-style:none;max-width:900px}
 .cases li{border-top:1px solid var(--rule)}
 .cases li:last-child{border-bottom:1px solid var(--rule)}
-.cases a{display:grid;grid-template-columns:260px 1fr;gap:4px 32px;padding:18px 0;text-decoration:none}
+.cases a{display:grid;grid-template-columns:260px 1fr;gap:4px var(--gap);padding:18px 0;text-decoration:none}
 .cases a:hover .where{color:var(--pen)}
 .cases .where{font-family:var(--serif);font-weight:800;font-size:18px;line-height:1.5}
 .cases .kind{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
@@ -75,7 +82,7 @@ h2{font-family:var(--serif);font-weight:800;font-size:28px;letter-spacing:-.01em
 
 /* grade marks */
 .g{display:inline-block;font-size:12px;font-weight:700;line-height:1;padding:4px 7px 3px;border-radius:3px;border:1.5px solid var(--pen);white-space:nowrap}
-.g.certain{background:var(--pen);color:#fff}
+.g.certain{background:var(--pen);color:var(--on-ink)}
 .g.probable{color:var(--pen);background:var(--paper)}
 .g.candidate{color:var(--pencil);border-color:var(--pencil);border-style:dashed}
 
@@ -88,32 +95,36 @@ table.types{border-collapse:collapse;width:100%;max-width:900px;font-size:15px}
 .types .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:0;width:64px}
 .types td.n{font-family:var(--serif);font-size:17px}
 .types td.n.c{color:var(--pen);font-weight:600}
-.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:900px;margin-top:40px}
-.grades p{margin:8px 0 0;font-size:14px;color:#2c3445}
+.grades{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px var(--gap);max-width:900px;margin-top:40px}
+.grades p{margin:8px 0 0;font-size:14px;color:var(--text-2)}
 
 /* explorer */
 .controls{position:sticky;top:50px;z-index:5;background:var(--paper);padding:14px 0 12px;border-bottom:1px solid var(--rule)}
-.search{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1.5px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink)}
+.search{width:100%;font:inherit;font-size:17px;padding:8px 16px;min-height:48px;border:1.5px solid var(--ink);border-radius:4px;background:var(--sheet);color:var(--ink)}
 .search:focus{outline:none;border-color:var(--pen)}
 .filters{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px}
 .fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .fgroup > span{font-size:13px;color:var(--muted);margin-right:4px}
-.tog{font:inherit;font-size:13px;line-height:1;padding:7px 10px;border-radius:3px;border:1px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer}
+.tog{font:inherit;font-size:13px;line-height:1;min-height:44px;padding:0 12px;border-radius:3px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer}
 .tog:hover{border-color:var(--ink)}
-.tog[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tog[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--on-ink)}
+.tog:active{background:var(--wash)}
+.tog[aria-pressed="true"]:active{background:var(--ink-press)}
 .count{font-size:14px;color:var(--muted);margin:18px 0 6px}
 .count b{color:var(--ink)}
-.toplaws{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:2}
-.toplaws button{font:inherit;font-size:13px;border:0;background:none;padding:0;margin-right:14px;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.toplaws{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+.toplaws button{font:inherit;font-size:13px;border:0;background:none;padding:0;margin-right:16px;display:inline-flex;align-items:center;min-height:44px;max-width:100%;white-space:nowrap;vertical-align:middle;cursor:pointer;color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.toplaws button .law{overflow:hidden;text-overflow:ellipsis;min-width:0;margin-right:4px}
 .toplaws button:hover{text-decoration-color:var(--pen)}
 
-.item{display:grid;grid-template-columns:minmax(0,var(--col)) 1fr;gap:0 40px;padding:22px 0;border-bottom:1px solid var(--rule);scroll-margin-top:260px}
+.item{display:grid;grid-template-columns:minmax(0,var(--col)) 1fr;gap:0 var(--gap);padding:24px 0;border-bottom:1px solid var(--rule);scroll-margin-top:260px}
 .item:target .where{background:var(--pen-wash)}
 .item .side{font-size:13px;color:var(--muted);display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-top:4px}
 .item .side .id{font-variant-numeric:tabular-nums;text-decoration:none}
 .item .side .id:hover{color:var(--pen)}
-.where{font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.5;margin:0}
-.where a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.where{font-family:var(--serif);font-weight:800;font-size:19px;line-height:1.5;margin:0;text-wrap:balance}
+.where a{text-decoration:none;border-bottom:1px solid var(--rule);white-space:nowrap}
+.cite a{white-space:nowrap}
 .where a:hover{border-color:var(--pen)}
 .cite{margin:4px 0 0;font-size:14px;color:var(--muted)}
 .cite a{color:var(--ink)}
@@ -126,24 +137,28 @@ summary:hover{color:var(--ink)}
 .dl{margin:12px 0 0;font-size:13px;color:var(--muted)}
 .dl dt{float:left;clear:left;width:76px}
 .dl dd{margin:0 0 4px 76px;color:var(--ink);word-break:break-all}
-.more{display:block;margin:28px 0 0;font:inherit;font-size:15px;padding:11px 22px;border-radius:4px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
-.more:hover{background:var(--ink);color:#fff}
+.more{display:block;margin:28px 0 0;font:inherit;font-size:15px;padding:11px 22px;border-radius:4px;border:1.5px solid var(--ink);background:var(--sheet);color:var(--ink);cursor:pointer}
+.more:hover{background:var(--ink);color:var(--on-ink)}
+.more:active{background:var(--ink-press);color:var(--on-ink)}
+button:disabled{opacity:.45;cursor:not-allowed}
+a:active{color:var(--pen-deep)}
+.toplaws button:active{color:var(--pen-deep)}
 .more[hidden]{display:none}
 .empty{padding:48px 0;color:var(--muted)}
 
 /* method: a real sequence, so numbered */
 ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;max-width:900px}
-ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 200px 1fr;gap:0 24px;padding:18px 0;border-top:1px solid var(--rule)}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px 200px 1fr;gap:0 var(--gap);padding:18px 0;border-top:1px solid var(--rule)}
 ol.steps li::before{content:counter(s);font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.3}
 ol.steps h3{font-family:var(--serif);font-size:17px;margin:0;line-height:1.6}
 ol.steps p{margin:0}
 .basis{margin-top:44px;max-width:900px}
-.basis dl{display:grid;grid-template-columns:200px 80px 1fr;gap:0 24px;margin:0}
+.basis dl{display:grid;grid-template-columns:200px 80px 1fr;gap:0 var(--gap);margin:0}
 .basis dt,.basis dd{margin:0;padding:12px 0;border-top:1px solid var(--rule)}
 .basis dt{font-weight:700}
 .basis dd.n{font-family:var(--serif);font-size:17px;text-align:right;font-variant-numeric:tabular-nums}
 
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;max-width:980px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);max-width:980px}
 ul.plain{padding-left:18px;margin:0}
 ul.plain li{margin:8px 0}
 .small{font-size:14px;color:var(--muted)}
@@ -179,7 +194,7 @@ footer{border-top:1px solid var(--rule);padding:32px 0 60px;font-size:13px;color
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <h1>법률이 가리키는 조문이<br>실제로 있을까요?</h1>
+  <h1>법률이 가리키는 조문이 <br>실제로 있을까요?</h1>
 
   <div class="specimen">
     <p class="statute">
@@ -246,7 +261,7 @@ footer{border-top:1px solid var(--rule);padding:32px 0 60px;font-size:13px;color
 
 <section id="explore"><div class="wrap">
   <h2>오류 찾아보기</h2>
-  <p class="sub">법률 이름, 조문, 설명으로 검색하세요. 조문 이름을 누르면 국가법령정보센터 원문이 열립니다.</p>
+  <p class="sub">법률 이름, 조문, 설명으로 검색하세요. 조문 번호를 누르면 국가법령정보센터 원문이 열립니다.</p>
   <div class="controls">
     <input id="q" class="search" type="search" placeholder="예: 형사소송법, 제229조, 간통, 학교보건법" aria-label="오류 검색">
     <div class="filters">
@@ -375,12 +390,12 @@ function apply(){
 }
 
 function itemHTML(r){
-  const art = `${esc(r.citing)} ${esc(r.citing_art||"")}`;
-  const where = r.citing_url ? `<a href="${esc(r.citing_url)}" target="_blank" rel="noopener">${art}</a>` : art;
+  const art = esc(r.citing_art||"");
+  const where = `${esc(r.citing)} ` + (r.citing_url && art ? `<a href="${esc(r.citing_url)}" target="_blank" rel="noopener" title="국가법령정보센터에서 원문 보기">${art}</a>` : art);
   let cite = "";
   if (r.target) {
-    const t = `「${esc(r.target)}」 ${esc(r.target_art||"")}`;
-    const tl = r.target_url ? `<a href="${esc(r.target_url)}" target="_blank" rel="noopener">${t}</a>` : t;
+    const ta = esc(r.target_art||"");
+    const tl = `「${esc(r.target)}」 ` + (r.target_url && ta ? `<a href="${esc(r.target_url)}" target="_blank" rel="noopener" title="국가법령정보센터에서 원문 보기">${ta}</a>` : ta);
     cite = `<p class="cite">인용한 곳: ${tl}${r.target_deleted_on ? `, <span class="del">${esc(r.target_deleted_on)}. 삭제</span>` : ""}</p>`;
   }
   const dl = [];
@@ -433,7 +448,7 @@ function topLaws(){
   rows.filter(r => r.grade === "certain").forEach(r => c.set(r.citing, (c.get(r.citing)||0)+1));
   const top = [...c].sort((a,b) => b[1]-a[1]).slice(0, 8);
   $("#toplaws").innerHTML = `확실한 오류가 많은 법률: ` +
-    top.map(([law,n]) => `<button type="button" data-law="${esc(law)}">${esc(law)} ${n}건</button>`).join("");
+    top.map(([law,n]) => `<button type="button" data-law="${esc(law)}" title="${esc(law)} ${n}건"><span class="law">${esc(law)}</span>${n}건</button>`).join("");
   $("#toplaws").onclick = e => {
     const b = e.target.closest("button"); if (!b) return;
     state.q = b.dataset.law; $("#q").value = state.q; state.shown = PAGE; apply();
