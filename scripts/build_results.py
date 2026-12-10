@@ -109,6 +109,23 @@ def main():
                 "quote": o["quote"], "theorem": "",
                 "citing_url": law_url(d.get("act_name", ""), desig_str(art)), "target_url": "",
             })
+    # Second, independent reading of every L/R candidate (results/verify/second/s*.json).
+    second = {}
+    for p in sorted((VERIFY / "second").glob("s[0-9][0-9].json")):
+        for v in json.loads(p.read_text(encoding="utf-8"))["verdicts"]:
+            second[v["id"]] = v
+    for r in rows:
+        v = second.get(r["id"])
+        if not v:
+            continue
+        r["grade"] = v["grade"]
+        r["family"] = v["family"] if v["grade"] != "excluded" else "-"
+        r["verdict"] = v["class"]
+        r["note"] = v["note"]
+        if r["basis"] == "reading":
+            r["quote"] = v["evidence_quote"]
+        if v["class"] == "stale_saved":
+            r["saving_clause"] = v.get("target_quote", "")
     published = [r for r in rows if r["grade"] != "excluded"]
     (RESULTS / "errors.json").write_text(json.dumps(published, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(RESULTS / "errors.csv", "w", newline="", encoding="utf-8-sig") as fh:
