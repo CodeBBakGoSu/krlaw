@@ -1,0 +1,30 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 CodeBBakGoSu
+
+The data and documentation in this repository are licensed under the Creative
+Commons Attribution 4.0 International License. This covers:
+
+  - results/              error tables, verification records, summaries
+  - data/norm/            hand-read Norm annotations
+  - KrLaw/Gen/            generated Lean data (derived from the above)
+  - CONFIRMED_ERRORS.md, README.md and other documentation
+
+You are free to share and adapt this material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+Suggested credit:
+  KrLaw (https://github.com/CodeBBakGoSu/krlaw), CC BY 4.0
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Statutory text is not covered by this license. Korean statutes and other
+official legal texts are not protected by copyright (Copyright Act of the
+Republic of Korea, Article 7). Quotations of statutory text in this repository
+are reproduced as such. The authoritative texts are those published in the
+Official Gazette and on the National Law Information Center (law.go.kr).
+
+This material is an experimental analysis, not legal advice, and is provided
+"as is" without warranty of any kind.

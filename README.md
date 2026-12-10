@@ -218,3 +218,13 @@ lake build && lake build KrLawFindings && lake build KrLawLogic
 3. 타법개정이 반영되지 않은 본문을 연혁 API로 보정합니다.
 4. 표본을 늘려 놓친 오류 비율을 다시 추정합니다. 띄어쓰기 검사도 따로 만듭니다.
 5. Norm 층을 나머지 법률로 넓히고, 이어서 시행령으로 넓힙니다.
+
+## 라이선스
+
+| 대상 | 라이선스 |
+|---|---|
+| 코드 (`KrLaw/`, `scripts/` 등) | [MIT](LICENSE) |
+| 데이터·문서 (`results/`, `data/norm/`, `CONFIRMED_ERRORS.md`, README 등) | [CC BY 4.0](LICENSE-DATA). 출처를 밝히면 상업적 이용을 포함해 자유롭게 쓸 수 있습니다. |
+| 법령 원문 | 저작권 보호 대상이 아닙니다(저작권법 제7조). 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다. |
+
+출처 표기 예: `KrLaw (https://github.com/CodeBBakGoSu/krlaw), CC BY 4.0`
