@@ -16,6 +16,8 @@
 
 👉 **확실 등급 오류 684건만 모은 목록: [CONFIRMED_ERRORS.md](CONFIRMED_ERRORS.md)**
 
+🔎 **검색·필터로 찾아보기: [codebbakgosu.github.io/krlaw](https://codebbakgosu.github.io/krlaw/)**
+
 **대표 사례**
 - **형사소송법 제229조**는 아직도 「형법」 제241조(간통죄)를 가리킵니다. 그런데 간통죄는 2015년 위헌 결정을 받았고 2016년에 삭제됐습니다.
 - **관광진흥법 제16조 등**은 2016년에 삭제된 「학교보건법」 제6조를 8번 가리킵니다. 내용은 다른 법(「교육환경 보호에 관한 법률」)으로 옮겨졌습니다.
@@ -208,6 +210,7 @@
 | `scripts/norm_units.py`, `norm_validate.py`, `norm_merge.py` | Norm 독해 단위, 검증, 병합 |
 | `scripts/gen_lean.py`, `gen_norm.py`, `gen_logic.py` | Lean 생성 |
 | `scripts/build_results.py`, `build_confirmed_md.py` | 오류 표, 확인된 오류 목록(`CONFIRMED_ERRORS.md`) 생성 |
+| `scripts/build_site.py`, `docs/` | GitHub Pages 사이트와 그 데이터(`docs/data/`) |
 
 부호화: `제n조의m`은 `n*100+m`, 항 `①`은 1입니다. Lean core만 쓰고 `sorry`와 `native_decide`는 쓰지 않습니다.
 
@@ -222,7 +225,7 @@ python3 scripts/pipeline_api.py              # 인용 검사
 python3 scripts/future_api.py && python3 scripts/verify_future.py
 python3 scripts/gen_lean.py --from-api       # KrLaw/Findings.lean
 python3 scripts/norm_merge.py && python3 scripts/apply_norm_fixes.py && (cd scripts && python3 gen_norm.py && python3 gen_logic.py)
-python3 scripts/build_results.py && python3 scripts/build_confirmed_md.py
+python3 scripts/build_results.py && python3 scripts/build_confirmed_md.py && python3 scripts/build_site.py
 lake build && lake build KrLawFindings && lake build KrLawLogic
 ```
 
