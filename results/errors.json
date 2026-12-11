@@ -20856,28 +20856,6 @@
   "target_url": ""
  },
  {
-  "id": "R01050",
-  "family": "logic",
-  "kind": "impossibleRule",
-  "basis": "reading",
-  "grade": "certain",
-  "source": "norm-reading",
-  "class": "observation",
-  "verdict": "empty_scope",
-  "note": "제16조제1항에서 주식소유한도를 적용받지 않는 사람은 국민연금공단과 대통령령으로 정하는 주주다. 제2항 본문은 이 제1항을 적용받는 사람에게 의결권 제한을 준용하지만, 바로 뒤 단서가 두 집단을 모두 빼 본문의 적용 대상이 남지 않는다.",
-  "citing": "부동산투자회사법",
-  "citing_art": "제16조제2항",
-  "target": "",
-  "target_art": "",
-  "target_deleted_on": "",
-  "fix_scheduled": "",
-  "saving_clause": "",
-  "quote": "② 제1항에 따라 1인당 주식소유한도를 초과하여 주식을 소유한 경우에는 제15조제2항을 준용한다. 다만, 국민연금공단과 그 밖에 대통령령으로 정하는 주주가 1인당 주식소유한도를 초과하여 주식을 소유한 경우에는 그러하지 아니하다.",
-  "theorem": "",
-  "citing_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%80%EB%8F%99%EC%82%B0%ED%88%AC%EC%9E%90%ED%9A%8C%EC%82%AC%EB%B2%95/%EC%A0%9C16%EC%A1%B0",
-  "target_url": ""
- },
- {
   "id": "R01051",
   "family": "reference",
   "kind": "wrongReference",

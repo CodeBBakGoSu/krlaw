@@ -13,6 +13,18 @@ docs/ROADMAP.md (the plan) and docs/NORM_GUIDE.md (Norm labels) before you start
   fetched source), checked by a script.
 - Edit files another worker owns (see your brief), rewrite git history, or push. Commit only on your own branch.
 
+## Reading: delegated rules
+- An act often leaves content to a decree: "대통령령으로 정하는 …", "총리령·부령으로 정하는 …", "○○이 고시하는 …".
+  The same delegating words in two places can be filled differently by the decree (부동산투자회사법 제16조제1항 and
+  제2항 단서: 시행령 제13조제1항 adds 공모 잔여주식 인수인·발기인, 제13조제2항 does not; R01050 was a false fault).
+- Before you grade a fault whose logic turns on delegating words (who is covered, which cases, what amount, what
+  deadline), read the decree: `python3 scripts/decree.py <법령ID> --art <조>` lists the decree articles citing that
+  article, `--show <조>` prints one (`--rule 시행규칙` for the rule). Model each delegated class by what the decree
+  says, never as one shared variable.
+- If the decree settles it, say so in the note and quote it (field `decree_quote`, verbatim from data/decree/).
+  If the decree is silent, missing, or itself delegates to a 고시 you cannot read, the fault is at most `probable`
+  and the note says what was not read.
+
 ## Faults
 - Families: reference, numbering, wording, logic, outdated. Basis: proved (a Lean theorem), mechanical (a fixed check,
   no theorem), reading (a reader, confirmed by a second reading). Grades: certain, probable, candidate, excluded.

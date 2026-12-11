@@ -1,6 +1,15 @@
 import KrLaw.Sound.Search
 
-namespace KrLaw.Sound.Faults.FR01050
+/-!
+**잘못된 모델 (오류 아님, R01050 제외).** 법 제16조제1항과 제2항 단서의 "대통령령으로 정하는 주주"를 한 변수
+`designatedShareholder`로 묶었기 때문에 본문이 죽은 규칙처럼 보인다. 실제로는 부동산투자회사법 시행령 제13조가
+제1항에는 공모 잔여주식 인수인·발기인까지 넣고 제2항 단서에는 넣지 않으므로, 본문은 인수인·발기인에게 적용된다.
+아래 증명은 이 모델에 대해서만 참이다. 위임 문구("대통령령으로 정하는 …")는 시행령을 읽기 전에는 같은 집단으로
+보면 안 된다는 경고로 남긴다 (AGENTS.md, scripts/decree.py).
+-/
+
+
+namespace KrLaw.Sound.Examples.MisreadDelegation
 
 /-!
 부동산투자회사법 (법령ID 009205) 제16조제1항·제2항. 게시 결과와 인용 법률이
@@ -78,4 +87,4 @@ theorem unsound : ¬ law.Sound := fault.unsound witnessed
 
 theorem found : fault ∈ law.find shareholders Enumeration.unit := by decide +kernel
 
-end KrLaw.Sound.Faults.FR01050
+end KrLaw.Sound.Examples.MisreadDelegation

@@ -4,7 +4,7 @@
   "outdated": 166,
   "numbering": 16,
   "wording": 487,
-  "logic": 228
+  "logic": 227
  },
  "by_kind": {
   "danglingRef": 5,
@@ -21,7 +21,7 @@
   "figureSlip": 0,
   "contradiction": 11,
   "gap": 155,
-  "impossibleRule": 22,
+  "impossibleRule": 21,
   "circular": 2,
   "conflictingDefinition": 7,
   "invertedRule": 8,
@@ -75,7 +75,7 @@
   "gap/certain": 20,
   "gap/probable": 135,
   "gap/candidate": 0,
-  "impossibleRule/certain": 14,
+  "impossibleRule/certain": 13,
   "impossibleRule/probable": 8,
   "impossibleRule/candidate": 0,
   "circular/certain": 2,
@@ -109,10 +109,10 @@
  "by_basis": {
   "proved": 133,
   "mechanical": 147,
-  "reading": 1114
+  "reading": 1113
  },
  "by_grade": {
-  "certain": 685,
+  "certain": 684,
   "probable": 697,
   "candidate": 12
  },
@@ -125,7 +125,7 @@
   "reference/mechanical": 14,
   "logic/proved": 9,
   "reference/reading": 380,
-  "logic/reading": 219,
+  "logic/reading": 218,
   "wording/reading": 471,
   "outdated/reading": 29,
   "numbering/reading": 15
@@ -170,5 +170,5 @@
   "repealed": 4,
   "intentional_old_version": 11
  },
- "excluded": 722
+ "excluded": 723
 }

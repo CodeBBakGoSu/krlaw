@@ -1029,7 +1029,6 @@ def publishedFaults : List PublishedFault := [
   ⟨"R01046", .wording, .punctuation⟩,
   ⟨"R01047", .wording, .missingWord⟩,
   ⟨"R01049", .logic, .invertedRule⟩,
-  ⟨"R01050", .logic, .impossibleRule⟩,
   ⟨"R01051", .reference, .wrongReference⟩,
   ⟨"R01052", .wording, .wrongWord⟩,
   ⟨"R01054", .reference, .wrongReference⟩,
