@@ -1,0 +1,66 @@
+{
+  "as_of": "2026-12-10",
+  "method": "인용 문장과 현행 헌법 및 해당 연혁 조문을 대조한 1차 독해입니다.",
+  "rows": [
+    {
+      "id": "CONST-001596-5-85",
+      "family": "outdated",
+      "kind": "historical_reference",
+      "basis": "reading",
+      "grade": "probable",
+      "citing_id": "001596",
+      "citing_title": "귀속재산처리법",
+      "citing_art": "제5조",
+      "target": {
+        "law_id": "001444",
+        "name": "대한민국헌법",
+        "section": "body",
+        "art": 8500,
+        "para": 0,
+        "historical_source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=53081"
+      },
+      "quote": "귀속재산중 대한민국헌법 제85조에 열거된 천연자원에 관한 권리 및 영림재산으로 필요한 임야",
+      "note": "천연자원은 1948년 제헌헌법 제85조에 열거되어 있다. 현행 제85조는 전직대통령의 신분과 예우에 관한 조문이다. 인용에 헌법의 판본 표시가 없어 현행 번호로 읽으면 대상이 달라진다."
+    },
+    {
+      "id": "CONST-001596-6-87",
+      "family": "outdated",
+      "kind": "historical_reference",
+      "basis": "reading",
+      "grade": "probable",
+      "citing_id": "001596",
+      "citing_title": "귀속재산처리법",
+      "citing_art": "제6조",
+      "target": {
+        "law_id": "001444",
+        "name": "대한민국헌법",
+        "section": "body",
+        "art": 8700,
+        "para": 0,
+        "historical_source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=53081"
+      },
+      "quote": "귀속기업체중 대한민국헌법 제87조에 열거된 기업체와",
+      "note": "국영 또는 공영 기업은 1948년 제헌헌법 제87조에 열거되어 있다. 현행 제87조는 국무위원에 관한 조문이다. 인용에 헌법의 판본 표시가 없어 현행 번호로 읽으면 대상이 달라진다."
+    },
+    {
+      "id": "CONST-015199-2-53",
+      "family": "reference",
+      "kind": "historical_reference",
+      "basis": "reading",
+      "grade": "excluded",
+      "citing_id": "015199",
+      "citing_title": "긴급조치 피해자 민사재심 등에 관한 특별법",
+      "citing_art": "제2조",
+      "target": {
+        "law_id": "001444",
+        "name": "유신헌법",
+        "section": "body",
+        "art": 5300,
+        "para": 0,
+        "historical_source": "https://www.law.go.kr/lsInfoP.do?lsiSeq=53087"
+      },
+      "quote": "유신헌법 제53조에 근거하여 1974년 1월 8일 발령한",
+      "note": "제2조제1호가 유신헌법을 1972년 헌법 제8호로 특정한다. 제2호가 가리키는 그 판본의 제53조에는 대통령의 긴급조치 권한이 규정되어 있다."
+    }
+  ]
+}
