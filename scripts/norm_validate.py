@@ -7,10 +7,13 @@ Contract:
             "targets": [[7500, 2]],   # for penalty / reference-bearing norms: (art, para) sanctioned/used, para 0 = whole article
             "note": "<optional Korean note>"}],
  "observations": [{"key": "...", "family": "logic|reference|wording|numbering|outdated", "note": "...", "quote": "..."}]}
+Review files (data/norm/review/parts/<id>_<lo>_<hi>.json, always strict) also need on every norm
+"rule": a code from docs/NORM_GUIDE.md whose kind matches, and penalty norms need targets.
 Every live unit (scripts/norm_units.py) needs >= 1 norm. Part files data/norm/parts/<id>_<lo>_<hi>.json
 cover units[lo:hi] (index order of norm_units.py) and are merged by scripts/norm_merge.py. Deleted units need none.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -19,11 +22,29 @@ from norm_units import norm_ws, units  # noqa: E402
 
 KINDS = {"duty", "prohibition", "permission", "power", "definition", "penalty", "procedure", "other"}
 NORM = Path(__file__).resolve().parent.parent / "data" / "norm"
+GUIDE = NORM.parent.parent / "docs" / "NORM_GUIDE.md"
 
 
-def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9) -> list[str]:
-    """Validate a whole act file, or a part file covering units[lo:hi] (data/norm/parts/<id>_<lo>_<hi>.json)."""
+def guide_rules() -> dict[str, str]:
+    """Rule code -> kind, read from the tables under '### <kind>: ...' in docs/NORM_GUIDE.md."""
+    rules, kind = {}, None
+    for line in GUIDE.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"### (\w+):", line)
+        if m:
+            kind = m.group(1) if m.group(1) in KINDS else None
+        m = re.match(r"\| `([A-Z]{3}\d)` \|", line)
+        if m and kind:
+            rules[m.group(1)] = kind
+    return rules
+
+
+def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, strict: bool = False) -> list[str]:
+    """Validate a whole act file, or a part file covering units[lo:hi] (data/norm/parts/<id>_<lo>_<hi>.json).
+
+    strict (review files, docs/NORM_GUIDE.md): every norm has a guide rule code whose kind equals its kind,
+    and every penalty norm has targets."""
     errs = []
+    rules = guide_rules() if strict else {}
     doc = json.loads((path or NORM / f"{lid}.json").read_text(encoding="utf-8"))
     us = {u["key"]: u for u in units(lid)[lo:hi]}
     seen = set()
@@ -40,6 +61,14 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9) -
         # >=15 chars, or the whole unit when the unit itself is shorter ("② 협회는 법인으로 한다.").
         if q not in hay or (len(q) < 15 and q.lstrip("①②③④⑤⑥⑦⑧⑨⑩ ") != u["text"].lstrip("①②③④⑤⑥⑦⑧⑨⑩ ")):
             errs.append(f"norm[{i}] {k} quote not verbatim / too short: {q[:40]!r}")
+        if strict:
+            r = n.get("rule")
+            if r not in rules:
+                errs.append(f"norm[{i}] {k} missing/unknown rule {r!r}")
+            elif rules[r] != n.get("kind"):
+                errs.append(f"norm[{i}] {k} rule {r} is {rules[r]}, not {n.get('kind')}")
+            if n.get("kind") == "penalty" and not n.get("targets"):
+                errs.append(f"norm[{i}] {k} penalty without targets")
         for t in n.get("targets", []):
             if not (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t)):
                 errs.append(f"norm[{i}] {k} bad target {t}")
@@ -56,12 +85,13 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9) -
 
 if __name__ == "__main__":
     bad = 0
-    for arg in sys.argv[1:]:
+    strict = "--strict" in sys.argv
+    for arg in [a for a in sys.argv[1:] if a != "--strict"]:
         if arg.endswith(".json"):  # part file: <id>_<lo>_<hi>.json
             lid, lo, hi = Path(arg).stem.split("_")
-            e = validate(lid, Path(arg), int(lo), int(hi))
+            e = validate(lid, Path(arg), int(lo), int(hi), strict or "/review/" in arg)
         else:
-            e = validate(arg)
+            e = validate(arg, strict=strict)
         print(arg, "OK" if not e else f"{len(e)} errors")
         for x in e[:30]:
             print("  ", x)

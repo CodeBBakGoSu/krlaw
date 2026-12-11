@@ -11,3 +11,4 @@ __pycache__/
 # Hallmark design-check records and screenshots
 .hallmark/
 docs/.hallmark/
+/data/norm/review/parts/

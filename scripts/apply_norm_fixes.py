@@ -1,4 +1,6 @@
-"""Apply Norm label corrections from the second reading (results/verify/second/s*.json, field norm_fix).
+"""SUPERSEDED by the guide-based review (docs/NORM_GUIDE.md, scripts/norm_review_merge.py); kept for the record.
+
+Apply Norm label corrections from the second reading (results/verify/second/s*.json, field norm_fix).
 
 A fix {"key", "kind"} says the unit at key carries a norm of that kind. Applied conservatively:
 - already present: nothing;

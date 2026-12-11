@@ -9,6 +9,15 @@
   "verdict": ""
  },
  {
+  "id": "L00009",
+  "check": "penaltyWithoutRule",
+  "act_id": "001539",
+  "act_name": "상호저축은행법",
+  "source": "3900:5",
+  "target": "2404:1",
+  "verdict": ""
+ },
+ {
   "id": "L00010",
   "check": "penaltyOnDeleted",
   "act_id": "001539",
@@ -16,42 +25,6 @@
   "source": "4000:1",
   "target": "1805:3",
   "verdict": "articleDeleted"
- },
- {
-  "id": "L00013",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "4200:3",
-  "target": "1600:0",
-  "verdict": ""
- },
- {
-  "id": "L00014",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27600:3",
-  "target": "14600:1",
-  "verdict": ""
- },
- {
-  "id": "L00015",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27600:4",
-  "target": "14600:1",
-  "verdict": ""
- },
- {
-  "id": "L00016",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:4",
-  "target": "14600:1",
-  "verdict": ""
  },
  {
   "id": "L00017",
@@ -63,39 +36,12 @@
   "verdict": ""
  },
  {
-  "id": "L00018",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:4",
-  "target": "8900:5",
-  "verdict": ""
- },
- {
-  "id": "L00019",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:6",
-  "target": "14600:1",
-  "verdict": ""
- },
- {
   "id": "L00020",
   "check": "penaltyWithoutRule",
   "act_id": "001556",
   "act_name": "관세법",
   "source": "27700:6",
   "target": "20500:0",
-  "verdict": ""
- },
- {
-  "id": "L00021",
-  "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:6",
-  "target": "21900:4",
   "verdict": ""
  },
  {
@@ -117,579 +63,147 @@
   "verdict": ""
  },
  {
-  "id": "L00024",
+  "id": "L00123",
   "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:7",
-  "target": "20700:2",
+  "act_id": "001707",
+  "act_name": "출입국관리법",
+  "source": "9302:2",
+  "target": "1200:2",
   "verdict": ""
  },
  {
-  "id": "L00025",
+  "id": "L00124",
   "check": "penaltyWithoutRule",
-  "act_id": "001556",
-  "act_name": "관세법",
-  "source": "27700:7",
-  "target": "8900:5",
+  "act_id": "001707",
+  "act_name": "출입국관리법",
+  "source": "9303:0",
+  "target": "1200:2",
   "verdict": ""
  },
  {
-  "id": "L00029",
-  "check": "penaltyOnDeleted",
-  "act_id": "001563",
-  "act_name": "법인세법",
-  "source": "9803:5",
-  "target": "9800:2",
-  "verdict": "paraDeleted"
- },
- {
-  "id": "L00030",
-  "check": "penaltyOnDeleted",
-  "act_id": "001563",
-  "act_name": "법인세법",
-  "source": "9803:5",
-  "target": "9800:3",
-  "verdict": "paraDeleted"
- },
- {
-  "id": "L00034",
+  "id": "L00381",
   "check": "penaltyWithoutRule",
-  "act_id": "001571",
-  "act_name": "부가가치세법",
-  "source": "6802:2",
-  "target": "3602:1",
+  "act_id": "001708",
+  "act_name": "변호사법",
+  "source": "11200:0",
+  "target": "9000:0",
   "verdict": ""
  },
  {
-  "id": "L00035",
+  "id": "L00153",
   "check": "penaltyWithoutRule",
-  "act_id": "001571",
-  "act_name": "부가가치세법",
-  "source": "6802:2",
-  "target": "3602:2",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25200:4",
+  "target": "7200:4",
   "verdict": ""
  },
  {
-  "id": "L00039",
+  "id": "L00154",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "3000:5",
-  "target": "3000:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25200:4",
+  "target": "7300:4",
   "verdict": ""
  },
  {
-  "id": "L00040",
+  "id": "L00155",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "3000:6",
-  "target": "3000:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25200:4",
+  "target": "7400:2",
   "verdict": ""
  },
  {
-  "id": "L00041",
+  "id": "L00156",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "3000:7",
-  "target": "3000:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25200:4",
+  "target": "8100:8",
   "verdict": ""
  },
  {
-  "id": "L00044",
+  "id": "L00160",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10009:1",
-  "target": "10005:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25500:1",
+  "target": "6800:3",
   "verdict": ""
  },
  {
-  "id": "L00045",
+  "id": "L00162",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10009:1",
-  "target": "10005:2",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25500:2",
+  "target": "6500:2",
   "verdict": ""
  },
  {
-  "id": "L00046",
+  "id": "L00163",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10009:1",
-  "target": "10005:3",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25500:2",
+  "target": "6600:3",
   "verdict": ""
  },
  {
-  "id": "L00048",
+  "id": "L00172",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10602:16",
-  "target": "10602:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25600:4",
+  "target": "13800:6",
   "verdict": ""
  },
  {
-  "id": "L00049",
+  "id": "L00173",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10602:21",
-  "target": "10602:1",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "25600:4",
+  "target": "13802:5",
   "verdict": ""
  },
  {
-  "id": "L00053",
+  "id": "L00181",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "10902:3",
-  "target": "10902:2",
+  "act_id": "001725",
+  "act_name": "공직선거법",
+  "source": "26100:6",
+  "target": "7400:2",
   "verdict": ""
  },
  {
-  "id": "L00054",
+  "id": "L00187",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "11102:9",
-  "target": "11102:3",
-  "verdict": ""
- },
- {
-  "id": "L00055",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "11103:7",
-  "target": "11103:1",
-  "verdict": ""
- },
- {
-  "id": "L00058",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
+  "act_id": "001737",
+  "act_name": "항만법",
   "source": "11300:1",
-  "target": "10602:1",
+  "target": "3400:2",
   "verdict": ""
  },
  {
-  "id": "L00059",
+  "id": "L00382",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "11300:1",
-  "target": "11100:0",
+  "act_id": "001743",
+  "act_name": "해운법",
+  "source": "5700:0",
+  "target": "3600:0",
   "verdict": ""
  },
  {
-  "id": "L00060",
+  "id": "L00383",
   "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12105:1",
-  "target": "12102:2",
-  "verdict": ""
- },
- {
-  "id": "L00061",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12105:1",
-  "target": "12102:1",
-  "verdict": ""
- },
- {
-  "id": "L00062",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12105:2",
-  "target": "12102:1",
-  "verdict": ""
- },
- {
-  "id": "L00063",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12105:3",
-  "target": "12102:1",
-  "verdict": ""
- },
- {
-  "id": "L00064",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12112:1",
-  "target": "12111:0",
-  "verdict": ""
- },
- {
-  "id": "L00065",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12112:1",
-  "target": "12109:1",
-  "verdict": ""
- },
- {
-  "id": "L00066",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12119:1",
-  "target": "12117:1",
-  "verdict": ""
- },
- {
-  "id": "L00067",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:1",
-  "verdict": ""
- },
- {
-  "id": "L00068",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:2",
-  "verdict": ""
- },
- {
-  "id": "L00069",
-  "check": "penaltyOnDeleted",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:3",
-  "verdict": "paraDeleted"
- },
- {
-  "id": "L00070",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:4",
-  "verdict": ""
- },
- {
-  "id": "L00071",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:5",
-  "verdict": ""
- },
- {
-  "id": "L00072",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12120:8",
-  "target": "12120:7",
-  "verdict": ""
- },
- {
-  "id": "L00073",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12121:8",
-  "target": "12121:1",
-  "verdict": ""
- },
- {
-  "id": "L00074",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12121:8",
-  "target": "12121:2",
-  "verdict": ""
- },
- {
-  "id": "L00075",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12121:8",
-  "target": "12121:4",
-  "verdict": ""
- },
- {
-  "id": "L00076",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12121:8",
-  "target": "12121:5",
-  "verdict": ""
- },
- {
-  "id": "L00077",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12121:8",
-  "target": "12121:7",
-  "verdict": ""
- },
- {
-  "id": "L00078",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12127:3",
-  "target": "12127:2",
-  "verdict": ""
- },
- {
-  "id": "L00079",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12129:2",
-  "target": "12129:1",
-  "verdict": ""
- },
- {
-  "id": "L00080",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12134:3",
-  "target": "12134:2",
-  "verdict": ""
- },
- {
-  "id": "L00082",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12607:11",
-  "target": "12607:9",
-  "verdict": ""
- },
- {
-  "id": "L00100",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "1200:1",
-  "verdict": ""
- },
- {
-  "id": "L00101",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "1200:3",
-  "verdict": ""
- },
- {
-  "id": "L00102",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "3200:4",
-  "verdict": ""
- },
- {
-  "id": "L00103",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "6200:4",
-  "verdict": ""
- },
- {
-  "id": "L00104",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "6300:1",
-  "verdict": ""
- },
- {
-  "id": "L00105",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "6302:1",
-  "verdict": ""
- },
- {
-  "id": "L00106",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "8506:1",
-  "verdict": ""
- },
- {
-  "id": "L00107",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "8506:2",
-  "verdict": ""
- },
- {
-  "id": "L00108",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "9909:2",
-  "verdict": ""
- },
- {
-  "id": "L00109",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "9911:1",
-  "verdict": ""
- },
- {
-  "id": "L00110",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "10424:1",
-  "verdict": ""
- },
- {
-  "id": "L00111",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12109:2",
-  "verdict": ""
- },
- {
-  "id": "L00112",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12117:2",
-  "verdict": ""
- },
- {
-  "id": "L00113",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12120:2",
-  "verdict": ""
- },
- {
-  "id": "L00114",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12121:2",
-  "verdict": ""
- },
- {
-  "id": "L00115",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12122:2",
-  "verdict": ""
- },
- {
-  "id": "L00116",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "12800:4",
-  "target": "12133:2",
-  "verdict": ""
- },
- {
-  "id": "L00117",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "14600:0",
-  "target": "803:3",
-  "verdict": ""
- },
- {
-  "id": "L00118",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "14602:1",
-  "target": "2900:0",
-  "verdict": ""
- },
- {
-  "id": "L00119",
-  "check": "penaltyWithoutRule",
-  "act_id": "001584",
-  "act_name": "조세특례제한법",
-  "source": "14602:1",
-  "target": "8702:0",
-  "verdict": ""
- },
- {
-  "id": "L00120",
-  "check": "penaltyWithoutRule",
-  "act_id": "001671",
-  "act_name": "형사소송법",
-  "source": "15100:1",
-  "target": "15300:0",
-  "verdict": ""
- },
- {
-  "id": "L00121",
-  "check": "penaltyWithoutRule",
-  "act_id": "001671",
-  "act_name": "형사소송법",
-  "source": "15100:1",
-  "target": "7600:2",
-  "verdict": ""
- },
- {
-  "id": "L00122",
-  "check": "penaltyWithoutRule",
-  "act_id": "001671",
-  "act_name": "형사소송법",
-  "source": "15100:1",
-  "target": "7600:5",
+  "act_id": "001743",
+  "act_name": "해운법",
+  "source": "5702:0",
+  "target": "3600:0",
   "verdict": ""
  },
  {
@@ -702,21 +216,30 @@
   "verdict": ""
  },
  {
-  "id": "L00191",
-  "check": "penaltyOnDeleted",
-  "act_id": "001747",
-  "act_name": "자동차관리법",
-  "source": "7900:0",
-  "target": "1700:0",
-  "verdict": "articleDeleted"
- },
- {
-  "id": "L00192",
+  "id": "L00384",
   "check": "penaltyWithoutRule",
   "act_id": "001747",
   "act_name": "자동차관리법",
-  "source": "8600:1",
-  "target": "8500:2",
+  "source": "7900:0",
+  "target": "6810:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00385",
+  "check": "penaltyWithoutRule",
+  "act_id": "001747",
+  "act_name": "자동차관리법",
+  "source": "7900:0",
+  "target": "6810:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00386",
+  "check": "penaltyWithoutRule",
+  "act_id": "001747",
+  "act_name": "자동차관리법",
+  "source": "7900:0",
+  "target": "6811:0",
   "verdict": ""
  },
  {
@@ -726,15 +249,6 @@
   "act_name": "화물자동차 운수사업법",
   "source": "7000:2",
   "target": "2600:6",
-  "verdict": ""
- },
- {
-  "id": "L00195",
-  "check": "penaltyWithoutRule",
-  "act_id": "001749",
-  "act_name": "여객자동차 운수사업법",
-  "source": "9000:0",
-  "target": "200:0",
   "verdict": ""
  },
  {
@@ -765,12 +279,93 @@
   "verdict": "articleDeleted"
  },
  {
-  "id": "L00233",
+  "id": "L00387",
   "check": "penaltyWithoutRule",
-  "act_id": "001983",
-  "act_name": "문화산업진흥 기본법",
-  "source": "5900:1",
-  "target": "4900:0",
+  "act_id": "001815",
+  "act_name": "하수도법",
+  "source": "7700:0",
+  "target": "5200:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00388",
+  "check": "penaltyWithoutRule",
+  "act_id": "001815",
+  "act_name": "하수도법",
+  "source": "7800:0",
+  "target": "4300:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00389",
+  "check": "penaltyWithoutRule",
+  "act_id": "001815",
+  "act_name": "하수도법",
+  "source": "8000:4",
+  "target": "3400:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00390",
+  "check": "penaltyWithoutRule",
+  "act_id": "001815",
+  "act_name": "하수도법",
+  "source": "8000:4",
+  "target": "4700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00391",
+  "check": "penaltyWithoutRule",
+  "act_id": "001815",
+  "act_name": "하수도법",
+  "source": "8000:4",
+  "target": "6600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00392",
+  "check": "penaltyWithoutRule",
+  "act_id": "001860",
+  "act_name": "석유 및 석유대체연료 사업법",
+  "source": "4600:0",
+  "target": "1000:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00393",
+  "check": "penaltyWithoutRule",
+  "act_id": "001860",
+  "act_name": "석유 및 석유대체연료 사업법",
+  "source": "4600:0",
+  "target": "3200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00394",
+  "check": "penaltyWithoutRule",
+  "act_id": "001860",
+  "act_name": "석유 및 석유대체연료 사업법",
+  "source": "4900:2",
+  "target": "3200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00395",
+  "check": "penaltyWithoutRule",
+  "act_id": "001860",
+  "act_name": "석유 및 석유대체연료 사업법",
+  "source": "4900:2",
+  "target": "3300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00396",
+  "check": "penaltyWithoutRule",
+  "act_id": "001860",
+  "act_name": "석유 및 석유대체연료 사업법",
+  "source": "4900:2",
+  "target": "3802:5",
   "verdict": ""
  },
  {
@@ -780,6 +375,33 @@
   "act_name": "아동ㆍ청소년의 성보호에 관한 법률",
   "source": "1502:1",
   "target": "200:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00236",
+  "check": "penaltyWithoutRule",
+  "act_id": "009205",
+  "act_name": "부동산투자회사법",
+  "source": "5100:0",
+  "target": "1900:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00397",
+  "check": "penaltyWithoutRule",
+  "act_id": "009930",
+  "act_name": "채무자 회생 및 파산에 관한 법률",
+  "source": "64700:0",
+  "target": "28400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00237",
+  "check": "penaltyWithoutRule",
+  "act_id": "009930",
+  "act_name": "채무자 회생 및 파산에 관한 법률",
+  "source": "64900:0",
+  "target": "8800:0",
   "verdict": ""
  },
  {
@@ -819,30 +441,84 @@
   "verdict": "paraDeleted"
  },
  {
-  "id": "L00243",
+  "id": "L00398",
   "check": "penaltyWithoutRule",
   "act_id": "010162",
   "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
-  "source": "38700:2",
-  "target": "1600:1",
+  "source": "46900:1",
+  "target": "3500:0",
   "verdict": ""
  },
  {
-  "id": "L00244",
-  "check": "penaltyOnDeleted",
-  "act_id": "010162",
-  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
-  "source": "46900:6",
-  "target": "1800:0",
-  "verdict": "articleDeleted"
- },
- {
-  "id": "L00247",
+  "id": "L00399",
   "check": "penaltyWithoutRule",
   "act_id": "010162",
   "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
-  "source": "48100:3",
-  "target": "48100:1",
+  "source": "46900:4",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00400",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "46900:5",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00401",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "46900:6",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00402",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "46900:7",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00245",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "48000:2",
+  "target": "38300:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00403",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "48000:4",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00404",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "48000:5",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00405",
+  "check": "penaltyWithoutRule",
+  "act_id": "010162",
+  "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "source": "48000:6",
+  "target": "3500:0",
   "verdict": ""
  },
  {
@@ -855,39 +531,93 @@
   "verdict": "articleDeleted"
  },
  {
-  "id": "L00269",
+  "id": "L00282",
   "check": "penaltyWithoutRule",
   "act_id": "010513",
   "act_name": "자본시장과 금융투자업에 관한 법률",
   "source": "44400:0",
-  "target": "400:1",
+  "target": "11200:5",
   "verdict": ""
  },
  {
-  "id": "L00270",
+  "id": "L00406",
   "check": "penaltyWithoutRule",
   "act_id": "010513",
   "act_name": "자본시장과 금융투자업에 관한 법률",
-  "source": "44400:0",
-  "target": "400:3",
+  "source": "44600:0",
+  "target": "10500:3",
   "verdict": ""
  },
  {
-  "id": "L00271",
+  "id": "L00407",
   "check": "penaltyWithoutRule",
   "act_id": "010513",
   "act_name": "자본시장과 금융투자업에 관한 법률",
-  "source": "44400:0",
-  "target": "400:4",
+  "source": "44900:1",
+  "target": "6800:5",
   "verdict": ""
  },
  {
-  "id": "L00272",
+  "id": "L00408",
   "check": "penaltyWithoutRule",
   "act_id": "010513",
   "act_name": "자본시장과 금융투자업에 관한 법률",
-  "source": "44400:0",
-  "target": "400:5",
+  "source": "44900:1",
+  "target": "7600:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00357",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "20100:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00358",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "21000:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00359",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "21500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00360",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "21705:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00361",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "22000:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00362",
+  "check": "penaltyWithoutRule",
+  "act_id": "010513",
+  "act_name": "자본시장과 금융투자업에 관한 법률",
+  "source": "44900:3",
+  "target": "22600:4",
   "verdict": ""
  },
  {
@@ -900,15 +630,6 @@
   "verdict": "articleDeleted"
  },
  {
-  "id": "L00368",
-  "check": "penaltyWithoutRule",
-  "act_id": "010965",
-  "act_name": "수산자원관리법",
-  "source": "3900:3",
-  "target": "3900:2",
-  "verdict": ""
- },
- {
   "id": "L00369",
   "check": "penaltyOnDeleted",
   "act_id": "011152",
@@ -918,21 +639,30 @@
   "verdict": "articleDeleted"
  },
  {
-  "id": "L00371",
+  "id": "L00409",
   "check": "penaltyWithoutRule",
-  "act_id": "011633",
-  "act_name": "식물신품종 보호법",
-  "source": "7900:1",
-  "target": "1900:0",
+  "act_id": "011154",
+  "act_name": "농수산물의 원산지 표시 등에 관한 법률",
+  "source": "1800:1",
+  "target": "500:4",
   "verdict": ""
  },
  {
-  "id": "L00372",
+  "id": "L00410",
   "check": "penaltyWithoutRule",
-  "act_id": "011633",
-  "act_name": "식물신품종 보호법",
-  "source": "7900:1",
-  "target": "2000:0",
+  "act_id": "011357",
+  "act_name": "개인정보 보호법",
+  "source": "7500:2",
+  "target": "3100:10",
+  "verdict": ""
+ },
+ {
+  "id": "L00411",
+  "check": "penaltyWithoutRule",
+  "act_id": "011384",
+  "act_name": "석면안전관리법",
+  "source": "4900:3",
+  "target": "2800:5",
   "verdict": ""
  },
  {
@@ -943,5 +673,32 @@
   "source": "4600:1",
   "target": "3803:3",
   "verdict": "paraDeleted"
+ },
+ {
+  "id": "L00412",
+  "check": "penaltyWithoutRule",
+  "act_id": "012805",
+  "act_name": "빈집 및 소규모주택 정비에 관한 특례법",
+  "source": "5900:0",
+  "target": "2500:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00413",
+  "check": "penaltyWithoutRule",
+  "act_id": "012805",
+  "act_name": "빈집 및 소규모주택 정비에 관한 특례법",
+  "source": "6000:0",
+  "target": "2500:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00414",
+  "check": "penaltyWithoutRule",
+  "act_id": "013574",
+  "act_name": "양식산업발전법",
+  "source": "8100:1",
+  "target": "3800:4",
+  "verdict": ""
  }
 ]

@@ -80,7 +80,16 @@ def main():
     # Logic family: Lean-proved checks over the Norm layer (KrLaw/LogicFindings.lean); not yet read.
     from norm_units import units
     ucache = {}
-    for c in json.loads((RESULTS / "logic_candidates.json").read_text()):
+    # Current logic findings, plus earlier ones that the guide-based Norm review no longer flags but whose
+    # second reading confirmed a real (non-logic) problem: they stay published, without a Lean theorem.
+    logic = json.loads((RESULTS / "logic_candidates.json").read_text())
+    current = {c["id"] for c in logic}
+    v1 = RESULTS / "verify" / "logic_candidates_v1.json"
+    if v1.exists():
+        kept = {v["id"] for p in sorted((VERIFY / "second").glob("s[0-9][0-9].json"))
+                for v in json.loads(p.read_text(encoding="utf-8"))["verdicts"] if v["grade"] != "excluded"}
+        logic += [dict(c, retired=True) for c in json.loads(v1.read_text()) if c["id"] in kept and c["id"] not in current]
+    for c in logic:
         us = ucache.setdefault(c["act_id"], {u["key"]: u for u in units(c["act_id"])})
         sa, sp = map(int, c["source"].split(":"))
         ta, tp = map(int, c["target"].split(":"))
@@ -90,7 +99,7 @@ def main():
             "citing": c["act_name"], "citing_art": desig_str(sa) + (f"제{sp}항" if sp else ""),
             "target": c["act_name"], "target_art": desig_str(ta) + (f"제{tp}항" if tp else ""),
             "target_deleted_on": "", "fix_scheduled": "", "saving_clause": "",
-            "quote": us.get(c["source"], {}).get("text", "")[:300], "theorem": f"KrLaw.LogicFindings.f_{c['id']}",
+            "quote": us.get(c["source"], {}).get("text", "")[:300], "theorem": "" if c.get("retired") else f"KrLaw.LogicFindings.f_{c['id']}",
             "citing_url": law_url(c["act_name"], desig_str(sa)), "target_url": law_url(c["act_name"], desig_str(ta)),
         })
     # Found by reading while encoding the Norm layer (single reader; candidate until a second read).

@@ -1,43 +1,43 @@
 {
  "by_family": {
-  "reference": 394,
-  "outdated": 263,
-  "wording": 496,
-  "logic": 215,
+  "reference": 395,
+  "outdated": 264,
+  "wording": 498,
+  "logic": 222,
   "numbering": 15
  },
  "by_basis": {
-  "proved": 129,
+  "proved": 133,
   "mechanical": 147,
-  "reading": 1107
+  "reading": 1114
  },
  "by_grade": {
-  "certain": 684,
-  "probable": 694,
-  "candidate": 5
+  "certain": 685,
+  "probable": 697,
+  "candidate": 12
  },
  "family_x_basis": {
   "reference/proved": 60,
   "outdated/proved": 64,
   "outdated/mechanical": 131,
   "wording/mechanical": 16,
-  "logic/proved": 5,
-  "outdated/reading": 68,
-  "logic/reading": 210,
-  "wording/reading": 480,
-  "reference/reading": 334,
+  "logic/proved": 9,
+  "outdated/reading": 69,
+  "logic/reading": 213,
+  "wording/reading": 482,
+  "reference/reading": 335,
   "numbering/reading": 15
  },
  "proved_by_grade": {
-  "certain": 103,
-  "probable": 26
+  "certain": 104,
+  "probable": 29
  },
  "proved_by_class": {
   "articleDeleted": 86,
   "paraDeleted": 18,
   "articleMissing": 8,
   "paraMissing": 6,
-  "penaltyWithoutRule": 4,
+  "penaltyWithoutRule": 8,
   "penaltyOnDeleted": 7
  },
  "fix_scheduled": 7,
@@ -49,23 +49,13 @@
   "data_issue": 10,
   "ambiguous": 1,
   "missing_duty": 1,
-  "wrong_sanction_target": 1,
-  "applied_reference": 12,
-  "non_sanction_reference": 2,
-  "norm_label_error": 31,
-  "element_reference": 7,
-  "benefit_reference": 17,
-  "incidental_reference": 4,
-  "penalty_scope_reference": 4,
-  "external_target": 1,
-  "enforcement_power": 1,
-  "penalty_without_rule": 4,
-  "scope_definition": 1,
-  "conditional_penalty": 1,
-  "cross_act_target": 2,
-  "norm_label": 1,
-  "wrong_target_act": 4,
+  "norm_label": 4,
+  "applied_reference": 4,
+  "penalty_without_rule": 54,
   "norm_label_artifact": 2,
+  "penalty_scope_reference": 4,
+  "incidental_reference": 1,
+  "norm_label_error": 1,
   "penalty_on_deleted": 1
  },
  "names_by_verdict": {
@@ -78,5 +68,5 @@
   "repealed": 4,
   "intentional_old_version": 11
  },
- "excluded": 751
+ "excluded": 722
 }
