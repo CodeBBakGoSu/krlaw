@@ -33,3 +33,6 @@ roots = ["KrLaw.Logic", "KrLaw.LogicFindings", "KrLaw.Gen.N000156", "KrLaw.Gen.N
 [[lean_lib]]
 name = "KrLawNumbering"
 roots = ["KrLaw.Gen.Numbering"]
+[[lean_lib]]
+name = "KrLawFigures"
+roots = ["KrLaw.Gen.Figures"]
