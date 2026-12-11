@@ -103,15 +103,26 @@ def main():
             "citing_url": law_url(c["act_name"], desig_str(sa)), "target_url": law_url(c["act_name"], desig_str(ta)),
         })
     # Found by reading while encoding the Norm layer (single reader; candidate until a second read).
-    i = 0
+    # Ids are stable: an observation keeps the id the frozen second-reading queue gave it (matched on act, unit
+    # key and quote); observations added later get new ids after the highest one. Never number by position.
+    queue_ids = {}
+    for it in json.loads((VERIFY / "second_queue.json").read_text(encoding="utf-8"))["items"]:
+        if it["id"].startswith("R"):
+            queue_ids.setdefault((it["act_id"], it["key"], it["quote"]), it["id"])
+    nxt = max((int(x[1:]) for x in queue_ids.values()), default=0)
+    used = set()
     for p in sorted(NORM.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
         for o in d.get("observations", []):
-            i += 1
+            rid = queue_ids.get((p.stem, o["key"], o["quote"]))
+            if rid is None or rid in used:
+                nxt += 1
+                rid = f"R{nxt:05d}"
+            used.add(rid)
             art = int(o["key"].split(":")[0])
             para = int(o["key"].split(":")[1])
             rows.append({
-                "id": f"R{i:05d}", "family": o["family"], "basis": "reading", "grade": "candidate",
+                "id": rid, "family": o["family"], "basis": "reading", "grade": "candidate",
                 "kind": "norm-reading", "class": "observation", "verdict": "", "note": o["note"],
                 "citing": d.get("act_name", ""), "citing_art": desig_str(art) + (f"제{para}항" if para else ""),
                 "target": "", "target_art": "", "target_deleted_on": "", "fix_scheduled": "", "saving_clause": "",

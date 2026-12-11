@@ -1,9 +1,9 @@
 {
  "by_family": {
-  "reference": 395,
+  "reference": 400,
   "outdated": 264,
-  "wording": 498,
-  "logic": 222,
+  "wording": 496,
+  "logic": 219,
   "numbering": 15
  },
  "by_basis": {
@@ -23,9 +23,9 @@
   "wording/mechanical": 16,
   "logic/proved": 9,
   "outdated/reading": 69,
-  "logic/reading": 213,
-  "wording/reading": 482,
-  "reference/reading": 335,
+  "logic/reading": 210,
+  "wording/reading": 480,
+  "reference/reading": 340,
   "numbering/reading": 15
  },
  "proved_by_grade": {
