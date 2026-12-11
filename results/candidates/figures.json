@@ -1,0 +1,670 @@
+[
+  {
+    "id": "F5c76108f2cfd3650",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "000864",
+    "citing": "직업교육훈련 촉진법",
+    "citing_art": "제9조의2제2항",
+    "art": 902,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      16,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 41,
+    "quote": "오후 10시부터 오전 6시까지",
+    "evidence": {
+      "first": 1320,
+      "last": 360,
+      "dimension": "clock_minutes"
+    }
+  },
+  {
+    "id": "F68c606c90b461faa",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "shareTotal",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "000880",
+    "citing": "지방교육재정교부금법",
+    "citing_art": "제11조제2항제3호",
+    "art": 1100,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      12,
+      "항",
+      1,
+      "호",
+      2,
+      "호내용"
+    ],
+    "offset": 0,
+    "quote": "3. 서울특별시의 경우 특별시세 총액(「지방세기본법」 제8조제1항제1호에 따른 보통세 중 주민세 사업소분 및 종업원분, 같은 항 제2호에 따른 목적세 및 같은 법 제9조에 따른 특별시분 재산세, 「지방세법」 제71조제3항제3호가목에 따라 특별시에 배분되는 지방소비세에 해당하는 금액은 제외한다)의 100분의 10, 광역시 및 경기도의 경우 광역시세 또는 도세 총액(「지방세기본법」 제8조제2항제2호에 따른 목적세, 「지방세법」 제71조제3항제3호가목에 따라 광역시 및 경기도에 배분되는 지방소비세에 해당하는 금액은 제외한다)의 100분의 5, 그 밖의 도 및 특별자치도의 경우 도세 또는 특별자치도세 총액(「지방세기본법」 제8조제2항제2호에 따른 목적세, 「지방세법」 제71조제3항제3호가목에 따라 그 밖의 도 및 특별자치도에 배분되는 지방소비세에 해당하는 금액은 제외한다)의 1천분의 36",
+    "evidence": {
+      "form": "inlineAllocation",
+      "denominator": 100,
+      "numerators": [
+        "10",
+        "5"
+      ],
+      "sum": "15",
+      "expected_sum": "100"
+    }
+  },
+  {
+    "id": "Facf9f37f7736499a",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001444",
+    "citing": "대한민국헌법",
+    "citing_art": "제68조제1항",
+    "art": 6800,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      75,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 24,
+    "quote": "70일 내지 40일",
+    "evidence": {
+      "first": "6048000",
+      "last": "3456000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "F7b70ad448de60fbc",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001706",
+    "citing": "민법",
+    "citing_art": "제312조제4항",
+    "art": 31200,
+    "para": 4,
+    "source": [
+      "조문",
+      "조문단위",
+      347,
+      "항",
+      3,
+      "항내용"
+    ],
+    "offset": 27,
+    "quote": "6월부터 1월까지",
+    "evidence": {
+      "first": [
+        6
+      ],
+      "last": [
+        1
+      ],
+      "dimension": "calendar"
+    }
+  },
+  {
+    "id": "Fcb037027d8734c22",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001719",
+    "citing": "국가공무원법",
+    "citing_art": "제80조제2항제1호",
+    "art": 8000,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      138,
+      "항",
+      1,
+      "호",
+      0,
+      "호내용"
+    ],
+    "offset": 117,
+    "quote": "8등급부터 6등급까지",
+    "evidence": {
+      "first": "8",
+      "last": "6",
+      "dimension": "등급"
+    }
+  },
+  {
+    "id": "F4c9ba85a10565fd8",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001748",
+    "citing": "화물자동차 운수사업법",
+    "citing_art": "제40조의2제1항",
+    "art": 4002,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      70,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 31,
+    "quote": "150일부터 60일까지",
+    "evidence": {
+      "first": "12960000",
+      "last": "5184000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "Fa8f03f205f28eee3",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001748",
+    "citing": "화물자동차 운수사업법",
+    "citing_art": "제40조의2제3항",
+    "art": 4002,
+    "para": 3,
+    "source": [
+      "조문",
+      "조문단위",
+      70,
+      "항",
+      2,
+      "항내용"
+    ],
+    "offset": 44,
+    "quote": "150일부터 60일까지",
+    "evidence": {
+      "first": "12960000",
+      "last": "5184000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "F74f5ece0d36e2c05",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001761",
+    "citing": "고용보험법",
+    "citing_art": "별표 1",
+    "art": null,
+    "para": 0,
+    "source": [
+      "별표",
+      "별표단위",
+      0,
+      "별표내용",
+      0,
+      6
+    ],
+    "offset": 24,
+    "quote": "1년 미만│1년 이상",
+    "evidence": {
+      "lower": "12",
+      "upper": "12",
+      "lower_operator": "이상",
+      "upper_operator": "미만",
+      "dimension": "months"
+    }
+  },
+  {
+    "id": "Fb758050362354f0c",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001872",
+    "citing": "근로기준법",
+    "citing_art": "제70조제1항",
+    "art": 7000,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      85,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 19,
+    "quote": "오후 10시부터 오전 6시까지",
+    "evidence": {
+      "first": 1320,
+      "last": 360,
+      "dimension": "clock_minutes"
+    }
+  },
+  {
+    "id": "Fe1ba23ec6db1c45d",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "001872",
+    "citing": "근로기준법",
+    "citing_art": "제70조제2항",
+    "art": 7000,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      85,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 21,
+    "quote": "오후 10시부터 오전 6시까지",
+    "evidence": {
+      "first": 1320,
+      "last": 360,
+      "dimension": "clock_minutes"
+    }
+  },
+  {
+    "id": "F3098d1d7f985f5ee",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "009367",
+    "citing": "가맹사업거래의 공정화에 관한 법률",
+    "citing_art": "제13조제1항",
+    "art": 1300,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      26,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 27,
+    "quote": "180일부터 90일까지",
+    "evidence": {
+      "first": "15552000",
+      "last": "7776000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "F6f52dee45a663707",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "009367",
+    "citing": "가맹사업거래의 공정화에 관한 법률",
+    "citing_art": "제13조제4항",
+    "art": 1300,
+    "para": 4,
+    "source": [
+      "조문",
+      "조문단위",
+      26,
+      "항",
+      3,
+      "항내용"
+    ],
+    "offset": 40,
+    "quote": "180일부터 90일까지",
+    "evidence": {
+      "first": "15552000",
+      "last": "7776000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "F3c073bf383f67c1f",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "009915",
+    "citing": "신행정수도 후속대책을 위한 연기ㆍ공주지역 행정중심복합도시 건설을 위한 특별법",
+    "citing_art": "제12조제2항",
+    "art": 1200,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      13,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 86,
+    "quote": "500분의 1부터 1천500분의 1까지",
+    "evidence": {
+      "first": "1/500",
+      "last": "1/1500",
+      "dimension": "ratio"
+    }
+  },
+  {
+    "id": "Fe789ea89f8afaeab",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "009915",
+    "citing": "신행정수도 후속대책을 위한 연기ㆍ공주지역 행정중심복합도시 건설을 위한 특별법",
+    "citing_art": "제12조제2항",
+    "art": 1200,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      13,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 171,
+    "quote": "3천분의 1부터 6천분의 1까지",
+    "evidence": {
+      "first": "1/3000",
+      "last": "1/6000",
+      "dimension": "ratio"
+    }
+  },
+  {
+    "id": "F22113b095609f33a",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "shareTotal",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "010209",
+    "citing": "재건축초과이익 환수에 관한 법률",
+    "citing_art": "제4조제1항",
+    "art": 400,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      4,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 0,
+    "quote": "①제3조에 따라 징수된 재건축부담금은 국가에 100분의 50이, 해당 특별시ㆍ광역시ㆍ도에 100분의 30이, 해당 특별자치시ㆍ특별자치도에 100분의 50이, 해당 시ㆍ군ㆍ구(자치구를 말한다. 이하 같다)에 100분의 20이 각각 귀속된다.",
+    "evidence": {
+      "form": "inlineAllocation",
+      "denominator": 100,
+      "numerators": [
+        "50",
+        "30",
+        "50",
+        "20"
+      ],
+      "sum": "150",
+      "expected_sum": "100"
+    }
+  },
+  {
+    "id": "Ffb23449dcb888ec3",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "010479",
+    "citing": "용산공원 조성 특별법",
+    "citing_art": "제12조제2항",
+    "art": 1200,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      13,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 83,
+    "quote": "500분의 1부터 1천500분의 1까지",
+    "evidence": {
+      "first": "1/500",
+      "last": "1/1500",
+      "dimension": "ratio"
+    }
+  },
+  {
+    "id": "F7e62838cbbbde39f",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "011236",
+    "citing": "성폭력범죄자의 성충동 약물치료에 관한 법률",
+    "citing_art": "제8조의2제2항",
+    "art": 802,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      10,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 52,
+    "quote": "12개월부터 9개월까지",
+    "evidence": {
+      "first": "12",
+      "last": "9",
+      "dimension": "months"
+    }
+  },
+  {
+    "id": "F2853651fa0e6c8d5",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "011236",
+    "citing": "성폭력범죄자의 성충동 약물치료에 관한 법률",
+    "citing_art": "제8조의2제2항",
+    "art": 802,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      10,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 153,
+    "quote": "12개월부터 9개월까지",
+    "evidence": {
+      "first": "12",
+      "last": "9",
+      "dimension": "months"
+    }
+  },
+  {
+    "id": "F21c4b3042d1d285d",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "011999",
+    "citing": "대중문화예술산업발전법",
+    "citing_art": "제22조제2항",
+    "art": 2200,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      27,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 14,
+    "quote": "오후 10시부터 오전 6시까지",
+    "evidence": {
+      "first": 1320,
+      "last": 360,
+      "dimension": "clock_minutes"
+    }
+  },
+  {
+    "id": "F96540519e65389ca",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "011999",
+    "citing": "대중문화예술산업발전법",
+    "citing_art": "제23조제2항",
+    "art": 2300,
+    "para": 2,
+    "source": [
+      "조문",
+      "조문단위",
+      28,
+      "항",
+      1,
+      "항내용"
+    ],
+    "offset": 14,
+    "quote": "오후 10시부터 오전 6시까지",
+    "evidence": {
+      "first": 1320,
+      "last": 360,
+      "dimension": "clock_minutes"
+    }
+  },
+  {
+    "id": "Fd881f9581836ce64",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "013650",
+    "citing": "고위공직자범죄수사처 설치 및 운영에 관한 법률",
+    "citing_art": "제12조제4항",
+    "art": 1200,
+    "para": 4,
+    "source": [
+      "조문",
+      "조문단위",
+      13,
+      "항",
+      3,
+      "항내용"
+    ],
+    "offset": 18,
+    "quote": "4급 이하 7급 이상",
+    "evidence": {
+      "lower": "7",
+      "upper": "4",
+      "lower_operator": "이상",
+      "upper_operator": "이하",
+      "dimension": "급"
+    }
+  },
+  {
+    "id": "F4cb8e650474902f4",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "013994",
+    "citing": "생활물류서비스산업발전법",
+    "citing_art": "제10조제1항",
+    "art": 1000,
+    "para": 1,
+    "source": [
+      "조문",
+      "조문단위",
+      11,
+      "항",
+      0,
+      "항내용"
+    ],
+    "offset": 105,
+    "quote": "150일부터 60일까지",
+    "evidence": {
+      "first": "12960000",
+      "last": "5184000",
+      "dimension": "seconds"
+    }
+  },
+  {
+    "id": "F4a9d7fe5f0efafa2",
+    "family": "wording",
+    "kind": "figureSlip",
+    "check": "reversedRange",
+    "basis": "mechanical",
+    "grade": "candidate",
+    "act_id": "013994",
+    "citing": "생활물류서비스산업발전법",
+    "citing_art": "제10조제4항",
+    "art": 1000,
+    "para": 4,
+    "source": [
+      "조문",
+      "조문단위",
+      11,
+      "항",
+      3,
+      "항내용"
+    ],
+    "offset": 47,
+    "quote": "150일부터 60일까지",
+    "evidence": {
+      "first": "12960000",
+      "last": "5184000",
+      "dimension": "seconds"
+    }
+  }
+]
