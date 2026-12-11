@@ -3,6 +3,7 @@
 /data/api/
 /data/homok/
 /data/ccourt/
+/data/defs/
 /data/legalize-kr/
 # Per-worker slices, already merged into data/norm/<id>.json
 /data/norm/parts/
