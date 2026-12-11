@@ -1,0 +1,87 @@
+{
+  "ref_date": "20261210",
+  "constitution": {
+    "law_id": "001444",
+    "mst": "61603",
+    "promulgated": "19871029",
+    "effective": "19880225",
+    "body": {
+      "articles": 130,
+      "numbered_paragraphs": 234,
+      "unnumbered_articles": 55,
+      "reading_units": 289
+    },
+    "addenda": {
+      "articles": 6,
+      "numbered_paragraphs": 7,
+      "unnumbered_articles": 3,
+      "reading_units": 10
+    }
+  },
+  "corpus": {
+    "acts": 1732,
+    "statutes": 1731
+  },
+  "citations": {
+    "named_mentions": 39,
+    "parallel_targets": 3,
+    "additional_range_targets": 12,
+    "targets": 54,
+    "targets_by_source_section": {
+      "body": 54,
+      "addenda": 0,
+      "annex": 0
+    },
+    "citing_acts": 20,
+    "current_targets": 51,
+    "current_citing_acts": 18,
+    "structurally_broken": 0,
+    "review_grades": {
+      "probable": 2,
+      "excluded": 1
+    },
+    "theorem": "KrLaw.Gen.Const.refs_ok",
+    "top_10_current_articles": [
+      {
+        "article": "제130조",
+        "citations": 8
+      },
+      {
+        "article": "제53조",
+        "citations": 3
+      },
+      {
+        "article": "제72조",
+        "citations": 3
+      },
+      {
+        "article": "제127조",
+        "citations": 3
+      },
+      {
+        "article": "제44조",
+        "citations": 2
+      },
+      {
+        "article": "제46조",
+        "citations": 2
+      },
+      {
+        "article": "제60조",
+        "citations": 2
+      },
+      {
+        "article": "제67조",
+        "citations": 2
+      },
+      {
+        "article": "제129조",
+        "citations": 2
+      },
+      {
+        "article": "제10조",
+        "citations": 1
+      }
+    ]
+  }
+}
