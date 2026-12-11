@@ -1,4 +1,6 @@
-"""Write CONFIRMED_ERRORS.md: only 'certain' rows of results/errors.json, readable on GitHub.
+"""Write CONFIRMED_ERRORS.md (index) and confirmed/<family>.md: only 'certain' rows of results/errors.json.
+
+Each family gets its own file so that every page stays under GitHub's 512 KB rendering limit.
 
   python3 scripts/build_confirmed_md.py      (run after build_results.py)
 """
@@ -12,6 +14,8 @@ from fault_kinds import FAMILY_TITLES, KINDS, validate_kind
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "results"
 OUT = ROOT / "CONFIRMED_ERRORS.md"
+FAMILY_DIR = ROOT / "confirmed"
+RENDER_LIMIT = 512 * 1024
 
 
 def full_quotes():
@@ -41,12 +45,16 @@ def item(r, quotes):
     out.append(f"  > {one_line(quotes.get(r['id'], r['quote']))}")
     out.append("")
     out.append(f"  {one_line(r['note'])}")
+    if r.get("decree_quote"):
+        out.append("")
+        out.append(f"  <details><summary>시행령·시행규칙 근거</summary>\n\n  {one_line(r['decree_quote'])}\n\n  </details>")
     if r["saving_clause"] and r["kind"] == "staleSaved":
         out.append("")
         out.append(f"  <details><summary>근거 부칙 조문</summary>\n\n  {one_line(r['saving_clause'])}\n\n  </details>")
     tail = [f"`{r['id']}`"]
     if r["theorem"]:
-        tail.append(f"Lean 정리 `{r['theorem'].split('.')[-1]}`")
+        name = r["theorem"].split(".")
+        tail.append(f"Lean 정리 `{'.'.join(name[-2:]) if name[-1] == 'unsound' else name[-1]}`")
     if r["fix_scheduled"]:
         tail.append(f"개정 예정 {r['fix_scheduled']}")
     out.append("")
@@ -82,7 +90,8 @@ def main():
     for kind, info in KINDS.items():
         if kind_counts[kind]:
             anchor = info.title.replace(" ", "-")
-            lines.append(f"| {FAMILY_TITLES[info.family]} | [{info.title}](#{anchor}) | `{kind}` | {kind_counts[kind]} |")
+            lines.append(f"| [{FAMILY_TITLES[info.family]}](confirmed/{info.family}.md) | "
+                         f"[{info.title}](confirmed/{info.family}.md#{anchor}) | `{kind}` | {kind_counts[kind]} |")
     lines += [f"| **합계** | | | **{total}** |", "",
               "각 항목의 형식은 이렇습니다.",
               "",
@@ -97,23 +106,43 @@ def main():
               "- **N**은 컴퓨터가 찾은 옛 법 이름입니다. 한 명이 행마다 읽고 부칙 원문을 대조했습니다.",
               "- **R**은 조문을 하나씩 읽다가 발견한 것입니다. 다른 사람이 처음부터 다시 읽어 확인했습니다.",
               "- **L**은 논리 검사에서 찾은 오류입니다. 다른 사람이 다시 읽어 확인했습니다.",
+              "- 논리 오류 중 Lean 정리 `F….unsound`가 붙은 항목은 조문을 Lean으로 형식화해 결함을 증명한 것입니다.",
+              "- **H**(호·목 인용), **D**(정의 조항 인용), **C**(헌법재판소 위헌 결정), **Z**(헌법 조문 인용), "
+              "**M**(조항 번호), **TE·TF**(기한·수치 문구)는 A단계 후보입니다. 한 명이 읽고, 다른 사람이 따로 다시 읽어 "
+              "확인했습니다. M 중 번호 중복은 Lean 정리로도 확인했습니다.",
+              "",
+              "철회한 항목과 그 이유는 [`results/retracted.json`](results/retracted.json)에 있습니다.",
               ""]
+    footer = ["---", "", "이 파일은 `python3 scripts/build_confirmed_md.py`로 생성합니다. 직접 고치지 마세요.", ""]
+    lines += ["계열별 목록:", ""]
+    lines += [f"- [{title}](confirmed/{family}.md) {family_counts[family]}건"
+              for family, title in FAMILY_TITLES.items() if family_counts[family]]
+    lines += [""] + footer
+    FAMILY_DIR.mkdir(exist_ok=True)
+    for old in FAMILY_DIR.glob("*.md"):
+        old.unlink()
+    outputs = {OUT: "\n".join(lines)}
     for family, title in FAMILY_TITLES.items():
         if not family_counts[family]:
             continue
-        lines += [f"## {title}", "", f"{family_counts[family]}건", ""]
+        page = [f"# 확인된 오류: {title}", "", f"{family_counts[family]}건. 전체 목록과 읽는 법은 "
+                f"[CONFIRMED_ERRORS.md](../CONFIRMED_ERRORS.md)를 보세요.", ""]
         for kind, info in KINDS.items():
             if info.family != family or kind not in groups:
                 continue
-            lines += [f"### {info.title}", "", f"{kind_counts[kind]}건", ""]
+            page += [f"## {info.title}", "", f"{kind_counts[kind]}건", ""]
             acts = groups[kind]
             for act in sorted(acts):
-                lines += [f"#### 「{act}」", ""]
+                page += [f"### 「{act}」", ""]
                 for r in sorted(acts[act], key=lambda r: r["id"]):
-                    lines += [item(r, quotes), ""]
-    lines += ["---", "", "이 파일은 `python3 scripts/build_confirmed_md.py`로 생성합니다. 직접 고치지 마세요.", ""]
-    OUT.write_text("\n".join(lines), encoding="utf-8")
-    print(f"wrote {OUT} ({total} rows)")
+                    page += [item(r, quotes), ""]
+        outputs[FAMILY_DIR / f"{family}.md"] = "\n".join(page + footer)
+    for path, text in outputs.items():
+        size = len(text.encode("utf-8"))
+        if size >= RENDER_LIMIT:
+            raise SystemExit(f"{path} is {size} bytes, over GitHub's rendering limit")
+        path.write_text(text, encoding="utf-8")
+    print(f"wrote {OUT} and {len(outputs) - 1} family pages ({total} rows)")
 
 
 if __name__ == "__main__":

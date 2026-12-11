@@ -3,8 +3,9 @@
 Run without arguments to check part1, part2 and part3 together, or pass paths
 explicitly. It also checks results/verify/logic_adjudication.json when present,
 including each decree_quote against data/decree/<decree_id>.json.
-Together the parts must cover every published logic fault
-(results/errors.json, grade certain or probable) exactly once, each part in ID order.
+Together the parts must cover every published logic fault of the Norm reading
+(results/errors.json, grade certain or probable, source not a-*) exactly once, each part in ID order;
+a spec may also name a fault since retracted (results/retracted.json) or moved to another family.
 Use citations such as 「법령명」 제12조의2제3항제1호가목, with the six-digit
 act ID accepted in place of the name, or an object {act_id, art, para} with the
 article encoded as n*100+m and para 0 for the whole article. Addenda use
@@ -371,9 +372,16 @@ def main():
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
     files = args.files or [SPEC_DIR / f"part{n}.json" for n in (1, 2, 3)]
-    published = sorted(row["id"] for row in read_json(ROOT / "results/errors.json")
-                       if row["family"] == "logic" and row["grade"] in {"certain", "probable"})
+    all_rows = read_json(ROOT / "results/errors.json")
+    retracted_path = ROOT / "results/retracted.json"
+    retracted = read_json(retracted_path) if retracted_path.is_file() else []
+    # Specs cover the logic faults of the Norm reading (L/R rows). A-stage rows (source a-*) were read separately.
+    published = sorted(row["id"] for row in all_rows
+                       if row["family"] == "logic" and row["grade"] in {"certain", "probable"}
+                       and not row["source"].startswith("a-"))
     published_set = set(published)
+    # A spec stays as the reading record of a fault later retracted or moved to another family.
+    specifiable = published_set | {row["id"] for row in all_rows} | {row["id"] for row in retracted}
     failed = False
     owner = {}
     for path in files:
@@ -391,7 +399,7 @@ def main():
         seen, errors = [], []
         for i, spec in enumerate(specs, 1):
             fault_id = spec.get("id") if isinstance(spec, dict) else None
-            if not isinstance(fault_id, str) or fault_id not in published_set:
+            if not isinstance(fault_id, str) or fault_id not in specifiable:
                 errors.append(f"row {i}: expected a published logic ID")
             else:
                 seen.append(fault_id)
@@ -418,7 +426,7 @@ def main():
         else:
             print(f"all {len(published)} published logic IDs specified once")
         if ADJUDICATION.is_file():
-            rows = {row["id"]: row for row in read_json(ROOT / "results/errors.json")}
+            rows = {row["id"]: row for row in retracted} | {row["id"]: row for row in all_rows}
             errors = check_adjudication(read_json(ADJUDICATION), rows)
             failed |= bool(errors)
             for error in errors:

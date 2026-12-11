@@ -9,25 +9,41 @@ Every row has
 
 Inputs : results/api_findings.json, api_future_check.json, api_unresolved.json, api_text.json, logic_candidates.json,
          verify/final.json (3-reader adjudication of proved findings), verify/outdated.json (224 name rows, read one by one),
-         data/norm/*.json observations, verify/second_queue.json, verify/second/s*.json
-Outputs: results/errors.csv, results/errors.json, results/summary.json and the published rows in KrLaw/FaultKind.lean
+         data/norm/*.json observations, verify/second_queue.json, verify/second/s*.json,
+         verify/logic_formal/c-logic*.json (formalisation of logic faults; wins over earlier readings),
+         verify/logic_adjudication.json (third reading of disputed logic faults, where not formalised),
+         verify/second2/*.json with verify/<source>_reading.json and candidates/<source>.json (A-stage candidates)
+Outputs: results/errors.csv, results/errors.json, results/summary.json, results/retracted.json and the published rows
+         in KrLaw/FaultKind.lean
 """
 import csv
 import json
+import re
 import urllib.parse
-from collections import Counter
+from collections import Counter, defaultdict
 
 from fault_kinds import KINDS, kind_for_row, validate_kind
 from krlaw import RESULTS, desig_str
+from second_validate import fields as act_fields, quoted
 
 VERIFY = RESULTS / "verify"
-NORM = RESULTS.parent / "data" / "norm"
-FAULT_KIND_LEAN = RESULTS.parent / "KrLaw" / "FaultKind.lean"
+ROOT = RESULTS.parent
+NORM = ROOT / "data" / "norm"
+DECREE = ROOT / "data" / "decree"
+FAULT_KIND_LEAN = ROOT / "KrLaw" / "FaultKind.lean"
 FIELDS = [
     "id", "family", "kind", "basis", "grade", "source", "class", "verdict", "note",
     "citing", "citing_art", "target", "target_art", "target_deleted_on", "fix_scheduled",
-    "saving_clause", "quote", "theorem", "citing_url", "target_url",
+    "saving_clause", "quote", "theorem", "citing_url", "target_url", "decree_quote",
 ]
+# A-stage sources: the published ID is the candidate's hash with a per-source prefix (never a position).
+# text: E = expired-deadline candidates, F = figure candidates (both read in the text pass).
+A_STAGE = {  # source: {candidate prefix: published prefix}
+    "text": {"E": "TE", "F": "TF"}, "homok": {"HM": "H"}, "defs": {"DEF-": "D"},
+    "ccourt": {"CC-": "C"}, "const": {"CONST-": "Z"}, "numbering": {"M": "M"},
+}
+# Numbering duplicates with a kernel-checked witness (scripts/check_numbering.py --prove).
+NUMBERING_LEAN = ROOT / "KrLaw" / "Gen" / "Numbering.lean"
 
 
 def law_url(title: str, art: str = "") -> str:
@@ -65,6 +81,127 @@ def observation_rows():
             }
 
 
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def act_name(act_id: str) -> str:
+    for p in (ROOT / "data" / "api" / f"{act_id}.json", ROOT / "data" / "api" / "names" / f"{act_id}.json"):
+        if p.exists():
+            return read(p)["법령"]["기본정보"]["법령명_한글"]
+    return ""
+
+
+def first_readings(src):
+    """First reading of each A-stage candidate: id -> {grade, class, target (law id, article)}."""
+    d = read(VERIFY / f"{src}_reading.json")
+    rows = d.get("rows") or d.get("verdicts") or d.get("readings") if isinstance(d, dict) else d
+    if isinstance(rows, dict):
+        rows = [dict(v, id=k) for k, v in rows.items()]
+    out = {r["id"]: {"grade": r["grade"], "class": r.get("check") or r.get("kind") or "", "target": None}
+           for r in rows}
+    cpath = RESULTS / "candidates" / f"{src}.json"
+    if cpath.exists():
+        c = read(cpath)
+        for cand in (c["candidates"] if isinstance(c, dict) else c):
+            o = out.get(cand["id"])
+            if o is None:
+                continue
+            o["class"] = cand.get("kind") or o["class"]
+            t = cand.get("target")
+            if src == "homok":
+                o["target"] = (t["law_id"], t["art"])
+            elif src == "defs":
+                o["target"] = (t.get("act_id"), t.get("article"))
+            elif src == "ccourt":
+                o["court"] = f"헌법재판소 {cand['decision_date'][:4]}.{cand['decision_date'][4:6]}.{cand['decision_date'][6:]}. " \
+                             f"{cand['case_number']} {cand['outcome']}"
+    if src == "const":
+        for r in rows:
+            out[r["id"]]["target"] = (r["target"]["law_id"], r["target"]["art"])
+    return out
+
+
+def numbering_theorems():
+    text = NUMBERING_LEAN.read_text(encoding="utf-8") if NUMBERING_LEAN.exists() else ""
+    return {m: f"KrLaw.Gen.Numbering.f_{m}" for m in re.findall(r"^theorem f_(\w+)\s*:", text, re.M)}
+
+
+def decree_ok(q: str) -> bool:
+    """Each line of a decree quote is a whitespace-insensitive substring of a string field of a cached decree."""
+    lines = [re.sub(r"\s+", "", x) for x in q.split("\n") if x.strip()]
+    files = sorted(DECREE.glob("*.json"))
+    return bool(lines) and all(any(any(x in f for f in act_fields_from(p)) for p in files) for x in lines)
+
+
+_decree_cache = {}
+
+
+def act_fields_from(path):
+    if path not in _decree_cache:
+        from second_validate import strings
+        _decree_cache[path] = [re.sub(r"\s+", "", s) for s in strings(read(path))]
+    return _decree_cache[path]
+
+
+def a_stage_rows():
+    """New rows from the A-stage candidates: first reading probable + second reading (verify/second2)."""
+    theorems = numbering_theorems()
+    rows, retracted = [], []
+    for path in sorted((VERIFY / "second2").glob("*.json")):
+        d = read(path)
+        src, reader = d["source"], d["reader"]
+        first = first_readings(src)
+        for v in d["verdicts"]:
+            cid = v["id"]
+            cprefix = next((c for c in A_STAGE[src] if cid.startswith(c)), None)
+            if cprefix is None:
+                raise ValueError(f"{cid}: unexpected prefix for {src}")
+            rid = A_STAGE[src][cprefix] + cid[len(cprefix):]
+            f = first[cid]
+            if f["grade"] != "probable":
+                raise ValueError(f"{cid}: first reading is {f['grade']}, expected probable")
+            citing = act_name(v["act_id"])
+            trail = f"A-stage {src} {cid}: 1차 probable, 2차 {v['grade']} ({reader})"
+            if v["grade"] == "excluded":
+                retracted.append({
+                    "id": rid, "candidate": cid, "former_grade": f["grade"], "former_family": "", "former_kind": "",
+                    "published_before": False, "excluded_by": f"results/verify/second2/{path.name} ({reader})",
+                    "reason": v["note"], "citing": citing, "citing_art": v["citing_art"],
+                    "quote": v["evidence_quote"],
+                })
+                continue
+            if not quoted(v["evidence_quote"], v["act_id"], 1):
+                raise ValueError(f"{rid}: evidence_quote is not verbatim in {v['act_id']}")
+            if v.get("decree_quote") and not decree_ok(v["decree_quote"]):
+                raise ValueError(f"{rid}: decree_quote is not verbatim in data/decree")
+            grade = {"certain": "certain", "probable": "probable"}[v["grade"]]
+            basis, theorem = "reading", ""
+            if v["kind"] == "duplicateDesignation" and cid in theorems:
+                basis, theorem = "mechanical", theorems[cid]
+            target = target_art = ""
+            if v.get("target_act_id"):
+                target = act_name(v["target_act_id"])
+                t = f.get("target")
+                if t and t[0] == v["target_act_id"] and t[1]:
+                    target_art = desig_str(t[1])
+            if f.get("court"):
+                target = f["court"]
+            art = re.match(r"제\d+조(?:의\d+)?", v["citing_art"])
+            rows.append({
+                "id": rid, "family": v["family"], "kind": v["kind"], "basis": basis, "grade": grade,
+                "source": f"a-{src}", "class": f["class"], "verdict": trail, "note": v["note"],
+                "citing": citing, "citing_art": v["citing_art"], "target": target, "target_art": target_art,
+                "target_deleted_on": "", "fix_scheduled": "",
+                "saving_clause": v.get("target_quote", "") if v["kind"] == "staleSaved" else "",
+                "quote": v["evidence_quote"], "theorem": theorem,
+                "citing_url": law_url(citing, art.group() if art else ""),
+                "target_url": law_url(target, target_art) if v.get("target_act_id") and target else "",
+                "decree_quote": v.get("decree_quote", ""),
+            })
+    return rows, retracted
+
+
 def render_lean(rows):
     """Write the ID, family, and kind of each JSON row into the Lean certificate."""
     template = FAULT_KIND_LEAN.read_text(encoding="utf-8")
@@ -82,10 +219,12 @@ def main():
     findings = json.loads((RESULTS / "api_findings.json").read_text())
     future = json.loads((RESULTS / "api_future_check.json").read_text())
     final = json.loads((VERIFY / "final.json").read_text())["rows"]
-    second = {}
+    second, second_hist = {}, defaultdict(list)
     for p in sorted((VERIFY / "second").glob("s[0-9][0-9].json")):
-        for v in json.loads(p.read_text(encoding="utf-8"))["verdicts"]:
+        d = json.loads(p.read_text(encoding="utf-8"))
+        for v in d["verdicts"]:
             second[v["id"]] = v
+            second_hist[v["id"]].append((p.name, d.get("reader", ""), v))
     rows = []
     for f in findings:
         o = final[f["id"]]
@@ -148,7 +287,7 @@ def main():
         sa, sp = map(int, c["source"].split(":"))
         ta, tp = map(int, c["target"].split(":"))
         rows.append({
-            "id": c["id"], "family": "logic", "basis": "proved", "grade": "candidate",
+            "id": c["id"], "family": "logic", "basis": "reading" if c.get("retired") else "proved", "grade": "candidate",
             "source": "norm", "class": c["check"], "verdict": c["verdict"], "note": "",
             "citing": c["act_name"], "citing_art": desig_str(sa) + (f"제{sp}항" if sp else ""),
             "target": c["act_name"], "target_art": desig_str(ta) + (f"제{tp}항" if tp else ""),
@@ -176,14 +315,116 @@ def main():
             r["quote"] = v["evidence_quote"]
         if v["class"] == "stale_saved":
             r["saving_clause"] = v.get("target_quote", "")
+        if v.get("decree_quote"):
+            r["decree_quote"] = v["decree_quote"]
+    retracted = []
+    # A later second reading that excluded a row an earlier reading had kept (e.g. R01050 after reading the decree).
+    by_id = {r["id"]: r for r in rows}
+    for rid, hist in second_hist.items():
+        name, reader, v = hist[-1]
+        kept = [h for h in hist[:-1] if h[2]["grade"] != "excluded"]
+        if v["grade"] == "excluded" and kept and rid in by_id:
+            prev = kept[-1][2]
+            retracted.append({
+                "id": rid, "candidate": "", "former_grade": prev["grade"], "former_family": prev["family"],
+                "former_kind": "", "published_before": True,
+                "excluded_by": f"results/verify/second/{name} ({reader})", "reason": v["note"],
+                "citing": by_id[rid]["citing"], "citing_art": by_id[rid]["citing_art"],
+                "quote": v.get("evidence_quote", by_id[rid]["quote"]),
+            })
+    # Fix the kind from the earlier readings before the logic readings below overwrite the verdict.
+    for r in rows:
+        r.setdefault("decree_quote", "")
+        if r["grade"] != "excluded":
+            r["kind"] = kind_for_row(r, observation=observations.get(r["id"]))
+            r["family"] = KINDS[r["kind"]].family
+
+    def retract(r, by, reason):
+        retracted.append({
+            "id": r["id"], "candidate": "", "former_grade": r["grade"], "former_family": r["family"],
+            "former_kind": r["kind"], "published_before": True, "excluded_by": by, "reason": reason,
+            "citing": r["citing"], "citing_art": r["citing_art"], "quote": r["quote"],
+        })
+        r["grade"], r["family"] = "excluded", "-"
+
+    # Formalisation of logic faults (verify/logic_formal): the formal result wins over earlier readings.
+    formal = {}
+    for p in sorted((VERIFY / "logic_formal").glob("c-logic*.json")):
+        for f in read(p):
+            if f["id"] in formal:
+                raise ValueError(f"{f['id']}: formalised twice")
+            formal[f["id"]] = (p.name, f)
+    for rid, (name, f) in formal.items():
+        r = by_id[rid]
+        if r["grade"] == "excluded":
+            raise ValueError(f"{rid}: formalised but not published")
+        by = f"results/verify/logic_formal/{name}"
+        if f["status"] == "proved":
+            module = f["lean_module"] or f"KrLaw.Sound.Faults.F{rid}"
+            if module != f"KrLaw.Sound.Faults.F{rid}":
+                raise ValueError(f"{rid}: unexpected module {module}")
+            r.update(grade="certain", basis="proved", theorem=f"{module}.unsound", note=f["note"],
+                     verdict=f"formal:proved/{f['grade'] or '-'} ({name})")
+        elif f["status"] == "does_not_hold":
+            retract(r, by, f["note"])
+            r["verdict"] = f"formal:does_not_hold ({name})"
+        elif f["status"] == "vague":
+            r.update(grade="candidate" if r["grade"] == "candidate" else "probable", basis="reading", theorem="",
+                     note=f["note"], verdict=f"formal:vague ({name})")
+        else:
+            raise ValueError(f"{rid}: unknown formal status {f['status']!r}")
+        if f.get("decree_quote") and r["grade"] != "excluded":
+            r["decree_quote"] = f["decree_quote"]
+    # Third reading of disputed logic faults (verify/logic_adjudication.json), where not formalised.
+    for a in read(VERIFY / "logic_adjudication.json"):
+        rid = a["id"]
+        if rid in formal:
+            continue
+        r = by_id[rid]
+        if r["grade"] == "excluded":
+            raise ValueError(f"{rid}: adjudicated but not published")
+        by = "results/verify/logic_adjudication.json"
+        if a["final"] == "not_a_fault":
+            retract(r, by, a["note"])
+            r["verdict"] = "adjudication:not_a_fault"
+            continue
+        if a["final"] not in {"logic", "other_family"} or KINDS[a["kind"]].family != a["family"]:
+            raise ValueError(f"{rid}: bad adjudication {a['final']}/{a['family']}/{a['kind']}")
+        if a["grade"] == "excluded":
+            retract(r, by, a["note"])
+            continue
+        r.update(grade=a["grade"], family=a["family"], kind=a["kind"], note=a["note"], quote=a["quote"],
+                 verdict=f"adjudication:{a['final']}", decree_quote=a.get("decree_quote", r["decree_quote"]))
+    # A-stage candidates read twice (verify/second2).
+    new_rows, a_retracted = a_stage_rows()
+    clash = {r["id"] for r in new_rows} & set(by_id)
+    if clash:
+        raise ValueError(f"A-stage IDs collide with existing rows: {sorted(clash)}")
+    rows += new_rows
+    retracted += a_retracted
     published = []
     for r in rows:
         if r["grade"] == "excluded":
             continue
-        r["kind"] = kind_for_row(r, observation=observations.get(r["id"]))
         r["family"] = KINDS[r["kind"]].family
         validate_kind(r)
+        if r["basis"] == "proved" and not r["theorem"]:
+            raise ValueError(f"{r['id']}: proved without a theorem")
         published.append({field: r[field] for field in FIELDS})
+    for r in published:
+        # Readers recorded decree quotes as text, {act, quote} or a list of them; publish the verbatim quotes only.
+        dq = r["decree_quote"]
+        items = dq if isinstance(dq, list) else [dq]
+        r["decree_quote"] = "\n".join(i["quote"] if isinstance(i, dict) else i for i in items if i)
+        if r["decree_quote"] and not decree_ok(r["decree_quote"]):
+            raise ValueError(f"{r['id']}: decree_quote is not verbatim in data/decree")
+    pub_ids = [r["id"] for r in published]
+    if len(pub_ids) != len(set(pub_ids)):
+        raise ValueError("duplicate published IDs")
+    if set(pub_ids) & {r["id"] for r in retracted}:
+        raise ValueError("a retracted ID is still published")
+    retracted.sort(key=lambda r: r["id"])
+    (RESULTS / "retracted.json").write_text(json.dumps(retracted, ensure_ascii=False, indent=1), encoding="utf-8")
     lean = render_lean(published)
     (RESULTS / "errors.json").write_text(json.dumps(published, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(RESULTS / "errors.csv", "w", newline="", encoding="utf-8-sig") as fh:
@@ -206,6 +447,13 @@ def main():
         "proved_by_verdict": dict(Counter(r["verdict"] for r in rows if r["basis"] == "proved")),
         "names_by_verdict": dict(Counter(r["verdict"] for r in rows if r["class"] == "staleActName")),
         "excluded": len([r for r in rows if r["grade"] == "excluded"]),
+        "family_x_grade": {f"{f}/{g}": c for (f, g), c in sorted(Counter((r["family"], r["grade"]) for r in published).items())},
+        "a_stage_published": dict(Counter(r["source"] for r in published if r["source"].startswith("a-"))),
+        "a_stage_by_grade": {f"{s}/{g}": c for (s, g), c in sorted(
+            Counter((r["source"], r["grade"]) for r in published if r["source"].startswith("a-")).items())},
+        "retracted": len(retracted),
+        "retracted_by_reading": dict(Counter(r["excluded_by"].split(" (")[0] for r in retracted)),
+        "retracted_published_before": sum(r["published_before"] for r in retracted),
     }
     (RESULTS / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1), encoding="utf-8")
     if lean != FAULT_KIND_LEAN.read_text(encoding="utf-8"):
