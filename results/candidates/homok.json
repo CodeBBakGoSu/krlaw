@@ -1,0 +1,7751 @@
+[
+ {
+  "id": "HM14bd7c2105a2e21f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "아동복지법",
+  "quote": "2. 제3호부터 제8호까지에 해당하는 행위를 한 자(제5호 중 가정폭력에 아동을 노출시키는 행위로 인한 경우 「가정폭력범죄의 처벌 등에 관한 특례법」 제2조",
+  "source": {
+   "law_id": "000190",
+   "art": 7100,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    9,
+    12
+   ]
+  },
+  "target": {
+   "law_id": "000190",
+   "title": "아동복지법",
+   "art": 7100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제8호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6cafd6f71fc414cb",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "아동복지법",
+  "quote": "2. 제3호부터 제8호까지에 해당하는 행위를 한 자(제5호 중 가정폭력에 아동을 노출시키는 행위로 인한 경우 「가정폭력범죄의 처벌 등에 관한 특례법」 제2조제4호에 따른 가정폭력행위자를 말한다",
+  "source": {
+   "law_id": "000190",
+   "art": 7100,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "000190",
+   "title": "아동복지법",
+   "art": 7100,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM45e8fb589e2b4ad6",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "아동복지법",
+  "quote": "3. 제10호 또는 제11호에 해당하는 행위를 한 자는 3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다.",
+  "source": {
+   "law_id": "000190",
+   "art": 7100,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    7
+   ]
+  },
+  "target": {
+   "law_id": "000190",
+   "title": "아동복지법",
+   "art": 7100,
+   "para": 1,
+   "ho": 1000,
+   "mok": ""
+  },
+  "citation": "제10호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 1000,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMac173c04d900f902",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "아동복지법",
+  "quote": "3. 제10호 또는 제11호에 해당하는 행위를 한 자는 3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다.",
+  "source": {
+   "law_id": "000190",
+   "art": 7100,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    11,
+    15
+   ]
+  },
+  "target": {
+   "law_id": "000190",
+   "title": "아동복지법",
+   "art": 7100,
+   "para": 1,
+   "ho": 1100,
+   "mok": ""
+  },
+  "citation": "제11호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 1100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb4a071609bac3a44",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "아동복지법",
+  "quote": "4. 제9호에 해당하는 행위를 한 자는 1년 이하의 징역 또는 1천만원 이하의 벌금에 처한다.",
+  "source": {
+   "law_id": "000190",
+   "art": 7100,
+   "para": 1,
+   "ho": 400,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    6
+   ]
+  },
+  "target": {
+   "law_id": "000190",
+   "title": "아동복지법",
+   "art": 7100,
+   "para": 1,
+   "ho": 900,
+   "mok": ""
+  },
+  "citation": "제9호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 900,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM1480768448dba40c",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "시체 해부 및 보존 등에 관한 법률",
+  "quote": "5. 「검역법」 제15조제1항제5호에 따라 해부하는 경우",
+  "source": {
+   "law_id": "000212",
+   "art": 200,
+   "para": 0,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    9,
+    19
+   ]
+  },
+  "target": {
+   "law_id": "001790",
+   "title": "검역법",
+   "art": 1500,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제15조제1항제5호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1500,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMeb653f317ea6efb7",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+  "quote": "17. 제1호ㆍ제3호 및 제5호부터 제8호까지의 사업에 딸린 사업",
+  "source": {
+   "law_id": "000299",
+   "art": 3100,
+   "para": 1,
+   "ho": 1700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    8,
+    11
+   ]
+  },
+  "target": {
+   "law_id": "000299",
+   "title": "재생에너지 개발ㆍ이용ㆍ보급 촉진법",
+   "art": 3100,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 3100,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM37499d516005991b",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "임업 및 산촌 진흥촉진에 관한 법률",
+  "quote": "방자치단체의 장은 제1항 각 호의 사업을 한국임업진흥원에 위탁하거나 대행하게 할 수 있다. 다만, 제3호의 사업은 한국임업진흥원에 위탁한다.",
+  "source": {
+   "law_id": "000399",
+   "art": 2903,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    64,
+    67
+   ]
+  },
+  "target": {
+   "law_id": "000399",
+   "title": "임업 및 산촌 진흥촉진에 관한 법률",
+   "art": 2903,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2903,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMac0c4071e5be7071",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가를 당사자로 하는 계약에 관한 법률",
+  "quote": "위원회로부터 요청이 있었던 때)부터 5년이 지난 경우에는 입찰 참가자격을 제한할 수 없다. 다만, 제2호 및 제7호의 행위에 대하여는 위반행위 종료일부터 7년으로 한다. <신설 2016.3.2, 2017.7.26, 2020.6.9>",
+  "source": {
+   "law_id": "000695",
+   "art": 2700,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    131,
+    134
+   ]
+  },
+  "target": {
+   "law_id": "000695",
+   "title": "국가를 당사자로 하는 계약에 관한 법률",
+   "art": 2700,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2700,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMe0f7046439dd8ba9",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가를 당사자로 하는 계약에 관한 법률",
+  "quote": "요청이 있었던 때)부터 5년이 지난 경우에는 입찰 참가자격을 제한할 수 없다. 다만, 제2호 및 제7호의 행위에 대하여는 위반행위 종료일부터 7년으로 한다. <신설 2016.3.2, 2017.7.26, 2020.6.9>",
+  "source": {
+   "law_id": "000695",
+   "art": 2700,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    137,
+    140
+   ]
+  },
+  "target": {
+   "law_id": "000695",
+   "title": "국가를 당사자로 하는 계약에 관한 법률",
+   "art": 2700,
+   "para": 4,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2700,
+   "para": 4,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM491be6d09ddc1c0a",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "방송법",
+  "quote": "3. 제1항제1호부터 제3호까지의 제재조치를 받았음에도 불구하고 대통령령으로 정하는 바에 따라 동일한 사유로 반복적으로 심의규정을 위반하는 경우",
+  "source": {
+   "law_id": "000794",
+   "art": 10000,
+   "para": 3,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    9
+   ]
+  },
+  "target": {
+   "law_id": "000794",
+   "title": "방송법",
+   "art": 10000,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1항제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 10000,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5d7405bb42292906",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "청소년 기본법",
+  "quote": "3. 제1호 및 제2호에도 불구하고 「아동복지법」 제71조, 「보조금 관리에 관한 법률」 제40조부터 제42조까지 또는 「형법」 제28장ㆍ제40장(제360조",
+  "source": {
+   "law_id": "000816",
+   "art": 2802,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    9,
+    12
+   ]
+  },
+  "target": {
+   "law_id": "000816",
+   "title": "청소년 기본법",
+   "art": 2802,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 2802,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM42ad755f6ca62879",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "군복 및 군용장구의 단속에 관한 법률",
+  "quote": "5. 임원 중 제1호 내지 제3호의 어느 하나에 해당하는 자가 있는 법인",
+  "source": {
+   "law_id": "000935",
+   "art": 400,
+   "para": 0,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    15,
+    18
+   ]
+  },
+  "target": {
+   "law_id": "000935",
+   "title": "군복 및 군용장구의 단속에 관한 법률",
+   "art": 400,
+   "para": 0,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 0,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM12841ae9754bd112",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "보호관찰 등에 관한 법률",
+  "quote": "(벌칙)ㆍ제59조(벌칙)ㆍ제60조(벌칙)의 죄(제59조제1항제3호ㆍ제5호ㆍ제9호ㆍ제12호의 죄 및 제60조제1항제2호 중 향정신성의약품 등을 수수, 소지, 소유, 사용, 관리, 조제, 투약, 제공한 죄 또는 향정신성의약품을 기재한 처방전을 발급한 죄는",
+  "source": {
+   "law_id": "001123",
+   "art": 5503,
+   "para": 1,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    78,
+    88
+   ]
+  },
+  "target": {
+   "law_id": "001123",
+   "title": "보호관찰 등에 관한 법률",
+   "art": 6000,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제60조제1항제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6000,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM2a97928620ca187b",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "남북교류협력에 관한 법률",
+  "quote": "이 경우 위원 중 7명 이상은 제2호에 해당하는 사람으로 하되, 이 중 1명 이상은 「지방자치법」 제165조제1항제1호에 따라 설립된 협의체가 추천하는 사람으로 한다. <개정 2020.12.8>",
+  "source": {
+   "law_id": "001434",
+   "art": 500,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    106,
+    117
+   ]
+  },
+  "target": {
+   "law_id": "001656",
+   "title": "지방자치법",
+   "art": 16500,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제165조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 16500,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3824f043ac0eca95",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업기술혁신 촉진법",
+  "quote": "」의 적용을 받는 연구기관, 「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」 제2조제1호에 따른 과학기술분야 정부출연연구기관, 제42조에 따른 전문생산기술연구소 및 「민법」 또는 다른 법률에 따라 설립된 산업기술 분야의 법",
+  "source": {
+   "law_id": "001461",
+   "art": 200,
+   "para": 0,
+   "ho": 600,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    87,
+    93
+   ]
+  },
+  "target": {
+   "law_id": "009761",
+   "title": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제2조제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM7456b6f8e4074f63",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업기술혁신 촉진법",
+  "quote": "12. 제1호부터 제10호까지의 기술 간 결합을 통한 시장지향형 융합기술",
+  "source": {
+   "law_id": "001461",
+   "art": 1100,
+   "para": 1,
+   "ho": 1200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    10,
+    14
+   ]
+  },
+  "target": {
+   "law_id": "001461",
+   "title": "산업기술혁신 촉진법",
+   "art": 1100,
+   "para": 1,
+   "ho": 1000,
+   "mok": ""
+  },
+  "citation": "제10호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 1,
+   "ho": 1000,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMab5819a8434905c5",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업기술혁신 촉진법",
+  "quote": "① 「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」 제18조제1항제2호에 따른 산업기술연구회의 소관 정부출연연구기관(이하 이 조에서 \"정부출연연구기관\"이라 한다)은 「중소기업기본법」 제2조제1항에서 정하는",
+  "source": {
+   "law_id": "001461",
+   "art": 3402,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    41,
+    51
+   ]
+  },
+  "target": {
+   "law_id": "009761",
+   "title": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
+   "art": 1800,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제18조제1항제2호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1800,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM01c55a439cd4ba00",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업기술혁신 촉진법",
+  "quote": "⑥ 「과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률」 제2조제1호에 따른 과학기술분야 정부출연연구기관과 전문생산기술연구소는 생산기술 분야의 연구개발을 촉진하기 위하여 상호 간에 필요한 인력ㆍ정보 및",
+  "source": {
+   "law_id": "001461",
+   "art": 4200,
+   "para": 6,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    41,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "009761",
+   "title": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제2조제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc75ffed4b6cf3aaa",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업집적활성화 및 공장설립에 관한 법률",
+  "quote": "이하 같다)에게 「건축법」 제11조에 따른 건축허가를 하거나 같은 법 제14조에 따른 신고를 수리(제13조의2제1항제15호에 따라 공장설립등의 승인 시에 건축허가 및 건축신고가 의제되는 경우를 포함한다)할 때 해당 시장ㆍ군수 또는 구청장이 다음 각 호의 허",
+  "source": {
+   "law_id": "001463",
+   "art": 1400,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    130,
+    143
+   ]
+  },
+  "target": {
+   "law_id": "001823",
+   "title": "건축법",
+   "art": 1302,
+   "para": 1,
+   "ho": 1500,
+   "mok": ""
+  },
+  "citation": "제13조의2제1항제15호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1302,
+   "para": 1,
+   "ho": 1500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMd1708f24540538ab",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "수산업협동조합법",
+  "quote": "② 제1항에 따라 임원이 될 수 없는 해당 임원은 당연히 퇴직한다. 다만, 제1항제8호에 해당할 때에는 그러하지 아니하다.",
+  "source": {
+   "law_id": "001487",
+   "art": 5100,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    42,
+    48
+   ]
+  },
+  "target": {
+   "law_id": "001487",
+   "title": "수산업협동조합법",
+   "art": 5100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제1항제8호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 5100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM48147e31b25e688c",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산림조합법",
+  "quote": "4. 제108조제1항제7호ㆍ제8호ㆍ제10호 및 같은 조 제2항의 사업 중 제1호에 관한 사업",
+  "source": {
+   "law_id": "001498",
+   "art": 10100,
+   "para": 3,
+   "ho": 400,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    41,
+    44
+   ]
+  },
+  "target": {
+   "law_id": "001498",
+   "title": "산림조합법",
+   "art": 10800,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 10800,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6389043724e58245",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산림조합법",
+  "quote": "2. 제108조제1항제7호ㆍ제8호ㆍ제10호 및 같은 조 제2항의 사업 중 제1호에 관한 사업과 그 부대사업",
+  "source": {
+   "law_id": "001498",
+   "art": 10200,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    41,
+    44
+   ]
+  },
+  "target": {
+   "law_id": "001498",
+   "title": "산림조합법",
+   "art": 10800,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 10800,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa77735dba798f29d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산림조합법",
+  "quote": "35조제7항ㆍ제9항, 제39조(제1항제11호는 회원의 조합원이어야 하는 임원에 대하여만 준용하고, 제13호는 제외한다), 제39조의2, 제40조, 제40조의2, 제40조의3제1항, 제41조, 제42조, 제43조제1항ㆍ제2항ㆍ제4항, 제44조",
+  "source": {
+   "law_id": "001498",
+   "art": 12200,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    234,
+    238
+   ]
+  },
+  "target": {
+   "law_id": "001498",
+   "title": "산림조합법",
+   "art": 12200,
+   "para": 0,
+   "ho": 1300,
+   "mok": ""
+  },
+  "citation": "제13호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 12200,
+   "para": 0,
+   "ho": 1300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa0a99694565022e6",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "축산물 위생관리법",
+  "quote": "④ 식품의약품안전처장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장은 제1항제1호ㆍ제2호ㆍ제3호ㆍ제7호 또는 제8호에 해당하여 폐기처분 명령을 받은 축산물의 소유자 또는 관리자가 그 명령을 이행하지 아니하는 경우에는 「행정대집행법",
+  "source": {
+   "law_id": "001507",
+   "art": 3600,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    44,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "001507",
+   "title": "축산물 위생관리법",
+   "art": 3600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 3600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc56737737418e468",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "축산물 위생관리법",
+  "quote": "④ 식품의약품안전처장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장은 제1항제1호ㆍ제2호ㆍ제3호ㆍ제7호 또는 제8호에 해당하여 폐기처분 명령을 받은 축산물의 소유자 또는 관리자가 그 명령을 이행하지 아니하는 경우에는 「행정대집행법」에 따",
+  "source": {
+   "law_id": "001507",
+   "art": 3600,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    48,
+    51
+   ]
+  },
+  "target": {
+   "law_id": "001507",
+   "title": "축산물 위생관리법",
+   "art": 3600,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 3600,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM96e9527ddf5d106a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "농업협동조합법",
+  "quote": "3호\"는 \"제78조제4항(제107조제1항에서 준용하는 경우를 포함한다)\"으로, 제57조제4항 중 \"제1항제7호\"는 \"제111조제6호\"로, 제57조제5항 각 호 외의 부분 전단 중 \"제1항\"은 \"제111조\"로, 제57조제5항제2호 중 \"제1항제2",
+  "source": {
+   "law_id": "001519",
+   "art": 11200,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    903,
+    909
+   ]
+  },
+  "target": {
+   "law_id": "001519",
+   "title": "농업협동조합법",
+   "art": 7800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제1항제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 7800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc771fe2893edc79d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "신용보증기금법",
+  "quote": "② 제1항제8호 및 제9호의 위원은 금융위원회가 위촉한다. 다만, 제9호의 위원은 금융위원회가 산업통상부장관과 합의하여 위촉한다. <개정 2013.3.23, 2025.10.1>",
+  "source": {
+   "law_id": "001523",
+   "art": 1100,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    37,
+    40
+   ]
+  },
+  "target": {
+   "law_id": "001523",
+   "title": "신용보증기금법",
+   "art": 1100,
+   "para": 2,
+   "ho": 900,
+   "mok": ""
+  },
+  "citation": "제9호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 2,
+   "ho": 900,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM91a1afdfadaac77d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "예금자보호법",
+  "quote": "6. 제30조제3항에 따른 연체료 중 제5호에 따라 특별계정의 수입이 되는 보험료분에 해당하는 연체료",
+  "source": {
+   "law_id": "001537",
+   "art": 2404,
+   "para": 2,
+   "ho": 600,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    21,
+    24
+   ]
+  },
+  "target": {
+   "law_id": "001537",
+   "title": "예금자보호법",
+   "art": 3000,
+   "para": 3,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3000,
+   "para": 3,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf8eb1e60291aec45",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "법인세법",
+  "quote": "② 내국법인이 각 사업연도에 지출한 기부금 및 제5항에 따라 이월된 기부금 중 제1호에 따른 특례기부금은 제2호에 따라 산출한 손금산입한도액 내에서 해당 사업연도의 소득금액을 계산할 때 손금에 산입하되, 손금산입한도액을",
+  "source": {
+   "law_id": "001563",
+   "art": 2400,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    44,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "001563",
+   "title": "법인세법",
+   "art": 2400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM37719bf8d40da44d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "법인세법",
+  "quote": "③ 내국법인이 각 사업연도에 지출한 기부금 및 제5항에 따라 이월된 기부금 중 제1호에 따른 일반기부금은 제2호에 따라 산출한 손금산입한도액 내에서 해당 사업연도의 소득금액을 계산할 때 손금에 산입하되, 손금산입한도액을",
+  "source": {
+   "law_id": "001563",
+   "art": 2400,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    44,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "001563",
+   "title": "법인세법",
+   "art": 2400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM29ea3fb9fa3fbaf1",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "호까지, 제8호의2, 제9호부터 제20호까지, 제22호, 제22호의2 및 제26호에 따른 기타소득(라목 및 마목의 소득은 제외한다)으로서 같은 조 제3항에 따른 기타소득금액이 300만원 이하이면서 제127조에 따라 원천징수(제127조제1",
+  "source": {
+   "law_id": "001565",
+   "art": 1400,
+   "para": 3,
+   "ho": 800,
+   "mok": "가",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    73,
+    75
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 2100,
+   "para": 1,
+   "ho": 2600,
+   "mok": "라"
+  },
+  "citation": "라목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2100,
+   "para": 1,
+   "ho": 2600,
+   "mok": "라"
+  }
+ },
+ {
+  "id": "HMce631601ea3c40e9",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "제8호의2, 제9호부터 제20호까지, 제22호, 제22호의2 및 제26호에 따른 기타소득(라목 및 마목의 소득은 제외한다)으로서 같은 조 제3항에 따른 기타소득금액이 300만원 이하이면서 제127조에 따라 원천징수(제127조제1항제6호나",
+  "source": {
+   "law_id": "001565",
+   "art": 1400,
+   "para": 3,
+   "ho": 800,
+   "mok": "가",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    78,
+    80
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 2100,
+   "para": 1,
+   "ho": 2600,
+   "mok": "마"
+  },
+  "citation": "마목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2100,
+   "para": 1,
+   "ho": 2600,
+   "mok": "마"
+  }
+ },
+ {
+  "id": "HM7844b781a19b516c",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "② 사업자가 해당 과세기간에 지출한 기부금 및 제5항에 따라 이월된 기부금 중 제1호에 따른 특례기부금은 제2호에 따라 산출한 필요경비 산입한도액 내에서 해당 과세기간의 사업소득금액을 계산할 때 필요경비에 산입하고, 필",
+  "source": {
+   "law_id": "001565",
+   "art": 3400,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    44,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 3400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf97995a0db627ab1",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "③ 사업자가 해당 과세기간에 지출한 기부금 및 제5항에 따라 이월된 기부금 중 제1호에 따른 일반기부금은 제2호에 따라 산출한 필요경비 산입한도액 내에서 해당 과세기간의 사업소득금액을 계산할 때 필요경비에 산입하고, 필",
+  "source": {
+   "law_id": "001565",
+   "art": 3400,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    44,
+    47
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 3400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3400,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM97d7cb0089cba0a5",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "② 제1항제3호 및 제4호에 모두 해당되는 경우에는 제4호를 적용한다. <개정 2020.12.29, 2024.12.31>",
+  "source": {
+   "law_id": "001565",
+   "art": 9400,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 9400,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9400,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM83b367062c352607",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "2. 그 밖의 경우의 필요경비는 제1항제1호나목(제1호나목이 적용되는 경우는 제외한다), 제7항(제1호다목이 적용되는 경우는 제외한다) 또는 제114조제7항(제1호나목이 적용되는 경우는 제외한다)의 금액에 자산별로 대통령령으로 정하는 금액을",
+  "source": {
+   "law_id": "001565",
+   "art": 9700,
+   "para": 2,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    54,
+    59
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 9700,
+   "para": 7,
+   "ho": 100,
+   "mok": "다"
+  },
+  "citation": "제1호다목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9700,
+   "para": 7,
+   "ho": 100,
+   "mok": "다"
+  }
+ },
+ {
+  "id": "HMcbd94ccc3204ee2c",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "적용되는 경우는 제외한다), 제7항(제1호다목이 적용되는 경우는 제외한다) 또는 제114조제7항(제1호나목이 적용되는 경우는 제외한다)의 금액에 자산별로 대통령령으로 정하는 금액을 더한 금액. 다만, 제1항제1호나목에 따라 취득가액을 환산취",
+  "source": {
+   "law_id": "001565",
+   "art": 9700,
+   "para": 2,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    88,
+    93
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 11400,
+   "para": 7,
+   "ho": 100,
+   "mok": "나"
+  },
+  "citation": "제1호나목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11400,
+   "para": 7,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM89553ca54482ff29",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "④ 다음 각 호의 어느 하나에 해당하는 부동산을 양도하는 경우 제55조제1항[제3호(같은 호 단서에 해당하는 경우를 포함한다)의 경우에는 제1항제8호]에 따른 세율에 100분의 10을 더한 세율을 적용한다. 이 경우",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    43,
+    46
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0d09137039722874",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "④ 다음 각 호의 어느 하나에 해당하는 부동산을 양도하는 경우 제55조제1항[제3호(같은 호 단서에 해당하는 경우를 포함한다)의 경우에는 제1항제8호]에 따른 세율에 100분의 10을 더한 세율을 적용한다. 이 경우 해당 부동",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    47,
+    51
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "같은 호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb18dd0e8d551511e",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "10을 더한 세율을 적용한다. 이 경우 해당 부동산 보유기간이 2년 미만인 경우에는 제55조제1항[제3호(같은 호 단서에 해당하는 경우를 포함한다)의 경우에는 제1항제8호]에 따른 세율에 100분의 10을 더한 세율을 적용하여 계산한 양도",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    154,
+    157
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMdae16f21b04f0acf",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "더한 세율을 적용한다. 이 경우 해당 부동산 보유기간이 2년 미만인 경우에는 제55조제1항[제3호(같은 호 단서에 해당하는 경우를 포함한다)의 경우에는 제1항제8호]에 따른 세율에 100분의 10을 더한 세율을 적용하여 계산한 양도소득 산출",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    158,
+    162
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "같은 호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMd45c8375fea7f284",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "를 포함한다. 이하 이 항에서 같다)을 양도하는 경우 제55조제1항에 따른 세율에 100분의 20(제3호 및 제4호의 경우 100분의 30)을 더한 세율을 적용한다. 이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제55조제1항에 따른",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    88,
+    91
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMcae6c1210b256b07",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": ". 이하 이 항에서 같다)을 양도하는 경우 제55조제1항에 따른 세율에 100분의 20(제3호 및 제4호의 경우 100분의 30)을 더한 세율을 적용한다. 이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제55조제1항에 따른 세율에 1",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    94,
+    97
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0be87c0621277971",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제55조제1항에 따른 세율에 100분의 20(제3호 및 제4호의 경우 100분의 30)을 더한 세율을 적용하여 계산한 양도소득 산출세액과 제1항제2호 또는 제3호의 세율을 적용하여 계산",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    180,
+    183
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5587be92c161e9c6",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소득세법",
+  "quote": "해당 주택 보유기간이 2년 미만인 경우에는 제55조제1항에 따른 세율에 100분의 20(제3호 및 제4호의 경우 100분의 30)을 더한 세율을 적용하여 계산한 양도소득 산출세액과 제1항제2호 또는 제3호의 세율을 적용하여 계산한 양도소득",
+  "source": {
+   "law_id": "001565",
+   "art": 10400,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    186,
+    189
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5500,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5500,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf53b030540d339c5",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "농어촌특별세법",
+  "quote": "② 제1항에도 불구하고 「법인세법」에 따른 연결납세방식을 적용받는 법인의 경우에는 같은 법 제1조제9호에 따른 연결모법인이 신고ㆍ납부하여야 한다. 이 경우 그 납부의무에 관하여는 「법인세법」 제3조제3항을 준용한다. <신설 2011.12",
+  "source": {
+   "law_id": "001569",
+   "art": 700,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    51,
+    57
+   ]
+  },
+  "target": {
+   "law_id": "001563",
+   "title": "법인세법",
+   "art": 100,
+   "para": 0,
+   "ho": 900,
+   "mok": ""
+  },
+  "citation": "제1조제9호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 100,
+   "para": 0,
+   "ho": 900,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMbfd7ef88b5d2c019",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "개별소비세법",
+  "quote": "① 개별소비세의 과세표준은 다음 각 호에 따른다. 다만, 제1조제2항제2호의 과세물품은 다음 제1호부터 제4호까지의 가격 중 기준가격을 초과하는 부분의 가격을 과세표준으로 한다. <개정 2008.12.26, 2010.1.1, 2011",
+  "source": {
+   "law_id": "001570",
+   "art": 800,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    52,
+    55
+   ]
+  },
+  "target": {
+   "law_id": "001570",
+   "title": "개별소비세법",
+   "art": 800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM16824f4c13b8a623",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "2. 「법인세법」 제46조제1항제2호 및 제3호에 해당할 것",
+  "source": {
+   "law_id": "001584",
+   "art": 4605,
+   "para": 0,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    23,
+    26
+   ]
+  },
+  "target": {
+   "law_id": "001563",
+   "title": "법인세법",
+   "art": 4600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3e77a72e1ca5e1a0",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "4. 「법인세법」 제45조제1항제3호에 해당할 것",
+  "source": {
+   "law_id": "001584",
+   "art": 4606,
+   "para": 0,
+   "ho": 400,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    10,
+    20
+   ]
+  },
+  "target": {
+   "law_id": "001563",
+   "title": "법인세법",
+   "art": 4500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제45조제1항제3호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4500,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM29cecf66b3705d09",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "호의 외국법인 또는 「소득세법」 제2조제3항에 따른 비거주자로 보는 법인 아닌 단체 중 제1호부터 제4호까지의 규정에 따른 단체와 유사한 단체로서 대통령령으로 정하는 기준에 해당하는 외국단체",
+  "source": {
+   "law_id": "001584",
+   "art": 10015,
+   "para": 1,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    70,
+    73
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 200,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM7a492216413760a0",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "3. 제5호부터 제7호까지, 제9호, 제11호 및 제19호는 2026년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    6
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0fa0d728c134a233",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "3. 제5호부터 제7호까지, 제9호, 제11호 및 제19호는 2026년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    9,
+    12
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM001fc01bf3f0376a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "3. 제5호부터 제7호까지, 제9호, 제11호 및 제19호는 2026년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    16,
+    19
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 900,
+   "mok": ""
+  },
+  "citation": "제9호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 900,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM2ad251b92e1641e9",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "3. 제5호부터 제7호까지, 제9호, 제11호 및 제19호는 2026년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    21,
+    25
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 1100,
+   "mok": ""
+  },
+  "citation": "제11호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 1100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM1220d5b53b308de0",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "3. 제5호부터 제7호까지, 제9호, 제11호 및 제19호는 2026년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    28,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 1900,
+   "mok": ""
+  },
+  "citation": "제19호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 1900,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM597b5834b3b05960",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "4. 제31호는 2024년 12월 31일까지 작성하는 과세문서에만 적용",
+  "source": {
+   "law_id": "001584",
+   "art": 11600,
+   "para": 2,
+   "ho": 400,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    7
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 11600,
+   "para": 2,
+   "ho": 3100,
+   "mok": ""
+  },
+  "citation": "제31호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11600,
+   "para": 2,
+   "ho": 3100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM2c277e3354e9d200",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "제1항제6호에 따른 외국인투자기업(이하 이 장에서 \"외국인투자기업\"이라 한다)이 경영하는 사업 및 제2호의2, 제2호의8, 제121조의8제1항 또는 제121조의9제1항제1호의 사업 중 외국인투자기업이 경영하는 사업으로서 다음 각 목의 위원회의",
+  "source": {
+   "law_id": "001584",
+   "art": 12102,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    106,
+    111
+   ]
+  },
+  "target": {
+   "law_id": "000660",
+   "title": "외국인투자 촉진법",
+   "art": 200,
+   "para": 1,
+   "ho": 202,
+   "mok": ""
+  },
+  "citation": "제2호의2",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 1,
+   "ho": 202,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa0ac8925754373cf",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "따른 외국인투자기업(이하 이 장에서 \"외국인투자기업\"이라 한다)이 경영하는 사업 및 제2호의2, 제2호의8, 제121조의8제1항 또는 제121조의9제1항제1호의 사업 중 외국인투자기업이 경영하는 사업으로서 다음 각 목의 위원회의 심의ㆍ의결을",
+  "source": {
+   "law_id": "001584",
+   "art": 12102,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    113,
+    118
+   ]
+  },
+  "target": {
+   "law_id": "000660",
+   "title": "외국인투자 촉진법",
+   "art": 200,
+   "para": 1,
+   "ho": 208,
+   "mok": ""
+  },
+  "citation": "제2호의8",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 1,
+   "ho": 208,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa45ade20574d6d25",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "서 차지하는 비율을 곱한 금액을 말한다)에 외국인투자비율을 곱한 세액(이하 이 항, 제12항제1호ㆍ제2호 및 제121조의4제4항에서 \"감면대상세액\"이라 한다)의 전액",
+  "source": {
+   "law_id": "001584",
+   "art": 12102,
+   "para": 2,
+   "ho": 100,
+   "mok": "가",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    267,
+    270
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 12102,
+   "para": 12,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 12102,
+   "para": 12,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMdd884f03cdfa7b4d",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "조세특례제한법",
+  "quote": "⑦ 제1항부터 제6항까지의 규정 외에 제1항제1호 각 목의 해당 여부의 판정기준, 공제의 신청절차 등에 필요한 사항은 대통령령으로 정한다. <개정 2014.1.1, 2014.12.23",
+  "source": {
+   "law_id": "001584",
+   "art": 12203,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    21,
+    27
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 12203,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1항제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 12203,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMaa99beb83ec69708",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "문화유산의 보존 및 활용에 관한 법률",
+  "quote": "⑦ 국가유산청장은 제1항 단서(제1호의 경우에 한정한다)에 따라 반출을 허가받은 자가 그 반출 기간의 연장을 신청하면 당초 반출목적 달성이나 문화유산의 안전 등을 위하여",
+  "source": {
+   "law_id": "001607",
+   "art": 6000,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    17,
+    20
+   ]
+  },
+  "target": {
+   "law_id": "001607",
+   "title": "문화유산의 보존 및 활용에 관한 법률",
+   "art": 6000,
+   "para": 7,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6000,
+   "para": 7,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM703a85b118b00f01",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "도로교통법",
+  "quote": "이하)의 원동기를 단 차(「자전거 이용 활성화에 관한 법률」 제2조제1호의2에 따른 전기자전거 및 제21호의3에 따른 실외이동로봇은 제외한다)",
+  "source": {
+   "law_id": "001638",
+   "art": 200,
+   "para": 0,
+   "ho": 1900,
+   "mok": "나",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    107,
+    113
+   ]
+  },
+  "target": {
+   "law_id": "000993",
+   "title": "자전거 이용 활성화에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 2103,
+   "mok": ""
+  },
+  "citation": "제21호의3",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 2103,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMda6b4292e45365d1",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세법",
+  "quote": "⑤ 다음 각 호의 어느 하나에 해당하는 부동산을 양도하는 경우 제92조제1항에 따른 세율(제3호의 경우에는 제1항제8호에 따른 세율)에 1천분의 10을 더한 세율을 적용한다. 이 경우 해당 부동산 보유기간이 2년 미만인 경우에는",
+  "source": {
+   "law_id": "001649",
+   "art": 10303,
+   "para": 5,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    50,
+    53
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6b774b330c32806a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세법",
+  "quote": "지를 포함한다. 이하 이 항에서 같다)을 양도하는 경우 제92조제1항에 따른 세율에 1천분의 20(제3호 또는 제4호에 해당하는 주택은 1천분의 30)을 더한 세율을 적용한다. 이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제92조제",
+  "source": {
+   "law_id": "001649",
+   "art": 10303,
+   "para": 10,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    87,
+    90
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM79eea98fbfec1e66",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세법",
+  "quote": ". 이하 이 항에서 같다)을 양도하는 경우 제92조제1항에 따른 세율에 1천분의 20(제3호 또는 제4호에 해당하는 주택은 1천분의 30)을 더한 세율을 적용한다. 이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제92조제1항에 따른",
+  "source": {
+   "law_id": "001649",
+   "art": 10303,
+   "para": 10,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    94,
+    97
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 9200,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc8fe54681f990339",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세법",
+  "quote": ". 이 경우 해당 주택 보유기간이 2년 미만인 경우에는 제92조제1항에 따른 세율에 1천분의 20(제3호 또는 제4호에 해당하는 주택은 1천분의 30)을 더한 세율을 적용하여 계산한 양도소득에 대한 개인지방소득세 산출세액과 제1항제2호 또",
+  "source": {
+   "law_id": "001649",
+   "art": 10303,
+   "para": 10,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    184,
+    187
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM12388d5ed1c1c534",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세법",
+  "quote": "해당 주택 보유기간이 2년 미만인 경우에는 제92조제1항에 따른 세율에 1천분의 20(제3호 또는 제4호에 해당하는 주택은 1천분의 30)을 더한 세율을 적용하여 계산한 양도소득에 대한 개인지방소득세 산출세액과 제1항제2호 또는 제3호의",
+  "source": {
+   "law_id": "001649",
+   "art": 10303,
+   "para": 10,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    191,
+    194
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 9200,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM8e625271f2752713",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "사법경찰관리의 직무를 수행할 자와 그 직무범위에 관한 법률",
+  "quote": "관할 구역에서 발생하는 「여객자동차 운수사업법」 제90조, 제92조제2호부터 제6호까지ㆍ제8호부터 제11호까지 및 이와 관련되는 같은 법 제93조에 규정된 범죄와 「화물자동차 운수사업법」에 규정된 범죄",
+  "source": {
+   "law_id": "001670",
+   "art": 600,
+   "para": 0,
+   "ho": 3600,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    86,
+    90
+   ]
+  },
+  "target": {
+   "law_id": "001749",
+   "title": "여객자동차 운수사업법",
+   "art": 9200,
+   "para": 0,
+   "ho": 1100,
+   "mok": ""
+  },
+  "citation": "제11호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 9200,
+   "para": 0,
+   "ho": 1100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM4aa1aec54430c313",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가보안법",
+  "quote": "1항제3호 및 제2항 내지 제5항, 제4조제1항제1호중 형법 제94조제2항ㆍ제97조 및 제99조, 동항제5호 및 제6호, 제2항 내지 제4항, 제5조, 제6조제1항 및 제4항 내지 제6항, 제7조 내지 제9조의 죄를 범한 때에는 그 죄에 대한",
+  "source": {
+   "law_id": "001677",
+   "art": 1300,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    210,
+    215
+   ]
+  },
+  "target": {
+   "law_id": "001692",
+   "title": "형법",
+   "art": 9400,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "동항제5호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9400,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0e6f8399b5da00c4",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가보안법",
+  "quote": "제2항 내지 제5항, 제4조제1항제1호중 형법 제94조제2항ㆍ제97조 및 제99조, 동항제5호 및 제6호, 제2항 내지 제4항, 제5조, 제6조제1항 및 제4항 내지 제6항, 제7조 내지 제9조의 죄를 범한 때에는 그 죄에 대한 법정형의",
+  "source": {
+   "law_id": "001677",
+   "art": 1300,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    218,
+    221
+   ]
+  },
+  "target": {
+   "law_id": "001692",
+   "title": "형법",
+   "art": 9400,
+   "para": 2,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9400,
+   "para": 2,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM7490c5b8825dedee",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "상법",
+  "quote": "④제1항제2호에 따른 책임한도액이 같은 호의 채권의 변제에 부족한 때에는 제3호에 따른 책임한도액을 그 잔액채권의 변제에 충당한다. 이 경우 동일한 사고에서 제3호의 채권도 발생한 때에는 이 채권과 제2호의 잔액채",
+  "source": {
+   "law_id": "001702",
+   "art": 77000,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    41,
+    44
+   ]
+  },
+  "target": {
+   "law_id": "001702",
+   "title": "상법",
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMfc832d7ad49ab8a5",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "상법",
+  "quote": "부족한 때에는 제3호에 따른 책임한도액을 그 잔액채권의 변제에 충당한다. 이 경우 동일한 사고에서 제3호의 채권도 발생한 때에는 이 채권과 제2호의 잔액채권은 제3호에 따른 책임한도액에 대하여 각 채권액의 비율로 경합한다.",
+  "source": {
+   "law_id": "001702",
+   "art": 77000,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    88,
+    91
+   ]
+  },
+  "target": {
+   "law_id": "001702",
+   "title": "상법",
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf5727f03311a7264",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "상법",
+  "quote": "그 잔액채권의 변제에 충당한다. 이 경우 동일한 사고에서 제3호의 채권도 발생한 때에는 이 채권과 제2호의 잔액채권은 제3호에 따른 책임한도액에 대하여 각 채권액의 비율로 경합한다.",
+  "source": {
+   "law_id": "001702",
+   "art": 77000,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    111,
+    114
+   ]
+  },
+  "target": {
+   "law_id": "001702",
+   "title": "상법",
+   "art": 77000,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 77000,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM84324a72e1975afb",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "상법",
+  "quote": "충당한다. 이 경우 동일한 사고에서 제3호의 채권도 발생한 때에는 이 채권과 제2호의 잔액채권은 제3호에 따른 책임한도액에 대하여 각 채권액의 비율로 경합한다.",
+  "source": {
+   "law_id": "001702",
+   "art": 77000,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    122,
+    125
+   ]
+  },
+  "target": {
+   "law_id": "001702",
+   "title": "상법",
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 77000,
+   "para": 4,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5ed6cd5ff26c08c4",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공직자윤리법",
+  "quote": "7. 「공공기관의 운영에 관한 법률」 제5조제3항제1호가목에 따른 시장형 공기업",
+  "source": {
+   "law_id": "001718",
+   "art": 1700,
+   "para": 1,
+   "ho": 700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    21,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": "가"
+  },
+  "citation": "제5조제3항제1호가목",
+  "level": "mok",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb28ba955f4cecd10",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가공무원법",
+  "quote": "관한 법률」 제33조제2항에 따라 국가공무원으로 보하는 지방자치단체 및 지방교육행정기관의 직위 중 제1호의 직위에 상당하는 직위",
+  "source": {
+   "law_id": "001719",
+   "art": 202,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    95,
+    98
+   ]
+  },
+  "target": {
+   "law_id": "000898",
+   "title": "지방교육자치에 관한 법률",
+   "art": 3300,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3300,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM1a66fc531c67efe2",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공직선거법",
+  "quote": "정당은 중앙선거관리위원회규칙이 정하는 바에 따라 국가 또는 지방자치단체[제53조(공무원등의 입후보)제1항제4호 또는 제6호에 규정된 기관을 포함한다]가 소유하거나 관리하는 주민회관ㆍ체육관 또는 문화원 기타 다수인이 모일 수 있는 시설이나 장소를",
+  "source": {
+   "law_id": "001725",
+   "art": 14100,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    101,
+    107
+   ]
+  },
+  "target": {
+   "law_id": "001721",
+   "title": "정치자금법",
+   "art": 5300,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제1항제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5300,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM2940f23fdbf7c326",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공직선거법",
+  "quote": "위원회규칙이 정하는 바에 따라 국가 또는 지방자치단체[제53조(공무원등의 입후보)제1항제4호 또는 제6호에 규정된 기관을 포함한다]가 소유하거나 관리하는 주민회관ㆍ체육관 또는 문화원 기타 다수인이 모일 수 있는 시설이나 장소를 당원집회의",
+  "source": {
+   "law_id": "001725",
+   "art": 14100,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    111,
+    114
+   ]
+  },
+  "target": {
+   "law_id": "001721",
+   "title": "정치자금법",
+   "art": 5300,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5300,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMe6927a2fae9ffb44",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공직선거법",
+  "quote": "하나에 해당하는 직(제53조제1항제1호의 경우 「고등교육법」 제14조제1항ㆍ제2항에 따른 교원을, 같은 항 제5호의 경우 각 조합의 조합장 및 상근직원을 포함한다)",
+  "source": {
+   "law_id": "001725",
+   "art": 26600,
+   "para": 1,
+   "ho": 100,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    74,
+    82
+   ]
+  },
+  "target": {
+   "law_id": "000899",
+   "title": "고등교육법",
+   "art": 1400,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "같은 항 제5호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1400,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMdf1e337a4b974dde",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해외이주법",
+  "quote": "3. 이 법에 따라 등록이 취소된 법인의 취소 당시 임원이었던 사람으로서 그 법인이 등록 취소(제2호에 해당하여 등록이 취소된 경우는 제외한다)된 후 3년이 지나지 아니한 사람",
+  "source": {
+   "law_id": "001730",
+   "art": 1002,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    53,
+    56
+   ]
+  },
+  "target": {
+   "law_id": "001730",
+   "title": "해외이주법",
+   "art": 1002,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1002,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf07b156aa36c3d56",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "전기통신사업법",
+  "quote": "1. 제22조의3제1항 및 「저작권법」 제104조의 이행을 위한 기술적 조치 실시 계획(제2조제14호가목에 해당하는 자에 한정한다)",
+  "source": {
+   "law_id": "001733",
+   "art": 2200,
+   "para": 2,
+   "ho": 100,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    49,
+    58
+   ]
+  },
+  "target": {
+   "law_id": "000798",
+   "title": "저작권법",
+   "art": 200,
+   "para": 0,
+   "ho": 1400,
+   "mok": "가"
+  },
+  "citation": "제2조제14호가목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 1400,
+   "mok": "가"
+  }
+ },
+ {
+  "id": "HM107227b5f5a1a0bd",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "선박직원법",
+  "quote": "대리인, 사용인, 그 밖의 종업원이 그 법인 또는 개인의 업무에 관하여 제27조제4호ㆍ제5호 또는 제29조제1호의 위반행위를 하면 그 행위자를 벌하는 외에 그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다. 다만, 법인 또는 개인이 그",
+  "source": {
+   "law_id": "001739",
+   "art": 3000,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    85,
+    92
+   ]
+  },
+  "target": {
+   "law_id": "001739",
+   "title": "선박직원법",
+   "art": 2900,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제29조제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2900,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMfcdf69b1c28f7451",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해운법",
+  "quote": "터 제6호까지의 규정에 따른 외항 부정기 여객운송사업, 순항 여객운송사업 및 복합 해상여객운송사업(제2호 또는 제4호와 제5호의 사업을 함께 수행하는 경우만으로 한정한다)의 경우에는 항로와 관계없이 면허를 받을 수 있다. <개정 2008.",
+  "source": {
+   "law_id": "001743",
+   "art": 400,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    191,
+    194
+   ]
+  },
+  "target": {
+   "law_id": "001743",
+   "title": "해운법",
+   "art": 400,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMad7a4937c7d84974",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해운법",
+  "quote": "의 규정에 따른 외항 부정기 여객운송사업, 순항 여객운송사업 및 복합 해상여객운송사업(제2호 또는 제4호와 제5호의 사업을 함께 수행하는 경우만으로 한정한다)의 경우에는 항로와 관계없이 면허를 받을 수 있다. <개정 2008.2.29, 2",
+  "source": {
+   "law_id": "001743",
+   "art": 400,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    198,
+    201
+   ]
+  },
+  "target": {
+   "law_id": "001743",
+   "title": "해운법",
+   "art": 400,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMbb9d22dc963d3552",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해운법",
+  "quote": "따른 외항 부정기 여객운송사업, 순항 여객운송사업 및 복합 해상여객운송사업(제2호 또는 제4호와 제5호의 사업을 함께 수행하는 경우만으로 한정한다)의 경우에는 항로와 관계없이 면허를 받을 수 있다. <개정 2008.2.29, 2013.3",
+  "source": {
+   "law_id": "001743",
+   "art": 400,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    203,
+    206
+   ]
+  },
+  "target": {
+   "law_id": "001743",
+   "title": "해운법",
+   "art": 400,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMeca9fe5a70ee5e69",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자동차손해배상 보장법",
+  "quote": "2. 「자동차관리법」 제58조제5항제1호에 따라 자동차해체재활용업자가 해당 자동차ㆍ자동차등록증ㆍ등록번호판 및 봉인을 인수하고 그 사실을 증명하는 서류를 발급한 경우",
+  "source": {
+   "law_id": "001746",
+   "art": 2500,
+   "para": 0,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    12,
+    22
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 5800,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제58조제5항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 5800,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM9a39d2c5a3dc445a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자동차관리법",
+  "quote": "수 있다. 다만, 제2호에 해당하는 경우에는 원상복구 및 제43조제1항제4호에 따른 임시검사를, 제2호의2에 해당하는 경우에는 제36조의2제1항에 따른 정기점검을, 제3호에 해당하는 경우에는 제43조제1항제2호에 따른 정기검사 또는 제43조",
+  "source": {
+   "law_id": "001747",
+   "art": 3700,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    137,
+    142
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 4300,
+   "para": 1,
+   "ho": 202,
+   "mok": ""
+  },
+  "citation": "제2호의2",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4300,
+   "para": 1,
+   "ho": 202,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0f21e8a9fa879fb2",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자동차관리법",
+  "quote": "자는 제68조의11제1호부터 제4호까지에 해당하는 사업시행자 또는 제6호에 해당하는 사업시행자로서 제1호부터 제4호까지에 해당하는 자가 100분의 50을 초과하여 출자한 경우로 한다.",
+  "source": {
+   "law_id": "001747",
+   "art": 6812,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    125,
+    128
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 6812,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6812,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM513c8d9fcedf68a5",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자동차관리법",
+  "quote": "조의11제1호부터 제4호까지에 해당하는 사업시행자 또는 제6호에 해당하는 사업시행자로서 제1호부터 제4호까지에 해당하는 자가 100분의 50을 초과하여 출자한 경우로 한다.",
+  "source": {
+   "law_id": "001747",
+   "art": 6812,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    131,
+    134
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 6812,
+   "para": 0,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6812,
+   "para": 0,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc1207ffbf33f89b0",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "폐기물관리법",
+  "quote": "9의3. 제38조제3항에 따른 제출명령을 이행하지 아니한 자(제1항제6호의 경우는 제외한다)",
+  "source": {
+   "law_id": "001771",
+   "art": 6800,
+   "para": 2,
+   "ho": 903,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    34,
+    40
+   ]
+  },
+  "target": {
+   "law_id": "001771",
+   "title": "폐기물관리법",
+   "art": 3800,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제1항제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3800,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf8d715ad9b65ee6e",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "폐기물관리법",
+  "quote": "38조제1항 또는 제2항에 따른 보고서를 기한까지 제출하지 아니하거나 거짓으로 작성하여 제출한 자(제2항제9호의2의 경우는 제외한다)",
+  "source": {
+   "law_id": "001771",
+   "art": 6800,
+   "para": 3,
+   "ho": 800,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    59,
+    67
+   ]
+  },
+  "target": {
+   "law_id": "001771",
+   "title": "폐기물관리법",
+   "art": 3800,
+   "para": 2,
+   "ho": 902,
+   "mok": ""
+  },
+  "citation": "제2항제9호의2",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3800,
+   "para": 2,
+   "ho": 902,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM54d898882c6f61af",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "대기환경보전법",
+  "quote": "다. 이하 이 조, 제75조, 제82조제1항제11호, 제89조제9호ㆍ제13호, 제91조제10호 및 제94조제4항제14호에서 같다)하려는 자는 기후에너지환경부령으로 정하는 제조기준(이하 \"제조기준\"이라 한다)에 맞도록 제조하여야 한다. <개정 2008.1",
+  "source": {
+   "law_id": "001773",
+   "art": 7400,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    85,
+    96
+   ]
+  },
+  "target": {
+   "law_id": "001773",
+   "title": "대기환경보전법",
+   "art": 9400,
+   "para": 4,
+   "ho": 1400,
+   "mok": ""
+  },
+  "citation": "제94조제4항제14호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 9400,
+   "para": 4,
+   "ho": 1400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb16020a254de9e36",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국민연금법",
+  "quote": "③ 제2항제1호 및 제2호에 모두 해당하는 경우에는 제2호를 적용한다. <신설 2020.12.29>",
+  "source": {
+   "law_id": "001781",
+   "art": 8000,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "001781",
+   "title": "국민연금법",
+   "art": 8000,
+   "para": 3,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 8000,
+   "para": 3,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb94ad143cad5df80",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "약사법",
+  "quote": "③ 제1항에 따른 제조업자 외의 자(제4호의 경우 제91조제1항에 따른 한국희귀ㆍ필수의약품센터만 해당한다)가 다음 각 호의 어느 하나에 해당하는 의약품을 제조업자에게 위탁제조하",
+  "source": {
+   "law_id": "001783",
+   "art": 3100,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    20,
+    23
+   ]
+  },
+  "target": {
+   "law_id": "001783",
+   "title": "약사법",
+   "art": 3100,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3100,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM919c32558246c565",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "의료법",
+  "quote": "⑥ 제1항에 따른 자격정지처분은 그 사유가 발생한 날부터 5년(제1항제5호ㆍ제7호에 따른 자격정지처분의 경우에는 7년으로 한다)이 지나면 하지 못한다. 다만, 그 사유에 대하여 「형사소송법」 제246조에 따른",
+  "source": {
+   "law_id": "001788",
+   "art": 6600,
+   "para": 6,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    35,
+    41
+   ]
+  },
+  "target": {
+   "law_id": "001788",
+   "title": "의료법",
+   "art": 6600,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제1항제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 6600,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMd03c93ea2c02ad41",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "건설산업기본법",
+  "quote": "설사업자가 그 업종에 해당하는 전문공사로 구성된 종합공사를 하도급받는 경우에는 그러하지 아니하며, 제3호의 경우에는 공동수급체 구성원들이 공동으로 필요한 등록기준을 갖춘 경우 충족한 것으로 본다. <개정 2019.4.30>",
+  "source": {
+   "law_id": "001808",
+   "art": 1600,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    237,
+    240
+   ]
+  },
+  "target": {
+   "law_id": "001808",
+   "title": "건설산업기본법",
+   "art": 1600,
+   "para": 3,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1600,
+   "para": 3,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb16f65a77fa74df1",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "건설산업기본법",
+  "quote": "「건설근로자의 고용개선 등에 관한 법률」 제13조제1항에 따른 공제부금을 납부하지 않아 같은 법 제26조제3항제4호에 따른 과태료 처분을 받고 그 처분을 받은 날부터 2년 이내에 동일한 위반행위를 하여 2회 이상 과태료 처분을 받은 자",
+  "source": {
+   "law_id": "001808",
+   "art": 2903,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    57,
+    67
+   ]
+  },
+  "target": {
+   "law_id": "000120",
+   "title": "건설근로자의 고용개선 등에 관한 법률",
+   "art": 2600,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제26조제3항제4호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 2600,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5718755df51c932f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "도시공원 및 녹지 등에 관한 법률",
+  "quote": "(국가, 지방자치단체, 「공공기관의 운영에 관한 법률」에 따른 공공기관, 「장사 등에 관한 법률」 제16조제5항제2호에 따른 공공법인 또는 대통령령으로 정하는 종교단체가 건축 또는 설치하는 경우에 한정한다)",
+  "source": {
+   "law_id": "001813",
+   "art": 2700,
+   "para": 1,
+   "ho": 100,
+   "mok": "사",
+   "instance": 0,
+   "part": 3,
+   "span": [
+    90,
+    100
+   ]
+  },
+  "target": {
+   "law_id": "001794",
+   "title": "장사 등에 관한 법률",
+   "art": 1600,
+   "para": 5,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제16조제5항제2호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1600,
+   "para": 5,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM944aae33ad972e8a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산업입지 및 개발에 관한 법률",
+  "quote": "26. 「산업집적활성화 및 공장설립에 관한 법률」 제13조에 따른 공장설립등의 승인(제16조제1항제3호에 해당하는 사업시행자가 산업단지개발실시계획 승인 신청 시 사업시행자가 사용하기 위한 공장설립등에 관한 계획을 포함한 경우만 해당한다)",
+  "source": {
+   "law_id": "001839",
+   "art": 2100,
+   "para": 1,
+   "ho": 2600,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    47,
+    57
+   ]
+  },
+  "target": {
+   "law_id": "001463",
+   "title": "산업집적활성화 및 공장설립에 관한 법률",
+   "art": 1600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제16조제1항제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1600,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf6098927edad3f73",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "한국수자원공사법",
+  "quote": "의 일부를 대통령령으로 정하는 바에 따라 국가, 지방자치단체 또는 「공공기관의 운영에 관한 법률」 제5조제3항제1호에 따른 공기업이나 그 밖의 자에게 위탁하여 시행할 수 있다.",
+  "source": {
+   "law_id": "001846",
+   "art": 1700,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    115,
+    124
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제5조제3항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM99b3ee5314fe960a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "액화석유가스의 안전관리 및 사업법",
+  "quote": "⑥ 산업통상부장관은 제4항에 따라 검사를 하는 시장ㆍ군수ㆍ구청장 또는 제61조제3항제1호의2에 따라 검사 업무를 위탁받아 검사를 하는 자에게 검사에 드는 비용의 전부 또는 일부를 지원할 수 있다. 이 경우 검사에 드는 비용의",
+  "source": {
+   "law_id": "001849",
+   "art": 2302,
+   "para": 6,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    39,
+    51
+   ]
+  },
+  "target": {
+   "law_id": "001849",
+   "title": "액화석유가스의 안전관리 및 사업법",
+   "art": 6100,
+   "para": 3,
+   "ho": 102,
+   "mok": ""
+  },
+  "citation": "제61조제3항제1호의2",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6100,
+   "para": 3,
+   "ho": 102,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMeea1f4cb14b83107",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "석탄산업법",
+  "quote": "할 수 있다. 이 경우 제1항제2호에 따른 금액은 「근로기준법」 제38조제2항제1호에 따른 임금(제1항제1호에 따라 지급받은 임금을 포함한다), 해당 채굴권의 저당권자에 대한 채무, 해당 광산의 퇴직근로자에 대한 임금 및 퇴직금의 순서로 지급",
+  "source": {
+   "law_id": "001861",
+   "art": 3903,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    200,
+    206
+   ]
+  },
+  "target": {
+   "law_id": "001872",
+   "title": "근로기준법",
+   "art": 3800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1항제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM160d218c1d424c19",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "근로기준법",
+  "quote": "② 사용자는 제1항제1호와 관련한 임금의 구성항목ㆍ계산방법ㆍ지급방법 및 제2호부터 제4호까지의 사항이 명시된 서면(「전자문서 및 전자거래 기본법」 제2조제1호에 따른 전자문서를 포함한다)을 근로자에게 교부하여야",
+  "source": {
+   "law_id": "001872",
+   "art": 1700,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    40,
+    43
+   ]
+  },
+  "target": {
+   "law_id": "001872",
+   "title": "근로기준법",
+   "art": 1700,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1700,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM9b9509e9652d3d84",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "근로기준법",
+  "quote": "② 사용자는 제1항제1호와 관련한 임금의 구성항목ㆍ계산방법ㆍ지급방법 및 제2호부터 제4호까지의 사항이 명시된 서면(「전자문서 및 전자거래 기본법」 제2조제1호에 따른 전자문서를 포함한다)을 근로자에게 교부하여야 한다. 다만",
+  "source": {
+   "law_id": "001872",
+   "art": 1700,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    46,
+    49
+   ]
+  },
+  "target": {
+   "law_id": "001872",
+   "title": "근로기준법",
+   "art": 1700,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1700,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3c136e8bd5b1a1e7",
+  "family": "reference",
+  "kind": "mokDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "교원의 노동조합 설립 및 운영 등에 관한 법률",
+  "quote": "② 「노동조합 및 노동관계조정법」 제2조제4호라목, 제24조, 제24조의2제1항ㆍ제2항, 제29조제2항부터 제4항까지, 제29조의2부터 제29조의5까지, 제36조부터 제39조까지, 제",
+  "source": {
+   "law_id": "001967",
+   "art": 1400,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    19,
+    27
+   ]
+  },
+  "target": {
+   "law_id": "000143",
+   "title": "노동조합 및 노동관계조정법",
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "라"
+  },
+  "citation": "제2조제4호라목",
+  "level": "mok",
+  "form": "qualified",
+  "status": "mokDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "라"
+  }
+ },
+ {
+  "id": "HMe39d25f40c6d615f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "농수산물 품질관리법",
+  "quote": "제7조의2, 제8조, 제9조, 제10조(제3항은 제외한다), 제11조(제1항제1호부터 제3호까지, 제5호 및 제6호는 제외한다), 제12조부터 제15조까지, 제16조(제1항 단서는 제외한다), 제17조부터 제26조까지, 제28조(제2항 단",
+  "source": {
+   "law_id": "001978",
+   "art": 4100,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    142,
+    145
+   ]
+  },
+  "target": {
+   "law_id": "001978",
+   "title": "농수산물 품질관리법",
+   "art": 1100,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM68b5b32ba9ff21a4",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "농수산물 품질관리법",
+  "quote": "제8조, 제9조, 제10조(제3항은 제외한다), 제11조(제1항제1호부터 제3호까지, 제5호 및 제6호는 제외한다), 제12조부터 제15조까지, 제16조(제1항 단서는 제외한다), 제17조부터 제26조까지, 제28조(제2항 단서는 제외한",
+  "source": {
+   "law_id": "001978",
+   "art": 4100,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    148,
+    151
+   ]
+  },
+  "target": {
+   "law_id": "001978",
+   "title": "농수산물 품질관리법",
+   "art": 1100,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM73b99cf963c56de9",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "댐건설ㆍ관리 및 주변지역지원 등에 관한 법률",
+  "quote": "3. 「하천법」 제46조제6호에 따른 야영, 취사와 떡밥ㆍ생선가루 등 미끼를 사용하여 하천을 오염시키는 낚시행위를 금지하는 지역의 지정",
+  "source": {
+   "law_id": "001981",
+   "art": 4500,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    9,
+    16
+   ]
+  },
+  "target": {
+   "law_id": "001836",
+   "title": "하천법",
+   "art": 4600,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제46조제6호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 4600,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5d737fbcaeb91783",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "장기등 이식에 관한 법률",
+  "quote": "등에 관하여는 「통계법」을 준용하며, 통계의 산출을 위하여 처리되는 개인정보는 「개인정보 보호법」 제58조제1항제1호를 적용한다.",
+  "source": {
+   "law_id": "001998",
+   "art": 3002,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    151,
+    161
+   ]
+  },
+  "target": {
+   "law_id": "011357",
+   "title": "개인정보 보호법",
+   "art": 5800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제58조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 5800,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM621485e2337b57c3",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "도시개발법",
+  "quote": "거나 제51조제2항에 따라 공사 완료 공고를 할 때 지정권자가 제19조에 따라 의제되는 인ㆍ허가등(제19조제1항제4호에 따른 면허ㆍ협의 또는 승인은 제외한다. 이하 이 조에서 같다)에 따른 준공검사ㆍ준공인가 등에 대하여 제3항에 따라 관계 행정기관의",
+  "source": {
+   "law_id": "002024",
+   "art": 5200,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    76,
+    86
+   ]
+  },
+  "target": {
+   "law_id": "002024",
+   "title": "도시개발법",
+   "art": 1900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제19조제1항제4호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3ea24ea4008f1cac",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소재ㆍ부품ㆍ장비산업 경쟁력 강화 및 공급망 안정화를 위한 특별조치법",
+  "quote": "1. 「공공기관의 운영에 관한 법률」 제5조제3항제1호에 따른 공기업",
+  "source": {
+   "law_id": "009190",
+   "art": 3000,
+   "para": 1,
+   "ho": 100,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    21,
+    30
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제5조제3항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0fbdfbcb769a22e8",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "민사집행법",
+  "quote": "②제1항제1호 내지 제3호의 경우와 제4호의 서류가 화해조서의 정본 또는 공정증서의 정본인 경우에는 경매법원은 이미 실시한 경매절차를 취소하여야 하며, 제5호의 경우에는 그 재",
+  "source": {
+   "law_id": "009290",
+   "art": 26600,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    20,
+    23
+   ]
+  },
+  "target": {
+   "law_id": "009290",
+   "title": "민사집행법",
+   "art": 26600,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 26600,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0bd697038ef7d7dd",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "민사집행법",
+  "quote": "해조서의 정본 또는 공정증서의 정본인 경우에는 경매법원은 이미 실시한 경매절차를 취소하여야 하며, 제5호의 경우에는 그 재판에 따라 경매절차를 취소하지 아니한 때에만 이미 실시한 경매절차를 일시적으로 유지하게 하여야 한다.",
+  "source": {
+   "law_id": "009290",
+   "art": 26600,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    85,
+    88
+   ]
+  },
+  "target": {
+   "law_id": "009290",
+   "title": "민사집행법",
+   "art": 26600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 26600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0e374d7b83fbc039",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국토기본법",
+  "quote": "항의 위반에 대한 벌칙에 관하여는 「공간정보의 구축 및 관리 등에 관한 법률」 제108조제1호 및 제111조제1항제18호를 각각 준용한다. <개정 2014.6.3>",
+  "source": {
+   "law_id": "009293",
+   "art": 3200,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    103,
+    115
+   ]
+  },
+  "target": {
+   "law_id": "011023",
+   "title": "공간정보의 구축 및 관리 등에 관한 법률",
+   "art": 11100,
+   "para": 1,
+   "ho": 1800,
+   "mok": ""
+  },
+  "citation": "제111조제1항제18호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11100,
+   "para": 1,
+   "ho": 1800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM68da7d51eba24357",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국토의 계획 및 이용에 관한 법률",
+  "quote": "제141조(벌칙) 다음 각 호의 어느 하나에 해당하는 자는 2년 이하의 징역 또는 2천만원(제5호에 해당하는 자는 계약 체결 당시의 개별공시지가에 의한 해당 토지가격의 100분의 30에 해당하는 금액) 이하의 벌금에 처한다. <개정",
+  "source": {
+   "law_id": "009294",
+   "art": 14100,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    51,
+    54
+   ]
+  },
+  "target": {
+   "law_id": "009294",
+   "title": "국토의 계획 및 이용에 관한 법률",
+   "art": 14100,
+   "para": 0,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 14100,
+   "para": 0,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3e006bc957db48f9",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "전자상거래 등에서의 소비자보호에 관한 법률",
+  "quote": "5. 다른 법률에 따라 소비자의 구매안전이 충분히 갖추어진 경우 또는 제1호부터 제4호까지의 규정과 유사한 사유로 결제대금예치 또는 소비자피해보상보험계약등의 체결이 필요하지 아니하거나 곤란하다고 공정거래위원회가",
+  "source": {
+   "law_id": "009318",
+   "art": 2400,
+   "para": 3,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    39,
+    42
+   ]
+  },
+  "target": {
+   "law_id": "009318",
+   "title": "전자상거래 등에서의 소비자보호에 관한 법률",
+   "art": 2400,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 2400,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM41568a031dad1b3a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "선박투자회사법",
+  "quote": "양수산부장관은 선박운용회사가 제1호 또는 제2호에 해당하면 그 허가를 취소하여야 하며, 제3호부터 제6호까지의 어느 하나에 해당하는 경우에는 기간을 정하여 시정을 명한 후 시정조치를 하지 아니하면 허가를 취소하여야 한다. <개정 2008.",
+  "source": {
+   "law_id": "009368",
+   "art": 4700,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    75,
+    78
+   ]
+  },
+  "target": {
+   "law_id": "009368",
+   "title": "선박투자회사법",
+   "art": 4700,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4700,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM74ba0c57944d349f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산지관리법",
+  "quote": "취허가를 할 때에는 그 허가의 신청내용이 다음 각 호(토사채취의 경우 제1호, 제2호, 제6호 및 제7호만 해당한다)의 기준에 맞는 경우에만 허가하여야 한다. 다만, 제7호는 제25조제1항에 따른 변경허가의 경우에만 적용한다. <개정 20",
+  "source": {
+   "law_id": "009412",
+   "art": 2800,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    92,
+    95
+   ]
+  },
+  "target": {
+   "law_id": "009412",
+   "title": "산지관리법",
+   "art": 2800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM4eae55c33b20e01c",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "산지관리법",
+  "quote": "제1호, 제2호, 제6호 및 제7호만 해당한다)의 기준에 맞는 경우에만 허가하여야 한다. 다만, 제7호는 제25조제1항에 따른 변경허가의 경우에만 적용한다. <개정 2012.2.22, 2017.4.18, 2019.12.3, 2026.2.",
+  "source": {
+   "law_id": "009412",
+   "art": 2800,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    130,
+    133
+   ]
+  },
+  "target": {
+   "law_id": "009412",
+   "title": "산지관리법",
+   "art": 2800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2800,
+   "para": 1,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf13454a037a4bb95",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공공주택 특별법",
+  "quote": "2. 「도시 및 주거환경정비법」 제119조에 따른 정비사업관리시스템(제1항제2호의 정보 중 복합사업에 관한 정보 및 자료로 한정한다)",
+  "source": {
+   "law_id": "009595",
+   "art": 5100,
+   "para": 2,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    38,
+    44
+   ]
+  },
+  "target": {
+   "law_id": "009410",
+   "title": "도시 및 주거환경정비법",
+   "art": 11900,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제1항제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 11900,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb17a3f05929298ad",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "5. \"개인정보\"란 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제6호에 따른 개인정보를 말한다.",
+  "source": {
+   "law_id": "009627",
+   "art": 200,
+   "para": 0,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    40,
+    49
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 200,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제2조제1항제6호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 1,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa6ee20fd7f05654d",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "조의2, 제28조, 제28조의2, 제29조부터 제32조까지, 제36조제1항, 제63조, 제64조, 제71조제1항제1호부터 제8호까지, 제73조제1호, 제76조제2항제1호부터 제5호까지(같은 항 제1호의2는 제외한다), 같은 조 제3항(같은 항 제2호는",
+  "source": {
+   "law_id": "009627",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    164,
+    174
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 7100,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제71조제1항제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5d415692f9347e97",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "8조의2, 제29조부터 제32조까지, 제36조제1항, 제63조, 제64조, 제71조제1항제1호부터 제8호까지, 제73조제1호, 제76조제2항제1호부터 제5호까지(같은 항 제1호의2는 제외한다), 같은 조 제3항(같은 항 제2호는 제외한다)",
+  "source": {
+   "law_id": "009627",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    177,
+    180
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 7100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제8호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 7100,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0fc74cb66e0874af",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "29조부터 제32조까지, 제36조제1항, 제63조, 제64조, 제71조제1항제1호부터 제8호까지, 제73조제1호, 제76조제2항제1호부터 제5호까지(같은 항 제1호의2는 제외한다), 같은 조 제3항(같은 항 제2호는 제외한다), 같은 조 제4항제",
+  "source": {
+   "law_id": "009627",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    184,
+    191
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 7300,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제73조제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 7300,
+   "para": 0,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMacaa1f1176355c40",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "제63조, 제64조, 제71조제1항제1호부터 제8호까지, 제73조제1호, 제76조제2항제1호부터 제5호까지(같은 항 제1호의2는 제외한다), 같은 조 제3항(같은 항 제2호는 제외한다), 같은 조 제4항제22호부터 제24호까지의 개인정보",
+  "source": {
+   "law_id": "009627",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    206,
+    209
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 7600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 7600,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM835a07ab4ef22548",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷주소자원에 관한 법률",
+  "quote": "73조제1호, 제76조제2항제1호부터 제5호까지(같은 항 제1호의2는 제외한다), 같은 조 제3항(같은 항 제2호는 제외한다), 같은 조 제4항제22호부터 제24호까지의 개인정보에 관한 규정을 준용한다. 이 경우 \"정보통신서비스 제공자\"는 \"인터넷",
+  "source": {
+   "law_id": "009627",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    240,
+    248
+   ]
+  },
+  "target": {
+   "law_id": "000030",
+   "title": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+   "art": 7600,
+   "para": 3,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "같은 항 제2호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 7600,
+   "para": 3,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM84e2fe8b8046da27",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자유무역협정 체결에 따른 농어업인 등의 지원에 관한 특별법",
+  "quote": "15. \"공기업\"이란 「공공기관의 운영에 관한 법률」 제5조제3항제1호에 따라 지정된 공기업을 말한다.",
+  "source": {
+   "law_id": "009637",
+   "art": 200,
+   "para": 0,
+   "ho": 1500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    30,
+    39
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제5조제3항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM276c11780683d57f",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "남극활동 및 환경보호에 관한 법률",
+  "quote": "5. 제12조제1항에 따라 남극활동허가가 취소(이 조 제1호 또는 제2호에 해당하여 취소된 경우는 제외한다)된 후 2년이 경과되지 아니한 자",
+  "source": {
+   "law_id": "009642",
+   "art": 600,
+   "para": 0,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    37,
+    40
+   ]
+  },
+  "target": {
+   "law_id": "009642",
+   "title": "남극활동 및 환경보호에 관한 법률",
+   "art": 600,
+   "para": 0,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 600,
+   "para": 0,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM67b3ae71bd48a8f3",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "성매매알선 등 행위의 처벌에 관한 법률",
+  "quote": "2. 「폭력행위 등 처벌에 관한 법률」 제4조에 규정된 단체나 집단의 구성원으로서 제3항제1호부터 제3호까지의 죄를 범한 사람",
+  "source": {
+   "law_id": "009643",
+   "art": 1800,
+   "para": 4,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    55,
+    58
+   ]
+  },
+  "target": {
+   "law_id": "009643",
+   "title": "성매매알선 등 행위의 처벌에 관한 법률",
+   "art": 1800,
+   "para": 3,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1800,
+   "para": 3,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM938091a80b22da06",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "야생생물 보호 및 관리에 관한 법률",
+  "quote": "인공증식시켜 판매하는 영업(「양식산업발전법」 제10조제1항제7호에 따른 내수면양식업의 면허 또는 제43조제1항제2호에 따른 육상등 내수양식업의 허가를 받은 경우는 제외한다)",
+  "source": {
+   "law_id": "009683",
+   "art": 2205,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    73,
+    83
+   ]
+  },
+  "target": {
+   "law_id": "009683",
+   "title": "야생생물 보호 및 관리에 관한 법률",
+   "art": 4300,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제43조제1항제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4300,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMfaee125e29a7a8bc",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "환경친화적 자동차의 개발 및 보급 촉진에 관한 법률",
+  "quote": "2. \"환경친화적 자동차\"란 제3호부터 제8호까지의 규정에 따른 전기자동차, 태양광자동차, 하이브리드자동차, 수소전기자동차 또는 「대기환경보전법」 제46조제1항에 따른 배출가스 허",
+  "source": {
+   "law_id": "009758",
+   "art": 200,
+   "para": 0,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    22,
+    25
+   ]
+  },
+  "target": {
+   "law_id": "009758",
+   "title": "환경친화적 자동차의 개발 및 보급 촉진에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제8호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM29774162d77e2fc6",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "주한미군기지 이전에 따른 평택시 등의 지원 등에 관한 특별법",
+  "quote": "①산업집적활성화및공장설립에관한법률 제2조제3호의 규정에 의한 성장관리지역중 평택시 안에서는 동법 제20조제1항 및 수도권정비계획법 제8조의 규정에 불구하고 공장건축면적 500제곱미",
+  "source": {
+   "law_id": "009844",
+   "art": 2500,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    19,
+    25
+   ]
+  },
+  "target": {
+   "law_id": "001463",
+   "title": "산업집적활성화 및 공장설립에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제2조제3호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5affcfad066ab06e",
+  "family": "reference",
+  "kind": "mokDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "공무원의 노동조합 설립 및 운영 등에 관한 법률",
+  "quote": "③ 「노동조합 및 노동관계조정법」 제2조제4호라목, 제24조, 제24조의2제1항ㆍ제2항, 제29조, 제29조의2부터 제29조의5까지, 제36조부터 제39조까지, 제41조, 제42조,",
+  "source": {
+   "law_id": "009884",
+   "art": 1700,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    19,
+    27
+   ]
+  },
+  "target": {
+   "law_id": "000143",
+   "title": "노동조합 및 노동관계조정법",
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "라"
+  },
+  "citation": "제2조제4호라목",
+  "level": "mok",
+  "form": "qualified",
+  "status": "mokDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "라"
+  }
+ },
+ {
+  "id": "HM1e6e7dab4bc6cfe2",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소나무재선충병 방제특별법",
+  "quote": "나. 「산지관리법」 제15조의2제2항제4호에 따라 산지일시사용신고를 하여 생산된 경우",
+  "source": {
+   "law_id": "009940",
+   "art": 1000,
+   "para": 2,
+   "ho": 400,
+   "mok": "나",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    11,
+    23
+   ]
+  },
+  "target": {
+   "law_id": "009412",
+   "title": "산지관리법",
+   "art": 1502,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제15조의2제2항제4호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1502,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3af9757290d76abf",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "quote": "같은 조 제2항, 제19조제5항, 제20조제1항, 제21조제1항ㆍ제2항, 제22조제1항ㆍ제2항, 같은 조 제3항제1호, 같은 조 제4항, 제24조제2항, 제26조 전단, 제27조제3항, 제29조제2항, 제46조제1항ㆍ제2항(도지사가 실시하는 교육에 한",
+  "source": {
+   "law_id": "010162",
+   "art": 37000,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    147,
+    158
+   ]
+  },
+  "target": {
+   "law_id": "000167",
+   "title": "소음ㆍ진동관리법",
+   "art": 2200,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "같은 조 제3항제1호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2200,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMfabda63e766e2b68",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "quote": "전단, 같은 조 제4항ㆍ제5항, 제61조제1항 본문, 같은 조 제2항, 제62조제1항 전단ㆍ후단, 같은 조 제2항제5호, 제67조제1항(도지사가 실시하는 교육에 한정한다), 제71조(도지사의 권한에 관한 행정처분의 기준에 한정한다), 제73조 각 호 외",
+  "source": {
+   "law_id": "010162",
+   "art": 37100,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    535,
+    546
+   ]
+  },
+  "target": {
+   "law_id": "000166",
+   "title": "물환경보전법",
+   "art": 6200,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "같은 조 제2항제5호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 6200,
+   "para": 2,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMd223b17ad8d7e9cd",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "quote": "5조제1항, 제56조제1항 각 호 외의 부분, 같은 항 제4호, 제58조제1항 각 호 외의 부분, 같은 조 제4항제6호ㆍ제7호, 같은 조 제5항ㆍ제7항, 제58조의2제1항ㆍ제3항, 제60조제1항 단서, 같은 조 제2항ㆍ제4항, 제62조, 제65조제1항ㆍ",
+  "source": {
+   "law_id": "010162",
+   "art": 42800,
+   "para": 9,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    190,
+    201
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 5800,
+   "para": 4,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "같은 조 제4항제6호",
+  "level": "ho",
+  "form": "relative",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5800,
+   "para": 4,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM521b8f9db41d605b",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
+  "quote": "1항 각 호 외의 부분, 같은 항 제4호, 제58조제1항 각 호 외의 부분, 같은 조 제4항제6호ㆍ제7호, 같은 조 제5항ㆍ제7항, 제58조의2제1항ㆍ제3항, 제60조제1항 단서, 같은 조 제2항ㆍ제4항, 제62조, 제65조제1항ㆍ제2항,",
+  "source": {
+   "law_id": "010162",
+   "art": 42800,
+   "para": 9,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    202,
+    205
+   ]
+  },
+  "target": {
+   "law_id": "001747",
+   "title": "자동차관리법",
+   "art": 5800,
+   "para": 4,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5800,
+   "para": 4,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMeb304728c587527a",
+  "family": "reference",
+  "kind": "mokDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "전자금융거래법",
+  "quote": "나. 제14호 가목의 요건을 충족할 것",
+  "source": {
+   "law_id": "010199",
+   "art": 200,
+   "para": 0,
+   "ho": 1500,
+   "mok": "나",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    3,
+    10
+   ]
+  },
+  "target": {
+   "law_id": "010199",
+   "title": "전자금융거래법",
+   "art": 200,
+   "para": 0,
+   "ho": 1400,
+   "mok": "가"
+  },
+  "citation": "제14호 가목",
+  "level": "mok",
+  "form": "local",
+  "status": "mokDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 1400,
+   "mok": "가"
+  }
+ },
+ {
+  "id": "HMfd549e2e00c88596",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "전자금융거래법",
+  "quote": "와 등록의 결격사유) 다음 각 호의 어느 하나에 해당하는 자는 제28조, 제29조 및 제33조의3(제6호만 해당한다)에 따른 허가를 받거나 등록을 할 수 없다. <개정 2008.2.29, 2025.12.16>",
+  "source": {
+   "law_id": "010199",
+   "art": 3200,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    62,
+    65
+   ]
+  },
+  "target": {
+   "law_id": "010199",
+   "title": "전자금융거래법",
+   "art": 3303,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  },
+  "citation": "제6호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3303,
+   "para": 0,
+   "ho": 600,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM4fa37b157038d34a",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "환경분야 시험ㆍ검사 등에 관한 법률",
+  "quote": "5. 제20조제1항에 따라 환경측정분석사의 자격이 취소(제1호 또는 제2호에 해당하여 자격이 취소된 경우는 제외한다)된 후 3년이 지나지 아니한 사람",
+  "source": {
+   "law_id": "010302",
+   "art": 1900,
+   "para": 2,
+   "ho": 500,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    38,
+    41
+   ]
+  },
+  "target": {
+   "law_id": "010302",
+   "title": "환경분야 시험ㆍ검사 등에 관한 법률",
+   "art": 1900,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1900,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf762ad3dbd4cd89b",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "자본시장과 금융투자업에 관한 법률",
+  "quote": "3호의 적용에 관하여는 분기배당을 같은 법 제462조제1항에 따른 이익의 배당으로 보고, 같은 법 제635조제1항제22호의2의 적용에 관하여는 제3항의 기간을 같은 법 제464조의2제1항의 기간으로 본다. <개정 2020.12.29>",
+  "source": {
+   "law_id": "010513",
+   "art": 16512,
+   "para": 7,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    133,
+    147
+   ]
+  },
+  "target": {
+   "law_id": "001702",
+   "title": "상법",
+   "art": 63500,
+   "para": 1,
+   "ho": 2202,
+   "mok": ""
+  },
+  "citation": "제635조제1항제22호의2",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 63500,
+   "para": 1,
+   "ho": 2202,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0d63f3982dae4c83",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "금융중심지의 조성과 발전에 관한 법률",
+  "quote": "가. 「금융위원회의 설치 등에 관한 법률」 제38조제1호부터 제14호까지의 규정에 따른 기관",
+  "source": {
+   "law_id": "010589",
+   "art": 200,
+   "para": 0,
+   "ho": 200,
+   "mok": "가",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    34,
+    38
+   ]
+  },
+  "target": {
+   "law_id": "000552",
+   "title": "금융위원회의 설치 등에 관한 법률",
+   "art": 3800,
+   "para": 0,
+   "ho": 1400,
+   "mok": ""
+  },
+  "citation": "제14호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3800,
+   "para": 0,
+   "ho": 1400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMbeed6ecc674b2575",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "인터넷 멀티미디어 방송사업법",
+  "quote": "3. 외국의 정부나 단체 또는 외국인(「자본시장과 금융투자업에 관한 법률」 제9조제1항제1호에 따른 특수관계인을 포함한다. 이하 이 호 및 제2항제3호에서 같다)이 최대주주인 법인으로서 발행주식 총수의 100분의 15 이상을",
+  "source": {
+   "law_id": "010635",
+   "art": 900,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    42,
+    51
+   ]
+  },
+  "target": {
+   "law_id": "010513",
+   "title": "자본시장과 금융투자업에 관한 법률",
+   "art": 900,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제9조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 900,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf8758f3a3eb78329",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "환경보건법",
+  "quote": "내공기질 관리법」 제14조제1항제1호ㆍ제2호, 제16조제2항, 같은 조 제3항제1호ㆍ제3호ㆍ제5호ㆍ제5호의2ㆍ제6호ㆍ제7호에 해당하는 벌칙이나 과태료를 받은 경우",
+  "source": {
+   "law_id": "010711",
+   "art": 2304,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    79,
+    84
+   ]
+  },
+  "target": {
+   "law_id": "000161",
+   "title": "실내공기질 관리법",
+   "art": 1600,
+   "para": 3,
+   "ho": 502,
+   "mok": ""
+  },
+  "citation": "제5호의2",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1600,
+   "para": 3,
+   "ho": 502,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf34207715e9efc5c",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "환경보건법",
+  "quote": "제14조제1항제1호ㆍ제2호, 제16조제2항, 같은 조 제3항제1호ㆍ제3호ㆍ제5호ㆍ제5호의2ㆍ제6호ㆍ제7호에 해당하는 벌칙이나 과태료를 받은 경우",
+  "source": {
+   "law_id": "010711",
+   "art": 2304,
+   "para": 2,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    89,
+    92
+   ]
+  },
+  "target": {
+   "law_id": "000161",
+   "title": "실내공기질 관리법",
+   "art": 1600,
+   "para": 3,
+   "ho": 700,
+   "mok": ""
+  },
+  "citation": "제7호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1600,
+   "para": 3,
+   "ho": 700,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMaa8d099c71068fe1",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "전시산업발전법",
+  "quote": "설의 효율적인 조성ㆍ운영을 위하여 필요하다고 인정하는 경우 제4조제1항제4호부터 제6호까지의 자와 제8호의 법인 또는 단체 중 대통령령으로 정하는 자에 대하여 「국유재산법」 또는 「공유재산 및 물품 관리법」에도 불구하고 수의계약에 의하여",
+  "source": {
+   "law_id": "010713",
+   "art": 2600,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    74,
+    77
+   ]
+  },
+  "target": {
+   "law_id": "010713",
+   "title": "전시산업발전법",
+   "art": 2600,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제8호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2600,
+   "para": 1,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3b79de62884446cc",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "벌금 미납자의 사회봉사 집행에 관한 특례법",
+  "quote": "② 보호관찰소의 장은 사회봉사 대상자가 제1호 또는 제4호에 해당되면 사회봉사 대상자의 주거지를 관할하는 지방공소청의 검사에게 지체 없이 통보하여야 한다. <개정 2026.3.24",
+  "source": {
+   "law_id": "010944",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    22,
+    25
+   ]
+  },
+  "target": {
+   "law_id": "010944",
+   "title": "벌금 미납자의 사회봉사 집행에 관한 특례법",
+   "art": 1500,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1500,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6399e649f18264f7",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "벌금 미납자의 사회봉사 집행에 관한 특례법",
+  "quote": "② 보호관찰소의 장은 사회봉사 대상자가 제1호 또는 제4호에 해당되면 사회봉사 대상자의 주거지를 관할하는 지방공소청의 검사에게 지체 없이 통보하여야 한다. <개정 2026.3.24>",
+  "source": {
+   "law_id": "010944",
+   "art": 1500,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    32
+   ]
+  },
+  "target": {
+   "law_id": "010944",
+   "title": "벌금 미납자의 사회봉사 집행에 관한 특례법",
+   "art": 1500,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1500,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa88ef1ca1ec78c5f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "⑧ 제1항에 따른 지방세 감면을 조례로 정하는 경우 제주특별자치도에 대해서는 제2항(단서 및 제1호는 제외한다)ㆍ제6항 및 제7항을 적용하지 아니한다. <신설 2010.12.27, 2015.12.29, 2020.1.15>",
+  "source": {
+   "law_id": "011178",
+   "art": 400,
+   "para": 8,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    52,
+    55
+   ]
+  },
+  "target": {
+   "law_id": "011178",
+   "title": "지방세특례제한법",
+   "art": 400,
+   "para": 8,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 8,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa5ea22a234361eec",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "라 취득세를 2028년 12월 31일까지 감면한다. 다만, 그 취득일부터 5년 이내에 「지방세법」 제13조제5항제1호부터 제4호까지의 규정에 해당하는 부동산이 되거나 관계 법령을 위반하여 건축한 경우에는 감면된 취득세를 추징한다. <신설 2020.1.",
+  "source": {
+   "law_id": "011178",
+   "art": 7400,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    155,
+    165
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제13조제5항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM95e9b62876377be9",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "라 취득세를 2028년 12월 31일까지 경감한다. 다만, 그 취득일부터 5년 이내에 「지방세법」 제13조제5항제1호부터 제4호까지의 규정에 해당하는 부동산이 되거나 관계 법령을 위반하여 건축한 경우 및 제3호에 따라 대통령령으로 정하는 일시적 2주택",
+  "source": {
+   "law_id": "011178",
+   "art": 7400,
+   "para": 5,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    141,
+    151
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제13조제5항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf06877f3cb8c2d31",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "라 취득세를 2027년 12월 31일까지 감면한다. 다만, 그 취득일부터 5년 이내에 「지방세법」 제13조제5항제1호부터 제4호까지의 규정에 해당하는 부동산이 되거나 관계 법령을 위반하여 건축한 경우 및 제3호에 따라 대통령령으로 정하는 일시적 2주택",
+  "source": {
+   "law_id": "011178",
+   "art": 7402,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    134,
+    144
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제13조제5항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 1300,
+   "para": 5,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM156a2ea30f010584",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "천소득에 대하여 외국에서 대통령령으로 정하는 외국소득세액을 납부하였거나 납부할 것이 있어「소득세법」제57조제1항제1호에 따라 종합소득 산출세액 또는 퇴직소득 산출세액에서 공제한 경우 그 공제액의 100분의 10에 상당하는 금액을 종합소득분 개인지방소득",
+  "source": {
+   "law_id": "011178",
+   "art": 9700,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    105,
+    115
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5700,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제57조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5700,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMc5ec1a746cb4975b",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "세액 또는 퇴직소득에 대한 개인지방소득세 산출세액에서 공제받을 수 있다. 다만, 거주자가「소득세법」제57조제1항제2호에 따라 처리한 경우에는 본문을 적용하지 아니한다.",
+  "source": {
+   "law_id": "011178",
+   "art": 9700,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    248,
+    258
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5700,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제57조제1항제2호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5700,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM8f70b260d0863342",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "용할 때 외국정부에 납부하였거나 납부할 외국소득세액의 100분의 10에 상당하는 금액이 「소득세법」제57조제1항제1호의 공제한도의 100분의 10을 초과하는 경우 그 초과하는 금액은 해당 과세기간의 다음 과세기간부터 5년 이내에 끝나는 과세기간으로 이",
+  "source": {
+   "law_id": "011178",
+   "art": 9700,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    63,
+    73
+   ]
+  },
+  "target": {
+   "law_id": "001565",
+   "title": "소득세법",
+   "art": 5700,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제57조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 5700,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM7a17bb5356a2c6ab",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "나. 「조세특례제한법」 제121조의2제1항제2호의2부터 제2호의9까지, 제3호 및 제10항제1호의 경우: 외국인투자누계액의 1,000분의 40",
+  "source": {
+   "law_id": "011178",
+   "art": 15300,
+   "para": 10,
+   "ho": 100,
+   "mok": "나",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    46,
+    53
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 12102,
+   "para": 10,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제10항제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 12102,
+   "para": 10,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM16a27a9f5b88d523",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "제외한다)으로서 대통령령으로 정하는 증설투자에 해당하는 것에 대해서는 제99조제1항제1호ㆍ제2호, 제103조제2항제3호, 제109조제1항제1호ㆍ제2호 및 제110조(같은 조 제1항제5호 및 제7호는 제외하며 1990년이후중소기업등이 투자한 경우만 해당한",
+  "source": {
+   "law_id": "011178",
+   "art": 17100,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    347,
+    358
+   ]
+  },
+  "target": {
+   "law_id": "011178",
+   "title": "지방세특례제한법",
+   "art": 10300,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제103조제2항제3호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 10300,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMb1ce2abac3af3cef",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "자산(대통령령으로 정하는 디지털방송장비 및 대통령령으로 정하는 정보통신장비는 제외한다)에 대해서는 제103조제2항제3호, 제109조제1항제1호ㆍ제2호 및 제110조(같은 조 제1항제5호 및 제7호는 제외한다)를 적용하지 아니한다.",
+  "source": {
+   "law_id": "011178",
+   "art": 17100,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    183,
+    194
+   ]
+  },
+  "target": {
+   "law_id": "011178",
+   "title": "지방세특례제한법",
+   "art": 10300,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제103조제2항제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 10300,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM375a827705123395",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "를 계산할 때 다음 각 호의 어느 하나에 해당하는 감면 등을 적용받은 후의 세액이 「조세특례제한법」제132조제2항제1호 및 제2호에 따른 손금산입 및 소득공제 등을 하지 아니한 경우의 사업소득(제1호에 따른 준비금을 관계 규정에 따라 익금에 산입한 금액",
+  "source": {
+   "law_id": "011178",
+   "art": 17200,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    244,
+    255
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 13200,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제132조제2항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 13200,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMe4c4db2aa2302e97",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "지방세특례제한법",
+  "quote": "법」제132조제2항제1호 및 제2호에 따른 손금산입 및 소득공제 등을 하지 아니한 경우의 사업소득(제1호에 따른 준비금을 관계 규정에 따라 익금에 산입한 금액을 포함한다)에 대한 산출세액에 100분의 45(산출세액이 3백만원 이하인 부분은",
+  "source": {
+   "law_id": "011178",
+   "art": 17200,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    297,
+    300
+   ]
+  },
+  "target": {
+   "law_id": "001584",
+   "title": "조세특례제한법",
+   "art": 13200,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 13200,
+   "para": 2,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM1ee48c4825733fa6",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "성폭력범죄의 처벌 등에 관한 특례법",
+  "quote": "ㆍ라목의 범죄(이하 \"등록대상 성범죄\"라 한다)로 유죄판결이나 약식명령이 확정된 자 또는 같은 법 제49조제1항제4호에 따라 공개명령이 확정된 자는 신상정보 등록대상자(이하 \"등록대상자\"라 한다)가 된다. 다만, 제12조ㆍ제13조의 범죄 및 「아동ㆍ청",
+  "source": {
+   "law_id": "011187",
+   "art": 4200,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    148,
+    158
+   ]
+  },
+  "target": {
+   "law_id": "002044",
+   "title": "아동ㆍ청소년의 성보호에 관한 법률",
+   "art": 4900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제49조제1항제4호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM8763bbb71a03a7ab",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "성폭력범죄의 처벌 등에 관한 특례법",
+  "quote": "된 성범죄로 3년 이하의 징역ㆍ금고형을 선고받은 사람 또는 「아동ㆍ청소년의 성보호에 관한 법률」 제49조제1항제4호에 따라 공개명령이 확정된 사람: 15년",
+  "source": {
+   "law_id": "011187",
+   "art": 4500,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    70,
+    80
+   ]
+  },
+  "target": {
+   "law_id": "002044",
+   "title": "아동ㆍ청소년의 성보호에 관한 법률",
+   "art": 4900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제49조제1항제4호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 4900,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM05cbe6f76d483cf7",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국제과학비즈니스벨트 조성 및 지원에 관한 특별법",
+  "quote": "③ 제1항의 산업시설용지는 「산업입지 및 개발에 관한 법률」 제2조제5호가목에 따른 국가산업단지로 본다.",
+  "source": {
+   "law_id": "011329",
+   "art": 2800,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    34,
+    42
+   ]
+  },
+  "target": {
+   "law_id": "001839",
+   "title": "산업입지 및 개발에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 500,
+   "mok": "가"
+  },
+  "citation": "제2조제5호가목",
+  "level": "mok",
+  "form": "qualified",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 500,
+   "mok": "가"
+  }
+ },
+ {
+  "id": "HMe23605dfd8616847",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "개인정보 보호법",
+  "quote": "면책신청을 하지 아니하였거나 면책불허가 결정 또는 면책 취소가 확정된 경우만 해당하고, 같은 법 제33조제5호는 「형법」 제129조부터 제132조까지, 「성폭력범죄의 처벌 등에 관한 특례법」 제2조, 「아동ㆍ청소년의 성보호에 관한 법률」 제2조",
+  "source": {
+   "law_id": "011357",
+   "art": 707,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    172,
+    179
+   ]
+  },
+  "target": {
+   "law_id": "009930",
+   "title": "채무자 회생 및 파산에 관한 법률",
+   "art": 3300,
+   "para": 0,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제33조제5호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 3300,
+   "para": 0,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6e75595b9a33216b",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "탄소흡수원 유지 및 증진에 관한 법률",
+  "quote": "11. \"산림탄소흡수량\"이란 제2호부터 제8호까지와 관련된 활동을 통하여 온실가스 흡수를 증대시키거나 배출을 줄인 탄소량을 말한다.",
+  "source": {
+   "law_id": "011554",
+   "art": 200,
+   "para": 0,
+   "ho": 1100,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    22,
+    25
+   ]
+  },
+  "target": {
+   "law_id": "011554",
+   "title": "탄소흡수원 유지 및 증진에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 800,
+   "mok": ""
+  },
+  "citation": "제8호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 800,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf2b79726f8e9791d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "녹색건축물 조성 지원법",
+  "quote": "1. 정부 외의 자(「공공기관의 운영에 관한 법률」 제5조제3항제1호의 공기업을 포함한다)로부터의 출연금 및 기부금",
+  "source": {
+   "law_id": "011557",
+   "art": 2800,
+   "para": 2,
+   "ho": 100,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    38
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제5조제3항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM5ed33350eec0b653",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "새만금사업 추진 및 지원에 관한 특별법",
+  "quote": "은 법 제9조에 따른 도시개발구역지정의 고시, 같은 법 제11조에 따른 도시개발사업 시행자의 지정(제8조제1항제4호의 사업시행자는 제외한다), 같은 법 제13조에 따른 조합의 설립인가, 같은 법 제17조에 따른 도시개발사업에 관한 실시계획의 인가 및",
+  "source": {
+   "law_id": "011724",
+   "art": 1700,
+   "para": 1,
+   "ho": 1300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    140,
+    149
+   ]
+  },
+  "target": {
+   "law_id": "002024",
+   "title": "도시개발법",
+   "art": 800,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제8조제1항제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 800,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM6ef2fdb58cfe962a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "선박의 입항 및 출항 등에 관한 법률",
+  "quote": "사유로 선박을 항로에 정박시키거나 정류시키려는 자는 그 사실을 관리청에 신고하여야 한다. 이 경우 제2호에 해당하는 선박의 선장은 「해상교통안전법」 제92조제1항에 따른 조종불능선 표시를 하여야 한다. <개정 2020.2.18, 2023.",
+  "source": {
+   "law_id": "012248",
+   "art": 1100,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    76,
+    79
+   ]
+  },
+  "target": {
+   "law_id": "012248",
+   "title": "선박의 입항 및 출항 등에 관한 법률",
+   "art": 1100,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMeeb2191d19963216",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "교육환경 보호에 관한 법률",
+  "quote": "교육환경 보호를 위한 전문기관 또는 대통령령으로 지정하는 기관의 검토의견과 해당 학교의 장의 의견(제1항제4호 및 제5호에 해당하는 자가 제출한 교육환경평가서와 관련된 의견을 말한다)을 함께 제공하여야 한다. <개정 2021.12.28>",
+  "source": {
+   "law_id": "012494",
+   "art": 600,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    117,
+    123
+   ]
+  },
+  "target": {
+   "law_id": "012494",
+   "title": "교육환경 보호에 관한 법률",
+   "art": 1300,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제1항제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1300,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM9e0df94663a518b6",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "교육환경 보호에 관한 법률",
+  "quote": "위한 전문기관 또는 대통령령으로 지정하는 기관의 검토의견과 해당 학교의 장의 의견(제1항제4호 및 제5호에 해당하는 자가 제출한 교육환경평가서와 관련된 의견을 말한다)을 함께 제공하여야 한다. <개정 2021.12.28>",
+  "source": {
+   "law_id": "012494",
+   "art": 600,
+   "para": 3,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    126,
+    129
+   ]
+  },
+  "target": {
+   "law_id": "012494",
+   "title": "교육환경 보호에 관한 법률",
+   "art": 1300,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  },
+  "citation": "제5호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1300,
+   "para": 1,
+   "ho": 500,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM885c9f0b5ba2485e",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "갯벌 및 그 주변지역의 지속가능한 관리와 복원에 관한 법률",
+  "quote": "호의 어느 하나에 해당하는 경우 갯벌복원사업을 시행할 수 있다. 다만, 제2항과 제3항의 구역 중 제4호에 해당하는 구역에 대하여는 해양수산부장관이 갯벌복원사업을 시행할 수 있다.",
+  "source": {
+   "law_id": "013246",
+   "art": 2000,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    71,
+    74
+   ]
+  },
+  "target": {
+   "law_id": "013246",
+   "title": "갯벌 및 그 주변지역의 지속가능한 관리와 복원에 관한 법률",
+   "art": 2000,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 2000,
+   "para": 3,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa188069c0efa126f",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해양경찰법",
+  "quote": "② 위원은 정당에 가입하거나 제6조제4항제2호 또는 제3호의 직에 취임 또는 임용되거나 제4호에 해당하게 된 때에는 당연히 퇴직된다.",
+  "source": {
+   "law_id": "013566",
+   "art": 700,
+   "para": 2,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    49,
+    52
+   ]
+  },
+  "target": {
+   "law_id": "013566",
+   "title": "해양경찰법",
+   "art": 700,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 700,
+   "para": 2,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf57d295df8246448",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "온라인투자연계금융업 및 이용자 보호에 관한 법률",
+  "quote": "자연계금융업자는 연계대출에 관한 권리를 직접 추심하거나, 「신용정보의 이용 및 보호에 관한 법률」 제4조제1항제3호에 따른 채권추심업을 허가받은 자에게 위탁하여 추심할 수 있다.",
+  "source": {
+   "law_id": "013612",
+   "art": 2900,
+   "para": 0,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    74,
+    83
+   ]
+  },
+  "target": {
+   "law_id": "001540",
+   "title": "신용정보의 이용 및 보호에 관한 법률",
+   "art": 400,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제4조제1항제3호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 400,
+   "para": 1,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM0f977e65e9f56a8b",
+  "family": "reference",
+  "kind": "hoDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "해양폐기물 및 해양오염퇴적물 관리법",
+  "quote": "4. \"바닷가\"란 「공간정보의 구축 및 관리 등에 관한 법률」 제6조제1항제4호에 따른 해안선으로부터 지적공부(地籍公簿)에 등록된 지역까지의 사이를 말한다.",
+  "source": {
+   "law_id": "013616",
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    35,
+    44
+   ]
+  },
+  "target": {
+   "law_id": "011023",
+   "title": "공간정보의 구축 및 관리 등에 관한 법률",
+   "art": 600,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제6조제1항제4호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 600,
+   "para": 1,
+   "ho": 400,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM052d48d1694e48f7",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "소방재정지원 및 시ㆍ도 소방특별회계 설치법",
+  "quote": "3. 「지방세법」 제142조제1항제2호에 따른 지역자원시설세(이하 \"지역자원시설세\"라 한다) 중 대통령령으로 정하는 금액",
+  "source": {
+   "law_id": "013623",
+   "art": 500,
+   "para": 1,
+   "ho": 300,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    10,
+    21
+   ]
+  },
+  "target": {
+   "law_id": "001649",
+   "title": "지방세법",
+   "art": 14200,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제142조제1항제2호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 14200,
+   "para": 1,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM4ec2adfd4ca9fa22",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국토안전관리원법",
+  "quote": "2. 정부 외의 자(「공공기관의 운영에 관한 법률」 제5조제3항제1호에 따른 공기업을 포함한다)로부터의 출연금 및 기부금",
+  "source": {
+   "law_id": "013786",
+   "art": 800,
+   "para": 1,
+   "ho": 200,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    29,
+    38
+   ]
+  },
+  "target": {
+   "law_id": "010375",
+   "title": "공공기관의 운영에 관한 법률",
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제5조제3항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 500,
+   "para": 3,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM3112a1d61d1c1a3d",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가교육위원회 설치 및 운영에 관한 법률",
+  "quote": "7. 「지방자치법」 제165조제1항제1호에 따른 시ㆍ도지사 협의체가 추천하는 1명",
+  "source": {
+   "law_id": "014118",
+   "art": 300,
+   "para": 3,
+   "ho": 700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    11,
+    22
+   ]
+  },
+  "target": {
+   "law_id": "001656",
+   "title": "지방자치법",
+   "art": 16500,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제165조제1항제1호",
+  "level": "ho",
+  "form": "qualified",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 16500,
+   "para": 1,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMa426de8102bdea00",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+  "quote": "④ 제2항제3호에 따라 자료 또는 물건의 제출요구를 받은 사람, 관계 행정기관 또는 단체는 특별한 사유가 없으면 자료를 제출하여야 한다. <개정 20",
+  "source": {
+   "law_id": "014120",
+   "art": 700,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    2,
+    8
+   ]
+  },
+  "target": {
+   "law_id": "014120",
+   "title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+   "art": 700,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제2항제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 700,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM105b77d4d0c03ef4",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+  "quote": "⑤ 정부는 제2항제3호에 따라 제출요구를 받은 자료 또는 물건을 외국에서 보관하고 있는 경우에는 해당 국가의 정부와 성실히 교섭하여야 한다. <개정 2025",
+  "source": {
+   "law_id": "014120",
+   "art": 700,
+   "para": 5,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    6,
+    12
+   ]
+  },
+  "target": {
+   "law_id": "014120",
+   "title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+   "art": 700,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  },
+  "citation": "제2항제3호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 700,
+   "para": 2,
+   "ho": 300,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM53d5bea1bf76d328",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+  "quote": "① 위원회는 제7조제2항제2호에 따른 출석요구를 받은 사람 중 여수ㆍ순천 10ㆍ19사건의 진실에 관하여 중요한 증거자료를 보유하거나 정보를 가진 것으로 인정되는 사",
+  "source": {
+   "law_id": "014120",
+   "art": 800,
+   "para": 1,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    7,
+    16
+   ]
+  },
+  "target": {
+   "law_id": "014120",
+   "title": "여수ㆍ순천 10ㆍ19사건 진상규명 및 희생자 명예회복에 관한 특별법",
+   "art": 700,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제7조제2항제2호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 700,
+   "para": 2,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMf70a2411c035797e",
+  "family": "reference",
+  "kind": "mokDeleted",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법",
+  "quote": "7. 「국토의 계획 및 이용에 관한 법률」 제2조제4호가목부터 바목까지의 도시ㆍ군관리계획 중 다목(기반시설 설치등) 및 마목(지구단위계획구역 지정, 지구단위계획) 수립",
+  "source": {
+   "law_id": "014429",
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    35,
+    37
+   ]
+  },
+  "target": {
+   "law_id": "009294",
+   "title": "국토의 계획 및 이용에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "바"
+  },
+  "citation": "바목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokDeleted",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 400,
+   "mok": "바"
+  }
+ },
+ {
+  "id": "HMdcd8dadfd01ceeed",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법",
+  "quote": "7. 「국토의 계획 및 이용에 관한 법률」 제2조제4호가목부터 바목까지의 도시ㆍ군관리계획 중 다목(기반시설 설치등) 및 마목(지구단위계획구역 지정, 지구단위계획) 수립",
+  "source": {
+   "law_id": "014429",
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    52,
+    54
+   ]
+  },
+  "target": {
+   "law_id": "014429",
+   "title": "광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법",
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "다"
+  },
+  "citation": "다목",
+  "level": "mok",
+  "form": "local",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "다"
+  }
+ },
+ {
+  "id": "HM20a16274e1c3ddca",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법",
+  "quote": "이용에 관한 법률」 제2조제4호가목부터 바목까지의 도시ㆍ군관리계획 중 다목(기반시설 설치등) 및 마목(지구단위계획구역 지정, 지구단위계획) 수립",
+  "source": {
+   "law_id": "014429",
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    67,
+    69
+   ]
+  },
+  "target": {
+   "law_id": "014429",
+   "title": "광주 군 공항 이전 및 종전부지 개발 등에 관한 특별법",
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "마"
+  },
+  "citation": "마목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 1100,
+   "para": 1,
+   "ho": 700,
+   "mok": "마"
+  }
+ },
+ {
+  "id": "HM506e345919a6bb4f",
+  "family": "reference",
+  "kind": "mokMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "도심 복합개발 지원에 관한 법률",
+  "quote": "9. 「국토의 계획 및 이용에 관한 법률」 제40조의3제2항에 따른 도시혁신계획(제2조제3호가목에 따른 성장거점형 복합개발사업을 위한 지구계획을 수립하는 경우에 한정한다)",
+  "source": {
+   "law_id": "014616",
+   "art": 500,
+   "para": 1,
+   "ho": 900,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    45,
+    53
+   ]
+  },
+  "target": {
+   "law_id": "009294",
+   "title": "국토의 계획 및 이용에 관한 법률",
+   "art": 200,
+   "para": 0,
+   "ho": 300,
+   "mok": "가"
+  },
+  "citation": "제2조제3호가목",
+  "level": "mok",
+  "form": "coordinated",
+  "status": "mokMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 200,
+   "para": 0,
+   "ho": 300,
+   "mok": "가"
+  }
+ },
+ {
+  "id": "HMd9fd1b95420a05a7",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가기간 전력망 확충 특별법",
+  "quote": "④ 기후에너지환경부장관은 제2항에 따라 심의ㆍ의결된 사항 중 제1호, 제2호 및 제4호의 사항을 대통령령으로 정하는 바에 따라 고시하여야 한다. <개정 2025.10.1>",
+  "source": {
+   "law_id": "014860",
+   "art": 800,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    34,
+    37
+   ]
+  },
+  "target": {
+   "law_id": "014860",
+   "title": "국가기간 전력망 확충 특별법",
+   "art": 800,
+   "para": 4,
+   "ho": 100,
+   "mok": ""
+  },
+  "citation": "제1호",
+  "level": "ho",
+  "form": "local",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 800,
+   "para": 4,
+   "ho": 100,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HM04d257c29835415a",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가기간 전력망 확충 특별법",
+  "quote": "④ 기후에너지환경부장관은 제2항에 따라 심의ㆍ의결된 사항 중 제1호, 제2호 및 제4호의 사항을 대통령령으로 정하는 바에 따라 고시하여야 한다. <개정 2025.10.1>",
+  "source": {
+   "law_id": "014860",
+   "art": 800,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    39,
+    42
+   ]
+  },
+  "target": {
+   "law_id": "014860",
+   "title": "국가기간 전력망 확충 특별법",
+   "art": 800,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  },
+  "citation": "제2호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 800,
+   "para": 4,
+   "ho": 200,
+   "mok": ""
+  }
+ },
+ {
+  "id": "HMd5f760a0d3c7e9f7",
+  "family": "reference",
+  "kind": "hoMissing",
+  "basis": "mechanical",
+  "grade": "candidate",
+  "citing_title": "국가기간 전력망 확충 특별법",
+  "quote": "④ 기후에너지환경부장관은 제2항에 따라 심의ㆍ의결된 사항 중 제1호, 제2호 및 제4호의 사항을 대통령령으로 정하는 바에 따라 고시하여야 한다. <개정 2025.10.1>",
+  "source": {
+   "law_id": "014860",
+   "art": 800,
+   "para": 4,
+   "ho": 0,
+   "mok": "",
+   "instance": 0,
+   "part": 0,
+   "span": [
+    45,
+    48
+   ]
+  },
+  "target": {
+   "law_id": "014860",
+   "title": "국가기간 전력망 확충 특별법",
+   "art": 800,
+   "para": 4,
+   "ho": 400,
+   "mok": ""
+  },
+  "citation": "제4호",
+  "level": "ho",
+  "form": "coordinated",
+  "status": "hoMissing",
+  "reason": null,
+  "failed_at": {
+   "art": 800,
+   "para": 4,
+   "ho": 400,
+   "mok": ""
+  }
+ }
+]
