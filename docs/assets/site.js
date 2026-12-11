@@ -9,3 +9,12 @@
     });
   }).catch(() => {});
 })();
+
+// Show the current star count beside the Star link (public GitHub API, no key).
+(function(){
+  const el = document.querySelector("nav.top .stars");
+  if (!el) return;
+  fetch("https://api.github.com/repos/CodeBBakGoSu/krlaw").then(r => r.ok ? r.json() : null).then(d => {
+    if (d && typeof d.stargazers_count === "number") { el.textContent = d.stargazers_count.toLocaleString("ko-KR"); el.hidden = false; }
+  }).catch(() => {});
+})();

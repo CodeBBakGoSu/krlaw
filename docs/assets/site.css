@@ -278,3 +278,9 @@ dl.lines dd{color:var(--text-2)}
 }
 /* green marks what was proved correct */
 .figures li.ok b,.stat li.ok b{color:var(--ok)}
+/* star link beside GitHub */
+nav.top a.star{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:1px solid var(--rule);border-radius:4px;color:var(--ink);font-size:13px;font-weight:700;background:var(--sheet)}
+nav.top a.star:hover{border-color:var(--ink);color:var(--ink)}
+nav.top a.star:active{background:var(--wash)}
+nav.top a.star span[aria-hidden]{color:var(--pen)}
+nav.top a.star .stars{font-weight:400;color:var(--muted);padding-left:8px;border-left:1px solid var(--rule);font-variant-numeric:tabular-nums}
