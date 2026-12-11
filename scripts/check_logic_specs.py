@@ -1,8 +1,14 @@
-"""Check the two ROADMAP 1-b spec files against the published IDs and API text.
+"""Check the ROADMAP 1-b spec files against the published IDs and API text.
 
-Run without arguments to check the part files present, or pass paths explicitly.
+Run without arguments to check part1, part2 and part3 together, or pass paths
+explicitly. It also checks results/verify/logic_adjudication.json when present,
+including each decree_quote against data/decree/<decree_id>.json.
+Together the parts must cover every published logic fault
+(results/errors.json, grade certain or probable) exactly once, each part in ID order.
 Use citations such as 「법령명」 제12조의2제3항제1호가목, with the six-digit
-act ID accepted in place of the name. Addenda use 부칙(법률 제12345호).
+act ID accepted in place of the name, or an object {act_id, art, para} with the
+article encoded as n*100+m and para 0 for the whole article. Addenda use
+부칙(법률 제12345호).
 Each quote must occur in a single decoded text field at the cited location.
 Put quotations in the notes between “…” and cite the same text in a rule.
 Conditions use feature names, true/false, not/and/or, and numeric comparisons.
@@ -17,6 +23,7 @@ from collections import Counter
 from functools import cache
 from pathlib import Path
 
+from fault_kinds import KINDS
 from krlaw import CIRCLED, norm_name
 from law_api import API, ROOT, as_list, texts
 
@@ -75,6 +82,48 @@ def addendum_fields(law, promulgation, article, branch):
                 in_article = (int(match[1]), int(match[2] or 0)) == wanted
             if in_article:
                 yield line
+
+
+@cache
+def object_fields(act_id, art, para, item, point):
+    """Text fields of an object citation; para 0 is the whole article with its 항, 호 and 목.
+
+    art 0 cites the whole addendum whose promulgation number is para.
+    """
+    law = act(act_id)
+    if art == 0:
+        return tuple(line for unit in as_list(law.get("부칙", {}).get("부칙단위"))
+                     if int(unit["부칙공포번호"]) == para for line in texts(unit.get("부칙내용")))
+    number, branch = divmod(art, 100)
+    nodes = [unit for unit in as_list(law.get("조문", {}).get("조문단위"))
+             if unit.get("조문여부") == "조문" and int(unit["조문번호"]) == number
+             and int(unit.get("조문가지번호") or 0) == branch]
+    paras = [p for node in nodes for p in as_list(node.get("항"))]
+    if para:
+        nodes = [p for p in paras if para_number(p.get("항번호") or "") == str(para)]
+    elif not item:
+        return tuple(texts(nodes) + texts(paras))
+    else:
+        nodes = nodes + [p for p in paras if not p.get("항번호")]
+    if item:
+        nodes = [i for node in nodes for i in as_list(node.get("호"))
+                 if i.get("호번호", "").strip().rstrip(".") == str(item)]
+    if point:
+        nodes = [m for node in nodes for m in as_list(node.get("목"))
+                 if m.get("목번호", "").strip().rstrip(".") == point]
+    return tuple(texts(nodes))
+
+
+def rule_fields(cite):
+    """Text fields at a string or object citation."""
+    if not isinstance(cite, dict):
+        return cited_fields(cite.strip())
+    act_id, art, para = cite.get("act_id"), cite.get("art"), cite.get("para", 0)
+    if (not isinstance(act_id, str) or not re.fullmatch(r"[0-9]{6}", act_id)
+            or type(art) is not int or art < 0 or type(para) is not int or para < 0
+            or (art == 0 and para == 0)):
+        raise ValueError("object cite needs a six-digit act_id, art and para")
+    return object_fields(act_id, art, para, str(cite.get("item") or ""), str(cite.get("point") or ""))
 
 
 @cache
@@ -206,16 +255,18 @@ def check_spec(spec):
         errors.append("rules must be a nonempty array")
     else:
         for i, rule in enumerate(rules, 1):
-            if not isinstance(rule, dict) or not all(nonblank(rule.get(key)) for key in ("cite", "quote", "outcome")):
+            cite = rule.get("cite") if isinstance(rule, dict) else None
+            if not (nonblank(cite) or isinstance(cite, dict)) or not all(
+                    nonblank(rule.get(key)) for key in ("quote", "outcome")):
                 errors.append(f"rule {i}: cite, quote and outcome are required")
                 continue
             if not valid_condition(rule.get("condition"), features):
                 errors.append(f"rule {i}: invalid Boolean condition or feature reference")
             try:
-                if any(rule["quote"] in field for field in cited_fields(rule["cite"])):
+                if any(rule["quote"] in field for field in rule_fields(cite)):
                     verified_quotes.append(rule["quote"])
                 else:
-                    errors.append(f"rule {i}: quote is not verbatim at {rule['cite']}")
+                    errors.append(f"rule {i}: quote is not verbatim at {cite}")
             except (FileNotFoundError, ValueError) as err:
                 errors.append(f"rule {i}: {err}")
 
@@ -233,19 +284,98 @@ def check_spec(spec):
     return errors
 
 
+ADJUDICATION = ROOT / "results/verify/logic_adjudication.json"
+FINALS = {"logic", "other_family", "not_a_fault"}
+
+
+@cache
+def act_text_fields(act_id):
+    law = act(act_id)
+    units = as_list(law.get("조문", {}).get("조문단위"))
+    fields = [t for unit in units for t in texts(unit) + texts(as_list(unit.get("항")))]
+    return tuple(fields + [t for unit in as_list(law.get("부칙", {}).get("부칙단위"))
+                           for t in texts(unit.get("부칙내용"))])
+
+
+DECREES = ROOT / "data/decree"
+
+
+def strings(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for value in node.values():
+            yield from strings(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from strings(value)
+
+
+@cache
+def decree_fields(decree_id):
+    return tuple(strings(read_json(DECREES / f"{decree_id}.json")))
+
+
+def check_adjudication(rows, published):
+    """Check the third reading's verdicts against the assignment and the cited acts."""
+    assign = read_json(SPEC_DIR / "assign/adj.json")
+    wanted = sorted(assign["disagreements"] + assign["missing_specs"])
+    queue = {item["id"]: item.get("act_id") for item in read_json(ROOT / "results/verify/second_queue.json")["items"]}
+    errors = []
+    if not isinstance(rows, list):
+        return ["expected an array"]
+    ids = [row.get("id") if isinstance(row, dict) else None for row in rows]
+    if ids != wanted:
+        missing, unexpected = sorted(set(wanted) - set(ids)), sorted(set(ids) - set(wanted))
+        errors.append(f"expected {len(wanted)} IDs in order, missing={missing}, unexpected={unexpected}")
+    for row in rows:
+        if not isinstance(row, dict):
+            errors.append("expected an object")
+            continue
+        fault_id, final, family, kind, grade = (row.get(k) for k in ("id", "final", "family", "kind", "grade"))
+        where = f"{fault_id}"
+        if final not in FINALS:
+            errors.append(f"{where}: invalid final")
+        elif final == "not_a_fault":
+            if kind != "-" or grade != "excluded":
+                errors.append(f"{where}: not_a_fault takes kind '-' and grade excluded")
+        else:
+            info = KINDS.get(kind)
+            if info is None or info.family != family:
+                errors.append(f"{where}: kind must be in the closed list and match family")
+            elif (final == "logic") != (family == "logic"):
+                errors.append(f"{where}: final and family disagree")
+            if grade not in {"certain", "probable", "excluded"}:
+                errors.append(f"{where}: invalid grade")
+        if not nonblank(row.get("note")):
+            errors.append(f"{where}: missing note")
+        quote = row.get("quote")
+        pub = published.get(fault_id, {})
+        acts = {act_titles().get(norm_name(pub.get(k) or "")) for k in ("citing", "target")} | {queue.get(fault_id)}
+        acts.discard(None)
+        if not nonblank(quote) or not any(quote in f for a in acts for f in act_text_fields(a)):
+            errors.append(f"{where}: quote is not verbatim in the cited acts")
+        if "decree_quote" in row or "decree_id" in row:
+            decree_id, decree_quote = row.get("decree_id"), row.get("decree_quote")
+            if not (isinstance(decree_id, str) and re.fullmatch(r"[0-9]{6}", decree_id)) or not nonblank(decree_quote):
+                errors.append(f"{where}: decree_quote needs a six-digit decree_id")
+            elif not (DECREES / f"{decree_id}.json").is_file():
+                errors.append(f"{where}: decree {decree_id} is not cached under data/decree")
+            elif not any(decree_quote in f for f in decree_fields(decree_id)):
+                errors.append(f"{where}: decree_quote is not verbatim in decree {decree_id}")
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
-    files = args.files or sorted(SPEC_DIR.glob("part[12].json"))
-    if not files:
-        parser.error(f"no part files found in {SPEC_DIR}")
-
+    files = args.files or [SPEC_DIR / f"part{n}.json" for n in (1, 2, 3)]
     published = sorted(row["id"] for row in read_json(ROOT / "results/errors.json")
                        if row["family"] == "logic" and row["grade"] in {"certain", "probable"})
-    split = (len(published) + 1) // 2
-    expected_ids = {"part1.json": published[:split], "part2.json": published[split:]}
+    published_set = set(published)
     failed = False
+    owner = {}
     for path in files:
         try:
             specs = read_json(path)
@@ -261,24 +391,40 @@ def main():
         seen, errors = [], []
         for i, spec in enumerate(specs, 1):
             fault_id = spec.get("id") if isinstance(spec, dict) else None
-            if not isinstance(fault_id, str) or fault_id not in published:
+            if not isinstance(fault_id, str) or fault_id not in published_set:
                 errors.append(f"row {i}: expected a published logic ID")
             else:
                 seen.append(fault_id)
+                if fault_id in owner:
+                    errors.append(f"row {i} ({fault_id}): already specified in {owner[fault_id]}")
+                owner.setdefault(fault_id, path.name)
             errors.extend(f"row {i} ({fault_id}): {message}" for message in check_spec(spec))
         duplicates = sorted(fault_id for fault_id, count in Counter(seen).items() if count > 1)
         if duplicates:
             errors.append(f"duplicate IDs: {', '.join(duplicates)}")
-        expected = expected_ids.get(path.name)
-        if expected is not None and seen != expected:
-            missing, unexpected = sorted(set(expected) - set(seen)), sorted(set(seen) - set(expected))
-            errors.append(f"expected {len(expected)} IDs in order, missing={missing}, unexpected={unexpected}")
+        if seen != sorted(seen):
+            errors.append("IDs are not in order")
         if errors:
             failed = True
             for error in errors:
                 print(f"{path}: {error}")
         else:
             print(f"{path}: {len(specs)} specs and all quotations verified")
+    if not args.files:
+        missing = sorted(published_set - set(owner))
+        if missing:
+            failed = True
+            print(f"{len(missing)} published logic IDs have no spec: {', '.join(missing)}")
+        else:
+            print(f"all {len(published)} published logic IDs specified once")
+        if ADJUDICATION.is_file():
+            rows = {row["id"]: row for row in read_json(ROOT / "results/errors.json")}
+            errors = check_adjudication(read_json(ADJUDICATION), rows)
+            failed |= bool(errors)
+            for error in errors:
+                print(f"{ADJUDICATION.name}: {error}")
+            if not errors:
+                print(f"{ADJUDICATION.name}: all verdicts and quotations verified")
     return int(failed)
 
 
