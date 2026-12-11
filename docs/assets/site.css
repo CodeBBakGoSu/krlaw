@@ -12,7 +12,7 @@
   --paper:#fbfbfa; --ink:#1b2230; --muted:#5b6474; --rule:#dcdfe5; --wash:#f1f2f4;
   --pen:#c4161c; --pen-deep:#9e1116; --pen-wash:#fbeaea; --pencil:#7a8494;
   --text-2:#2c3445; --sheet:#fefefd; --on-ink:#fbfbfa; --ink-press:#2c3445;
-  --gap:40px; --code-dim:#9aa3b2; --code-key:#f2b8ba;
+  --ok:#1d7a3e; --gap:40px; --code-dim:#9aa3b2; --code-key:#f2b8ba;
   --serif:"Noto Serif KR","AppleMyungjo","Batang",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
   --col:720px;
@@ -261,3 +261,20 @@ ol.flow p{margin:0}
   .types td.n.c::before{content:"확실 "}
   .t td:first-child{white-space:normal}
 }
+
+/* line-by-line notes under a code block */
+dl.lines{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:0 var(--gap);margin:0 0 32px;max-width:960px;font-size:15px}
+dl.lines dt,dl.lines dd{margin:0;padding:10px 0;border-top:1px solid var(--rule)}
+dl.lines dt{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+dl.lines dd{color:var(--text-2)}
+.cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px var(--gap);margin:24px 0 8px}
+.cmp h3{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.cmp p{margin:0 0 10px;font-size:15px;color:var(--text-2)}
+.cmp pre.code{margin:0;font-size:12.5px;padding:16px 18px}
+@media (max-width:860px){
+  dl.lines{grid-template-columns:minmax(0,1fr)}
+  dl.lines dd{border-top:0;padding-top:0}
+  .cmp{grid-template-columns:minmax(0,1fr)}
+}
+/* green marks what was proved correct */
+.figures li.ok b,.stat li.ok b{color:var(--ok)}

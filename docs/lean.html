@@ -47,11 +47,57 @@
 </div></section>
 
 <section class="band sheet"><div class="wrap">
+  <h2>타입 검사와 무엇이 다른가</h2>
+  <p class="sub">TypeScript나 파이썬 mypy의 타입 검사도 실행 전에 코드를 검사합니다. Lean은 같은 일을 훨씬 멀리까지 밀고 갑니다.</p>
+  <div class="cmp">
+    <div>
+      <h3>파이썬</h3>
+      <p>타입을 적지 않아도 돌아갑니다. 결과가 맞는지는 실행해 봐야 압니다. 테스트는 고른 몇 경우만 확인합니다.</p>
+<pre class="code"><span class="k">def</span> check(act, ref):
+    ...
+<span class="c"># 돌려 봐야 안다</span>
+<span class="k">assert</span> check(형법, 제241조) \
+    == <span class="k">"deleted"</span></pre>
+    </div>
+    <div>
+      <h3>TypeScript</h3>
+      <p>값의 <strong>모양</strong>을 검사합니다. 반환값이 정해진 판정 가운데 하나라는 것까지는 보장하지만, 어느 판정인지는 모릅니다.</p>
+<pre class="code"><span class="k">type</span> Verdict =
+  | <span class="k">"ok"</span> | <span class="k">"deleted"</span> | <span class="k">"missing"</span>
+<span class="k">function</span> check(
+  a: Act, r: Ref): Verdict
+<span class="c">// Verdict 중 하나까지만 보장</span></pre>
+    </div>
+    <div>
+      <h3>Lean</h3>
+      <p>값에 대한 <strong>주장</strong> 자체를 타입으로 씁니다. 그 타입의 값을 만들 수 있으면, 곧 주장이 참이라는 증명입니다.</p>
+<pre class="code"><span class="k">theorem</span> f_K00029 :
+  check a001692 ⟨0, 24100, 0⟩
+    = .articleDeleted :=
+  <span class="k">by</span> decide +kernel
+<span class="c">-- '삭제된 조문'이 타입이다</span></pre>
+    </div>
+  </div>
+  <table class="t" style="margin-top:40px">
+    <thead><tr><th>도구</th><th>타입이 말하는 것</th><th>법에 쓰면 말할 수 있는 것</th></tr></thead>
+    <tbody>
+      <tr><td>파이썬</td><td>없음, 또는 선택적 힌트</td><td>“테스트한 몇 건은 맞았다”</td></tr>
+      <tr><td>TypeScript</td><td>값의 모양: 문자열, 숫자, 정해진 목록</td><td>“판정은 여섯 가지 중 하나다”</td></tr>
+      <tr><td>Lean</td><td>값에 대한 명제: 같다, 모든 경우에 성립한다, 그런 경우가 없다</td><td>“인용 247,514개가 모두 살아 있다”, “어떤 경우에도 이 의무는 생기지 않는다”</td></tr>
+    </tbody>
+  </table>
+  <div class="prose" style="margin-top:32px">
+    <p>정리하면, 타입 검사기는 “이 함수는 Verdict를 돌려준다”까지 확인하고, Lean은 “이 입력에 이 함수는 정확히 이 Verdict를 돌려준다”와
+    “모든 입력에 대해 이런 일은 없다”까지 확인합니다. 명제를 타입으로, 증명을 그 타입의 값으로 다루기 때문에, 증명 검사가 곧 타입 검사가 됩니다.</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
   <h2>1. 사실 증명: 인용이 정상인가</h2>
   <p class="sub">오류 목록만으로는 “나머지는 괜찮다”고 말할 수 없습니다. 그래서 정상인 인용도 증명했습니다.</p>
   <ul class="stat">
     <li><b data-sum="refs.totals.all">247,992</b>검사한 인용 (조·항 단위)</li>
-    <li class="pen"><b data-sum="refs.totals.proved">247,514</b>정상임을 증명</li>
+    <li class="ok"><b data-sum="refs.totals.proved">247,514</b>정상임을 증명</li>
     <li><b data-sum="refs.totals.excluded_faults">268</b>오류로 따로 다룬 인용</li>
     <li><b data-sum="refs.totals.unparsed">210</b>대상을 특정하지 못한 인용</li>
   </ul>
@@ -69,15 +115,26 @@
 
 <span class="k">theorem</span> refs_ok : ∀ c ∈ refs, Citation.validAt 20261210 c = true :=
   List.all_eq_true.mp (<span class="k">by</span> decide +kernel)</pre>
-  <p class="cap">조 번호는 제n조를 n×100으로, 제n조의m을 n×100+m으로 적습니다. ⟨순번, 조, 항⟩이고 항 0은 조 전체입니다.</p>
+  <dl class="lines">
+    <dt>def refs : List Citation</dt><dd>이 법이 하는 인용을 모두 적은 목록입니다. 파이썬으로 원문에서 뽑아 Lean 파일로 만들었습니다.</dd>
+    <dt>⟨.external, 1200, s010444, ⟨1, 900, 1⟩⟩</dt><dd>인용 하나입니다. 다른 법을 가리키는 인용이고(external), 제12조(1200)에 있으며, 대상 법(s010444)의 제9조(900) 제1항(1)을 가리킵니다. 맨 앞의 1은 이 법 안에서의 순번입니다.</dd>
+    <dt>theorem refs_ok :</dt><dd>증명할 주장에 이름을 붙입니다. 아래 줄이 주장, 곧 타입입니다.</dd>
+    <dt>∀ c ∈ refs, Citation.validAt 20261210 c = true</dt><dd>“목록의 모든 인용 c는 2026년 12월 10일 기준으로 유효하다.” 유효하다는 것은 대상 법이 폐지되지 않았고, 그 조가 있고 삭제되지 않았으며, 항을 지정했다면 그 항도 있다는 뜻입니다.</dd>
+    <dt>by decide +kernel</dt><dd>증명 방법입니다. 커널이 18개 인용을 하나씩 직접 계산해 확인합니다. 하나라도 거짓이면 빌드가 실패합니다.</dd>
+  </dl>
+  <p class="cap" style="margin-top:0">조 번호는 제n조를 n×100으로, 제n조의m을 n×100+m으로 적습니다. 항 0은 조 전체입니다.</p>
   <div class="prose">
     <p>삭제된 조문을 가리키는 인용은 반대로 “이 인용은 삭제된 조문을 가리킨다”는 정리가 붙습니다. 형사소송법 제229조가 그렇습니다.</p>
   </div>
 <pre class="code"><span class="k">theorem</span> f_K00029 : check a001692 ⟨0, 24100, 0⟩ = .articleDeleted := <span class="k">by</span> decide +kernel</pre>
-  <p class="cap">「형법」(a001692) 제241조를 가리키는 인용을 검사하면 결과가 '삭제된 조문'이라는 뜻입니다.</p>
+  <dl class="lines">
+    <dt>check a001692 ⟨0, 24100, 0⟩</dt><dd>형법(a001692) 데이터에서 제241조(24100) 전체(항 0)를 찾는 함수 호출입니다. check는 폐지된 법, 없는 조, 삭제된 조, 없는 항, 삭제된 항을 차례로 확인해 판정 하나를 돌려줍니다.</dd>
+    <dt>= .articleDeleted</dt><dd>“그 결과는 ‘삭제된 조문’이다”라는 주장입니다. 형법 데이터에 “제241조 삭제 &lt;2016.1.6&gt;”가 들어 있으므로 참입니다.</dd>
+    <dt>by decide +kernel</dt><dd>커널이 실제로 계산해 양쪽이 같은지 확인합니다. 형법 데이터가 바뀌어 제241조가 되살아나면 이 정리는 더 이상 통과하지 않습니다.</dd>
+  </dl>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band sheet"><div class="wrap">
   <h2>2. 논리 증명: 규칙끼리 맞물리는가</h2>
   <p class="sub">여기서부터는 표를 찾아보는 일이 아니라 모든 경우에 대한 주장입니다. Lean이 꼭 필요해지는 곳입니다.</p>
   <div class="prose">
@@ -108,9 +165,16 @@
 
 <span class="k">theorem</span> sound_iff_no_fault (L : Law Case Out Meaning) :
     L.Sound ↔ ∀ f : Fault L, ¬ f.Holds</pre>
+  <dl class="lines">
+    <dt>structure Sound : Prop</dt><dd>‘멀쩡한 법’이라는 명제를 정의합니다. 일곱 필드가 위 표의 일곱 조건이고, 일곱 개의 증명을 모두 갖춰야 Sound의 값을 만들 수 있습니다.</dd>
+    <dt>L : Law Case Out Meaning</dt><dd>법 하나를 옮긴 모델입니다. 사례(Case)를 받아 결과(Out)를 내는 규칙들과, 용어의 뜻(Meaning)을 정하는 정의들로 이뤄집니다.</dd>
+    <dt>Fault L</dt><dd>그 법에서 생길 수 있는 결함의 후보입니다. 모순, 빈틈, 죽은 규칙, 지킬 수 없는 의무, 순환, 정의 충돌, 반대 문언 가운데 하나입니다.</dd>
+    <dt>f.Holds</dt><dd>그 후보가 실제로 성립한다는 명제입니다. 예를 들어 죽은 규칙이면 “어떤 사례에도 이 규칙이 적용되지 않는다”입니다.</dd>
+    <dt>L.Sound ↔ ∀ f, ¬ f.Holds</dt><dd>“멀쩡하다”와 “성립하는 결함이 하나도 없다”가 같은 말이라는 정리입니다. 이 덕분에 결함 하나만 보이면 그 법은 멀쩡하지 않다는 결론이 따라 나옵니다.</dd>
+  </dl>
 </div></section>
 
-<section class="band sheet"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>오류 하나를 증명하는 순서</h2>
   <p class="sub">제주특별법 제200조제1항을 예로 들겠습니다. 실제 파일은 <a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/KrLaw/Sound/Faults/FR01198.lean">KrLaw/Sound/Faults/FR01198.lean</a>입니다.</p>
   <ol class="flow">
@@ -134,6 +198,15 @@
 
 <span class="k">theorem</span> found : fault ∈ law.find cases Enumeration.unit := <span class="k">by</span> decide +kernel
 <span class="k">theorem</span> unsound : ¬ law.Sound := fault.unsound witnessed</pre>
+  <dl class="lines">
+    <dt>structure Case</dt><dd>조문이 따지는 사실만 담은 사례입니다. 참/거짓 두 칸이라 사례는 모두 네 가지입니다.</dd>
+    <dt>words := "그 외국인이 …"</dt><dd>원문을 글자 그대로 붙입니다. 스크립트가 이 문자열이 실제 법 본문에 있는지 검사합니다.</dd>
+    <dt>condition := … c.permitted &amp;&amp; !c.permitted</dt><dd>거부 의무가 생기는 조건입니다. ‘허가받은 외국인’이면서 ‘허가를 받지 아니한’ 경우라서, 같은 칸이 참이면서 거짓이어야 합니다.</dd>
+    <dt>outcome := fun _ =&gt; .must</dt><dd>조건이 맞으면 결과는 ‘해야 한다’(탑승 거부 의무)입니다.</dd>
+    <dt>.deadRule refusalDuty</dt><dd>“거부 의무 규칙은 죽은 규칙이다”라는 결함 후보입니다.</dd>
+    <dt>found : fault ∈ law.find …</dt><dd>탐색 함수 find가 네 사례를 모두 돌려 본 결과에 이 결함이 들어 있다는 정리입니다. find가 찾은 결함은 반드시 성립한다는 것을 미리 증명해 두었으므로, 여기서 “실제로 성립한다”(witnessed)가 따라 나옵니다.</dd>
+    <dt>unsound : ¬ law.Sound</dt><dd>결론입니다. 결함이 성립하므로 이 조문을 옮긴 법은 멀쩡하지 않습니다.</dd>
+  </dl>
   <div class="prose">
     <p>같은 방법으로 증명한 다른 예입니다.</p>
     <ul>
@@ -151,7 +224,7 @@
   <p class="cap" style="margin-top:12px">증명하려다 철회한 37건이 이 방법의 가치를 보여 줍니다. 읽기만 했다면 오류로 남았을 건들입니다.</p>
 </div></section>
 
-<section class="band"><div class="wrap">
+<section class="band sheet"><div class="wrap">
   <h2>Lean이 보장하지 않는 것</h2>
   <p class="pull">증명은 “이 모델이 맞다면 결함이 있다”까지입니다. 모델이 조문을 바르게 옮겼는지는 <em>사람이 읽어서</em> 판단합니다.</p>
   <div class="prose">
@@ -166,7 +239,7 @@
   </div>
 </div></section>
 
-<section class="band sheet"><div class="wrap">
+<section class="band"><div class="wrap">
   <h2>lean-us-law에서 배운 것</h2>
   <div class="prose">
     <p>이 작업은 미국 연방법을 Lean으로 옮긴 <a href="https://github.com/lexifina/lean-us-law">lexifina/lean-us-law</a>를 참고했습니다.
