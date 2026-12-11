@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ROOT / "results"
 OUT = ROOT / "docs" / "data"
 
-FIELDS = ["id", "family", "basis", "grade", "verdict", "note", "citing", "citing_art",
+FIELDS = ["id", "family", "kind", "basis", "grade", "verdict", "note", "citing", "citing_art",
           "target", "target_art", "target_deleted_on", "fix_scheduled", "saving_clause",
           "quote", "theorem", "citing_url", "target_url"]
 
@@ -21,6 +21,10 @@ def main():
     (OUT / "errors.json").write_text(
         json.dumps(slim, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     summary = json.loads((RESULTS / "summary.json").read_text(encoding="utf-8"))
+    (OUT / "summary.json").write_text(
+        json.dumps(summary, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    refs = json.loads((RESULTS / "refs_summary.json").read_text(encoding="utf-8"))
+    summary["refs"] = {k: refs[k] for k in ("ref_date", "act_count", "totals", "external", "internal")}
     (OUT / "summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"docs/data/errors.json: {len(slim)} rows")

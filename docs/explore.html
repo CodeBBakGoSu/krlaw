@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오류 찾아보기 · KrLaw</title>
+<meta name="description" content="KrLaw가 공개한 대한민국 법률 오류를 법률 이름, 조문, 종류, 등급으로 찾아봅니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a class="name" href="./">KrLaw</a>
+  <a href="about.html">법을 코드로 읽기</a>
+  <a href="lean.html">왜 Lean인가</a>
+  <a href="explore.html" aria-current="page">오류 찾아보기</a>
+  <a href="method.html">방법과 한계</a>
+  <a class="end" href="https://github.com/CodeBBakGoSu/krlaw">GitHub</a>
+</div></nav>
+
+<header class="page"><div class="wrap">
+  <h1>오류 찾아보기</h1>
+  <p class="lede">공개한 오류 전체를 법률 이름, 조문, 설명으로 검색할 수 있습니다. 조문 번호를 누르면 국가법령정보센터 원문이 열리고,
+  항목 번호를 누르면 그 항목으로 가는 링크가 생깁니다.</p>
+</div></header>
+
+<section id="types" class="band"><div class="wrap">
+  <h2>오류의 종류와 확실한 정도</h2>
+  <p class="sub">각 건을 어떤 문제인지에 따라 다섯 계열로 나누고, 얼마나 확실한지에 따라 등급을 매겼습니다.</p>
+  <table class="types">
+    <thead><tr><th>계열</th><th>묻는 질문</th><th class="ex">세부 종류</th><th class="n">확실</th><th class="n">개연</th></tr></thead>
+    <tbody id="typerows">
+      <tr data-f="reference"><td class="name">인용<small>reference</small></td><td>가리키는 곳이 실제로 있고 살아 있나?</td><td class="ex">없는 곳 인용, 효력 잃은 곳 인용, 잘못된 인용, 부칙으로 유지되는 옛 인용</td></tr>
+      <tr data-f="outdated"><td class="name">낡은 내용<small>outdated</small></td><td>시대에 맞나?</td><td class="ex">옛 법 이름, 옛 명칭, 위헌 결정 후 남은 문언, 지난 기한</td></tr>
+      <tr data-f="wording"><td class="name">문구<small>wording</small></td><td>글자가 맞나?</td><td class="ex">잘못 쓴 말, 빠진 말, 남는 말, 문장부호와 띄어쓰기, 숫자 오기</td></tr>
+      <tr data-f="logic"><td class="name">논리<small>logic</small></td><td>규칙끼리 맞물리나?</td><td class="ex">모순, 빈틈, 적용·이행 불가, 정의 충돌, 순환 정의, 반대 문언, 의무 없는 벌칙</td></tr>
+      <tr data-f="numbering"><td class="name">번호<small>numbering</small></td><td>번호 체계가 맞나?</td><td class="ex">번호 중복, 번호 빠짐, 번호 표기 오류</td></tr>
+    </tbody>
+  </table>
+  <div class="grades">
+    <div><span class="g certain">확실</span><p>서로 독립된 두 번의 독해가 일치했습니다. 확실한 논리 오류 대부분은 Lean 증명까지 통과했습니다.</p></div>
+    <div><span class="g probable">개연</span><p>오류일 가능성이 높지만 법 밖의 사정이나 해석에 달려 있습니다. 예를 들어 옛 법 이름이지만 부칙의 간주 규정 덕에 효과는 이어집니다.</p></div>
+    <div><span class="g candidate">후보</span><p>기계 검사로 찾았지만 아직 판정하지 않았습니다. <span data-sum="by_grade.candidate" data-unit="건">12건</span>입니다.</p></div>
+  </div>
+  <p class="small" style="margin-top:28px">다시 읽어 보니 오류가 아니었던 <span data-sum="retracted" data-unit="건">248건</span>은 목록에서 뺐고, 이유는 저장소의
+  <a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/results/retracted.json">results/retracted.json</a>에 남겨 두었습니다.</p>
+</div></section>
+
+<section id="explore"><div class="wrap">
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="예: 형사소송법, 제229조, 간통, 정의 충돌" aria-label="오류 검색">
+    <div class="filters">
+      <div class="fgroup" id="fg-grade"><span>등급</span></div>
+      <div class="fgroup" id="fg-family"><span>계열</span></div>
+      <div class="fgroup" id="fg-basis"><span>근거</span></div>
+    </div>
+  </div>
+  <div class="count" id="count">목록을 불러오고 있습니다.</div>
+  <div class="toplaws" id="toplaws"></div>
+  <div id="list"></div>
+  <button class="more" id="more" type="button" hidden>더 보기</button>
+</div></section>
+
+<footer><div class="wrap">
+  KrLaw, 기준일 2026년 12월 10일. 법률 자문이 아닙니다. 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다.
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/explore.js"></script>
+</body>
+</html>
