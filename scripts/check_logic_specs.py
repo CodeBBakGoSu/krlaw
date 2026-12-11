@@ -1,7 +1,8 @@
 """Check the ROADMAP 1-b spec files against the published IDs and API text.
 
 Run without arguments to check part1, part2 and part3 together, or pass paths
-explicitly. It also checks results/verify/logic_adjudication.json when present.
+explicitly. It also checks results/verify/logic_adjudication.json when present,
+including each decree_quote against data/decree/<decree_id>.json.
 Together the parts must cover every published logic fault
 (results/errors.json, grade certain or probable) exactly once, each part in ID order.
 Use citations such as 「법령명」 제12조의2제3항제1호가목, with the six-digit
@@ -296,6 +297,25 @@ def act_text_fields(act_id):
                            for t in texts(unit.get("부칙내용"))])
 
 
+DECREES = ROOT / "data/decree"
+
+
+def strings(node):
+    if isinstance(node, str):
+        yield node
+    elif isinstance(node, dict):
+        for value in node.values():
+            yield from strings(value)
+    elif isinstance(node, list):
+        for value in node:
+            yield from strings(value)
+
+
+@cache
+def decree_fields(decree_id):
+    return tuple(strings(read_json(DECREES / f"{decree_id}.json")))
+
+
 def check_adjudication(rows, published):
     """Check the third reading's verdicts against the assignment and the cited acts."""
     assign = read_json(SPEC_DIR / "assign/adj.json")
@@ -335,6 +355,14 @@ def check_adjudication(rows, published):
         acts.discard(None)
         if not nonblank(quote) or not any(quote in f for a in acts for f in act_text_fields(a)):
             errors.append(f"{where}: quote is not verbatim in the cited acts")
+        if "decree_quote" in row or "decree_id" in row:
+            decree_id, decree_quote = row.get("decree_id"), row.get("decree_quote")
+            if not (isinstance(decree_id, str) and re.fullmatch(r"[0-9]{6}", decree_id)) or not nonblank(decree_quote):
+                errors.append(f"{where}: decree_quote needs a six-digit decree_id")
+            elif not (DECREES / f"{decree_id}.json").is_file():
+                errors.append(f"{where}: decree {decree_id} is not cached under data/decree")
+            elif not any(decree_quote in f for f in decree_fields(decree_id)):
+                errors.append(f"{where}: decree_quote is not verbatim in decree {decree_id}")
     return errors
 
 
