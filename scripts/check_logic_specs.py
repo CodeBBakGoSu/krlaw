@@ -1,258 +1,284 @@
-"""Check logic specs and exact quotations against the local API snapshot.
+"""Check the two ROADMAP 1-b spec files against the published IDs and API text.
 
-Run with no arguments to check existing part1.json and part2.json, or pass
-paths to check specific files. The two part filenames require exact ID coverage
-and order from results/errors.json. Other filenames can contain draft subsets.
-
-Each cite is {"act_id": "000478", "art": 3800, "para": 4}, or "000478:3800:4".
-Use para 0 for a whole article and art 0 with para set to the promulgation
-number for an addendum. Quotes, including priority clauses discussed in the
-resolution note, go in rules so they can be checked against the cited text.
+Run without arguments to check the part files present, or pass paths explicitly.
+Use citations such as 「법령명」 제12조의2제3항제1호가목, with the six-digit
+act ID accepted in place of the name. Addenda use 부칙(법률 제12345호).
+Each quote must occur in a single decoded text field at the cited location.
+Put quotations in the notes between “…” and cite the same text in a rule.
+Conditions use feature names, true/false, not/and/or, and numeric comparisons.
+Outcome strings describe the actor and action, quantity, limit, or statutory effect.
 """
 
 import argparse
+import ast
 import json
-import math
 import re
-from collections import defaultdict
+from collections import Counter
 from functools import cache
 from pathlib import Path
 
-from krlaw import CIRCLED, RESULTS, desig
-from law_api import API, as_list, texts
+from krlaw import CIRCLED, norm_name
+from law_api import API, ROOT, as_list, texts
 
-SPECS = RESULTS / "verify" / "logic_specs"
+
+SPEC_DIR = ROOT / "results/verify/logic_specs"
 SHAPES = {
     "contradiction", "gap", "deadRule", "unmeetableDuty", "circular",
-    "circularDefinition", "paradox", "conflictingDefinition", "inverted",
-    "not_logic", "not_a_fault",
+    "conflictingDefinition", "inverted", "not_logic", "not_a_fault",
 }
 OTHER_FAMILIES = {"reference", "numbering", "wording", "outdated"}
+CONFIDENCE = {"high", "medium", "low"}
+CITATION = re.compile(
+    r"(?:「(?P<title>[^」]+)」|(?P<name>.+?))\s*"
+    r"(?:부칙\s*\(법률\s*제(?P<promulgation>[0-9]+)호\)\s*)?"
+    r"제(?P<article>[0-9]+)조(?:의(?P<branch>[0-9]+))?"
+    r"(?:\s*제(?P<para>[0-9]+)항)?"
+    r"(?:\s*제(?P<item>[0-9]+)호(?:의(?P<item_branch>[0-9]+))?)?"
+    r"(?:\s*(?P<point>[가-힣]+)목)?"
+)
+FEATURE_NAME = re.compile(r"[a-zA-Z_][a-zA-Z_0-9]*")
+NOTE_QUOTE = re.compile(r"“([^”]+)”")
 
 
-def unique_object(pairs):
-    result = {}
-    for key, value in pairs:
-        if key in result:
-            raise ValueError("duplicate JSON object key")
-        result[key] = value
-    return result
-
-
-def nonempty_text(value):
-    return isinstance(value, str) and bool(value.strip())
-
-
-def natural(value):
-    return type(value) is int and value >= 0
-
-
-def parse_cite(value):
-    if isinstance(value, str):
-        match = re.fullmatch(r"([0-9]{6}):([0-9]+):([0-9]+)", value)
-        if not match:
-            raise ValueError("use act_id:art:para for a text citation")
-        act_id, art_digits, para_digits = match.groups()
-        art, para = int(art_digits), int(para_digits)
-    elif isinstance(value, dict):
-        act_id, art, para = (value.get(key) for key in ("act_id", "art", "para"))
-    else:
-        raise ValueError("expected an object or act_id:art:para")
-    if not isinstance(act_id, str) or not re.fullmatch(r"[0-9]{6}", act_id):
-        raise ValueError("act_id must contain six decimal digits")
-    if not natural(art) or not natural(para) or 0 < art < 100 or art == para == 0:
-        raise ValueError("invalid encoded article, paragraph or addendum number")
-    return act_id, art, para
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 @cache
-def passages(act_id):
-    """Index the original text fields, preserving spaces and field boundaries."""
-    law = json.loads((API / f"{act_id}.json").read_text(encoding="utf-8"))["법령"]
-    if law["기본정보"]["법령ID"] != act_id:
-        raise ValueError("source law ID differs from its filename")
+def act_titles():
+    return {norm_name(row["법령명한글"]): row["법령ID"] for row in read_json(API / "index.json")}
 
-    indexed = defaultdict(list)
-    for article in as_list((law.get("조문") or {}).get("조문단위")):
-        if article.get("조문여부") != "조문":
+
+@cache
+def act(act_id):
+    path = API / f"{act_id}.json"
+    if not path.is_file():
+        path = API / "names" / path.name
+    return read_json(path)["법령"]
+
+
+def para_number(symbol):
+    symbol = symbol.strip()
+    return str(CIRCLED.get(symbol, symbol.strip("<>")))
+
+
+def addendum_fields(law, promulgation, article, branch):
+    wanted = (int(article), int(branch or 0))
+    heading = re.compile(r"\s*제([0-9]+)조(?:의([0-9]+))?\s*\(")
+    for unit in as_list(law.get("부칙", {}).get("부칙단위")):
+        if int(unit["부칙공포번호"]) != int(promulgation):
             continue
-        art = desig(int(article["조문번호"]), int(article.get("조문가지번호") or 0))
-        indexed[art, 0].extend(texts(article.get("조문내용")))
-        for paragraph in as_list(article.get("항")):
-            body = texts(paragraph)
-            indexed[art, 0].extend(body)
-            symbol = (paragraph.get("항번호") or "").strip()
-            number = re.fullmatch(r"<([0-9]+)>", symbol)
-            para = CIRCLED.get(symbol) or (int(number[1]) if number else 0)
-            if para:
-                indexed[art, para].extend(body)
-
-    for unit in as_list((law.get("부칙") or {}).get("부칙단위")):
-        number = str(unit.get("부칙공포번호", ""))
-        if re.fullmatch(r"[0-9]+", number) and int(number):
-            indexed[0, int(number)].extend(texts(unit.get("부칙내용")))
-    return indexed
+        in_article = False
+        for line in texts(unit.get("부칙내용")):
+            match = heading.match(line)
+            if match:
+                in_article = (int(match[1]), int(match[2] or 0)) == wanted
+            if in_article:
+                yield line
 
 
-def validate_features(features, witness, errors):
-    if not isinstance(features, list):
-        errors.append("case_features must be an array")
-        return
-    types = {}
-    for index, feature in enumerate(features, 1):
-        prefix = f"case_features[{index}]"
-        if not isinstance(feature, dict):
-            errors.append(f"{prefix} must be an object")
-            continue
-        name, kind = feature.get("name"), feature.get("type")
-        if not nonempty_text(name):
-            errors.append(f"{prefix}.name must be nonempty text")
-        elif name in types:
-            errors.append(f"{prefix} duplicates feature {name!r}")
-        else:
-            types[name] = kind
-        if kind not in ("bool", "nat"):
-            errors.append(f"{prefix}.type must be bool or nat")
-        unit = feature.get("unit")
-        unitless_bool = kind == "bool" and "unit" in feature and unit is None
-        if not nonempty_text(unit) and not unitless_bool:
-            errors.append(f"{prefix}.unit must be set (null is allowed for bool)")
-        if not nonempty_text(feature.get("meaning")):
-            errors.append(f"{prefix}.meaning must be nonempty text")
+@cache
+def cited_fields(cite):
+    match = CITATION.fullmatch(cite.strip())
+    if not match:
+        raise ValueError("expected an act and provision in cite")
+    loc = match.groupdict()
+    name = loc["title"] or loc["name"]
+    act_id = name if re.fullmatch(r"[0-9]{6}", name) else act_titles().get(norm_name(name))
+    if not act_id:
+        raise ValueError(f"unknown act {name!r}")
+    law = act(act_id)
+    if loc["promulgation"]:
+        if any(loc[part] for part in ("para", "item", "point")):
+            raise ValueError("cite an addendum article as a whole")
+        return tuple(addendum_fields(law, loc["promulgation"], loc["article"], loc["branch"]))
 
-    if witness is None:
-        return
-    if not isinstance(witness, dict):
-        errors.append("witness must be an object or null")
-        return
-    for name, value in witness.items():
-        if name not in types:
-            errors.append(f"witness names undeclared feature {name!r}")
-        elif types[name] == "bool" and type(value) is not bool:
-            errors.append(f"witness value for {name!r} must be bool")
-        elif types[name] == "nat" and not natural(value):
-            errors.append(f"witness value for {name!r} must be nat")
+    nodes = [
+        unit for unit in as_list(law.get("조문", {}).get("조문단위"))
+        if unit.get("조문여부") == "조문"
+        and int(unit["조문번호"]) == int(loc["article"])
+        and int(unit.get("조문가지번호") or 0) == int(loc["branch"] or 0)
+    ]
+    if loc["para"]:
+        nodes = [p for node in nodes for p in as_list(node.get("항"))
+                 if para_number(p.get("항번호") or "") == loc["para"]]
+    elif loc["item"]:
+        nodes = nodes + [p for node in nodes for p in as_list(node.get("항")) if not p.get("항번호")]
+    if loc["item"]:
+        nodes = [item for node in nodes for item in as_list(node.get("호"))
+                 if item.get("호번호", "").strip().rstrip(".") == loc["item"]
+                 and int(item.get("호가지번호") or 0) == int(loc["item_branch"] or 0)]
+    if loc["point"]:
+        nodes = [point for node in nodes for point in as_list(node.get("목"))
+                 if point.get("목번호", "").strip().rstrip(".") == loc["point"]]
+    return tuple(texts(nodes))
 
 
-def validate_rule(rule):
-    if not isinstance(rule, dict):
-        return ["must be an object"]
-    errors = []
-    condition = rule.get("condition")
-    structured_condition = isinstance(condition, dict) and bool(condition)
-    if not (nonempty_text(condition) or isinstance(condition, bool) or structured_condition):
-        errors.append("condition must be nonempty text, a boolean constant, or a nonempty object")
-    outcome = rule.get("outcome")
-    numeric = type(outcome) is int or (type(outcome) is float and math.isfinite(outcome))
-    structured_outcome = isinstance(outcome, dict) and bool(outcome)
-    if not (nonempty_text(outcome) or numeric or structured_outcome):
-        errors.append("outcome must be nonempty text, a finite number, or a nonempty object")
-    quote = rule.get("quote")
-    if not nonempty_text(quote):
-        errors.append("quote must be nonempty text")
+def nonblank(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def condition_type(expr, features):
+    if isinstance(expr, ast.Name):
+        return "bool" if expr.id in ("true", "false") else features.get(expr.id)
+    if isinstance(expr, ast.Constant):
+        if type(expr.value) is bool:
+            return "bool"
+        if type(expr.value) is int and expr.value >= 0:
+            return "nat"
+    if isinstance(expr, ast.BoolOp) and all(condition_type(v, features) == "bool" for v in expr.values):
+        return "bool"
+    if isinstance(expr, ast.UnaryOp) and isinstance(expr.op, ast.Not):
+        if condition_type(expr.operand, features) == "bool":
+            return "bool"
+    if isinstance(expr, ast.BinOp) and isinstance(expr.op, (ast.Add, ast.Sub, ast.Mult)):
+        if condition_type(expr.left, features) == condition_type(expr.right, features) == "nat":
+            return "nat"
+    if isinstance(expr, ast.Compare):
+        types = [condition_type(v, features) for v in [expr.left, *expr.comparators]]
+        for op, left, right in zip(expr.ops, types, types[1:]):
+            if isinstance(op, (ast.Eq, ast.NotEq)) and left == right and left in {"bool", "nat"}:
+                continue
+            if isinstance(op, (ast.Lt, ast.LtE, ast.Gt, ast.GtE)) and left == right == "nat":
+                continue
+            return None
+        return "bool"
+    return None
+
+
+def valid_condition(condition, features):
+    if not nonblank(condition):
+        return False
     try:
-        act_id, art, para = parse_cite(rule.get("cite"))
-        source = passages(act_id).get((art, para))
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        errors.append(f"invalid cite or unreadable source: {error}")
-    else:
-        if not source:
-            errors.append(f"cited provision {act_id}:{art}:{para} is missing")
-        elif nonempty_text(quote) and not any(quote in field for field in source):
-            errors.append(f"quote is not verbatim in {act_id}:{art}:{para}")
-    return errors
+        return condition_type(ast.parse(condition.strip(), mode="eval").body, features) == "bool"
+    except SyntaxError:
+        return False
 
 
-def validate_spec(spec):
+def check_spec(spec):
     errors = []
+    if not isinstance(spec, dict):
+        return ["expected an object"]
     shape = spec.get("shape")
     if not isinstance(shape, str) or shape not in SHAPES:
-        errors.append("unknown shape")
+        errors.append("invalid shape")
     if shape == "not_logic":
         family = spec.get("family")
-        if not isinstance(family, str) or family not in OTHER_FAMILIES:
-            errors.append("not_logic requires a non-logic family")
-        if not nonempty_text(spec.get("kind")):
-            errors.append("not_logic requires a kind")
-    for key in ("resolution_note", "confidence", "note"):
-        if not nonempty_text(spec.get(key)):
-            errors.append(f"{key} must be nonempty text")
-    if "witness" not in spec:
-        errors.append("witness is required (null is allowed)")
-    validate_features(spec.get("case_features"), spec.get("witness"), errors)
+        if not isinstance(family, str) or family not in OTHER_FAMILIES or not nonblank(spec.get("kind")):
+            errors.append("not_logic requires a non-logic family and kind")
 
+    features = {}
+    raw_features = spec.get("case_features")
+    if not isinstance(raw_features, list):
+        errors.append("case_features must be an array")
+    else:
+        for i, feature in enumerate(raw_features, 1):
+            if not isinstance(feature, dict):
+                errors.append(f"feature {i}: expected an object")
+                continue
+            name, kind = feature.get("name"), feature.get("type")
+            if (not nonblank(name) or not FEATURE_NAME.fullmatch(name)
+                    or name in features or name in {"true", "false", "True", "False", "and", "or", "not"}):
+                errors.append(f"feature {i}: invalid or duplicate name")
+            elif kind not in ("bool", "nat"):
+                errors.append(f"feature {name}: type must be bool or nat")
+            else:
+                features[name] = kind
+            if not all(nonblank(feature.get(key)) for key in ("unit", "meaning")):
+                errors.append(f"feature {i}: unit and meaning are required")
+
+    witness = spec.get("witness")
+    if "witness" not in spec:
+        errors.append("missing witness")
+    elif witness is not None:
+        if not isinstance(witness, dict) or set(witness) != set(features):
+            errors.append("witness must assign every feature exactly once")
+        else:
+            for name, value in witness.items():
+                if features[name] == "bool" and type(value) is not bool:
+                    errors.append(f"witness {name}: expected a Boolean")
+                if features[name] == "nat" and (type(value) is not int or value < 0):
+                    errors.append(f"witness {name}: expected a natural number")
+
+    verified_quotes = []
     rules = spec.get("rules")
     if not isinstance(rules, list) or not rules:
-        errors.append("rules must be a nonempty array of source-backed rules")
-        return errors, 0
-    for index, rule in enumerate(rules, 1):
-        errors.extend(f"rules[{index}]: {message}" for message in validate_rule(rule))
-    return errors, len(rules)
+        errors.append("rules must be a nonempty array")
+    else:
+        for i, rule in enumerate(rules, 1):
+            if not isinstance(rule, dict) or not all(nonblank(rule.get(key)) for key in ("cite", "quote", "outcome")):
+                errors.append(f"rule {i}: cite, quote and outcome are required")
+                continue
+            if not valid_condition(rule.get("condition"), features):
+                errors.append(f"rule {i}: invalid Boolean condition or feature reference")
+            try:
+                if any(rule["quote"] in field for field in cited_fields(rule["cite"])):
+                    verified_quotes.append(rule["quote"])
+                else:
+                    errors.append(f"rule {i}: quote is not verbatim at {rule['cite']}")
+            except (FileNotFoundError, ValueError) as err:
+                errors.append(f"rule {i}: {err}")
 
-
-def validate_file(path, eligible, expected):
-    try:
-        specs = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_object)
-    except (OSError, ValueError) as error:
-        return 0, 0, [str(error)]
-    if not isinstance(specs, list) or not specs:
-        return 0, 0, ["expected a nonempty JSON array"]
-
-    errors, ids, seen = [], [], set()
-    quotes = 0
-    for index, spec in enumerate(specs, 1):
-        if not isinstance(spec, dict):
-            errors.append(f"row {index}: expected an object")
-            continue
-        fault_id = spec.get("id")
-        label = f"row {index}"
-        if not isinstance(fault_id, str) or fault_id not in eligible:
-            errors.append(f"{label}: id is not an eligible published logic fault")
+    for key in ("resolution_note", "note"):
+        value = spec.get(key)
+        if not nonblank(value):
+            errors.append(f"missing {key}")
         else:
-            label = fault_id
-            if fault_id in seen:
-                errors.append(f"{label}: duplicate id")
-            ids.append(fault_id)
-            seen.add(fault_id)
-        spec_errors, count = validate_spec(spec)
-        quotes += count
-        errors.extend(f"{label}: {message}" for message in spec_errors)
-
-    if expected is not None and ids != expected:
-        missing = sorted(set(expected) - seen)
-        extra = sorted(seen - set(expected))
-        if missing:
-            errors.append(f"missing {len(missing)} assigned ids: {', '.join(missing)}")
-        if extra:
-            errors.append(f"{len(extra)} ids outside this half: {', '.join(extra)}")
-        if not missing and not extra:
-            errors.append("ids must appear once each in sorted order")
-    return len(specs), quotes, errors
+            for quote in NOTE_QUOTE.findall(value):
+                if not any(quote in verified for verified in verified_quotes):
+                    errors.append(f"{key}: quotation is missing from verified rules: {quote!r}")
+    confidence = spec.get("confidence")
+    if not isinstance(confidence, str) or confidence not in CONFIDENCE:
+        errors.append("confidence must be high, medium or low")
+    return errors
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
-    published = json.loads((RESULTS / "errors.json").read_text(encoding="utf-8"))
-    ids = sorted(
-        row["id"] for row in published
-        if row["family"] == "logic" and row["grade"] in ("certain", "probable")
-    )
-    eligible = set(ids)
-    split = (len(ids) + 1) // 2
-    expected = {"part1.json": ids[:split], "part2.json": ids[split:]}
-    files = args.files or [SPECS / name for name in expected if (SPECS / name).is_file()]
+    files = args.files or sorted(SPEC_DIR.glob("part[12].json"))
     if not files:
-        parser.error("no logic spec files found")
+        parser.error(f"no part files found in {SPEC_DIR}")
 
+    published = sorted(row["id"] for row in read_json(ROOT / "results/errors.json")
+                       if row["family"] == "logic" and row["grade"] in {"certain", "probable"})
+    split = (len(published) + 1) // 2
+    expected_ids = {"part1.json": published[:split], "part2.json": published[split:]}
     failed = False
     for path in files:
-        count, quotes, errors = validate_file(path, eligible, expected.get(path.name))
-        print(f"{path.name}: {count} specs, {quotes} rule quotes, {len(errors)} errors")
-        for error in errors:
-            print(f"  {error}")
-        failed |= bool(errors)
+        try:
+            specs = read_json(path)
+        except (OSError, ValueError) as err:
+            print(f"{path}: {err}")
+            failed = True
+            continue
+        if not isinstance(specs, list):
+            print(f"{path}: expected an array of specs")
+            failed = True
+            continue
+
+        seen, errors = [], []
+        for i, spec in enumerate(specs, 1):
+            fault_id = spec.get("id") if isinstance(spec, dict) else None
+            if not isinstance(fault_id, str) or fault_id not in published:
+                errors.append(f"row {i}: expected a published logic ID")
+            else:
+                seen.append(fault_id)
+            errors.extend(f"row {i} ({fault_id}): {message}" for message in check_spec(spec))
+        duplicates = sorted(fault_id for fault_id, count in Counter(seen).items() if count > 1)
+        if duplicates:
+            errors.append(f"duplicate IDs: {', '.join(duplicates)}")
+        expected = expected_ids.get(path.name)
+        if expected is not None and seen != expected:
+            missing, unexpected = sorted(set(expected) - set(seen)), sorted(set(seen) - set(expected))
+            errors.append(f"expected {len(expected)} IDs in order, missing={missing}, unexpected={unexpected}")
+        if errors:
+            failed = True
+            for error in errors:
+                print(f"{path}: {error}")
+        else:
+            print(f"{path}: {len(specs)} specs and all quotations verified")
     return int(failed)
 
 
