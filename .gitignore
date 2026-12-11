@@ -1,6 +1,7 @@
 /.lake/
 # Raw law.go.kr / legalize-kr downloads (large; re-fetch with scripts/bulk_api.py, scripts/fetch.py)
 /data/api/
+/data/defs/
 /data/legalize-kr/
 # Per-worker slices, already merged into data/norm/<id>.json
 /data/norm/parts/
