@@ -2088,6 +2088,15 @@
   "verdict": ""
  },
  {
+  "id": "L00603",
+  "check": "penaltyWithoutRule",
+  "act_id": "011553",
+  "act_name": "축산계열화사업에 관한 법률",
+  "source": "3700:2",
+  "target": "700:2",
+  "verdict": ""
+ },
+ {
   "id": "L00375",
   "check": "penaltyOnDeleted",
   "act_id": "011902",
