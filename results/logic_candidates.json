@@ -63,6 +63,15 @@
   "verdict": ""
  },
  {
+  "id": "L00610",
+  "check": "penaltyWithoutRule",
+  "act_id": "000155",
+  "act_name": "자원의 절약과 재활용촉진에 관한 법률",
+  "source": "4100:2",
+  "target": "1502:7",
+  "verdict": ""
+ },
+ {
   "id": "L00435",
   "check": "penaltyWithoutRule",
   "act_id": "000187",
@@ -483,6 +492,15 @@
   "act_name": "중소기업협동조합법",
   "source": "14100:2",
   "target": "4300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00611",
+  "check": "penaltyWithoutRule",
+  "act_id": "001509",
+  "act_name": "축산법",
+  "source": "5600:2",
+  "target": "4212:0",
   "verdict": ""
  },
  {
@@ -1242,6 +1260,15 @@
   "verdict": ""
  },
  {
+  "id": "L00612",
+  "check": "penaltyWithoutRule",
+  "act_id": "001850",
+  "act_name": "고압가스 안전관리법",
+  "source": "4300:3",
+  "target": "1000:5",
+  "verdict": ""
+ },
+ {
   "id": "L00392",
   "check": "penaltyWithoutRule",
   "act_id": "001860",
@@ -1284,6 +1311,24 @@
   "act_name": "석유 및 석유대체연료 사업법",
   "source": "4900:2",
   "target": "3802:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00613",
+  "check": "penaltyWithoutRule",
+  "act_id": "001865",
+  "act_name": "광업법",
+  "source": "10000:0",
+  "target": "900:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00614",
+  "check": "penaltyWithoutRule",
+  "act_id": "001865",
+  "act_name": "광업법",
+  "source": "10400:3",
+  "target": "900:4",
   "verdict": ""
  },
  {
@@ -1437,6 +1482,42 @@
   "act_name": "금융지주회사법",
   "source": "7000:4",
   "target": "3200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00615",
+  "check": "penaltyWithoutRule",
+  "act_id": "009412",
+  "act_name": "산지관리법",
+  "source": "5300:0",
+  "target": "1600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00616",
+  "check": "penaltyWithoutRule",
+  "act_id": "009412",
+  "act_name": "산지관리법",
+  "source": "5500:0",
+  "target": "4400:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00617",
+  "check": "penaltyWithoutRule",
+  "act_id": "009412",
+  "act_name": "산지관리법",
+  "source": "5700:1",
+  "target": "4400:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00618",
+  "check": "penaltyWithoutRule",
+  "act_id": "009412",
+  "act_name": "산지관리법",
+  "source": "5700:2",
+  "target": "4400:3",
   "verdict": ""
  },
  {
@@ -1743,6 +1824,24 @@
   "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
   "source": "48000:6",
   "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00619",
+  "check": "penaltyWithoutRule",
+  "act_id": "010199",
+  "act_name": "전자금융거래법",
+  "source": "5100:1",
+  "target": "2900:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00620",
+  "check": "penaltyWithoutRule",
+  "act_id": "010199",
+  "act_name": "전자금융거래법",
+  "source": "5100:3",
+  "target": "2900:2",
   "verdict": ""
  },
  {
