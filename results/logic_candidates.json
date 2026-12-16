@@ -225,6 +225,15 @@
   "verdict": ""
  },
  {
+  "id": "L00755",
+  "check": "penaltyWithoutRule",
+  "act_id": "000308",
+  "act_name": "부정경쟁방지 및 영업비밀보호에 관한 법률",
+  "source": "1800:4",
+  "target": "200:0",
+  "verdict": ""
+ },
+ {
   "id": "L00440",
   "check": "penaltyWithoutRule",
   "act_id": "000354",
@@ -276,6 +285,15 @@
   "act_name": "자산유동화에 관한 법률",
   "source": "4000:0",
   "target": "2200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00756",
+  "check": "penaltyWithoutRule",
+  "act_id": "000531",
+  "act_name": "담보부사채신탁법",
+  "source": "10500:1",
+  "target": "8600:2",
   "verdict": ""
  },
  {
@@ -882,6 +900,42 @@
   "verdict": ""
  },
  {
+  "id": "L00757",
+  "check": "penaltyWithoutRule",
+  "act_id": "001461",
+  "act_name": "산업기술혁신 촉진법",
+  "source": "4700:1",
+  "target": "1502:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00758",
+  "check": "penaltyWithoutRule",
+  "act_id": "001461",
+  "act_name": "산업기술혁신 촉진법",
+  "source": "4900:1",
+  "target": "1500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00759",
+  "check": "penaltyWithoutRule",
+  "act_id": "001461",
+  "act_name": "산업기술혁신 촉진법",
+  "source": "4900:1",
+  "target": "1900:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00760",
+  "check": "penaltyWithoutRule",
+  "act_id": "001461",
+  "act_name": "산업기술혁신 촉진법",
+  "source": "4900:1",
+  "target": "2700:2",
+  "verdict": ""
+ },
+ {
   "id": "L00415",
   "check": "penaltyWithoutRule",
   "act_id": "001463",
@@ -897,6 +951,24 @@
   "act_name": "산업집적활성화 및 공장설립에 관한 법률",
   "source": "5200:2",
   "target": "3800:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00761",
+  "check": "penaltyWithoutRule",
+  "act_id": "001469",
+  "act_name": "유통산업발전법",
+  "source": "5200:3",
+  "target": "1200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00762",
+  "check": "penaltyWithoutRule",
+  "act_id": "001469",
+  "act_name": "유통산업발전법",
+  "source": "5200:3",
+  "target": "1400:1",
   "verdict": ""
  },
  {
@@ -1197,6 +1269,24 @@
   "verdict": "articleDeleted"
  },
  {
+  "id": "L00763",
+  "check": "penaltyWithoutRule",
+  "act_id": "001540",
+  "act_name": "신용정보의 이용 및 보호에 관한 법률",
+  "source": "5000:2",
+  "target": "1700:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00764",
+  "check": "penaltyWithoutRule",
+  "act_id": "001540",
+  "act_name": "신용정보의 이용 및 보호에 관한 법률",
+  "source": "5200:3",
+  "target": "3600:3",
+  "verdict": ""
+ },
+ {
   "id": "L00417",
   "check": "penaltyWithoutRule",
   "act_id": "001551",
@@ -1266,6 +1356,96 @@
   "act_name": "한국조폐공사법",
   "source": "2200:0",
   "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00765",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4100:0",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00766",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4100:0",
+  "target": "1700:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00767",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4100:0",
+  "target": "3400:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00768",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4100:0",
+  "target": "2900:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00769",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4200:1",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00770",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4200:2",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00771",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4200:3",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00772",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4200:4",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00773",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4600:1",
+  "target": "3800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00774",
+  "check": "penaltyWithoutRule",
+  "act_id": "001555",
+  "act_name": "엽연초생산협동조합법",
+  "source": "4700:0",
+  "target": "3800:0",
   "verdict": ""
  },
  {
@@ -2286,6 +2466,15 @@
   "verdict": ""
  },
  {
+  "id": "L00775",
+  "check": "penaltyWithoutRule",
+  "act_id": "009170",
+  "act_name": "유전자변형생물체의 국가간 이동 등에 관한 법률",
+  "source": "4000:0",
+  "target": "900:3",
+  "verdict": ""
+ },
+ {
   "id": "L00727",
   "check": "penaltyWithoutRule",
   "act_id": "009181",
@@ -2430,6 +2619,15 @@
   "verdict": ""
  },
  {
+  "id": "L00776",
+  "check": "penaltyWithoutRule",
+  "act_id": "009503",
+  "act_name": "소방시설 설치 및 관리에 관한 법률",
+  "source": "6100:1",
+  "target": "2200:2",
+  "verdict": ""
+ },
+ {
   "id": "L00567",
   "check": "penaltyOnDeleted",
   "act_id": "009505",
@@ -2437,6 +2635,15 @@
   "source": "5500:0",
   "target": "5300:0",
   "verdict": "articleDeleted"
+ },
+ {
+  "id": "L00777",
+  "check": "penaltyWithoutRule",
+  "act_id": "009529",
+  "act_name": "뉴스통신 진흥에 관한 법률",
+  "source": "3400:0",
+  "target": "700:0",
+  "verdict": ""
  },
  {
   "id": "L00568",
@@ -3438,6 +3645,24 @@
   "verdict": ""
  },
  {
+  "id": "L00778",
+  "check": "penaltyWithoutRule",
+  "act_id": "012480",
+  "act_name": "부동산 거래신고 등에 관한 법률",
+  "source": "2800:2",
+  "target": "300:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00779",
+  "check": "penaltyWithoutRule",
+  "act_id": "012480",
+  "act_name": "부동산 거래신고 등에 관한 법률",
+  "source": "2800:3",
+  "target": "300:4",
+  "verdict": ""
+ },
+ {
   "id": "L00587",
   "check": "penaltyWithoutRule",
   "act_id": "012524",
@@ -3615,6 +3840,24 @@
   "act_name": "가덕도신공항 건설을 위한 특별법",
   "source": "2900:0",
   "target": "500:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00780",
+  "check": "penaltyWithoutRule",
+  "act_id": "014071",
+  "act_name": "인신매매등방지 및 피해자보호 등에 관한 법률",
+  "source": "4800:1",
+  "target": "1800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00781",
+  "check": "penaltyWithoutRule",
+  "act_id": "014071",
+  "act_name": "인신매매등방지 및 피해자보호 등에 관한 법률",
+  "source": "4800:1",
+  "target": "2300:4",
   "verdict": ""
  },
  {
