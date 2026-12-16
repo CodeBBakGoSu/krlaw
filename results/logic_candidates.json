@@ -18,6 +18,42 @@
   "verdict": ""
  },
  {
+  "id": "L00627",
+  "check": "penaltyWithoutRule",
+  "act_id": "000036",
+  "act_name": "통신비밀보호법",
+  "source": "1600:2",
+  "target": "1400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00628",
+  "check": "penaltyWithoutRule",
+  "act_id": "000036",
+  "act_name": "통신비밀보호법",
+  "source": "1600:4",
+  "target": "1400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00629",
+  "check": "penaltyWithoutRule",
+  "act_id": "000036",
+  "act_name": "통신비밀보호법",
+  "source": "1700:1",
+  "target": "1400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00630",
+  "check": "penaltyWithoutRule",
+  "act_id": "000036",
+  "act_name": "통신비밀보호법",
+  "source": "1700:2",
+  "target": "1400:2",
+  "verdict": ""
+ },
+ {
   "id": "L00525",
   "check": "penaltyWithoutRule",
   "act_id": "000074",
@@ -411,6 +447,42 @@
   "act_name": "법무사법",
   "source": "7300:1",
   "target": "4800:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00631",
+  "check": "penaltyWithoutRule",
+  "act_id": "001454",
+  "act_name": "실용신안법",
+  "source": "4500:1",
+  "target": "2900:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00632",
+  "check": "penaltyWithoutRule",
+  "act_id": "001454",
+  "act_name": "실용신안법",
+  "source": "4800:0",
+  "target": "4400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00633",
+  "check": "penaltyWithoutRule",
+  "act_id": "001454",
+  "act_name": "실용신안법",
+  "source": "4902:1",
+  "target": "4400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00634",
+  "check": "penaltyWithoutRule",
+  "act_id": "001454",
+  "act_name": "실용신안법",
+  "source": "4903:0",
+  "target": "1100:0",
   "verdict": ""
  },
  {
@@ -843,6 +915,141 @@
   "act_name": "민사소송법",
   "source": "36600:2",
   "target": "36600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00635",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "25400:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00636",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "54200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00637",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "61300:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00638",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "53000:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00639",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "53011:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00640",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "59700:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00641",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "60300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00642",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "56000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00643",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "61800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00644",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "57800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00645",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "54200:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00646",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "61300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00647",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:1",
+  "target": "58300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00648",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:3",
+  "target": "54211:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00649",
+  "check": "penaltyWithoutRule",
+  "act_id": "001702",
+  "act_name": "상법",
+  "source": "63500:3",
+  "target": "41502:2",
   "verdict": ""
  },
  {
@@ -1383,6 +1590,24 @@
   "act_name": "농수산물 품질관리법",
   "source": "12300:1",
   "target": "5600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00650",
+  "check": "penaltyWithoutRule",
+  "act_id": "001998",
+  "act_name": "장기등 이식에 관한 법률",
+  "source": "4400:1",
+  "target": "1800:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00651",
+  "check": "penaltyWithoutRule",
+  "act_id": "001998",
+  "act_name": "장기등 이식에 관한 법률",
+  "source": "4800:0",
+  "target": "1600:3",
   "verdict": ""
  },
  {
@@ -2205,6 +2430,15 @@
   "verdict": ""
  },
  {
+  "id": "L00652",
+  "check": "penaltyWithoutRule",
+  "act_id": "011491",
+  "act_name": "대규모유통업에서의 거래 공정화에 관한 법률",
+  "source": "4100:5",
+  "target": "3800:1",
+  "verdict": ""
+ },
+ {
   "id": "L00509",
   "check": "penaltyWithoutRule",
   "act_id": "011528",
@@ -2589,6 +2823,51 @@
   "act_name": "국제입양에 관한 법률",
   "source": "3400:1",
   "target": "800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00653",
+  "check": "penaltyWithoutRule",
+  "act_id": "014506",
+  "act_name": "근현대문화유산의 보존 및 활용에 관한 법률",
+  "source": "5800:1",
+  "target": "4300:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00654",
+  "check": "penaltyWithoutRule",
+  "act_id": "014506",
+  "act_name": "근현대문화유산의 보존 및 활용에 관한 법률",
+  "source": "6000:1",
+  "target": "4300:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00655",
+  "check": "penaltyWithoutRule",
+  "act_id": "014506",
+  "act_name": "근현대문화유산의 보존 및 활용에 관한 법률",
+  "source": "6100:0",
+  "target": "4300:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00656",
+  "check": "penaltyWithoutRule",
+  "act_id": "014506",
+  "act_name": "근현대문화유산의 보존 및 활용에 관한 법률",
+  "source": "6200:1",
+  "target": "4300:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00657",
+  "check": "penaltyWithoutRule",
+  "act_id": "014506",
+  "act_name": "근현대문화유산의 보존 및 활용에 관한 법률",
+  "source": "6200:2",
+  "target": "4300:1",
   "verdict": ""
  },
  {
