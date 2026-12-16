@@ -153,6 +153,24 @@
   "verdict": ""
  },
  {
+  "id": "L00658",
+  "check": "penaltyWithoutRule",
+  "act_id": "000237",
+  "act_name": "시설물의 안전 및 유지관리에 관한 특별법",
+  "source": "6500:2",
+  "target": "2802:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00659",
+  "check": "penaltyWithoutRule",
+  "act_id": "000237",
+  "act_name": "시설물의 안전 및 유지관리에 관한 특별법",
+  "source": "6700:4",
+  "target": "2802:2",
+  "verdict": ""
+ },
+ {
   "id": "L00439",
   "check": "penaltyWithoutRule",
   "act_id": "000239",
@@ -1593,6 +1611,96 @@
   "verdict": ""
  },
  {
+  "id": "L00660",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:1",
+  "target": "6400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00661",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:1",
+  "target": "7600:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00662",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:2",
+  "target": "6400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00663",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:2",
+  "target": "7600:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00664",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:3",
+  "target": "6400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00665",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8600:3",
+  "target": "7600:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00666",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8800:2",
+  "target": "1600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00667",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8800:3",
+  "target": "2200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00668",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8800:3",
+  "target": "6400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00669",
+  "check": "penaltyWithoutRule",
+  "act_id": "001987",
+  "act_name": "소비자생활협동조합법",
+  "source": "8800:3",
+  "target": "7600:0",
+  "verdict": ""
+ },
+ {
   "id": "L00650",
   "check": "penaltyWithoutRule",
   "act_id": "001998",
@@ -1872,6 +1980,15 @@
   "verdict": ""
  },
  {
+  "id": "L00670",
+  "check": "penaltyWithoutRule",
+  "act_id": "009845",
+  "act_name": "녹색제품 구매촉진에 관한 법률",
+  "source": "2000:1",
+  "target": "1800:2",
+  "verdict": ""
+ },
+ {
   "id": "L00492",
   "check": "penaltyWithoutRule",
   "act_id": "009846",
@@ -2076,6 +2193,69 @@
   "act_name": "전자금융거래법",
   "source": "5100:3",
   "target": "2900:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00671",
+  "check": "penaltyWithoutRule",
+  "act_id": "010297",
+  "act_name": "가축분뇨의 관리 및 이용에 관한 법률",
+  "source": "5300:2",
+  "target": "1302:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00672",
+  "check": "penaltyWithoutRule",
+  "act_id": "010297",
+  "act_name": "가축분뇨의 관리 및 이용에 관한 법률",
+  "source": "5300:3",
+  "target": "2600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00673",
+  "check": "penaltyWithoutRule",
+  "act_id": "010297",
+  "act_name": "가축분뇨의 관리 및 이용에 관한 법률",
+  "source": "5300:3",
+  "target": "3400:7",
+  "verdict": ""
+ },
+ {
+  "id": "L00674",
+  "check": "penaltyWithoutRule",
+  "act_id": "010297",
+  "act_name": "가축분뇨의 관리 및 이용에 관한 법률",
+  "source": "5300:3",
+  "target": "3400:8",
+  "verdict": ""
+ },
+ {
+  "id": "L00675",
+  "check": "penaltyWithoutRule",
+  "act_id": "010297",
+  "act_name": "가축분뇨의 관리 및 이용에 관한 법률",
+  "source": "5300:3",
+  "target": "3700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00676",
+  "check": "penaltyWithoutRule",
+  "act_id": "010375",
+  "act_name": "공공기관의 운영에 관한 법률",
+  "source": "5600:1",
+  "target": "3900:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00677",
+  "check": "penaltyWithoutRule",
+  "act_id": "010375",
+  "act_name": "공공기관의 운영에 관한 법률",
+  "source": "5600:3",
+  "target": "4303:3",
   "verdict": ""
  },
  {
@@ -2502,6 +2682,15 @@
   "verdict": ""
  },
  {
+  "id": "L00678",
+  "check": "penaltyWithoutRule",
+  "act_id": "011620",
+  "act_name": "목재의 지속가능한 이용에 관한 법률",
+  "source": "4500:2",
+  "target": "2000:9",
+  "verdict": ""
+ },
+ {
   "id": "L00375",
   "check": "penaltyOnDeleted",
   "act_id": "011902",
@@ -2509,6 +2698,15 @@
   "source": "4600:1",
   "target": "3803:3",
   "verdict": "paraDeleted"
+ },
+ {
+  "id": "L00679",
+  "check": "penaltyWithoutRule",
+  "act_id": "011997",
+  "act_name": "아동학대범죄의 처벌 등에 관한 특례법",
+  "source": "600:0",
+  "target": "200:0",
+  "verdict": ""
  },
  {
   "id": "L00586",
@@ -2670,6 +2868,42 @@
   "act_name": "화훼산업 발전 및 화훼문화 진흥에 관한 법률",
   "source": "2100:1",
   "target": "1400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00680",
+  "check": "penaltyWithoutRule",
+  "act_id": "013572",
+  "act_name": "첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률",
+  "source": "5700:1",
+  "target": "2800:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00681",
+  "check": "penaltyWithoutRule",
+  "act_id": "013572",
+  "act_name": "첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률",
+  "source": "5800:1",
+  "target": "2700:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00682",
+  "check": "penaltyWithoutRule",
+  "act_id": "013572",
+  "act_name": "첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률",
+  "source": "5900:1",
+  "target": "2700:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00683",
+  "check": "penaltyWithoutRule",
+  "act_id": "013572",
+  "act_name": "첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률",
+  "source": "6300:3",
+  "target": "2700:5",
   "verdict": ""
  },
  {
