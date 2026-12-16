@@ -261,6 +261,24 @@
   "verdict": ""
  },
  {
+  "id": "L00782",
+  "check": "penaltyWithoutRule",
+  "act_id": "000355",
+  "act_name": "할부거래에 관한 법률",
+  "source": "5300:4",
+  "target": "700:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00783",
+  "check": "penaltyWithoutRule",
+  "act_id": "000355",
+  "act_name": "할부거래에 관한 법률",
+  "source": "5300:5",
+  "target": "4700:1",
+  "verdict": ""
+ },
+ {
   "id": "L00529",
   "check": "penaltyWithoutRule",
   "act_id": "000412",
@@ -1026,6 +1044,69 @@
   "verdict": ""
  },
  {
+  "id": "L00784",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "8400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00785",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "12600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00786",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "12700:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00787",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "6000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00788",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "10700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00789",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "11200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00790",
+  "check": "penaltyWithoutRule",
+  "act_id": "001487",
+  "act_name": "수산업협동조합법",
+  "source": "17700:0",
+  "target": "13800:1",
+  "verdict": ""
+ },
+ {
   "id": "L00611",
   "check": "penaltyWithoutRule",
   "act_id": "001509",
@@ -1539,6 +1620,60 @@
   "verdict": ""
  },
  {
+  "id": "L00791",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8500:2",
+  "target": "6700:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00792",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8500:2",
+  "target": "7000:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00793",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8500:2",
+  "target": "4400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00794",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8500:3",
+  "target": "6402:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00795",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8700:1",
+  "target": "6402:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00796",
+  "check": "penaltyWithoutRule",
+  "act_id": "001645",
+  "act_name": "새마을금고법",
+  "source": "8800:2",
+  "target": "6700:8",
+  "verdict": ""
+ },
+ {
   "id": "L00472",
   "check": "penaltyWithoutRule",
   "act_id": "001655",
@@ -1797,6 +1932,24 @@
   "act_name": "정치자금법",
   "source": "5100:2",
   "target": "3800:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00797",
+  "check": "penaltyWithoutRule",
+  "act_id": "001723",
+  "act_name": "국민투표법",
+  "source": "11400:6",
+  "target": "2900:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00798",
+  "check": "penaltyWithoutRule",
+  "act_id": "001723",
+  "act_name": "국민투표법",
+  "source": "11400:7",
+  "target": "2900:3",
   "verdict": ""
  },
  {
@@ -2277,6 +2430,15 @@
   "verdict": ""
  },
  {
+  "id": "L00799",
+  "check": "penaltyWithoutRule",
+  "act_id": "001871",
+  "act_name": "디자인보호법",
+  "source": "22000:1",
+  "target": "11400:0",
+  "verdict": ""
+ },
+ {
   "id": "L00561",
   "check": "penaltyWithoutRule",
   "act_id": "001872",
@@ -2448,6 +2610,33 @@
   "verdict": ""
  },
  {
+  "id": "L00800",
+  "check": "penaltyWithoutRule",
+  "act_id": "002011",
+  "act_name": "표시ㆍ광고의 공정화에 관한 법률",
+  "source": "2000:1",
+  "target": "1600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00801",
+  "check": "penaltyWithoutRule",
+  "act_id": "002011",
+  "act_name": "표시ㆍ광고의 공정화에 관한 법률",
+  "source": "2000:2",
+  "target": "1600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00802",
+  "check": "penaltyWithoutRule",
+  "act_id": "002011",
+  "act_name": "표시ㆍ광고의 공정화에 관한 법률",
+  "source": "2000:4",
+  "target": "1600:1",
+  "verdict": ""
+ },
+ {
   "id": "L00484",
   "check": "penaltyWithoutRule",
   "act_id": "002033",
@@ -2499,6 +2688,24 @@
   "act_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
   "source": "9700:0",
   "target": "2700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00803",
+  "check": "penaltyWithoutRule",
+  "act_id": "009318",
+  "act_name": "전자상거래 등에서의 소비자보호에 관한 법률",
+  "source": "4200:0",
+  "target": "2400:9",
+  "verdict": ""
+ },
+ {
+  "id": "L00804",
+  "check": "penaltyWithoutRule",
+  "act_id": "009318",
+  "act_name": "전자상거래 등에서의 소비자보호에 관한 법률",
+  "source": "4500:5",
+  "target": "3900:1",
   "verdict": ""
  },
  {
@@ -2781,6 +2988,15 @@
   "verdict": ""
  },
  {
+  "id": "L00805",
+  "check": "penaltyWithoutRule",
+  "act_id": "009883",
+  "act_name": "근로자퇴직급여 보장법",
+  "source": "4600:0",
+  "target": "2500:1",
+  "verdict": ""
+ },
+ {
   "id": "L00397",
   "check": "penaltyWithoutRule",
   "act_id": "009930",
@@ -2832,6 +3048,15 @@
   "act_name": "불법정치자금 등의 몰수에 관한 특례법",
   "source": "300:1",
   "target": "200:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00806",
+  "check": "penaltyWithoutRule",
+  "act_id": "009998",
+  "act_name": "치료감호 등에 관한 법률",
+  "source": "5200:13",
+  "target": "3200:1",
   "verdict": ""
  },
  {
@@ -3993,6 +4218,24 @@
   "act_name": "첨단산업 인재혁신 특별법",
   "source": "3800:1",
   "target": "400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00807",
+  "check": "penaltyWithoutRule",
+  "act_id": "014601",
+  "act_name": "디지털의료제품법",
+  "source": "5700:1",
+  "target": "1200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00808",
+  "check": "penaltyWithoutRule",
+  "act_id": "014601",
+  "act_name": "디지털의료제품법",
+  "source": "5900:0",
+  "target": "1200:4",
   "verdict": ""
  },
  {
