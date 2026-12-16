@@ -22,6 +22,7 @@ import KrLaw.Gen.N000066
 import KrLaw.Gen.N000074
 import KrLaw.Gen.N000080
 import KrLaw.Gen.N000083
+import KrLaw.Gen.N000086
 import KrLaw.Gen.N000088
 import KrLaw.Gen.N000092
 import KrLaw.Gen.N000099
@@ -426,6 +427,7 @@ import KrLaw.Gen.N001867
 import KrLaw.Gen.N001868
 import KrLaw.Gen.N001870
 import KrLaw.Gen.N001872
+import KrLaw.Gen.N001962
 import KrLaw.Gen.N001963
 import KrLaw.Gen.N001966
 import KrLaw.Gen.N001968
