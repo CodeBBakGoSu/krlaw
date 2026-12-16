@@ -9,6 +9,24 @@
   "verdict": ""
  },
  {
+  "id": "L00415",
+  "check": "penaltyWithoutRule",
+  "act_id": "001463",
+  "act_name": "산업집적활성화 및 공장설립에 관한 법률",
+  "source": "5200:1",
+  "target": "3900:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00416",
+  "check": "penaltyWithoutRule",
+  "act_id": "001463",
+  "act_name": "산업집적활성화 및 공장설립에 관한 법률",
+  "source": "5200:2",
+  "target": "3800:3",
+  "verdict": ""
+ },
+ {
   "id": "L00009",
   "check": "penaltyWithoutRule",
   "act_id": "001539",
@@ -25,6 +43,78 @@
   "source": "4000:1",
   "target": "1805:3",
   "verdict": "articleDeleted"
+ },
+ {
+  "id": "L00417",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "1900:1",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00418",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "1900:2",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00419",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "1900:3",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00420",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "1900:4",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00421",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "2000:1",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00422",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "2000:2",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00423",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "2000:4",
+  "target": "1100:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00424",
+  "check": "penaltyWithoutRule",
+  "act_id": "001551",
+  "act_name": "한국조폐공사법",
+  "source": "2200:0",
+  "target": "1100:1",
+  "verdict": ""
  },
  {
   "id": "L00017",
@@ -277,6 +367,42 @@
   "source": "9700:0",
   "target": "9402:0",
   "verdict": "articleDeleted"
+ },
+ {
+  "id": "L00425",
+  "check": "penaltyWithoutRule",
+  "act_id": "001807",
+  "act_name": "건설기술 진흥법",
+  "source": "8900:0",
+  "target": "3903:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00426",
+  "check": "penaltyWithoutRule",
+  "act_id": "001807",
+  "act_name": "건설기술 진흥법",
+  "source": "9100:2",
+  "target": "5600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00427",
+  "check": "penaltyWithoutRule",
+  "act_id": "001807",
+  "act_name": "건설기술 진흥법",
+  "source": "9100:2",
+  "target": "6300:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00428",
+  "check": "penaltyWithoutRule",
+  "act_id": "001807",
+  "act_name": "건설기술 진흥법",
+  "source": "9100:2",
+  "target": "6600:4",
+  "verdict": ""
  },
  {
   "id": "L00387",
@@ -663,6 +789,33 @@
   "act_name": "석면안전관리법",
   "source": "4900:3",
   "target": "2800:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00429",
+  "check": "penaltyWithoutRule",
+  "act_id": "011537",
+  "act_name": "아이돌봄 지원법",
+  "source": "3500:2",
+  "target": "1003:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00430",
+  "check": "penaltyWithoutRule",
+  "act_id": "011537",
+  "act_name": "아이돌봄 지원법",
+  "source": "3500:2",
+  "target": "1004:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00431",
+  "check": "penaltyWithoutRule",
+  "act_id": "011537",
+  "act_name": "아이돌봄 지원법",
+  "source": "3500:2",
+  "target": "1100:3",
   "verdict": ""
  },
  {
