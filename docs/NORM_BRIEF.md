@@ -1,8 +1,8 @@
-# Norm pilot reading brief (worker brief, English)
+# Norm reading brief (worker brief, English)
 
 Goal: write Norm records for a fixed list of acts that have no `data/norm/<id>.json` yet, so the Norm layer can
-grow past the first 99 acts. This pilot (50 acts, `docs/norm_pilot.json`) measures quality and cost before the
-remaining ~1,590 acts.
+grow past the first 99 acts. The pilot (50 acts, `docs/norm_pilot.json`) is done; the expansion batches are in
+`docs/norm_expand.json`. The guide gained `DUT6`, `OTH7`, `OTH8` and clearer rules after the pilot: re-read it.
 
 Read first: `AGENTS.md`, `docs/NORM_GUIDE.md` (the classification rules; every norm carries a `rule` code from it),
 and one finished example such as `data/norm/000156.json`.
@@ -22,13 +22,19 @@ and one finished example such as `data/norm/000156.json`.
    numbering slip, outdated name/date, logical conflict or gap). Each: `key`, `family`
    (logic|reference|wording|numbering|outdated), verbatim `quote`, Korean `note` saying why. Do not pad.
    For logic observations that turn on delegating words, read the decree first (`scripts/decree.py`, AGENTS.md).
-4. Validate each part: `python3 scripts/norm_validate.py --strict data/norm/parts/<id>_<lo>_<hi>.json` must print no
+4. Read every 호 and 목 of a unit to the end, even long lists (인허가 의제, 업무 열거). If your viewer truncates
+   output, print the unit in smaller pieces. Never skip text you have not seen.
+5. Penalty `targets`: only the provisions whose duty or prohibition was violated; when the penalty clause itself
+   defines the act, target the penalty clause itself (see the guide, penalty section).
+6. Validate each part: `python3 scripts/norm_validate.py --strict data/norm/parts/<id>_<lo>_<hi>.json` must print no
    errors.
 
 ## Do not
 - Run `scripts/norm_merge.py`, `norm_review_merge.py`, `gen_norm.py`, or `lake build` (the orchestrator merges and
   builds). Do not edit any tracked file, any other act's parts, or anything outside `data/norm/parts/`.
 - Commit, push, or touch git.
+- Use a shared scratch file. Put any helper script under your own folder (`<scratchpad>/<worker name>/`); helpers
+  may only reshape what you decided (JSON assembly, quote padding), never decide a kind or rule.
 - Print the law.go.kr key.
 
 ## Done when
