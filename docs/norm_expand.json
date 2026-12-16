@@ -1,5 +1,5 @@
 {
- "note": "Norm expansion: every 법률 without data/norm, packed into ~2000-unit batches; every third batch to Codex",
+ "note": "Norm expansion: every 법률 without data/norm, packed into ~2000-unit batches; every third batch to Codex; dated snapshots (<id>_<date>) excluded: they are other versions of an act, not separate acts",
  "batches": [
   {
    "acts": [
@@ -760,13 +760,12 @@
    "acts": [
     "001585",
     "000900",
-    "000899_20260911",
     "012708",
     "012522",
     "000536",
     "001116"
    ],
-   "units": 2000,
+   "units": 1664,
    "id": "b036",
    "worker": "codex"
   },
@@ -2042,7 +2041,6 @@
   {
    "acts": [
     "001734",
-    "000623_20250101",
     "014871",
     "010911",
     "011141",
@@ -2069,7 +2067,7 @@
     "014294",
     "009672"
    ],
-   "units": 2000,
+   "units": 1923,
    "id": "b086",
    "worker": "claude"
   },
@@ -2078,12 +2076,11 @@
     "001629",
     "010301",
     "001652",
-    "000899_20260811",
     "009878",
     "001540",
     "000783"
    ],
-   "units": 2000,
+   "units": 1671,
    "id": "b087",
    "worker": "codex"
   },
