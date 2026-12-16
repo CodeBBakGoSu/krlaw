@@ -108,6 +108,15 @@
   "verdict": ""
  },
  {
+  "id": "L00621",
+  "check": "penaltyWithoutRule",
+  "act_id": "000190",
+  "act_name": "아동복지법",
+  "source": "7500:1",
+  "target": "2910:5",
+  "verdict": ""
+ },
+ {
   "id": "L00439",
   "check": "penaltyWithoutRule",
   "act_id": "000239",
@@ -2268,6 +2277,15 @@
   "verdict": ""
  },
  {
+  "id": "L00622",
+  "check": "penaltyWithoutRule",
+  "act_id": "012228",
+  "act_name": "농어업인의 안전보험 및 안전재해예방에 관한 법률",
+  "source": "2500:2",
+  "target": "2000:1",
+  "verdict": ""
+ },
+ {
   "id": "L00512",
   "check": "penaltyWithoutRule",
   "act_id": "012268",
@@ -2463,6 +2481,33 @@
   "act_name": "전기안전관리법",
   "source": "5200:1",
   "target": "2200:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00623",
+  "check": "penaltyWithoutRule",
+  "act_id": "014035",
+  "act_name": "가덕도신공항 건설을 위한 특별법",
+  "source": "2600:0",
+  "target": "500:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00624",
+  "check": "penaltyWithoutRule",
+  "act_id": "014035",
+  "act_name": "가덕도신공항 건설을 위한 특별법",
+  "source": "2700:0",
+  "target": "500:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00625",
+  "check": "penaltyWithoutRule",
+  "act_id": "014035",
+  "act_name": "가덕도신공항 건설을 위한 특별법",
+  "source": "2900:0",
+  "target": "500:2",
   "verdict": ""
  },
  {
