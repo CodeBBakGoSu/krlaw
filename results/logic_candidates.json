@@ -2007,6 +2007,15 @@
   "verdict": "articleDeleted"
  },
  {
+  "id": "L00626",
+  "check": "penaltyWithoutRule",
+  "act_id": "010725",
+  "act_name": "부패재산의 몰수 및 회복에 관한 특례법",
+  "source": "600:2",
+  "target": "200:0",
+  "verdict": ""
+ },
+ {
   "id": "L00496",
   "check": "penaltyWithoutRule",
   "act_id": "010947",
