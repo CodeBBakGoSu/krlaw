@@ -216,6 +216,15 @@
   "verdict": ""
  },
  {
+  "id": "L00604",
+  "check": "penaltyWithoutRule",
+  "act_id": "000816",
+  "act_name": "청소년 기본법",
+  "source": "6402:0",
+  "target": "2200:2",
+  "verdict": ""
+ },
+ {
   "id": "L00448",
   "check": "penaltyWithoutRule",
   "act_id": "000888",
@@ -1413,6 +1422,24 @@
   "verdict": ""
  },
  {
+  "id": "L00605",
+  "check": "penaltyWithoutRule",
+  "act_id": "009374",
+  "act_name": "금융지주회사법",
+  "source": "7000:4",
+  "target": "2800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00606",
+  "check": "penaltyWithoutRule",
+  "act_id": "009374",
+  "act_name": "금융지주회사법",
+  "source": "7000:4",
+  "target": "3200:4",
+  "verdict": ""
+ },
+ {
   "id": "L00566",
   "check": "penaltyWithoutRule",
   "act_id": "009413",
@@ -1728,6 +1755,15 @@
   "verdict": "articleDeleted"
  },
  {
+  "id": "L00607",
+  "check": "penaltyWithoutRule",
+  "act_id": "010380",
+  "act_name": "학교안전사고 예방 및 보상에 관한 법률",
+  "source": "7200:1",
+  "target": "3300:0",
+  "verdict": ""
+ },
+ {
   "id": "L00494",
   "check": "penaltyWithoutRule",
   "act_id": "010444",
@@ -1743,6 +1779,24 @@
   "act_name": "용산공원 조성 특별법",
   "source": "6300:1",
   "target": "4800:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00608",
+  "check": "penaltyWithoutRule",
+  "act_id": "010508",
+  "act_name": "국제항해선박 및 항만시설의 보안에 관한 법률",
+  "source": "4900:0",
+  "target": "600:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00609",
+  "check": "penaltyWithoutRule",
+  "act_id": "010508",
+  "act_name": "국제항해선박 및 항만시설의 보안에 관한 법률",
+  "source": "5200:2",
+  "target": "3600:2",
   "verdict": ""
  },
  {

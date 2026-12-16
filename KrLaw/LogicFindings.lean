@@ -19,18 +19,22 @@ import KrLaw.Gen.N000058
 import KrLaw.Gen.N000062
 import KrLaw.Gen.N000064
 import KrLaw.Gen.N000066
+import KrLaw.Gen.N000068
 import KrLaw.Gen.N000074
 import KrLaw.Gen.N000080
 import KrLaw.Gen.N000083
 import KrLaw.Gen.N000086
 import KrLaw.Gen.N000088
+import KrLaw.Gen.N000091
 import KrLaw.Gen.N000092
 import KrLaw.Gen.N000099
+import KrLaw.Gen.N000105
 import KrLaw.Gen.N000110
 import KrLaw.Gen.N000117
 import KrLaw.Gen.N000121
 import KrLaw.Gen.N000123
 import KrLaw.Gen.N000129
+import KrLaw.Gen.N000130
 import KrLaw.Gen.N000134
 import KrLaw.Gen.N000143
 import KrLaw.Gen.N000148
@@ -56,6 +60,7 @@ import KrLaw.Gen.N000218
 import KrLaw.Gen.N000219
 import KrLaw.Gen.N000221
 import KrLaw.Gen.N000222
+import KrLaw.Gen.N000223
 import KrLaw.Gen.N000235
 import KrLaw.Gen.N000239
 import KrLaw.Gen.N000240
@@ -87,6 +92,7 @@ import KrLaw.Gen.N000399
 import KrLaw.Gen.N000407
 import KrLaw.Gen.N000408
 import KrLaw.Gen.N000412
+import KrLaw.Gen.N000419
 import KrLaw.Gen.N000422
 import KrLaw.Gen.N000426
 import KrLaw.Gen.N000433
@@ -102,6 +108,7 @@ import KrLaw.Gen.N000507
 import KrLaw.Gen.N000520
 import KrLaw.Gen.N000533
 import KrLaw.Gen.N000534
+import KrLaw.Gen.N000536
 import KrLaw.Gen.N000549
 import KrLaw.Gen.N000552
 import KrLaw.Gen.N000564
@@ -145,6 +152,7 @@ import KrLaw.Gen.N000794
 import KrLaw.Gen.N000812
 import KrLaw.Gen.N000814
 import KrLaw.Gen.N000815
+import KrLaw.Gen.N000816
 import KrLaw.Gen.N000820
 import KrLaw.Gen.N000822
 import KrLaw.Gen.N000832
@@ -207,6 +215,7 @@ import KrLaw.Gen.N001107
 import KrLaw.Gen.N001109
 import KrLaw.Gen.N001113
 import KrLaw.Gen.N001114
+import KrLaw.Gen.N001116
 import KrLaw.Gen.N001118
 import KrLaw.Gen.N001119
 import KrLaw.Gen.N001124
@@ -269,6 +278,7 @@ import KrLaw.Gen.N001292
 import KrLaw.Gen.N001294
 import KrLaw.Gen.N001300
 import KrLaw.Gen.N001322
+import KrLaw.Gen.N001326
 import KrLaw.Gen.N001327
 import KrLaw.Gen.N001328
 import KrLaw.Gen.N001344
@@ -298,6 +308,7 @@ import KrLaw.Gen.N001437
 import KrLaw.Gen.N001438
 import KrLaw.Gen.N001445
 import KrLaw.Gen.N001455
+import KrLaw.Gen.N001457
 import KrLaw.Gen.N001458
 import KrLaw.Gen.N001459
 import KrLaw.Gen.N001463
@@ -313,6 +324,7 @@ import KrLaw.Gen.N001483
 import KrLaw.Gen.N001499
 import KrLaw.Gen.N001501
 import KrLaw.Gen.N001504
+import KrLaw.Gen.N001507
 import KrLaw.Gen.N001519
 import KrLaw.Gen.N001525
 import KrLaw.Gen.N001537
@@ -333,10 +345,12 @@ import KrLaw.Gen.N001583
 import KrLaw.Gen.N001584
 import KrLaw.Gen.N001585
 import KrLaw.Gen.N001587
+import KrLaw.Gen.N001590
 import KrLaw.Gen.N001591
 import KrLaw.Gen.N001592
 import KrLaw.Gen.N001593
 import KrLaw.Gen.N001596
+import KrLaw.Gen.N001598
 import KrLaw.Gen.N001601
 import KrLaw.Gen.N001603
 import KrLaw.Gen.N001605
@@ -345,6 +359,7 @@ import KrLaw.Gen.N001613
 import KrLaw.Gen.N001615
 import KrLaw.Gen.N001616
 import KrLaw.Gen.N001622
+import KrLaw.Gen.N001623
 import KrLaw.Gen.N001626
 import KrLaw.Gen.N001627
 import KrLaw.Gen.N001628
@@ -363,6 +378,7 @@ import KrLaw.Gen.N001671
 import KrLaw.Gen.N001674
 import KrLaw.Gen.N001692
 import KrLaw.Gen.N001697
+import KrLaw.Gen.N001699
 import KrLaw.Gen.N001700
 import KrLaw.Gen.N001701
 import KrLaw.Gen.N001706
@@ -372,6 +388,7 @@ import KrLaw.Gen.N001709
 import KrLaw.Gen.N001710
 import KrLaw.Gen.N001713
 import KrLaw.Gen.N001717
+import KrLaw.Gen.N001718
 import KrLaw.Gen.N001719
 import KrLaw.Gen.N001720
 import KrLaw.Gen.N001721
@@ -381,6 +398,7 @@ import KrLaw.Gen.N001728
 import KrLaw.Gen.N001729
 import KrLaw.Gen.N001730
 import KrLaw.Gen.N001732
+import KrLaw.Gen.N001733
 import KrLaw.Gen.N001735
 import KrLaw.Gen.N001737
 import KrLaw.Gen.N001740
@@ -393,6 +411,7 @@ import KrLaw.Gen.N001748
 import KrLaw.Gen.N001749
 import KrLaw.Gen.N001751
 import KrLaw.Gen.N001754
+import KrLaw.Gen.N001755
 import KrLaw.Gen.N001760
 import KrLaw.Gen.N001761
 import KrLaw.Gen.N001766
@@ -411,6 +430,7 @@ import KrLaw.Gen.N001805
 import KrLaw.Gen.N001807
 import KrLaw.Gen.N001808
 import KrLaw.Gen.N001809
+import KrLaw.Gen.N001813
 import KrLaw.Gen.N001814
 import KrLaw.Gen.N001815
 import KrLaw.Gen.N001818
@@ -458,6 +478,7 @@ import KrLaw.Gen.N002010
 import KrLaw.Gen.N002012
 import KrLaw.Gen.N002013
 import KrLaw.Gen.N002015
+import KrLaw.Gen.N002016
 import KrLaw.Gen.N002018
 import KrLaw.Gen.N002025
 import KrLaw.Gen.N002026
@@ -502,6 +523,7 @@ import KrLaw.Gen.N009353
 import KrLaw.Gen.N009367
 import KrLaw.Gen.N009368
 import KrLaw.Gen.N009371
+import KrLaw.Gen.N009374
 import KrLaw.Gen.N009395
 import KrLaw.Gen.N009396
 import KrLaw.Gen.N009401
@@ -566,13 +588,16 @@ import KrLaw.Gen.N009934
 import KrLaw.Gen.N009936
 import KrLaw.Gen.N009938
 import KrLaw.Gen.N009942
+import KrLaw.Gen.N009943
 import KrLaw.Gen.N009996
 import KrLaw.Gen.N009997
 import KrLaw.Gen.N010000
 import KrLaw.Gen.N010001
+import KrLaw.Gen.N010004
 import KrLaw.Gen.N010005
 import KrLaw.Gen.N010007
 import KrLaw.Gen.N010011
+import KrLaw.Gen.N010071
 import KrLaw.Gen.N010089
 import KrLaw.Gen.N010090
 import KrLaw.Gen.N010097
@@ -584,6 +609,7 @@ import KrLaw.Gen.N010162
 import KrLaw.Gen.N010163
 import KrLaw.Gen.N010178
 import KrLaw.Gen.N010180
+import KrLaw.Gen.N010196
 import KrLaw.Gen.N010198
 import KrLaw.Gen.N010200
 import KrLaw.Gen.N010204
@@ -598,16 +624,19 @@ import KrLaw.Gen.N010358
 import KrLaw.Gen.N010360
 import KrLaw.Gen.N010361
 import KrLaw.Gen.N010362
+import KrLaw.Gen.N010365
 import KrLaw.Gen.N010372
 import KrLaw.Gen.N010373
 import KrLaw.Gen.N010378
 import KrLaw.Gen.N010379
+import KrLaw.Gen.N010380
 import KrLaw.Gen.N010381
 import KrLaw.Gen.N010383
 import KrLaw.Gen.N010384
 import KrLaw.Gen.N010404
 import KrLaw.Gen.N010405
 import KrLaw.Gen.N010420
+import KrLaw.Gen.N010433
 import KrLaw.Gen.N010434
 import KrLaw.Gen.N010436
 import KrLaw.Gen.N010437
@@ -623,6 +652,7 @@ import KrLaw.Gen.N010486
 import KrLaw.Gen.N010491
 import KrLaw.Gen.N010499
 import KrLaw.Gen.N010502
+import KrLaw.Gen.N010508
 import KrLaw.Gen.N010509
 import KrLaw.Gen.N010510
 import KrLaw.Gen.N010512
@@ -737,10 +767,12 @@ import KrLaw.Gen.N011433
 import KrLaw.Gen.N011434
 import KrLaw.Gen.N011435
 import KrLaw.Gen.N011436
+import KrLaw.Gen.N011437
 import KrLaw.Gen.N011443
 import KrLaw.Gen.N011444
 import KrLaw.Gen.N011459
 import KrLaw.Gen.N011463
+import KrLaw.Gen.N011494
 import KrLaw.Gen.N011522
 import KrLaw.Gen.N011523
 import KrLaw.Gen.N011524
@@ -874,6 +906,7 @@ import KrLaw.Gen.N013091
 import KrLaw.Gen.N013097
 import KrLaw.Gen.N013098
 import KrLaw.Gen.N013099
+import KrLaw.Gen.N013103
 import KrLaw.Gen.N013113
 import KrLaw.Gen.N013114
 import KrLaw.Gen.N013115
@@ -894,6 +927,7 @@ import KrLaw.Gen.N013468
 import KrLaw.Gen.N013469
 import KrLaw.Gen.N013476
 import KrLaw.Gen.N013478
+import KrLaw.Gen.N013479
 import KrLaw.Gen.N013480
 import KrLaw.Gen.N013563
 import KrLaw.Gen.N013564
@@ -934,6 +968,7 @@ import KrLaw.Gen.N013758
 import KrLaw.Gen.N013759
 import KrLaw.Gen.N013761
 import KrLaw.Gen.N013763
+import KrLaw.Gen.N013781
 import KrLaw.Gen.N013784
 import KrLaw.Gen.N013785
 import KrLaw.Gen.N013794
@@ -1040,6 +1075,7 @@ import KrLaw.Gen.N014615
 import KrLaw.Gen.N014616
 import KrLaw.Gen.N014621
 import KrLaw.Gen.N014623
+import KrLaw.Gen.N014633
 import KrLaw.Gen.N014656
 import KrLaw.Gen.N014736
 import KrLaw.Gen.N014781
@@ -1154,6 +1190,9 @@ theorem f_L00446 :
 
 theorem f_L00447 :
     penaltyWithoutRule normAct000812 n000812 (6100, 1) (4200, 4) = true := by decide +kernel
+
+theorem f_L00604 :
+    penaltyWithoutRule normAct000816 n000816 (6402, 0) (2200, 2) = true := by decide +kernel
 
 theorem f_L00448 :
     penaltyWithoutRule normAct000888 n000888 (7302, 0) (2800, 3) = true := by decide +kernel
@@ -1554,6 +1593,12 @@ theorem f_L00489 :
 theorem f_L00490 :
     penaltyWithoutRule normAct009371 n009371 (4100, 4) (400, 2) = true := by decide +kernel
 
+theorem f_L00605 :
+    penaltyWithoutRule normAct009374 n009374 (7000, 4) (2800, 0) = true := by decide +kernel
+
+theorem f_L00606 :
+    penaltyWithoutRule normAct009374 n009374 (7000, 4) (3200, 4) = true := by decide +kernel
+
 theorem f_L00566 :
     penaltyWithoutRule normAct009413 n009413 (2600, 2) (1500, 4) = true := by decide +kernel
 
@@ -1659,11 +1704,20 @@ theorem f_L00405 :
 theorem f_L00248 :
     penaltyOnDeleted normAct010379 n010379 (13200, 4) (7600, 5) = true := by decide +kernel
 
+theorem f_L00607 :
+    penaltyWithoutRule normAct010380 n010380 (7200, 1) (3300, 0) = true := by decide +kernel
+
 theorem f_L00494 :
     penaltyWithoutRule normAct010444 n010444 (12100, 0) (10800, 0) = true := by decide +kernel
 
 theorem f_L00495 :
     penaltyWithoutRule normAct010479 n010479 (6300, 1) (4800, 2) = true := by decide +kernel
+
+theorem f_L00608 :
+    penaltyWithoutRule normAct010508 n010508 (4900, 0) (600, 5) = true := by decide +kernel
+
+theorem f_L00609 :
+    penaltyWithoutRule normAct010508 n010508 (5200, 2) (3600, 2) = true := by decide +kernel
 
 theorem f_L00282 :
     penaltyWithoutRule normAct010513 n010513 (44400, 0) (11200, 5) = true := by decide +kernel
