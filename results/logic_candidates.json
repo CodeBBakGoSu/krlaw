@@ -324,6 +324,24 @@
   "verdict": ""
  },
  {
+  "id": "L00809",
+  "check": "penaltyWithoutRule",
+  "act_id": "000583",
+  "act_name": "담배사업법",
+  "source": "2703:0",
+  "target": "2502:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00810",
+  "check": "penaltyWithoutRule",
+  "act_id": "000583",
+  "act_name": "담배사업법",
+  "source": "2800:2",
+  "target": "2202:2",
+  "verdict": ""
+ },
+ {
   "id": "L00531",
   "check": "penaltyWithoutRule",
   "act_id": "000591",
@@ -855,6 +873,15 @@
   "verdict": ""
  },
  {
+  "id": "L00811",
+  "check": "penaltyWithoutRule",
+  "act_id": "001275",
+  "act_name": "공증인법",
+  "source": "8800:0",
+  "target": "6602:2",
+  "verdict": ""
+ },
+ {
   "id": "L00545",
   "check": "penaltyWithoutRule",
   "act_id": "001291",
@@ -1041,6 +1068,123 @@
   "act_name": "중소기업협동조합법",
   "source": "14100:2",
   "target": "4300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00812",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10600:1",
+  "target": "1600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00813",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10600:1",
+  "target": "5000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00814",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10700:0",
+  "target": "5000:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00815",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10700:0",
+  "target": "5000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00816",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10700:0",
+  "target": "5400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00817",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "10800:0",
+  "target": "5000:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00818",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:1",
+  "target": "5000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00819",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:1",
+  "target": "5400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00820",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:3",
+  "target": "5400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00821",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:4",
+  "target": "3600:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00822",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:4",
+  "target": "5000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00823",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:4",
+  "target": "5400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00824",
+  "check": "penaltyWithoutRule",
+  "act_id": "001486",
+  "act_name": "수산업법",
+  "source": "11200:4",
+  "target": "6500:4",
   "verdict": ""
  },
  {
@@ -1671,6 +1815,60 @@
   "act_name": "새마을금고법",
   "source": "8800:2",
   "target": "6700:8",
+  "verdict": ""
+ },
+ {
+  "id": "L00825",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8100:1",
+  "target": "6402:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00826",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8100:1",
+  "target": "7600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00827",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8100:2",
+  "target": "7600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00828",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8100:4",
+  "target": "6600:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00829",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8300:0",
+  "target": "7600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00830",
+  "check": "penaltyWithoutRule",
+  "act_id": "001648",
+  "act_name": "지방공기업법",
+  "source": "8400:1",
+  "target": "7600:2",
   "verdict": ""
  },
  {
@@ -3165,6 +3363,15 @@
   "act_name": "제주특별자치도 설치 및 국제자유도시 조성을 위한 특별법",
   "source": "48000:6",
   "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00831",
+  "check": "penaltyWithoutRule",
+  "act_id": "010168",
+  "act_name": "풍수해ㆍ지진재해보험법",
+  "source": "3600:2",
+  "target": "1400:1",
   "verdict": ""
  },
  {
