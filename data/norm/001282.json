@@ -1,0 +1,79 @@
+{
+ "act_id": "001282",
+ "act_name": "검사의 보수에 관한 법률",
+ "reader": "codex-x8",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "제1조(목적) 이 법은 「공소청법」 제44조제1항에 따라 검사의 봉급과 그 밖의 보수에 관한 사항을 규정함을 목적으로 한다. <개정 2026.3.24>",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "검사의 봉급과 보수",
+   "quote": "검사는 별표 1의 검사의 봉급표에 따른 봉급과 그 밖의 보수를 받는다.",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "대통령령",
+   "quote": "다만, 공무원 보수가 조정되어 검사의 봉급과 그 밖의 보수를 조정하려는 경우에는 이 법이 개정될 때까지 별표 2의 검사의 봉급기준표에 따라 대통령령으로 정할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "검사 보수 지급기관",
+   "quote": "봉급과 그 밖의 보수는 매월 20일에 지급한다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "검사 보수 지급기관",
+   "quote": "다만, 그 날이 공휴일인 경우에는 그 전날에 지급한다.",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "검사의 봉급과 보수",
+   "quote": "② 봉급과 그 밖의 보수는 임명, 전직, 전보, 승급, 감봉, 그 밖의 어떠한 경우에도 그 발령일부터 계산한다.",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "제4조(시행령) 검사의 승급 기준과 그 밖에 이 법 시행에 필요한 사항은 대통령령으로 정한다.",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

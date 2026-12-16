@@ -1,0 +1,19 @@
+{
+ "act_id": "001300",
+ "act_name": "각급 법원 판사 정원법",
+ "reader": "codex-x8",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "각급 법원 판사의 수",
+   "quote": "제1조(각급 법원 판사의 수) 「법원조직법」 제5조제3항 본문에 따른 각급 법원 판사의 수는 3,584명으로 한다. <개정 2014.12.31, 2025.1.7>",
+   "targets": []
+  }
+ ],
+ "observations": []
+}
