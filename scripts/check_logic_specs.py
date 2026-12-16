@@ -1,6 +1,6 @@
 """Check the ROADMAP 1-b spec files against the published IDs and API text.
 
-Run without arguments to check part1, part2 and part3 together, or pass paths
+Run without arguments to check part1 to part4 together, or pass paths
 explicitly. It also checks results/verify/logic_adjudication.json when present,
 including each decree_quote against data/decree/<decree_id>.json.
 Together the parts must cover every published logic fault of the Norm reading
@@ -371,7 +371,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
-    files = args.files or [SPEC_DIR / f"part{n}.json" for n in (1, 2, 3)]
+    files = args.files or [SPEC_DIR / f"part{n}.json" for n in (1, 2, 3, 4)]
     all_rows = read_json(ROOT / "results/errors.json")
     retracted_path = ROOT / "results/retracted.json"
     retracted = read_json(retracted_path) if retracted_path.is_file() else []

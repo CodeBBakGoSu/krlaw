@@ -3,6 +3,13 @@ import KrLaw.Sound.Grid
 import KrLaw.Sound.Resolution
 import KrLaw.Sound.Examples.Closure
 import KrLaw.Sound.Examples.MisreadDelegation
+import KrLaw.Sound.Faults.FD0fdfee097c2263f2
+import KrLaw.Sound.Faults.FD1e1259957ea70d84
+import KrLaw.Sound.Faults.FD5408dd569fd33ded
+import KrLaw.Sound.Faults.FD6013ff2563fab9e6
+import KrLaw.Sound.Faults.FD6914e53cced7cd9b
+import KrLaw.Sound.Faults.FD9fb2b09286622fb1
+import KrLaw.Sound.Faults.FDd37cfba253648005
 import KrLaw.Sound.Faults.FR00023
 import KrLaw.Sound.Faults.FR00061
 import KrLaw.Sound.Faults.FR00081

@@ -1,0 +1,361 @@
+[
+ {
+  "id": "D0fdfee097c2263f2",
+  "shape": "circular",
+  "case_features": [
+   {
+    "name": "securities",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "그 시장에서 증권도 매매되는지"
+   },
+   {
+    "name": "exchange_derivatives_market",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "제8조의2제4항제2호에 따라 거래소가 개설한 파생상품시장인지(제5조제2항제1호)"
+   },
+   {
+    "name": "overseas",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "제5조제2항제2호의 해외 파생상품시장인지"
+   },
+   {
+    "name": "operator_rules",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "시장을 운영하는 자가 정한 기준과 방법에 따라 파생상품이 거래되는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「자본시장과 금융투자업에 관한 법률」 제5조제2항제3호",
+    "quote": "그 밖에 금융투자상품시장을 개설하여 운영하는 자가 정하는 기준과 방법에 따라 금융투자상품시장에서 거래되는 파생상품",
+    "condition": "operator_rules and not exchange_derivatives_market and not overseas",
+    "outcome": "effect 그 시장이 금융투자상품시장이면 거기서 거래되는 파생상품은 장내파생상품"
+   },
+   {
+    "cite": "「자본시장과 금융투자업에 관한 법률」 제8조의2제1항",
+    "quote": "이 법에서 \"금융투자상품시장\"이란 증권 또는 장내파생상품의 매매를 하는 시장을 말한다.",
+    "condition": "not securities",
+    "outcome": "effect 증권을 거래하지 않는 시장은 장내파생상품을 매매할 때에만 금융투자상품시장"
+   },
+   {
+    "cite": "「자본시장과 금융투자업에 관한 법률」 제373조",
+    "quote": "누구든지 이 법에 따른 거래소허가를 받지 아니하고는 금융투자상품시장을 개설하거나 운영하여서는 아니 된다.",
+    "condition": "not exchange_derivatives_market",
+    "outcome": "mustNot 거래소허가 없이 금융투자상품시장을 개설ㆍ운영"
+   }
+  ],
+  "witness": {
+   "securities": false,
+   "exchange_derivatives_market": false,
+   "overseas": false,
+   "operator_rules": true
+  },
+  "resolution_note": "허가받은 거래소의 시장은 제373조의2의 허가와 시행령의 시장개설 단위로 따로 정해지고, 제2호의 해외 시장은 시행령 제5조가 객관 기준을 준다. 순환이 남는 것은 증권을 거래하지 않고 거래소의 파생상품시장도 해외 시장도 아닌 시장, 곧 허가 없이 운영자 기준으로 파생상품을 거래하는 시장이다. 제3호를 ‘운영자 기준으로 상품을 정해 시장에서 거래되는 파생상품’이라는 실질 기준으로 읽으면 순환은 풀린다.",
+  "confidence": "medium",
+  "note": "제3호는 “금융투자상품시장에서 거래되는 파생상품”을 장내파생상품으로 넣고, 제8조의2제1항은 “증권 또는 장내파생상품의 매매를 하는 시장”을 금융투자상품시장으로 정한다. 증권 없이 운영자 기준으로 파생상품만 거래하는 시장은 ‘금융투자상품시장이고 장내파생상품이다’와 ‘둘 다 아니다’가 모두 정의를 만족하므로, 그 시장이 제373조의 “금융투자상품시장을 개설하거나 운영”하는 경우인지가 문언으로 정해지지 않는다."
+ },
+ {
+  "id": "D1e1259957ea70d84",
+  "shape": "circular",
+  "case_features": [
+   {
+    "name": "trains_research_or_extension_staff",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "시험연구사업 또는 기술보급사업 종사자를 교육하는지"
+   },
+   {
+    "name": "trains_other_training_staff",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "나목ㆍ다목ㆍ라목의 교육훈련 사업 종사자를 교육하는지"
+   },
+   {
+    "name": "trains_own_staff",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "그 사업 자신의 종사자를 교육하는지"
+   },
+   {
+    "name": "listed_otherwise",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "나목ㆍ다목ㆍ라목의 사업에 직접 해당하는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「수산과학기술진흥을 위한 시험연구 등에 관한 법률」 제2조제1항제5호",
+    "quote": "\"교육훈련사업\"이란 국가 및 지방자치단체에서 수산과학기술의 진흥을 위하여 하는 다음 각 목의 사업을 말한다.",
+    "condition": "listed_otherwise or trains_research_or_extension_staff or trains_other_training_staff",
+    "outcome": "effect 기초 사업에 닿는 사업은 교육훈련사업"
+   },
+   {
+    "cite": "「수산과학기술진흥을 위한 시험연구 등에 관한 법률」 제2조제1항제5호가목",
+    "quote": "시험연구사업ㆍ기술보급사업 및 교육훈련사업에 종사하는 자에 대한 교육훈련 사업",
+    "condition": "trains_own_staff and not (listed_otherwise or trains_research_or_extension_staff or trains_other_training_staff)",
+    "outcome": "effect 자기 종사자만 교육하는 사업은 자신이 교육훈련사업일 때에만 교육훈련사업"
+   }
+  ],
+  "witness": {
+   "trains_research_or_extension_staff": false,
+   "trains_other_training_staff": false,
+   "trains_own_staff": true,
+   "listed_otherwise": false
+  },
+  "resolution_note": "가목의 자기 참조는 시험연구사업ㆍ기술보급사업과 나목ㆍ다목ㆍ라목이라는 기초 사업 위에 쌓이는 재귀 정의다. 기초 사업에 닿는 사업은 모두 정해지고, 재귀 정의를 기초에서 쌓아 올린 범위(가장 작은 고정점)로 읽으면 자기 종사자만 교육하는 사업은 교육훈련사업이 아니게 정해진다. 그런 사업이 실제로 있는지는 확인하지 못했다.",
+  "confidence": "low",
+  "note": "가목은 “시험연구사업ㆍ기술보급사업 및 교육훈련사업에 종사하는 자에 대한 교육훈련 사업”을 넣으므로, 다른 기초 사업에 닿지 않고 자기 종사자만 교육하는 사업은 교육훈련사업이라고 보아도, 아니라고 보아도 정의를 만족한다. 문언이 두 독해 중 하나를 고르지 않는다는 점만 성립하며, 실무상 그런 사업은 드물다."
+ },
+ {
+  "id": "D5408dd569fd33ded",
+  "shape": "conflictingDefinition",
+  "case_features": [
+   {
+    "name": "resident_party",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "그 지역 주민이 협정 당사자에 있는지"
+   },
+   {
+    "name": "owner_party",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "농촌특화지구의 토지 소유자가 협정 당사자에 있는지"
+   },
+   {
+    "name": "voluntary",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "당사자들이 자발적으로 체결했는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「농촌공간 재구조화 및 재생지원에 관한 법률」 제2조제12호",
+    "quote": "\"주민협정\"이란 농촌특화지구 등의 지정, 개발 및 관리 등을 위하여 지역 주민들이 자발적으로 체결하는 협정을 말한다.",
+    "condition": "resident_party and voluntary",
+    "outcome": "effect 지역 주민들이 체결한 협정만 주민협정"
+   },
+   {
+    "cite": "「농촌공간 재구조화 및 재생지원에 관한 법률」 제22조제1항",
+    "quote": "제13조에 따른 농촌특화지구 내 주민, 토지 소유자, 그 밖에 해당 지방자치단체의 조례로 정하는 자(이하 \"주민등\"이라 한다)는 농촌특화지구의 지정, 개발 및 관리에 필요한 주민 자치규약 등을 마련ㆍ이행하기 위한 협정(이하 \"주민협정\"이라 한다)을 체결할 수 있다.",
+    "condition": "resident_party or owner_party",
+    "outcome": "may 주민등이 주민협정을 체결"
+   }
+  ],
+  "witness": {
+   "resident_party": false,
+   "owner_party": true,
+   "voluntary": true
+  },
+  "resolution_note": "제22조제1항은 체결 주체를 구체적으로 정한 뒤의 조항이므로 제22조부터 제24조까지에서는 그 범위를 따른다고 읽으면 실무상 정리된다. 그러나 제2조제12호는 이 법 전체에 적용되고 범위를 한정하는 문구가 없어, 토지 소유자만 체결한 협정에서 두 정의가 엇갈린다. 해당 지방자치단체 조례가 주민 참여를 요구하는지와 법률 제21799호 개정 내용은 읽지 못했다.",
+  "confidence": "medium",
+  "note": "제2조제12호는 “지역 주민들이 자발적으로 체결하는 협정”만 주민협정으로 정하지만, 제22조제1항은 “농촌특화지구 내 주민, 토지 소유자, 그 밖에 해당 지방자치단체의 조례로 정하는 자”가 체결하는 협정을 다시 주민협정이라 부른다. 지구 밖에 사는 토지 소유자들만 체결한 협정은 제22조제1항으로는 주민협정이고 제2조제12호로는 아니다."
+ },
+ {
+  "id": "D6013ff2563fab9e6",
+  "shape": "circular",
+  "case_features": [
+   {
+    "name": "trade",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "「대외무역법」 제2조제1호에 따른 무역에 해당하는 거래인지"
+   },
+   {
+    "name": "electronic_docs",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "그 처리에 「전자문서 및 전자거래 기본법」 제2조제1호의 전자문서를 사용했는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「전자무역 촉진에 관한 법률」 제2조제1호",
+    "quote": "\"전자무역\"이란 「대외무역법」 제2조제1호에 따른 무역의 일부 또는 전부가 전자무역문서로 처리되는 거래를 말한다.",
+    "condition": "trade",
+    "outcome": "effect 무역 거래는 그 문서가 전자무역문서일 때 전자무역"
+   },
+   {
+    "cite": "「전자무역 촉진에 관한 법률」 제2조제4호",
+    "quote": "\"전자무역문서\"란 전자무역에 사용되는 「전자문서 및 전자거래 기본법」 제2조제1호에 따른 전자문서를 말한다.",
+    "condition": "electronic_docs",
+    "outcome": "effect 전자문서는 전자무역에 사용될 때 전자무역문서"
+   }
+  ],
+  "witness": {
+   "trade": true,
+   "electronic_docs": true
+  },
+  "resolution_note": "대외무역법의 무역과 전자문서법의 전자문서는 바탕 범주만 준다. 제13조의 표준 고시와 시행령 제12조는 전자무역기반시설에서 쓰이는 전자무역문서를 전제로 표준화 대상을 정할 뿐 전자무역문서의 범위를 따로 정하지 않는다. 제4호를 ‘무역에 사용되는 전자문서’로 읽으면 순환은 풀린다.",
+  "confidence": "high",
+  "note": "제1호는 “전자무역문서로 처리되는 거래”를 전자무역으로, 제4호는 “전자무역에 사용되는” 전자문서를 전자무역문서로 정한다. 전자문서로 처리되는 무역 거래 하나를 놓고 ‘전자무역이고 그 문서는 전자무역문서다’와 ‘둘 다 아니다’가 두 정의를 똑같이 만족한다."
+ },
+ {
+  "id": "D6914e53cced7cd9b",
+  "shape": "conflictingDefinition",
+  "case_features": [
+   {
+    "name": "uninhabited_land",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "바다로 둘러싸여 만조 시에 드러나는 자연적으로 형성된 땅으로서 사람이 거주하지 않는 곳인지"
+   },
+   {
+    "name": "within_one_km",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "무인도서의 만조수위선에서 1킬로미터 이내의 바다인지"
+   },
+   {
+    "name": "excluded_sea",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "시행령 제3조가 주변해역에서 빼는 바다(항만구역 등)인지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「무인도서의 보전 및 관리에 관한 법률」 제2조제1호",
+    "quote": "\"무인도서\"란 바다로 둘러싸여 있고 만조 시에 해수면 위로 드러나는 자연적으로 형성된 땅으로서 사람이 거주(정착하여 지속적으로 경제활동을 하는 것을 말한다. 이하 같다)하지 아니하는 곳을 말한다.",
+    "condition": "uninhabited_land",
+    "outcome": "effect 무인도서는 땅"
+   },
+   {
+    "cite": "「무인도서의 보전 및 관리에 관한 법률」 제2조제2호",
+    "quote": "\"주변해역\"이란 무인도서의 만조수위선(滿潮水位線)으로부터 거리가 1킬로미터 이내의 바다 중 「항만법」 제2조제4호에 따른 항만구역 등 대통령령으로 정하는 바다를 제외한 것을 말한다.",
+    "condition": "within_one_km and not excluded_sea",
+    "outcome": "effect 주변해역은 바다"
+   },
+   {
+    "cite": "「무인도서의 보전 및 관리에 관한 법률」 제5조제2항",
+    "quote": "무인도서 및 그 주변해역(이하 \"무인도서\"라 한다)",
+    "condition": "uninhabited_land or (within_one_km and not excluded_sea)",
+    "outcome": "effect 이후의 조문에서 무인도서는 땅과 그 주변해역 전체"
+   },
+   {
+    "cite": "「무인도서의 보전 및 관리에 관한 법률」 제6조제1항",
+    "quote": "무인도서와 그 주변해역의 보전 및 이용ㆍ개발에 관한 무인도서종합관리계획",
+    "condition": "true",
+    "outcome": "must 해양수산부장관이 무인도서와 주변해역을 나란히 대상으로 하는 종합관리계획 수립"
+   }
+  ],
+  "witness": {
+   "uninhabited_land": false,
+   "within_one_km": true,
+   "excluded_sea": false
+  },
+  "resolution_note": "제5조제2항의 약칭을 그 항에만 쓰려는 것으로 읽으면 충돌은 사라지지만, 문언은 ‘이 조에서’처럼 범위를 한정하지 않는다. 제6조제1항이 다시 “무인도서와 그 주변해역”을 나란히 쓰므로 땅의 뜻도 계속 쓰인다. 시행령 제3조는 주변해역에서 항만구역 등의 바다를 빼므로 주변해역과 땅은 실제로 범위가 다르다.",
+  "confidence": "high",
+  "note": "제2조제1호의 무인도서는 땅인데, 제5조제2항은 “무인도서 및 그 주변해역(이하 \"무인도서\"라 한다)”이라고 하여 같은 낱말을 땅과 주변해역 전체의 약칭으로 다시 정한다. 항만구역 등이 아닌 1킬로미터 이내 바다 한 지점은 제2조제1호로는 무인도서가 아니고 제5조제2항으로는 무인도서다."
+ },
+ {
+  "id": "D9fb2b09286622fb1",
+  "shape": "conflictingDefinition",
+  "case_features": [
+   {
+    "name": "foreign_investment_won",
+    "type": "nat",
+    "unit": "원",
+    "meaning": "감면 기준인 외국인투자누계액"
+   },
+   {
+    "name": "ordinary_employee_count",
+    "type": "nat",
+    "unit": "명",
+    "meaning": "졸업생ㆍ우대 근로자가 없는 경우의 일반 상시근로자 수"
+   },
+   {
+    "name": "article153_relief",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "제153조제2항 또는 제8항의 감면기간에 있고 조세특례제한법 제121조의2제1항제1호 또는 제2호에 해당하는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「지방세특례제한법」 제153조제10항",
+    "quote": "제2항 및 제8항이 적용되는 감면기간 동안 감면받는 개인지방소득세의 총합계액이 다음 각 호의 금액을 합한 금액을 초과하는 경우에는 그 합한 금액을 한도(이하 이 조에서 \"감면한도\"라 한다)로 하여 세액을 감면한다.",
+    "condition": "article153_relief",
+    "outcome": "limit 감면한도는 누계액의 1,000분의 50과 고용 금액(1명당 100만원, 누계액의 100분의 40 한도)의 합"
+   },
+   {
+    "cite": "「지방세특례제한법」 제153조제10항제2호",
+    "quote": "「조세특례제한법」 제121조의2제1항제1호 및 제2호의 경우에는 외국인투자누계액의 100분의 40에 상당하는 금액을 한도로 하고",
+    "condition": "article153_relief and ordinary_employee_count * 20000000 > foreign_investment_won",
+    "outcome": "limit 지방 고용 한도는 외국인투자누계액의 100분의 40"
+   },
+   {
+    "cite": "「지방세특례제한법」 제153조제15항",
+    "quote": "제2항 및 제8항이 적용되는 감면기간 동안 감면받는 개인지방소득세의 총합계액이 「조세특례제한법」 제121조의2제14항 각 호의 금액을 합한 금액의 100분의 10을 초과하는 경우에는 그 합한 금액의 100분의 10을 한도(이하 이 조에서 \"감면한도\"라 한다)로 하여 개인지방소득세 세액을 경감하고",
+    "condition": "article153_relief",
+    "outcome": "limit 감면한도는 국세 투자 한도(누계액의 100분의 50)와 고용 한도(1명당 1천만원, 누계액의 100분의 50 한도) 합의 100분의 10"
+   },
+   {
+    "cite": "「조세특례제한법」 제121조의2제14항제2호",
+    "quote": "제1항제1호 및 제2호의 경우에는 외국인투자누계액의 100분의 50에 상당하는 금액을 한도로 하고",
+    "condition": "article153_relief",
+    "outcome": "limit 국세 고용 한도는 외국인투자누계액의 100분의 50"
+   }
+  ],
+  "witness": {
+   "foreign_investment_won": 10000000000,
+   "ordinary_employee_count": 1000,
+   "article153_relief": true
+  },
+  "resolution_note": "R01462와 같은 결함이며 모델과 증명은 KrLaw.Sound.Faults.FR01462를 그대로 쓴다. 시행령 제105조제5항은 제10항의 외국인투자누계액을 조세특례제한법 시행령 제116조의2제22항의 누계액으로 맞추므로 산정 기초의 차이로 설명되지 않는다. 제11항은 제10항 안의 적용 순서만 정하고, 두 감면한도 중 어느 쪽을 앞세우는 문구는 없다.",
+  "confidence": "high",
+  "note": "제10항과 제15항은 같은 감면기간의 같은 총합계액에 대해 각각 “감면한도”를 정한다. 외국인투자누계액 100억원에 일반 상시근로자 1,000명이면 제10항은 5억원+10억원=15억원, 제15항은 (50억원+50억원)의 100분의 10=10억원이다."
+ },
+ {
+  "id": "Dd37cfba253648005",
+  "shape": "circular",
+  "case_features": [
+   {
+    "name": "state_funded",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "국가기관ㆍ지방자치단체가 이 사업을 지원하는지"
+   },
+   {
+    "name": "public_body",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "사업을 하는 기관이 제6호 가목부터 다목까지의 기관인지"
+   },
+   {
+    "name": "supports_arts",
+    "type": "bool",
+    "unit": "bool",
+    "meaning": "예술 활동 또는 예술교육활동 지원을 목적으로 예산 또는 보조금 등을 지원하는지"
+   }
+  ],
+  "rules": [
+   {
+    "cite": "「예술인의 지위와 권리의 보장에 관한 법률」 제2조제4호",
+    "quote": "\"예술지원사업\"이란 국가기관ㆍ지방자치단체(이하 \"국가기관등\"이라 한다) 또는 제6호에 따른 예술지원기관이 예술 활동 또는 예술교육활동 지원을 목적으로 예산 또는 보조금 등을 지원하는 일체의 사업을 말한다.",
+    "condition": "supports_arts",
+    "outcome": "effect 국가기관등 또는 예술지원기관이 지원하는 사업은 예술지원사업"
+   },
+   {
+    "cite": "「예술인의 지위와 권리의 보장에 관한 법률」 제2조제6호",
+    "quote": "\"예술지원기관\"이란 다음 각 목의 어느 하나에 해당하는 기관 중 예술지원사업을 수행하는 기관을 말한다.",
+    "condition": "public_body",
+    "outcome": "effect 가목부터 라목까지의 기관은 예술지원사업을 수행할 때 예술지원기관"
+   }
+  ],
+  "witness": {
+   "state_funded": false,
+   "public_body": true,
+   "supports_arts": true
+  },
+  "resolution_note": "국가기관등이 지원하는 사업은 제4호에서 바로 정해지고, 그 사업을 수행하는 공공기관 등은 제6호로 예술지원기관이 된다. 순환이 남는 것은 국가기관등의 지원 없이 공공기관 등이 자체 예산으로 처음 하는 예술 지원 사업이다. 제6호를 ‘예술 활동 지원을 목적으로 예산 등을 지원하는 사업을 수행하는 기관’이라는 실질 기준으로 읽으면 순환은 풀린다. 시행령 제4조의 평가 지침 원문은 읽지 못했다.",
+  "confidence": "medium",
+  "note": "제4호는 “제6호에 따른 예술지원기관”이 지원하는 사업을 예술지원사업으로, 제6호는 “예술지원사업을 수행하는 기관”을 예술지원기관으로 정한다. 국가기관등의 지원 없는 공공기관의 자체 사업 하나만 있으면 ‘예술지원사업이고 예술지원기관이다’와 ‘둘 다 아니다’가 모두 정의를 만족한다."
+ }
+]
