@@ -1,0 +1,3107 @@
+{
+ "act_id": "001746",
+ "act_name": "자동차손해배상보장법",
+ "reader": "claude-b026",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 자동차의 운행으로 사람이 사망 또는 부상하거나",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 「자동차관리법」의 적용을 받는 자동차와",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 「자동차관리법」 제2조제1호의3에 따른 자율주행자동차를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 사람 또는 물건의 운송 여부와 관계없이 자동차를 그 용법에 따라",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 자동차의 소유자나 자동차를 사용할 권리가 있는 자로서",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 다른 사람을 위하여 자동차를 운전하거나 운전을 보조하는 일에 종사하는 자를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 자동차보유자와 「보험업법」에 따라 허가를 받아 보험업을 영위하는 자",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "란 사업용 자동차의 보유자와 「여객자동차 운수사업법」",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "자동차를 운행하는 자",
+   "quote": "그 손해를 배상할 책임을 진다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "자동차를 운행하는 자",
+   "quote": "다음 각 호의 어느 하나에 해당하면 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "자동차를 운행하는 자",
+   "quote": "제3조에 따른 경우 외에는 「민법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "자동차보유자",
+   "quote": "책임보험등\"이라 한다)에 가입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "자동차보유자",
+   "quote": "따른 공제에 가입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "여객자동차 운송사업자 등",
+   "quote": "따른 공제에 가입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "대통령령으로 정하는 자동차",
+   "quote": "자동차에 대하여는 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "500:5",
+   "art": 500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자동차보유자",
+   "quote": "각 자동차별로 가입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "자동차보유자",
+   "quote": "가입 의무를 면제받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자동차보유자",
+   "quote": "자동차등록증 및 자동차등록번호판을 시ㆍ도지사에게 보관하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "면제받은 자",
+   "quote": "해당 자동차를 도로에서 운행하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "502:3",
+   "art": 502,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "그 운행중지기간 내에서 유예할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:4",
+   "art": 502,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "필요한 사항은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "그 계약이 끝난다는 사실을 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "보험회사등",
+   "quote": "경우에는 통지를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "그 사실을 국토교통부령으로 정하는 기간 내에",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "서류를 제출할 것을 명하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "이하 같다)을 영치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:5",
+   "art": 600,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "경찰서장에게 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:5",
+   "art": 600,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰서장",
+   "quote": "협조를 요청받은 경찰서장은 특별한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:6",
+   "art": 600,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "자동차보유자에게 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:7",
+   "art": 600,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "필요한 사항은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "을 구성하여 운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "정보의 제공을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정보제공 요청을 받은 자",
+   "quote": "특별한 사유가 없으면 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:4",
+   "art": 700,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "운영에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의무보험에 가입되어 있지 아니한 자동차",
+   "quote": "도로에서 운행하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "대통령령으로 정하는 자동차",
+   "quote": "대통령령으로 정하는 자동차는 운행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:0",
+   "art": 900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험가입자등 및 이해관계인",
+   "quote": "서류의 발급을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "피해자",
+   "quote": "보험금등을 자기에게 직접 지급할 것을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "피해자",
+   "quote": "진료한 의료기관에 직접 지급하여 줄 것을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험가입자등",
+   "quote": "금액의 지급을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "피해자",
+   "quote": "으로 지급할 것을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "그 청구받은 가불금을 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "그 초과액의 반환을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "그 지급액의 반환을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:5",
+   "art": 1100,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "보상을 정부에 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "유무와 지급 한도를 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료기관",
+   "quote": "자동차보험진료수가를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관",
+   "quote": "진료기록에 따라 청구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "30일 이내에 그 청구액을 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "14일 이내에 심사결과에 따라",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의료기관",
+   "quote": "진료비를 청구하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의료기관",
+   "quote": "해당 진료비를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:1",
+   "art": 1202,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "\"전문심사기관\"이라 한다)에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:2",
+   "art": 1202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "전문심사기관",
+   "quote": "관한 기준에 적합한지를 심사한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "교통사고환자\"라 한다)가 「의료법」에 따른 의료기관",
+   "targets": []
+  },
+  {
+   "key": "1202:4",
+   "art": 1202,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "방법 및 절차 등은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1203:1",
+   "art": 1203,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "전문심사기관",
+   "quote": "확인ㆍ조정하여 보험회사등과 의료기관에 통보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1203:1",
+   "art": 1203,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등과 의료기관",
+   "quote": "자동차보험진료수가를 상호 정산하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1203:2",
+   "art": 1203,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "전문심사기관",
+   "quote": "청구한 날부터 5년 이내로 한다",
+   "targets": []
+  },
+  {
+   "key": "1203:3",
+   "art": 1203,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "등은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관",
+   "quote": "사항을 기록ㆍ관리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "입원환자",
+   "quote": "의료기관의 허락을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "기록의 열람을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관",
+   "quote": "의료기관은 정당한 사유가 없으면 청구에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1302:1",
+   "art": 1302,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료기관",
+   "quote": "환자에게 퇴원하도록 지시할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "1302:1",
+   "art": 1302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관",
+   "quote": "그 사유와 일자를 지체없이 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1302:2",
+   "art": 1302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관",
+   "quote": "지체 없이 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "진료기록의 열람을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "전문심사기관",
+   "quote": "공공단체 등에 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관 및 요청을 받은 기관",
+   "quote": "정당한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "조사기록의 열람을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰청 등 교통사고 조사기관",
+   "quote": "특별한 사정이 없으면 열람하게 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "보유기관의 장에게 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보유기관의 장",
+   "quote": "특별한 사정이 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:6",
+   "art": 1400,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "보험회사등에게 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:7",
+   "art": 1400,
+   "para": 7,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "자동차손해배상진흥원",
+   "quote": "개인정보를 타인에게 제공할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1400:8",
+   "art": 1400,
+   "para": 8,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보험회사등 등에 종사한 자",
+   "quote": "누설하거나 직무상 목적 외의 용도로 이용 또는 제3자에게 제공하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1400:9",
+   "art": 1400,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전문심사기관",
+   "quote": "자료제공요청서를 발송하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:10",
+   "art": 1400,
+   "para": 10,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "전문심사기관",
+   "quote": "대하여는 사용료와 수수료를 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1402:0",
+   "art": 1402,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "자동차보유자",
+   "quote": "제10조부터 제13조까지, 제13조의2 및 제14조를 준용한다",
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1302,
+     0
+    ],
+    [
+     1400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국토교통부장관",
+   "quote": "한다)을 정하여 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차보험진료수가기준",
+   "quote": "② 자동차보험진료수가기준에는",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국토교통부장관",
+   "quote": "자동차보험진료수가분쟁심의회의 심의를 거쳐 결정한다",
+   "targets": []
+  },
+  {
+   "key": "1502:1",
+   "art": 1502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등과 자동차정비업자",
+   "quote": "\"협의회\"라 한다)를 구성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:2",
+   "art": 1502,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "협의회",
+   "quote": "위원장 1명을 포함한 다음 각 호의 위원으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "1502:3",
+   "art": 1502,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "협의회",
+   "quote": "위원 과반수의 동의로 선출한다",
+   "targets": []
+  },
+  {
+   "key": "1502:4",
+   "art": 1502,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "협의회",
+   "quote": "위원의 임기는 3년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:5",
+   "art": 1502,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "협의회",
+   "quote": "매년 1회 이상 회의를 개최하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:6",
+   "art": 1502,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "협의회",
+   "quote": "협의회는 매년 9월 30일까지",
+   "targets": []
+  },
+  {
+   "key": "1502:7",
+   "art": 1502,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "협의회 위원장",
+   "quote": "심의촉진안을 표결에 부칠 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:8",
+   "art": 1502,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "협의회",
+   "quote": "산업체에 연구용역을 의뢰할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:9",
+   "art": 1502,
+   "para": 9,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등과 자동차정비업자",
+   "quote": "데 참고자료로 사용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:10",
+   "art": 1502,
+   "para": 10,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등과 의료기관",
+   "quote": "\"심의회\"라 한다)를 구성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의회",
+   "quote": "위원장을 포함한 18명의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "위원은 국토교통부장관이 위촉하되",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "위촉된 위원",
+   "quote": "심의회 업무의 공정성을 해칠 수 있는 직을 겸하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의회",
+   "quote": "위원장은 위원 중에서 호선한다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의회",
+   "quote": "위원의 임기는 2년으로 하되, 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:6",
+   "art": 1700,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "세부사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등과 의료기관",
+   "quote": "운영비용은 보험회사등과 의료기관이 부담한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등과 의료기관",
+   "quote": "30일 이내에 심의회에 그 심사를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "보험회사등 및 의료기관",
+   "quote": "조정결과에 합의한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1900:6",
+   "art": 1900,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "대상 및 절차 등은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "심의회",
+   "quote": "자동차보험진료수가기준에 따라 이를 심사ㆍ결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "심의회",
+   "quote": "당사자에게 합의를 권고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "심의회",
+   "quote": "국토교통부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "심의회",
+   "quote": "지체 없이 그 결과를 당사자에게 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "당사자",
+   "quote": "내용의 합의가 성립된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "당사자",
+   "quote": "7일 이내에 심의회의 결정 내용에 따라 상호 정산하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "심의회",
+   "quote": "서류를 제출하게 하거나 의견을 진술 또는 보고하게 하거나",
+   "targets": []
+  },
+  {
+   "key": "2202:0",
+   "art": 2202,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "심의회",
+   "quote": "필요한 자료 및 의견서를 제출하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2202:0",
+   "art": 2202,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전문심사기관",
+   "quote": "특별한 사유가 없으면 이에 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:0",
+   "art": 2300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의회",
+   "quote": "관계 기관에 이를 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2302:1",
+   "art": 2302,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "자료를 제출받아 이를 점검할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2302:2",
+   "art": 2302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "심의회",
+   "quote": "특별한 사유가 없으면 그 요구를 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "2303:1",
+   "art": 2303,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "자동차손해배상보장위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2303:2",
+   "art": 2303,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차손해배상보장위원회",
+   "quote": "다음 각 호의 사항을 심의ㆍ의결 또는 조정한다",
+   "targets": []
+  },
+  {
+   "key": "2304:1",
+   "art": 2304,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "자동차손해배상보장위원회",
+   "quote": "50명 이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "2304:2",
+   "art": 2304,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "자동차손해배상보장위원회",
+   "quote": "호의 분과위원회를 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2304:3",
+   "art": 2304,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공제분쟁조정분과위원회",
+   "quote": "이를 지체 없이 제시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2304:3",
+   "art": 2304,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "당사자",
+   "quote": "내용의 합의가 성립된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2304:4",
+   "art": 2304,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "일부를 제39조의3에 따른 자동차손해배상진흥원에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2304:5",
+   "art": 2304,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "보험회사등",
+   "quote": "계약의 체결을 거부할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보험회사",
+   "quote": "공제의 계약을 체결할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사",
+   "quote": "공동계약체결의 절차 및 보험료에 대한 안내를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보험가입자와 보험회사등",
+   "quote": "해제하거나 해지하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "양수인",
+   "quote": "양도인의 권리의무를 승계한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "양도인",
+   "quote": "같다)의 반환을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "양수인",
+   "quote": "보험료의 지급의무를 지지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "2700:0",
+   "art": 2700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "사업과 구분하여 경리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "금융위원회",
+   "quote": "국토교통부장관과 미리 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "법률상 손해배상책임이 있는 자에게 구상(求償)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "대통령령",
+   "quote": "다음 각 호의 사항을 규정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2902:0",
+   "art": 2902,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험회사등",
+   "quote": "법률상 손해배상책임이 있는 자에게 그 금액을 구상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "책임보험의 보험금 한도에서 그가 입은 피해를 보상한다",
+   "targets": []
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "직권으로 조사하여 책임보험의 보험금 한도에서 그가 입은 피해를 보상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "재활할 수 있도록 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:3",
+   "art": 3000,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "정보의 제공을 요청하고 수집ㆍ이용할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "3000:3",
+   "art": 3000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청받은 기관",
+   "quote": "특별한 사유가 없으면 관련 정보를 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3000:4",
+   "art": 3000,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "청구에 따라 보상을 실시한다",
+   "targets": []
+  },
+  {
+   "key": "3000:5",
+   "art": 3000,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3000:6",
+   "art": 3000,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "업무는 국토교통부장관이 행한다",
+   "targets": []
+  },
+  {
+   "key": "3002:1",
+   "art": 3002,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "다음 각 호의 사업을 수행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3002:2",
+   "art": 3002,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "\"재활시설\"이라 한다)을 설치하여",
+   "targets": []
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "재활시설",
+   "quote": "시설물 등은 국가에 귀속된다",
+   "targets": []
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국토교통부장관",
+   "quote": "자동차사고 후유장애인단체의 의견을 들어야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "관리ㆍ운영을 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "지정을 받으려는 자",
+   "quote": "국토교통부장관에게 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "재활시설운영자",
+   "quote": "별도의 회계를 설치하고 다른 사업과 구분하여 경리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:4",
+   "art": 3200,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "국토교통부장관",
+   "quote": "해당하면 그 지정을 취소할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국토교통부장관",
+   "quote": "해당하면 그 지정을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "업무를 계속하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정이 취소된 자",
+   "quote": "범위에서 재활시설운영자로 본다",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지정이 취소된 자",
+   "quote": "재활시설운영자로 다시 지정받을 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "정부",
+   "quote": "제10조부터 제13조까지, 제13조의2 및 제14조를 준용한다",
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1302,
+     0
+    ],
+    [
+     1400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "정부",
+   "quote": "제19조 및 제20조를 준용한다",
+   "targets": [
+    [
+     1900,
+     0
+    ],
+    [
+     2000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "정부",
+   "quote": "따른 보상 책임을 지지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "정부",
+   "quote": "따른 보상 책임을 지지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3600:3",
+   "art": 3600,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "정부",
+   "quote": "지원을 하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "자동차보유자",
+   "quote": "분담금을 국토교통부장관에게 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "국토교통부장관",
+   "quote": "100분의 5를 초과하지 아니하는 범위에서",
+   "targets": []
+  },
+  {
+   "key": "3700:3",
+   "art": 3700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "보험회사등",
+   "quote": "때에 징수하여 정부에 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:4",
+   "art": 3700,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "분담금을 추가로 징수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:5",
+   "art": 3700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국토교통부장관",
+   "quote": "분담금을 낼 것을 독촉하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "국세 체납처분의 예에 따라 징수한다",
+   "targets": []
+  },
+  {
+   "key": "3900:1",
+   "art": 3900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "대위행사(代位行使)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3900:2",
+   "art": 3900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "반환청구권을 대위행사할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "대위행사를 중지할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "등의 채권을 결손처분할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3903:1",
+   "art": 3903,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "자동차손해배상진흥원을 설립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3903:2",
+   "art": 3903,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "자동차손해배상진흥원",
+   "quote": "자동차손해배상진흥원은 법인으로 한다",
+   "targets": []
+  },
+  {
+   "key": "3903:3",
+   "art": 3903,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "자동차손해배상진흥원",
+   "quote": "설립등기를 함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "3903:4",
+   "art": 3903,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차손해배상진흥원",
+   "quote": "정관에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "3903:5",
+   "art": 3903,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "국토교통부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3904:1",
+   "art": 3904,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차손해배상진흥원",
+   "quote": "다음 각 호의 업무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "3904:2",
+   "art": 3904,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차손해배상진흥원",
+   "quote": "검사를 받는 기관은 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "3905:1",
+   "art": 3905,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "자동차손해배상진흥원",
+   "quote": "원장 1명, 이사장 1명을 포함한 12명 이내의 이사, 감사 1명을 둔다",
+   "targets": []
+  },
+  {
+   "key": "3905:2",
+   "art": 3905,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "받아 국토교통부장관이 임명한다",
+   "targets": []
+  },
+  {
+   "key": "3905:3",
+   "art": 3905,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "감사",
+   "quote": "자동차손해배상진흥원의 업무와 회계를 감사하며",
+   "targets": []
+  },
+  {
+   "key": "3905:4",
+   "art": 3905,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임원",
+   "quote": "원장 외의 임원은 비상근으로 한다",
+   "targets": []
+  },
+  {
+   "key": "3905:5",
+   "art": 3905,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "위하여 이사회를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3905:6",
+   "art": 3905,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "그 수는 13명 이내로 한다",
+   "targets": []
+  },
+  {
+   "key": "3905:7",
+   "art": 3905,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "필요한 사항은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3906:0",
+   "art": 3906,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "자동차손해배상진흥원이 아닌 자",
+   "quote": "자동차손해배상진흥원 또는 이와 유사한 명칭을 사용할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3907:1",
+   "art": 3907,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "따른 소요 비용을 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3907:2",
+   "art": 3907,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "필요한 운영비용을 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3907:3",
+   "art": 3907,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자동차손해배상진흥원",
+   "quote": "다음 각 호의 재원으로 그 경비를 충당한다",
+   "targets": []
+  },
+  {
+   "key": "3907:4",
+   "art": 3907,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3908:1",
+   "art": 3908,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "원장",
+   "quote": "자료의 제출요구, 검사 및 질문 등을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3908:2",
+   "art": 3908,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "검사 또는 질문을 하는 자",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 내보여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3908:3",
+   "art": 3908,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "원장",
+   "quote": "검사결과를 국토교통부장관에게 지체 없이 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3910:1",
+   "art": 3910,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "국토교통부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3910:2",
+   "art": 3910,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "회계연도는 정부의 회계연도에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3910:3",
+   "art": 3910,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자동차손해배상진흥원",
+   "quote": "국토교통부장관에게 예산서를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3910:4",
+   "art": 3910,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "원장",
+   "quote": "결산서를 국토교통부장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3911:0",
+   "art": 3911,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "\"기금\"이라 한다)을 설치한다",
+   "targets": []
+  },
+  {
+   "key": "3912:1",
+   "art": 3912,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 재원으로 조성한다",
+   "targets": []
+  },
+  {
+   "key": "3912:2",
+   "art": 3912,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 어느 하나에 해당하는 용도에 사용한다",
+   "targets": []
+  },
+  {
+   "key": "3913:1",
+   "art": 3913,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국토교통부장관",
+   "quote": "기금은 국토교통부장관이 관리ㆍ운용한다",
+   "targets": []
+  },
+  {
+   "key": "3913:2",
+   "art": 3913,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "일부를 제39조의3에 따라 설립된 자동차손해배상진흥원",
+   "targets": []
+  },
+  {
+   "key": "3913:3",
+   "art": 3913,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3914:1",
+   "art": 3914,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "한다)를 구성ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3914:2",
+   "art": 3914,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "사고조사위원회를 해산할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3914:3",
+   "art": 3914,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3915:1",
+   "art": 3915,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "사고조사위원회",
+   "quote": "다음 각 호의 업무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "3915:2",
+   "art": 3915,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "사고조사위원회",
+   "quote": "정보를 수집ㆍ이용 및 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3915:3",
+   "art": 3915,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "사고조사위원회",
+   "quote": "관계 서류를 제출하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3915:3",
+   "art": 3915,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 서류의 제출을 요청받은 자",
+   "quote": "정당한 사유가 없으면 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "3915:4",
+   "art": 3915,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사고조사위원회",
+   "quote": "「개인정보 보호법」 및 「위치정보의 보호 및 이용 등에 관한 법률」에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "3915:5",
+   "art": 3915,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "사고조사위원회 업무 종사자",
+   "quote": "그 직무상 알게 된 비밀을 누설해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "3915:6",
+   "art": 3915,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사고조사위원회",
+   "quote": "사고가 발생한 날부터 3년간 보관한다",
+   "targets": []
+  },
+  {
+   "key": "3916:0",
+   "art": 3916,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "사고조사위원회",
+   "quote": "필요한 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3916:0",
+   "art": 3916,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계기관의 장",
+   "quote": "정당한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "3917:1",
+   "art": 3917,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자율주행자동차의 제작자등",
+   "quote": "자율주행정보 기록장치를 부착하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3917:2",
+   "art": 3917,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험회사등",
+   "quote": "사고 사실을 지체 없이 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "3917:3",
+   "art": 3917,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자율주행자동차의 보유자",
+   "quote": "대통령령으로 정하는 기간 동안 보관하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3917:3",
+   "art": 3917,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "자율주행자동차의 보유자",
+   "quote": "내용을 훼손해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "3917:4",
+   "art": 3917,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "피해자 등",
+   "quote": "열람 및 제공을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3917:5",
+   "art": 3917,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청구인",
+   "quote": "비용은 청구인이 부담하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "청구권자",
+   "quote": "청구권은 압류하거나 양도할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4000:2",
+   "art": 4000,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지원금 수령자",
+   "quote": "지원금은 압류하거나 양도할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "청구권자",
+   "quote": "3년간 행사하지 아니하면 시효로 소멸한다",
+   "targets": []
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할 관청",
+   "quote": "의무보험에 가입된 경우에만 등록ㆍ허가ㆍ검사ㆍ해제를 하거나 신고를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "자동차",
+   "quote": "의무보험에 가입된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4200:3",
+   "art": 4200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국토교통부령",
+   "quote": "필요한 사항은 국토교통부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "필요하다고 인정하면 소속 공무원에게",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "필요한 자료의 제출을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "중앙행정기관, 지방자치단체, 금융감독원 등",
+   "quote": "정당한 사유가 없으면 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "검사 또는 질문을 하는 공무원",
+   "quote": "그 권한을 표시하는 증표를 지니고",
+   "targets": []
+  },
+  {
+   "key": "4300:4",
+   "art": 4300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "자에게 시정하도록 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4303:1",
+   "art": 4303,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "보험료 할인을 확대하도록 보험회사등에 권고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4303:2",
+   "art": 4303,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "종류에 대해서는 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4400:0",
+   "art": 4400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "권한의 일부를 대통령령으로 정하는 바에 따라",
+   "targets": []
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "다음 각 호의 업무를 보험회사등, 보험 관련 단체 또는 자동차손해배상진흥원에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국토교통부장관",
+   "quote": "금융위원회와 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "자동차손해배상진흥원에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "보험요율산출기관에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "설립된 특수법인에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:5",
+   "art": 4500,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "관련 단체에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:6",
+   "art": 4500,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "따른 공공기관에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:7",
+   "art": 4500,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국토교통부장관",
+   "quote": "범위에서 보조금을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:8",
+   "art": 4500,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "권한을 위탁받은 자",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4502:1",
+   "art": 4502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보험요율산출기관",
+   "quote": "관리되는 정보를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4502:2",
+   "art": 4502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보험요율산출기관",
+   "quote": "기록한 자료를 3년간 보관하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4503:0",
+   "art": 4503,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보험요율산출기관과 정보를 제공받은 자",
+   "quote": "부당한 목적을 위하여 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4504:0",
+   "art": 4504,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위원 및 임직원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4600:1",
+   "art": 4600,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "종사자",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1400,
+     8
+    ]
+   ]
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "보험회사등",
+   "quote": "제27조를 위반하여 의무보험 사업을 구분 경리하지 아니한",
+   "targets": [
+    [
+     2700,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "재활시설운영자",
+   "quote": "제32조제3항을 위반하여 다른 사업과 구분하여 경리하지 아니한",
+   "targets": [
+    [
+     3200,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "비밀누설자",
+   "quote": "제39조의15제5항을 위반하여 직무상 알게 된 비밀을 누설한 자",
+   "targets": [
+    [
+     3915,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "정보 이용자",
+   "quote": "제45조의3을 위반하여 정보를 누설하거나",
+   "targets": [
+    [
+     4503,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4600:3",
+   "art": 4600,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자동차보유자",
+   "quote": "가입 의무 면제기간 중에 자동차를 운행한 자동차보유자",
+   "targets": [
+    [
+     502,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4600:3",
+   "art": 4600,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자동차보유자",
+   "quote": "제8조 본문을 위반하여 의무보험에 가입되어 있지 아니한",
+   "targets": [
+    [
+     800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4600:4",
+   "art": 4600,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "의료기관",
+   "quote": "제12조제3항을 위반하여 진료기록부의 진료기록과 다르게",
+   "targets": [
+    [
+     1200,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4700:0",
+   "art": 4700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     4600,
+     1
+    ],
+    [
+     4600,
+     2
+    ],
+    [
+     4600,
+     3
+    ],
+    [
+     4600,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "4700:0",
+   "art": 4700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "법인 또는 개인",
+   "quote": "상당한 주의와 감독을 게을리하지 아니한 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보험회사등",
+   "quote": "제11조제2항을 위반하여 피해자가 청구한 가불금의 지급을 거부한",
+   "targets": [
+    [
+     1100,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "의료기관의 개설자",
+   "quote": "제12조제5항을 위반하여 자동차보험진료수가를",
+   "targets": [
+    [
+     1200,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보험회사등",
+   "quote": "제24조제1항을 위반하여 제5조제1항부터 제3항까지의 규정에 따른",
+   "targets": [
+    [
+     2400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보험회사등",
+   "quote": "제25조를 위반하여 의무보험의 계약을 해제하거나 해지한",
+   "targets": [
+    [
+     2500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "요청 불응자",
+   "quote": "제39조의15제3항을 위반하여 정당한 사유 없이",
+   "targets": [
+    [
+     3915,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "제작자등",
+   "quote": "제39조의17제1항을 위반하여 자율주행정보 기록장치를 부착하지",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보유자",
+   "quote": "제39조의17제3항을 위반하여",
+   "targets": [
+    [
+     3917,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "자동차보유자",
+   "quote": "의무보험에 가입하지 아니한 자",
+   "targets": [
+    [
+     500,
+     1
+    ],
+    [
+     500,
+     2
+    ],
+    [
+     500,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보험회사등",
+   "quote": "제6조제1항 또는 제2항을 위반하여 통지를 하지 아니한",
+   "targets": [
+    [
+     600,
+     1
+    ],
+    [
+     600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "의료기관의 개설자",
+   "quote": "제13조제1항을 위반하여 입원환자의 외출이나 외박에 관한",
+   "targets": [
+    [
+     1300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "의료기관",
+   "quote": "제13조제3항을 위반하여 기록의 열람 청구에 따르지 아니한",
+   "targets": [
+    [
+     1300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "검사 거부자",
+   "quote": "제43조제1항에 따른 검사ㆍ보고요구ㆍ질문에 정당한 사유 없이",
+   "targets": [
+    [
+     4300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "시정명령 불이행자",
+   "quote": "제43조제4항에 따른 시정명령을 이행하지 아니한",
+   "targets": [
+    [
+     4300,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "4800:4",
+   "art": 4800,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "유사명칭 사용자",
+   "quote": "제39조의6을 위반하여 자동차손해배상진흥원 또는",
+   "targets": [
+    [
+     3906,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4800:5",
+   "art": 4800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "과태료는 대통령령으로 정하는 바에 따라",
+   "targets": [
+    [
+     4800,
+     2
+    ],
+    [
+     4800,
+     3
+    ],
+    [
+     4800,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 장",
+   "quote": "범칙행위\"란 제46조제3항의 죄에 해당하는",
+   "targets": []
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 장",
+   "quote": "범칙자\"란 범칙행위를 한 자로서",
+   "targets": []
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 장",
+   "quote": "범칙금\"이란 범칙자가 제51조에 따른",
+   "targets": []
+  },
+  {
+   "key": "5000:4",
+   "art": 5000,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국토교통부장관",
+   "quote": "정보를 시ㆍ도지사, 시장ㆍ군수ㆍ구청장 또는 경찰청장에게 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장 또는 경찰서장",
+   "quote": "범칙금을 낼 것을 통고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "시장ㆍ군수ㆍ구청장 또는 경찰서장",
+   "quote": "해당하는 자에게는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "대통령령",
+   "quote": "제46조제3항에 따른 벌금액의 범위에서 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5200:1",
+   "art": 5200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "범칙금 납부통고서를 받은 자",
+   "quote": "납부통고서를 받은 날부터 10일 이내에",
+   "targets": []
+  },
+  {
+   "key": "5200:1",
+   "art": 5200,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "범칙금 납부통고서를 받은 자",
+   "quote": "날부터 5일 이내에 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "5200:2",
+   "art": 5200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "불복하는 자",
+   "quote": "경찰서장에게 이의를 제기할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5300:1",
+   "art": 5300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "범칙금을 낸 자",
+   "quote": "대하여 다시 벌 받지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "5300:2",
+   "art": 5300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별사법경찰관리 또는 사법경찰관",
+   "quote": "지청에 사건을 송치하여야 한다",
+   "targets": []
+  }
+ ],
+ "observations": [
+  {
+   "key": "3000:2",
+   "family": "wording",
+   "quote": "重症 後遺障?人",
+   "note": "법령 원문에 이미지 태그와 깨진 글자(障?人)가 남아 있어 용어 표기가 훼손되었다. 중증 후유장애인으로 읽어야 한다."
+  }
+ ]
+}

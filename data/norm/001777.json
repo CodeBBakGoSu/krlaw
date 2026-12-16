@@ -1,0 +1,4321 @@
+{
+ "act_id": "001777",
+ "act_name": "노인복지법",
+ "reader": "claude-b002",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "노인의 보건복지증진에 기여함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "102:0",
+   "art": 102,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 정의는 다음과 같다",
+   "targets": [],
+   "note": "|제1호~제5호 및 가목~타목 읽음"
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "노인",
+   "quote": "건전하고 안정된 생활을 보장받는다",
+   "targets": []
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "노인",
+   "quote": "사회적 활동에 참여할 기회를 보장 받는다",
+   "targets": []
+  },
+  {
+   "key": "200:3",
+   "art": 200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "노인",
+   "quote": "사회의 발전에 기여하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 국민",
+   "quote": "유지ㆍ발전되도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "시책을 강구하여 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "기본이념이 구현되도록 노력하여야 한다",
+   "targets": [
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     200,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "노인의 일상생활 관련 사업 경영자",
+   "quote": "노인의 보건복지가 증진되도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "402:1",
+   "art": 402,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 시책을 수립ㆍ시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "402:2",
+   "art": 402,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "403:1",
+   "art": 403,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "조성하도록 노력하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "403:2",
+   "art": 403,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "고령친화도시로 지정하고 이를 지원할 수 있다",
+   "targets": [
+    [
+     403,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "403:3",
+   "art": 403,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     403,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "실태조사를 3년마다 실시하고 그 결과를 공표하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "필요한 자료의 제출 또는 의견의 진술을 요청할 수 있다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 기관ㆍ법인ㆍ단체ㆍ시설의 장",
+   "quote": "정당한 사유가 없으면 그 요청에 따라야 한다",
+   "targets": [
+    [
+     500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "그 결과를 노인 관련 정책의 수립ㆍ시행에 반영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "국가",
+   "quote": "매년 10월 2일을 노인의 날로",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "국가",
+   "quote": "매년 5월 8일을 어버이날로 한다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "국가",
+   "quote": "매년 6월 15일을 노인학대예방의 날로 지정하고",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "행사와 홍보를 실시하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "602:1",
+   "art": 602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "홍보영상을 제작하여 「방송법」 제2조제23호",
+   "targets": []
+  },
+  {
+   "key": "602:2",
+   "art": 602,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "송출하도록 요청할 수 있다. <개정 2020",
+   "targets": [
+    [
+     602,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "602:3",
+   "art": 602,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "전광판으로 송출하도록 요청할 수 있다",
+   "targets": [
+    [
+     602,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "602:4",
+   "art": 602,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "방송사업자와 전광판방송사업자",
+   "quote": "독자적인 홍보영상을 제작하여 송출할 수 있다",
+   "targets": [
+    [
+     602,
+     2
+    ],
+    [
+     602,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "602:4",
+   "art": 602,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "방송사업자와 전광판방송사업자",
+   "quote": "필요한 협조 및 지원을 요청할 수 있다",
+   "targets": [
+    [
+     602,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "603:1",
+   "art": 603,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지시설 설치ㆍ운영자와 종사자",
+   "quote": "인권에 관한 교육(이하 이 조에서 \"인권교육",
+   "targets": [
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "603:2",
+   "art": 603,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인복지시설 설치ㆍ운영자",
+   "quote": "인권교육을 실시할 수 있다.",
+   "targets": [
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "603:3",
+   "art": 603,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "인권교육기관을 지정할 수 있다",
+   "targets": [
+    [
+     603,
+     1
+    ],
+    [
+     603,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "603:3",
+   "art": 603,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "예산의 범위에서 인권교육에 소요되는 비용을 지원할 수 있으며",
+   "targets": [
+    [
+     603,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "603:3",
+   "art": 603,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "인권교육기관",
+   "quote": "비용을 교육대상자로부터 징수할 수 있다",
+   "targets": [
+    [
+     603,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "603:4",
+   "art": 603,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "그 지정을 취소하거나 6개월 이내의 기간을 정하여 업무를 정지할 수 있다",
+   "targets": [
+    [
+     603,
+     3
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "603:4",
+   "art": 603,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "그 지정을 취소하여야 한다. 1. 거짓이나 ",
+   "targets": [
+    [
+     603,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "603:5",
+   "art": 603,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "특별자치도와 시ㆍ군ㆍ구",
+   "quote": "노인복지상담원을 둔다. <개정 2007.8.",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "공급을 조장하여야 하며, 그 주거용시설의 공",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "적절한 지원을 할 수 있다.",
+   "targets": [
+    [
+     800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "802:0",
+   "art": 802,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "사법경찰관",
+   "quote": "사건을 검사에게 송치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "일할 기회를 우선적으로 제공하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "필요한 지원을 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "지역봉사지도원으로 위촉할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역봉사지도원",
+   "quote": "지역봉사지도원의 업무는 다음 각호와 같다",
+   "targets": [
+    [
+     2400,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가, 지방자치단체, 그 밖의 공공단체",
+   "quote": "우선적으로 반영하여야 한다. <개정 2018",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가, 지방자치단체, 그 밖의 공공단체",
+   "quote": "우선적으로 고려할 수 있다. <신설 2018",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     2500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": " 이용요금을 할인하여 이용하게 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "할인하여 주도록 권유할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "적절한 지원을 할 수 있다.",
+   "targets": [
+    [
+     2600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2602:1",
+   "art": 2602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "재화ㆍ용역 등의 제공자",
+   "quote": "정당한 편의를 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2602:2",
+   "art": 2602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정보통신망을 통하여 정보나 서비스를 제공하는 자",
+   "quote": "정당한 편의를 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2602:3",
+   "art": 2602,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     2602,
+     1
+    ],
+    [
+     2602,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "건강진단과 보건교육을 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "성별 다빈도질환 등을 반영하여야 한다",
+   "targets": [
+    [
+     2700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "필요한 지도를 하여야 한다.",
+   "targets": [
+    [
+     2700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2702:1",
+   "art": 2702,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "보호조치를 취하여야 한다. <개정 2017.",
+   "targets": []
+  },
+  {
+   "key": "2702:2",
+   "art": 2702,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "위탁할 수 있으며, 예산의 범위에서 그 사업",
+   "targets": [
+    [
+     2702,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2702:3",
+   "art": 2702,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "보건복지부장관",
+   "quote": "보건복지부장관이 정한다. <개정 2017.1",
+   "targets": [
+    [
+     2702,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2703:1",
+   "art": 2703,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "독거노인종합지원센터를 설치ㆍ운영할 수 있다",
+   "targets": [],
+   "note": "|제1호~제8호 읽음"
+  },
+  {
+   "key": "2703:2",
+   "art": 2703,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "을 갖춘 법인 또는 단체에 위탁할 수 있다.",
+   "targets": [
+    [
+     2703,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2703:3",
+   "art": 2703,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": [
+    [
+     2703,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2704:1",
+   "art": 2704,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2704:2",
+   "art": 2704,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     2704,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사, 시장ㆍ군수ㆍ구청장",
+   "quote": "다음 각 호의 조치를 하여야 한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "복지실시기관",
+   "quote": "제1항 각호의 조치를 할 수 있다",
+   "targets": [
+    [
+     2800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2800:3",
+   "art": 2800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "복지실시기관",
+   "quote": "그 장례를 행하거나 해당 시설의 장으로 하여금 그 장례를 행하게 할 수 있다",
+   "targets": [
+    [
+     2800,
+     1
+    ],
+    [
+     2800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2800:3",
+   "art": 2800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "복지실시기관 또는 노인복지시설의 장",
+   "quote": "장례에 필요한 비용에 충당할 수 있으며",
+   "targets": [
+    [
+     2800,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2800:4",
+   "art": 2800,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "세부절차는 보건복지부령으로 정한다",
+   "targets": [
+    [
+     2800,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "재활요양사업을 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:0",
+   "art": 3100,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "노인복지시설의 종류는 다음 각호와 같다",
+   "targets": [],
+   "note": "|제1호~제7호 읽음"
+  },
+  {
+   "key": "3102:0",
+   "art": 3102,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "노인복지시설 설치신고자",
+   "quote": "사회복지시설 설치신고를 한 것으로 본다",
+   "targets": [
+    [
+     3300,
+     2
+    ],
+    [
+     3500,
+     2
+    ],
+    [
+     3700,
+     2
+    ],
+    [
+     3900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "노인주거복지시설은 다음 각 호의 시설로 한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "노인복지주택",
+   "quote": "「주택법」 및 「공동주택관리법」의 관련규정을 준용한다",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "노인주거복지시설을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인주거복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장\"이라 한다)에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2018.3",
+   "targets": [
+    [
+     3300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3300:4",
+   "art": 3300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3302:1",
+   "art": 3302,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "노인복지주택",
+   "quote": "60세 이상의 노인(이하 \"입소자격자\"라 한다)으로 한다",
+   "targets": [],
+   "note": "|입소 자격 선언(제1호~제3호 읽음)"
+  },
+  {
+   "key": "3302:1",
+   "art": 3302,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "입소자격자의 동반자",
+   "quote": "입소자격자와 함께 입소할 수 있다",
+   "targets": [
+    [
+     3302,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3302:2",
+   "art": 3302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지주택 설치자",
+   "quote": "입소자격자에게 임대하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3302:3",
+   "art": 3302,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "노인복지주택 임차자",
+   "quote": "입소자격자가 아닌 자에게 다시 임대할 수 없다",
+   "targets": [
+    [
+     3302,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3302:5",
+   "art": 3302,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "일정규모 이하로 제한할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3302:6",
+   "art": 3302,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인복지주택 설치자",
+   "quote": "위탁하여 운영할 수 있다. <개정 2019.",
+   "targets": [
+    [
+     3300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3302:7",
+   "art": 3302,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "입소자격자의 배우자 및 자녀ㆍ손자녀",
+   "quote": "보건복지부령으로 정하는 기간 내에 퇴소하여야 한다",
+   "targets": [
+    [
+     3302,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3302:7",
+   "art": 3302,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "입소자격자의 배우자 및 자녀ㆍ손자녀",
+   "quote": "그러하지 아니하다. <신설 2017.10.2",
+   "targets": [
+    [
+     3302,
+     7
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3302:8",
+   "art": 3302,
+   "para": 8,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "조사할 수 있다. <신설 2017.10.24",
+   "targets": [
+    [
+     3302,
+     1
+    ],
+    [
+     3302,
+     7
+    ]
+   ]
+  },
+  {
+   "key": "3302:9",
+   "art": 3302,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "적절한 조치를 취하여야 한다",
+   "targets": [
+    [
+     3302,
+     8
+    ]
+   ]
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "노인의료복지시설은 다음 각 호의 시설로 한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "노인의료복지시설을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인의료복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2018.3",
+   "targets": [
+    [
+     3500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3500:4",
+   "art": 3500,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "노인여가복지시설은 다음 각 호의 시설로 한다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "노인여가복지시설을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인여가복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:3",
+   "art": 3700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2018.3",
+   "targets": [
+    [
+     3700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3700:4",
+   "art": 3700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "표준 모델 및 프로그램을 개발ㆍ보급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:5",
+   "art": 3700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3702:1",
+   "art": 3702,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "구입비의 전부 또는 일부를 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3702:2",
+   "art": 3702,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "냉난방 비용의 전부 또는 일부를 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3703:1",
+   "art": 3703,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "전기판매사업자 등",
+   "quote": "각각 전기요금ㆍ전기통신요금 및 도시가스요금을 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3703:2",
+   "art": 3703,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "수도사업자",
+   "quote": "경로당에 대하여 수도요금을 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "재가노인복지시설은 다음 각 호의 어느 하나 이상의 서비스를 제공함을 목적으로 하는 시설을 말한다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3900:1",
+   "art": 3900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "재가노인복지시설을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3900:2",
+   "art": 3900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "재가노인복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2018.3",
+   "targets": [
+    [
+     3900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3900:4",
+   "art": 3900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3902:1",
+   "art": 3902,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지시설의 설치ㆍ운영자",
+   "quote": "요양보호사를 두어야 한다. <개정 2008.",
+   "targets": []
+  },
+  {
+   "key": "3902:2",
+   "art": 3902,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요양보호사가 되려는 사람",
+   "quote": "자격시험에 합격하여야 한다. <개정 2010",
+   "targets": []
+  },
+  {
+   "key": "3902:3",
+   "art": 3902,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "요양보호사 자격증을 교부하여야 한다",
+   "targets": [
+    [
+     3902,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3902:3",
+   "art": 3902,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "시ㆍ도지사",
+   "quote": "자격증을 교부해서는 아니 된다",
+   "targets": [
+    [
+     3902,
+     2
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3902:4",
+   "art": 3902,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "수수료를 납부하게 할 수 있다",
+   "targets": [
+    [
+     3902,
+     2
+    ],
+    [
+     3902,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3902:5",
+   "art": 3902,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3902:6",
+   "art": 3902,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "자격증을 교부받은 사람",
+   "quote": "그 자격증을 빌려주어서는 아니 되고",
+   "targets": [
+    [
+     3902,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3902:6",
+   "art": 3902,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "누구든지 그 자격증을 빌려서는 아니 된다",
+   "targets": [
+    [
+     3902,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3902:7",
+   "art": 3902,
+   "para": 7,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "금지된 행위를 알선하여서는 아니 된다",
+   "targets": [
+    [
+     3902,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "3903:1",
+   "art": 3903,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "요양보호사교육기관으로 지정ㆍ운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3903:2",
+   "art": 3903,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사",
+   "quote": "사업의 정지를 명하거나 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     3903,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "3903:2",
+   "art": 3903,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "지정을 취소하여야 한다. <신설 2010.1",
+   "targets": [
+    [
+     3903,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3903:3",
+   "art": 3903,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "청문을 실시하여야 한다. <신설 2010.1",
+   "targets": [
+    [
+     3903,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3903:4",
+   "art": 3903,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3904:1",
+   "art": 3904,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가및 지방자치단체",
+   "quote": "긴급전화를 설치하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "3904:2",
+   "art": 3904,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     3904,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3905:1",
+   "art": 3905,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "중앙노인보호전문기관을 설치ㆍ운영하여야 한다",
+   "targets": [],
+   "note": "|제1호~제9호 읽음"
+  },
+  {
+   "key": "3905:2",
+   "art": 3905,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도",
+   "quote": "지역노인보호전문기관을 특별시ㆍ광역시ㆍ도ㆍ특별자치도",
+   "targets": [],
+   "note": "|제1호~제9호 읽음"
+  },
+  {
+   "key": "3905:3",
+   "art": 3905,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 및 시ㆍ도지사",
+   "quote": "역노인보호전문기관의 운영을 위탁할 수 있다.",
+   "targets": [
+    [
+     3905,
+     1
+    ],
+    [
+     3905,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3905:4",
+   "art": 3905,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3906:1",
+   "art": 3906,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "누구든지",
+   "quote": "노인보호전문기관 또는 수사기관에 신고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3906:2",
+   "art": 3906,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인학대 신고의무자",
+   "quote": "즉시 노인보호전문기관 또는 수사기관에 신고하여야 한다",
+   "targets": [],
+   "note": "|제1호~제16호 읽음"
+  },
+  {
+   "key": "3906:3",
+   "art": 3906,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "그 의사에 반하여 신분이 노출되어서는 아니된다",
+   "targets": [
+    [
+     3906,
+     1
+    ],
+    [
+     3906,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3906:4",
+   "art": 3906,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 중앙행정기관의 장",
+   "quote": "교육 내용을 포함하도록 하여야 하며",
+   "targets": [
+    [
+     3906,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3906:5",
+   "art": 3906,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기관ㆍ시설의 장",
+   "quote": "교육을 실시하고 그 결과를 관계 중앙행정기관의 장에게 제출하여야 한다",
+   "targets": [
+    [
+     3906,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3906:6",
+   "art": 3906,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": [
+    [
+     3906,
+     4
+    ],
+    [
+     3906,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3907:1",
+   "art": 3907,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관의 직원이나 사법경찰관리",
+   "quote": "지체없이 노인학대의 현장에 출동하여야 한다",
+   "targets": [
+    [
+     3906,
+     1
+    ],
+    [
+     3906,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3907:1",
+   "art": 3907,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인보호전문기관의 장이나 수사기관의 장",
+   "quote": "서로 동행하여 줄 것을 요청할 수 있고",
+   "targets": [
+    [
+     3907,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3907:1",
+   "art": 3907,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관의 장이나 수사기관의 장",
+   "quote": "현장에 동행하도록 하여야 한다",
+   "targets": [
+    [
+     3907,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3907:2",
+   "art": 3907,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인보호전문기관의 직원이나 사법경찰관리",
+   "quote": "신고된 현장에 출입하여 관계인에 대하여 조사를 하거나 질문을 할 수 있다",
+   "targets": [
+    [
+     3907,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3907:2",
+   "art": 3907,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "노인보호전문기관의 직원",
+   "quote": "피해노인의 보호를 위한 범위에서만 조사 또는 질문을 할 수 있다",
+   "targets": [
+    [
+     3907,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3907:3",
+   "art": 3907,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인보호전문기관의 직원이나 사법경찰관리",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 보여주어야 한다",
+   "targets": [
+    [
+     3907,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3907:4",
+   "art": 3907,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인보호전문기관의 직원이나 사법경찰관리",
+   "quote": "필요한 조치를 하여야 한다. <신설 2015",
+   "targets": [
+    [
+     3907,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3907:5",
+   "art": 3907,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "현장에 출동한 자",
+   "quote": "노인보호전문기관 또는 의료기관에 인도하여야 한다",
+   "targets": [
+    [
+     3907,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3907:6",
+   "art": 3907,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "현장조사를 거부하거나 업무를 방해하여서는 아니 된다",
+   "targets": [
+    [
+     3907,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3907:7",
+   "art": 3907,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 및 지방자치단체",
+   "quote": "이에 적극 협조하여야 한다. <신설 2015",
+   "targets": [
+    [
+     3905,
+     1
+    ],
+    [
+     3905,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3907:8",
+   "art": 3907,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "신분조회 요청 절차ㆍ범위 등에 관한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     3907,
+     7
+    ]
+   ]
+  },
+  {
+   "key": "3908:1",
+   "art": 3908,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "법정대리인 등",
+   "quote": "보조인이 될 수 있다. 다만, 변호사가 아닌",
+   "targets": []
+  },
+  {
+   "key": "3908:1",
+   "art": 3908,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "변호사가 아닌 보조인",
+   "quote": "법원의 허가를 받아야 한다.",
+   "targets": [
+    [
+     3908,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3908:2",
+   "art": 3908,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "법원",
+   "quote": "뢰관계에 있는 자의 동석을 허가할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "3908:3",
+   "art": 3908,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "검사 또는 수사기관",
+   "quote": "제1항 및 제2항의 절차를 준용한다",
+   "targets": [
+    [
+     3908,
+     1
+    ],
+    [
+     3908,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3909:0",
+   "art": 3909,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니된다",
+   "targets": [],
+   "note": "|제1호~제6호 읽음"
+  },
+  {
+   "key": "3910:1",
+   "art": 3910,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "신고하지 아니하고 보호하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "3910:2",
+   "art": 3910,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보호시설의 장 또는 그 종사자",
+   "quote": "신상카드를 작성하여 지방자치단체의 장과",
+   "targets": [
+    [
+     3910,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3910:3",
+   "art": 3910,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "다음 각 호의 업무를 수행하여야 한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "3910:3",
+   "art": 3910,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "위탁할 수 있다. 1. 실종노인과 관련된 조",
+   "targets": [
+    [
+     3910,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3910:4",
+   "art": 3910,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰청장",
+   "quote": "다음 각 호의 사항을 시행하여야 한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "3911:1",
+   "art": 3911,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "필요한 조사를 하거나 질문을 하게 할 수 있다",
+   "targets": [
+    [
+     3909,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3911:2",
+   "art": 3911,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "경찰청장, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "필요한 보고 또는 자료제출을 명하거나",
+   "targets": [
+    [
+     3910,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3911:3",
+   "art": 3911,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계공무원, 노인복지상담원",
+   "quote": "이를 노인 또는 관계인에게 내보여야 한다",
+   "targets": [
+    [
+     3911,
+     1
+    ],
+    [
+     3911,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3911:4",
+   "art": 3911,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "조사 또는 질문",
+   "quote": "「행정조사기본법」에서 정하는 바에 따른다",
+   "targets": [
+    [
+     3911,
+     1
+    ],
+    [
+     3911,
+     2
+    ]
+   ],
+   "note": "다른 법 적용 지시"
+  },
+  {
+   "key": "3912:0",
+   "art": 3912,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "학대노인 보호 업무 종사자",
+   "quote": "직무상 알게 된 비밀을 누설하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "3913:0",
+   "art": 3913,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제1호~제6호 해당자",
+   "quote": "요양보호사가 될 수 없다. <개정 2015.",
+   "targets": [],
+   "note": "|제1호~제6호 읽음"
+  },
+  {
+   "key": "3913:0",
+   "art": 3913,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "전문의가 적합하다고 인정하는 정신질환자",
+   "quote": "그러하지 아니하다. 2. 마약ㆍ대마 또는 향",
+   "targets": [
+    [
+     3913,
+     0
+    ]
+   ],
+   "note": "제1호 단서"
+  },
+  {
+   "key": "3914:1",
+   "art": 3914,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사",
+   "quote": "그 자격을 취소할 수 있다. 다만, 제1호부",
+   "targets": [
+    [
+     3913,
+     0
+    ],
+    [
+     3902,
+     6
+    ],
+    [
+     3909,
+     0
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "3914:1",
+   "art": 3914,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "자격을 취소하여야 한다. 1. 제39조의13",
+   "targets": [
+    [
+     3913,
+     0
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3914:2",
+   "art": 3914,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "의 자격을 취소하는 경우청문을실시하여야한다.",
+   "targets": [
+    [
+     3914,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3914:3",
+   "art": 3914,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로정한다",
+   "targets": [
+    [
+     3914,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3915:1",
+   "art": 3915,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "사법경찰관리",
+   "quote": "노인보호전문기관에 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3915:2",
+   "art": 3915,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관",
+   "quote": "필요한 조치를 하여야 한다.",
+   "targets": [
+    [
+     3915,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3916:1",
+   "art": 3916,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관의 장",
+   "quote": "필요한 지원을 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3916:2",
+   "art": 3916,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인학대행위자",
+   "quote": "정당한 사유가 없으면 상담ㆍ교육 및 심리적 치료 등을 받아야 한다",
+   "targets": [
+    [
+     3916,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:1",
+   "art": 3917,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법원",
+   "quote": "판결과 동시에 선고(약식명령의 경우에는 고지",
+   "targets": [],
+   "note": "|제1호~제14호 읽음"
+  },
+  {
+   "key": "3917:1",
+   "art": 3917,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "법원",
+   "quote": "그러하지 아니하다. <개정 2016.5.29",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3917:2",
+   "art": 3917,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "법원",
+   "quote": "취업제한기간은 10년을 초과하지 못한다",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:3",
+   "art": 3917,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "법원",
+   "quote": "재범 위험성 등에 관한 의견을 들을 수 있다",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:4",
+   "art": 3917,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할행정기관의 장",
+   "quote": "노인학대관련범죄 경력 조회를 요청하여야 한다",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:4",
+   "art": 3917,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "노인관련기관을 운영하려는 자",
+   "quote": "노인학대관련범죄 경력 조회를 한 것으로 본다",
+   "targets": [
+    [
+     3917,
+     4
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3917:5",
+   "art": 3917,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인관련기관의 장",
+   "quote": "노인학대관련범죄 경력을 확인하여야 하며",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:5",
+   "art": 3917,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "취업자등",
+   "quote": "노인학대관련범죄 경력 조회를 한 것으로 본다",
+   "targets": [
+    [
+     3917,
+     5
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3917:6",
+   "art": 3917,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할행정기관의 장",
+   "quote": "연 1회 이상 점검ㆍ확인하고",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:6",
+   "art": 3917,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 중앙행정기관의 장",
+   "quote": "인터넷 홈페이지 등을 이용하여 공개하여야 한다",
+   "targets": [
+    [
+     3917,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "3917:7",
+   "art": 3917,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할행정기관의 장",
+   "quote": "관련 자료의 제출을 요구할 수 있다",
+   "targets": [
+    [
+     3917,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "3917:8",
+   "art": 3917,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인관련기관의 장",
+   "quote": "즉시 해임하여야 한다. <신설 2018.12",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:9",
+   "art": 3917,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할행정기관의 장",
+   "quote": "폐쇄를 요구하여야 하며, 취업제한명령을 위반",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:9",
+   "art": 3917,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할행정기관의 장",
+   "quote": "그의 해임을 요구하여야 한다",
+   "targets": [
+    [
+     3917,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3917:10",
+   "art": 3917,
+   "para": 10,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "관할행정기관의 장",
+   "quote": "해당 노인관련기관을 폐쇄하거나 그 허가ㆍ인가 등을 취소하거나",
+   "targets": [
+    [
+     3917,
+     9
+    ]
+   ]
+  },
+  {
+   "key": "3917:11",
+   "art": 3917,
+   "para": 11,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 기관의 장",
+   "quote": "노인학대관련범죄 경력 조회 회신서를 발급하여야 한다",
+   "targets": [
+    [
+     3917,
+     4
+    ],
+    [
+     3917,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3917:12",
+   "art": 3917,
+   "para": 12,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     3917,
+     4
+    ],
+    [
+     3917,
+     5
+    ],
+    [
+     3917,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "3918:1",
+   "art": 3918,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "공표할 수 있다. 이 경우 공표 여부를 결정",
+   "targets": [
+    [
+     3909,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3918:1",
+   "art": 3918,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "그 위반행위의 동기, 정도, 횟수 및 결과 등을 고려하여야 한다",
+   "targets": [
+    [
+     3918,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3918:2",
+   "art": 3918,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "법 위반 이력과 명단, 그 밖에 대통령령으로 정하는 사항을 공표할 수 있다",
+   "targets": [
+    [
+     3909,
+     0
+    ],
+    [
+     3914,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3918:2",
+   "art": 3918,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "공표여부를 결정할 때에는 그 위반행위의 동기, 정도, 횟수 및 결과 등을 고려하여야 한다",
+   "targets": [
+    [
+     3918,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3918:3",
+   "art": 3918,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "진술을 할 수 있는 기회를 부여하여야 한다.",
+   "targets": [
+    [
+     3918,
+     1
+    ],
+    [
+     3918,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3918:4",
+   "art": 3918,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3919:1",
+   "art": 3919,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "전용쉼터(이하 \"쉼터\"라 한다)를 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3919:2",
+   "art": 3919,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "쉼터",
+   "quote": "쉼터의 업무는 다음 각 호와 같다",
+   "targets": [
+    [
+     3919,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "3919:3",
+   "art": 3919,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "운영업무를 제39조의5제1항 및 제2항에 따른 노인보호전문기관에 위탁할 수 있다",
+   "targets": [
+    [
+     3919,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3919:3",
+   "art": 3919,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "위탁에 소요되는 비용을 지원할 수 있다",
+   "targets": [
+    [
+     3919,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3919:4",
+   "art": 3919,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "용 지원에 관한 사항은 대통령령으로 정한다.",
+   "targets": [
+    [
+     3919,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3919:5",
+   "art": 3919,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": " 등에 관한 사항은 보건복지부령으로 정한다.",
+   "targets": [
+    [
+     3919,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3920:1",
+   "art": 3920,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관의 장",
+   "quote": "재발 여부를 확인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3920:2",
+   "art": 3920,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "노인보호전문기관의 장",
+   "quote": "필요하다고 인정하는 경우 피해노인 및 보호자를 포함한 피해노인의 가족에게",
+   "targets": [
+    [
+     3920,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3920:3",
+   "art": 3920,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인보호전문기관의 장",
+   "quote": "ㆍ법인ㆍ단체ㆍ시설에 협조를 요청할 수 있다.",
+   "targets": [
+    [
+     3920,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3920:4",
+   "art": 3920,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "피해노인의 보호자ㆍ가족",
+   "quote": "호전문기관의 지원에 성실히 참여하여야 한다.",
+   "targets": [
+    [
+     3920,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3920:5",
+   "art": 3920,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "피해노인의 보호자ㆍ가족",
+   "quote": "거부하거나 방해하여서는 아니 된다",
+   "targets": [
+    [
+     3920,
+     1
+    ],
+    [
+     3920,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3921:1",
+   "art": 3921,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "이행확보 방안을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3921:2",
+   "art": 3921,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "권고기준을 준수하도록 협조를 요청할 수 있다",
+   "targets": [
+    [
+     3921,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3921:2",
+   "art": 3921,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "언론",
+   "quote": "협조요청을 적극 이행하도록 노력하여야 한다",
+   "targets": [
+    [
+     3921,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인주거복지시설 또는 노인의료복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 미리 신고하여야 한다",
+   "targets": [
+    [
+     3300,
+     2
+    ],
+    [
+     3500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4000:3",
+   "art": 4000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인여가복지시설 또는 재가노인복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 미리 신고하여야 한다",
+   "targets": [
+    [
+     3700,
+     2
+    ],
+    [
+     3900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4000:4",
+   "art": 4000,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2018.3",
+   "targets": [
+    [
+     4000,
+     1
+    ],
+    [
+     4000,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4000:5",
+   "art": 4000,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지시설의 장",
+   "quote": "시설 이용자의 권익을 보호하기 위한 조치를 취하여야 한다",
+   "targets": [
+    [
+     4000,
+     1
+    ],
+    [
+     4000,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4000:6",
+   "art": 4000,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "신고를 수리하여야 한다. <신설 2015.1",
+   "targets": [
+    [
+     4000,
+     1
+    ],
+    [
+     4000,
+     3
+    ],
+    [
+     4000,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "노인복지시설 설치ㆍ운영자",
+   "quote": "정당한 이유없이 이를 거부하여서는 아니된다",
+   "targets": [
+    [
+     2800,
+     1
+    ],
+    [
+     2800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "복지실시기관",
+   "quote": "필요한 보고를 하게 하거나 관계공무원으로 하",
+   "targets": [
+    [
+     3100,
+     0
+    ],
+    [
+     3903,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계공무원",
+   "quote": "장부, 그 밖의 관계서류를 검사하게 할 수 있다",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지시설 설치ㆍ운영자",
+   "quote": "복지실시기관에 제출하여야 한다",
+   "targets": [
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4200:3",
+   "art": 4200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "조사ㆍ검사를 행하는 자",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 내보여야 한다",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "1개월의 범위에서 사업의 정지 또는 폐지를 명할 수 있다",
+   "targets": [
+    [
+     3300,
+     4
+    ],
+    [
+     3500,
+     4
+    ],
+    [
+     4100,
+     0
+    ],
+    [
+     4200,
+     1
+    ],
+    [
+     4600,
+     5
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "1개월의 범위에서 사업의 정지 또는 폐지를 명할 수 있다",
+   "targets": [
+    [
+     3700,
+     5
+    ],
+    [
+     3900,
+     4
+    ],
+    [
+     4100,
+     0
+    ],
+    [
+     4200,
+     1
+    ],
+    [
+     4600,
+     7
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "필요한 조치를 하여야 한다. <신설 2015",
+   "targets": [
+    [
+     4300,
+     1
+    ],
+    [
+     4300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4300:4",
+   "art": 4300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "세부적인 기준은 위반의 정도 등을 참작하여 보건복지부령으로 정한다",
+   "targets": [
+    [
+     4300,
+     1
+    ],
+    [
+     4300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:0",
+   "art": 4400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "청문을 실시하여야 한다. <개정 2005.3",
+   "targets": [
+    [
+     4300,
+     1
+    ],
+    [
+     4300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "대통령령이 정하는 바에 따라 국가 또는 지방자치단체가 부담한다",
+   "targets": [
+    [
+     2700,
+     1
+    ],
+    [
+     2800,
+     1
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3500,
+     1
+    ],
+    [
+     3700,
+     1
+    ],
+    [
+     3900,
+     1
+    ]
+   ],
+   "note": "제2호·제3호 읽음"
+  },
+  {
+   "key": "4600:1",
+   "art": 4600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "복지실시기관",
+   "quote": "전부 또는 일부를 수납하거나 청구할 수 있다",
+   "targets": [
+    [
+     2700,
+     1
+    ],
+    [
+     2800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "부양의무가 없는 보호자",
+   "quote": "즉시 그 사실을 부양의무자 및 복지실시기관에 알려야 한다",
+   "targets": [
+    [
+     2800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4600:3",
+   "art": 4600,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보호를 행한 자",
+   "quote": "보호비용의 전부 또는 일부를 청구할 수 있다",
+   "targets": [
+    [
+     4600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4600:4",
+   "art": 4600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": [
+    [
+     4600,
+     1
+    ],
+    [
+     4600,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4600:5",
+   "art": 4600,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인복지시설 설치자",
+   "quote": "시장ㆍ군수ㆍ구청장에게 신고하여야 한다",
+   "targets": [
+    [
+     3200,
+     1
+    ],
+    [
+     3400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4600:5",
+   "art": 4600,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "노인복지시설 설치자",
+   "quote": "그러하지 아니하다. <개정 1999.2.8,",
+   "targets": [
+    [
+     4600,
+     5
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "4600:7",
+   "art": 4600,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인여가복지시설 또는 재가노인복지시설 설치자",
+   "quote": "미리 시장ㆍ군수ㆍ구청장에게 신고하여야 한다",
+   "targets": [
+    [
+     3600,
+     1
+    ],
+    [
+     3800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4600:8",
+   "art": 4600,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "복지실시기관 등",
+   "quote": "납부받을 수 있다. <신설 2019.12.3",
+   "targets": [
+    [
+     4600,
+     1
+    ],
+    [
+     4600,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4700:0",
+   "art": 4700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "설치ㆍ운영에 필요한 비용을 보조할 수 있다.",
+   "targets": [
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노인주거복지시설 또는 노인의료복지시설 설치ㆍ운영자",
+   "quote": "「민법」 제1053조부터 제1059조까지의 규정에 따라 처리한다",
+   "targets": [
+    [
+     3200,
+     1
+    ],
+    [
+     3400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "노인주거복지시설 또는 노인의료복지시설 설치ㆍ운영자",
+   "quote": "재산의 처리를 갈음할 수 있다",
+   "targets": [
+    [
+     4800,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "3개월 이상 공고하여야 한다",
+   "targets": [
+    [
+     4800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "한 채권자들 간에 배당하여 변제하여야 한다.",
+   "targets": [
+    [
+     4800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4800:4",
+   "art": 4800,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "상속재산",
+   "quote": " 때에는 상속재산은 지방자치단체에 귀속된다.",
+   "targets": [
+    [
+     4800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4800:5",
+   "art": 4800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "세부절차는 보건복지부령으로 정한다",
+   "targets": [
+    [
+     4800,
+     1
+    ],
+    [
+     4800,
+     2
+    ],
+    [
+     4800,
+     3
+    ],
+    [
+     4800,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "4900:0",
+   "art": 4900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "노인복지시설",
+   "quote": "조세 기타 공과금을 감면할 수 있다",
+   "targets": [
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노인 또는 그 부양의무자",
+   "quote": "이의를 신청할 수 있다. <개정 2017.1",
+   "targets": []
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "이의신청인",
+   "quote": "90일 이내에 문서로 하여야 한다",
+   "targets": [
+    [
+     5000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이의신청인",
+   "quote": "그 사유가 소멸한 날부터 60일 이내에 이의신청을 할 수 있다",
+   "targets": [
+    [
+     5000,
+     2
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "복지실시기관",
+   "quote": "30일 이내에 이를 심사ㆍ결정하여 청구인에게 통보하여야 한다",
+   "targets": [
+    [
+     5000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:4",
+   "art": 5000,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "심사ㆍ결정에 이의가 있는 자",
+   "quote": "90일 이내에 행정심판을 제기할 수 있다",
+   "targets": [
+    [
+     5000,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5000:5",
+   "art": 5000,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "이를 조정할 수 있다. <개정 2004.1.",
+   "targets": [
+    [
+     4600,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5000:6",
+   "art": 5000,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "자료의 제출을 요구할 수 있다",
+   "targets": [
+    [
+     5000,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "복지실시기관",
+   "quote": "노인복지명예지도원을 둘 수 있다",
+   "targets": [
+    [
+     3200,
+     1
+    ],
+    [
+     3400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5300:1",
+   "art": 5300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 또는 시ㆍ도지사",
+   "quote": "위임할 수 있다. <개정 2008.2.29,",
+   "targets": []
+  },
+  {
+   "key": "5300:2",
+   "art": 5300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "법인 또는 단체에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5400:0",
+   "art": 5400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "무상으로 대부하거나 사용ㆍ수익하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "재가노인복지시설 등",
+   "quote": "단독주택 또는 공동주택에 설치할 수 있다",
+   "targets": [
+    [
+     3200,
+     1
+    ],
+    [
+     3400,
+     1
+    ],
+    [
+     3800,
+     1
+    ],
+    [
+     3919,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5500:2",
+   "art": 5500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "노인복지주택",
+   "quote": "노유자시설로 본다. <신설 1999.2.8,",
+   "targets": [
+    [
+     3200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5502:0",
+   "art": 5502,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "노인 상해 행위자",
+   "quote": "7년 이하의 징역 또는 7천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     3909,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5503:1",
+   "art": 5503,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "노인보호전문기관 직원 업무방해자",
+   "quote": "폭행 또는 협박하거나 위계 또는 위력으로써 그 업무를 방해한 자",
+   "targets": [
+    [
+     3907,
+     2
+    ],
+    [
+     3907,
+     5
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "5503:1",
+   "art": 5503,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "노인 폭행ㆍ성폭행ㆍ방임 등 행위자",
+   "quote": "제39조의9제1호(폭행에 한정한다)부터 제4호까지 또는 같은 조 제6호에 해당하는 행위를 한 자",
+   "targets": [
+    [
+     3909,
+     0
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "5503:3",
+   "art": 5503,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "단체 또는 다중의 위력 등을 보인 자",
+   "quote": "3년 이상의 유기징역에 처한다",
+   "targets": [
+    [
+     5503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5503:3",
+   "art": 5503,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "단체 또는 다중의 위력 등을 보인 자",
+   "quote": "무기 또는 5년 이상의 징역에 처한다",
+   "targets": [
+    [
+     5503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5504:0",
+   "art": 5504,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "노인 금품 목적외 사용자",
+   "quote": "제39조의9제5호에 해당하는 행위를 한 자",
+   "targets": [
+    [
+     3909,
+     0
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "5504:0",
+   "art": 5504,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "실종노인 무신고 보호자",
+   "quote": "정당한 사유 없이 신고하지 아니하고 실종노인을 보호한 자",
+   "targets": [
+    [
+     3910,
+     1
+    ]
+   ],
+   "note": "제1호의2"
+  },
+  {
+   "key": "5504:0",
+   "art": 5504,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "출입 또는 조사 방해자",
+   "quote": "관계 공무원의 출입 또는 조사를 거부하거나 방해한 자",
+   "targets": [
+    [
+     3911,
+     2
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "5504:0",
+   "art": 5504,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "비밀누설자",
+   "quote": "제39조의12를 위반하여 직무상 알게 된 비밀을 누설한 자",
+   "targets": [
+    [
+     3912,
+     0
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "5600:1",
+   "art": 5600,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "입소자격자 아닌 자에게 임대한 자",
+   "quote": "2년 이하의 징역에 처하거나 위법하게 임대한 세대의 수에 1천만원을 곱한 금액 이하의 벌금에 처한다",
+   "targets": [
+    [
+     3302,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "무신고 시설 설치ㆍ운영자",
+   "quote": "신고를 하지 아니하고 양로시설ㆍ노인공동생활가정",
+   "targets": [
+    [
+     3300,
+     2
+    ],
+    [
+     3500,
+     2
+    ],
+    [
+     3700,
+     2
+    ],
+    [
+     3900,
+     2
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "노인복지주택 재임대자",
+   "quote": "제33조의2제3항을 위반하여 임대한 자",
+   "targets": [
+    [
+     3302,
+     3
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자격증 대차자",
+   "quote": "다른 사람에게 자격증을 빌려주거나 빌린 자",
+   "targets": [
+    [
+     3902,
+     6
+    ]
+   ],
+   "note": "제2호의2"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자격증 대차 알선자",
+   "quote": "자격증을 빌려주거나 빌리는 것을 알선한 자",
+   "targets": [
+    [
+     3902,
+     7
+    ]
+   ],
+   "note": "제2호의3"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "무지정 요양보호사교육기관 운영자",
+   "quote": "지정을 받지 아니하고 요양보호사교육기관을 설치하거나 운영한 자",
+   "targets": [
+    [
+     3903,
+     1
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "신고인 신분 보호 위반자",
+   "quote": "신고인의 신분 보호 및 신원 노출 금지 의무를 위반한 자",
+   "targets": [
+    [
+     3906,
+     3
+    ]
+   ],
+   "note": "제4호"
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "권익보호조치 미이행자",
+   "quote": "권익보호조치를 하지 아니한 자",
+   "targets": [
+    [
+     4000,
+     5
+    ]
+   ],
+   "note": "제6호"
+  },
+  {
+   "key": "5800:0",
+   "art": 5800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위탁받은 법인 또는 단체의 임직원",
+   "quote": "따른 벌칙을 적용할 때에는 공무원으로 본다.",
+   "targets": [
+    [
+     5300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5900:0",
+   "art": 5900,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "수탁 거부자",
+   "quote": "50만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     4100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5902:0",
+   "art": 5902,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "상습범 또는 노인복지시설 종사자",
+   "quote": "각 그 죄에서 정한 형의 2분의 1까지 가중한다",
+   "targets": [
+    [
+     5502,
+     0
+    ],
+    [
+     5503,
+     1
+    ],
+    [
+     5504,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6000:0",
+   "art": 6000,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     5502,
+     0
+    ],
+    [
+     5503,
+     1
+    ],
+    [
+     5504,
+     0
+    ],
+    [
+     5600,
+     1
+    ],
+    [
+     5700,
+     0
+    ],
+    [
+     5900,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6000:0",
+   "art": 6000,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "법인 또는 개인",
+   "quote": "상당한 주의와 감독을 게을리하지 아니한 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     6000,
+     0
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "6102:1",
+   "art": 6102,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "현장조사 거부자",
+   "quote": "현장조사를 거부하거나 업무를 방해한 자",
+   "targets": [
+    [
+     3907,
+     6
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "6102:1",
+   "art": 6102,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "노인관련기관의 장",
+   "quote": "해임요구를 정당한 사유 없이 거부하거나 1개월 이내에 이행하지 아니하는 노인관련기관의 장",
+   "targets": [
+    [
+     3917,
+     9
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보고 또는 자료제출 명령 위반자",
+   "quote": "보고 또는 자료제출을 하지 아니하거나 거짓으로 보고하거나 거짓 자료를 제출한 자",
+   "targets": [
+    [
+     3911,
+     2
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "노인학대 신고의무 위반자",
+   "quote": "제39조의6제2항을 위반하여 노인학대를 신고하지 아니한 사람",
+   "targets": [
+    [
+     3906,
+     2
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사회복무요원",
+   "quote": "제39조의6제2항제16호에 따른 사회복무요원은 제외한다",
+   "targets": [
+    [
+     6102,
+     2
+    ]
+   ],
+   "note": "제2호 단서"
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "노인관련기관의 장",
+   "quote": "취업자등에 대하여 노인학대관련범죄 경력을 확인하지 아니한 노인관련기관의 장",
+   "targets": [
+    [
+     3917,
+     5
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "6102:3",
+   "art": 6102,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "노인학대행위자",
+   "quote": "상담ㆍ교육 및 심리적 치료 등을 받지 아니한 노인학대행위자",
+   "targets": [
+    [
+     3916,
+     2
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "6102:3",
+   "art": 6102,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "피해노인의 보호자ㆍ가족",
+   "quote": "업무 수행을 거부하거나 방해한 피해노인의 보호자ㆍ가족",
+   "targets": [
+    [
+     3920,
+     5
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "6102:4",
+   "art": 6102,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "신상카드 미제출자",
+   "quote": "제39조의10제2항을 위반하여 신상카드를 제출하지 아니한 자",
+   "targets": [
+    [
+     3910,
+     2
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "6102:4",
+   "art": 6102,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "무신고 폐지ㆍ휴지자",
+   "quote": "신고하지 아니하고 노인복지시설을 폐지 또는 휴지한 자",
+   "targets": [
+    [
+     4000,
+     1
+    ],
+    [
+     4000,
+     3
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "6102:5",
+   "art": 6102,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "보건복지부장관, 시ㆍ도지사, 시장ㆍ군수ㆍ구청장",
+   "quote": "부과ㆍ징수한다. <개정 2012.10.22,",
+   "targets": [
+    [
+     6102,
+     1
+    ],
+    [
+     6102,
+     2
+    ],
+    [
+     6102,
+     3
+    ],
+    [
+     6102,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "key": "2800:2",
+   "family": "wording",
+   "quote": "福祉實施機關\"이라 한다)은 65세 미만의 자에 대하여도",
+   "note": "제2항은 정의 용어를 한자 \"福祉實施機關\"으로 적고 제3항 이하는 한글 \"복지실시기관\"으로 쓰고 있어 표기가 불일치한다."
+  },
+  {
+   "key": "3302:3",
+   "family": "wording",
+   "quote": "해당 노인주거시설을 입소자격자가 아닌 자에게 다시 임대할 수 없다",
+   "note": "\"노인주거시설\"은 정의된 용어가 아니며 문맥상 제2항의 \"노인복지주택\"을 가리키는 것으로 보인다."
+  },
+  {
+   "key": "3914:2",
+   "family": "wording",
+   "quote": "경우청문을실시하여야한다",
+   "note": "\"경우 청문을 실시하여야 한다\"의 띄어쓰기가 모두 빠져 있다(제3항에도 \"보건복지부령으로정한다\"가 붙어 있음)."
+  },
+  {
+   "key": "3917:11",
+   "family": "reference",
+   "quote": "제4항부터 제6항까지에 따라 노인학대관련범죄 경력 조회 요청을 받은",
+   "note": "제6항은 취업제한명령 대상자의 점검ㆍ확인과 결과 제출을 정하고 경력 조회 요청을 정하지 않아, 경력 조회 요청 근거는 제4항 및 제5항뿐으로 보인다."
+  },
+  {
+   "key": "6102:1",
+   "family": "logic",
+   "quote": "해임요구를 정당한 사유 없이 거부하거나 1개월 이내에 이행하지 아니하는 노인관련기관의 장",
+   "note": "제39조의17제10항은 폐쇄요구 거부 또는 3개월 이내 불이행을 처분 사유로 정하는데, 본 호는 제9항의 요구를 거부하거나 1개월 이내에 이행하지 아니한 경우로 정해 이행 기간(1개월과 3개월)이 서로 다르다."
+  }
+ ]
+}

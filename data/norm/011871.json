@@ -1,0 +1,928 @@
+{
+ "act_id": "011871",
+ "act_name": "부마민주항쟁 관련자의 명예회복 및 보상 등에 관한 법률",
+ "reader": "claude-b029",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 부마민주항쟁의 진상을 규명하고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "부마민주항쟁",
+   "quote": "\"부마민주항쟁\"이란 1979년 10월 16일부터",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "관련자",
+   "quote": "\"관련자\"란 다음 각 목의 어느 하나에 해당하는 자",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "관계기관등",
+   "quote": "\"관계기관등\"이란 부마민주항쟁과 관련하여",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "유족",
+   "quote": "\"유족\"이란 「민법」에 따른 관련자의 재산상속인을 말한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "유족",
+   "quote": "보상금과 생활지원금의 지급을 받을 권리를 공유한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "부마민주항쟁진상규명및관련자명예회복심의위원회",
+   "quote": "국무총리 소속으로 부마민주항쟁진상규명및관련자명예회복심의위원회",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "위원회",
+   "quote": "위원회의 기능은 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "상임위원 1명을 포함한 15명 이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대통령",
+   "quote": "대통령이 임명 또는 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "위원장은 위원 중에서 호선한다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장과 위원",
+   "quote": "임기는 2년으로 하되, 1차에 한하여 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:5",
+   "art": 500,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "진상규명 활동을 완료하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "서 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "신고처를 개설하고 이를 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관련자 및 그 유족이나 친족관계에 있는 자",
+   "quote": "자는 위원회에 신고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "의 범위는 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "다음 각 호의 어느 하나에 해당하는 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "802:1",
+   "art": 802,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "동행명령장을 발부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "802:2",
+   "art": 802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원장",
+   "quote": "위원장이 서명ㆍ날인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "802:3",
+   "art": 802,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "동행명령장 집행",
+   "quote": "동행명령장의 집행은 동행명령장을 대상자에게 제시함으로써 한다",
+   "targets": [],
+   "note": "집행 방법 규정"
+  },
+  {
+   "key": "802:4",
+   "art": 802,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "위원회의 직원",
+   "quote": "위원회의 직원으로 하여금 이를 집행하도록 한다",
+   "targets": [],
+   "note": "집행 주체 규정"
+  },
+  {
+   "key": "802:5",
+   "art": 802,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "교도관",
+   "quote": "위원회 직원의 위임에 따라 교도관이 집행한다",
+   "targets": [],
+   "note": "집행 주체 규정"
+  },
+  {
+   "key": "802:6",
+   "art": 802,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 부대장",
+   "quote": "장 집행에 협력할 의무가 있다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "검증 또는 필요한 조사 등을 할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "협조 요청을 받은 행정기관, 그 밖의 관계 기관 등",
+   "quote": "그 결과를 지체 없이 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "자료의 제출을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요구를 받은 관계 기관",
+   "quote": "해당 자료를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "진상조사보고서\"라 한다)를 작성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "진상조사보고서",
+   "quote": "진상조사보고서에는 관련자 명단이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "관보에 게재하고, 이를 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1002:1",
+   "art": 1002,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "없이 관련자로 결정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1002:2",
+   "art": 1002,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "신청에 따라 심의를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "유죄의 확정판결, 면소판결을 선고받은 자",
+   "quote": "구하고 재심을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "원판결의 법원",
+   "quote": "재심의 청구는 원판결의 법원이 관할한다",
+   "targets": [],
+   "note": "관할 규정"
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "재심 관할법원",
+   "quote": "종국적 실체 판결을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "재심 절차",
+   "quote": "원법」의 해당 조항을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "관련자증서를 교부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "2개 이상의 일간지에 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "련자의 복직을 권고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "졸업장 수여를 권고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:0",
+   "art": 1500,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "국가, 지방자치단체 또는 사업주 등",
+   "quote": "어떠한 차별대우나 불이익을 받지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "하거나 기금을 출연할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "재단",
+   "quote": "등의 지원을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "재단",
+   "quote": "「민법」 중 재단법인에 관한 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "하는 범위에서 접수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "영리를 목적으로 한 단체를 조직하거나",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "자에 대하여 보상금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "보상",
+   "quote": "에 따른 보상은 배상으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "보상",
+   "quote": "희생의 정도에 따라 보상하되",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "자를 가산한 보상금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "2호에 따라 보상금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "월급액ㆍ월실수령액 또는 평균임금",
+   "quote": "의 공신력 있는 증명에 따르고",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보상금 산정자",
+   "quote": "하는 생활비를 공제하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "력상실률은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2102:0",
+   "art": 2102,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가",
+   "quote": "보상금을 조정ㆍ지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "위한 지원금을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "그 재원의 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "요되는 비용을 일시에 지급한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료지원금 지급자",
+   "quote": "로 중간이자를 공제하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "인이 부담한 치료비를 지급한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보상금등을 지급받고자 하는 자",
+   "quote": "금등의 지급을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "후 6개월 이내에 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "그 지급 여부와 금액을 결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "을 신청인에게 송달하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "송달",
+   "quote": "「민사소송법」의 송달에 관한 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관련자 또는 그 유족",
+   "quote": "회에 재심의를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "재심의",
+   "quote": "제25조 및 제26조를 각각 준용한다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "금등의 지급을 청구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2900:0",
+   "art": 2900,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보상금등의 지급을 받을 권리",
+   "quote": "양도 또는 담보로 제공하거나 압류할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "국세 및 지방세를 부과하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "소송 제기자",
+   "quote": "위원회의 보상금등의 지급 또는 기각의 결정을 거친 후가 아니면 제기할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소송 제기자",
+   "quote": "60일 이내에 제기하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "상금등을 차감 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "재판상 화해",
+   "quote": "재판상 화해가 성립된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가",
+   "quote": "전부 또는 일부를 환수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "보상금등의 전부를 환수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "환수",
+   "quote": "국세 체납처분의 예에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3400:0",
+   "art": 3400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "보상금등의 지급을 받을 권리",
+   "quote": "하면 시효의 완성으로 소멸한다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "부정수급자",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     3500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "미수범",
+   "quote": "② 제1항의 미수범은 처벌한다",
+   "targets": [
+    [
+     3500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "제18조 위반자",
+   "quote": "3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "동행명령 불응자",
+   "quote": "1천만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "위원장",
+   "quote": "따라 위원장이 부과ㆍ징수한다",
+   "targets": [
+    [
+     3600,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

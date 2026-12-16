@@ -1,0 +1,2045 @@
+{
+ "act_id": "012046",
+ "act_name": "발달장애인 권리보장 및 지원에 관한 법률",
+ "reader": "claude-b028",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 발달장애인의 의사를 최대한 존중하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "발달장애인",
+   "quote": "\"발달장애인\"이란 「장애인복지법」 제2조제1항의 장애인으로서 다음 각 목의 장애인을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "보호자",
+   "quote": "\"보호자\"란 다음 각 목의 어느 하나에 해당하는 사람을 말한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인",
+   "quote": "스스로 판단하고 결정할 권리를 가진다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인",
+   "quote": "필요한 도움을 받을 권리가 있다",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인",
+   "quote": "자기의 견해와 의사를 표현할 권리가 있다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "장애를 최대한 조기에 발견하여 지원할 수 있도록 필요한 조치를 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "연구와 조사를 지원하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "권익옹호에 필요한 지원을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:4",
+   "art": 400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "복지시책을 적극적으로 홍보하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "400:5",
+   "art": 400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 인력 및 예산을 확보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:0",
+   "art": 500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "모든 국민",
+   "quote": "발달장애인의 복지향상에 협력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "방송편성책임자에게 배포하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "홍보영상을 채널별로 송출하도록 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:3",
+   "art": 502,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "홍보영상을 전광판으로 송출하도록 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:4",
+   "art": 502,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "방송사업자와 전광판방송사업자",
+   "quote": "독자적인 홍보영상을 제작하여 송출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:4",
+   "art": 502,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "방송사업자와 전광판방송사업자",
+   "quote": "보건복지부장관에게 필요한 협조 및 지원을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "3년마다 발달장애인과 그 가족에 대한 실태조사를 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "장애실태조사와 함께 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 우선하여 이 법을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인",
+   "quote": "서비스 종류의 선택 등을 스스로 결정한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "의사결정능력을 판단하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보호자",
+   "quote": "보호자가 발달장애인의 의사결정을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보호자",
+   "quote": "보호자는 발달장애인 당사자에게 최선의 이익이 되도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "가정법원에 성년후견개시, 한정후견개시 또는 특정후견의 심판을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체의 장",
+   "quote": "후견인으로 선임하여 줄 것을 함께 청구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "후견인 후보자를 추천하여 줄 것을 의뢰할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "후견사무의 수행에 필요한 비용의 일부를 예산의 범위에서",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "이해하기 쉬운 형태로 작성하여 배포하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교육부장관",
+   "quote": "의사소통지원 전문인력을 양성하여",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "행정안전부장관",
+   "quote": "의사소통 지침을 개발하고 필요한 교육을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인",
+   "quote": "자조단체(自助團體)를 구성할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "자조단체의 활동에 필요한 경비를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰청장, 해양경찰청장 및 제주특별자치도지사",
+   "quote": "올바른 인식확산을 위한 교육을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보호자 등",
+   "quote": "법원의 허가를 받아 법원의 심리과정에서 발달장애인을 위한 보조인이 될 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법원",
+   "quote": "발달장애인과 신뢰관계에 있는 사람을 동석하게 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "검사 또는 수사기관",
+   "quote": "제2항 및 제3항을 따라야 한다",
+   "targets": [
+    [
+     1200,
+     2
+    ],
+    [
+     1200,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "검찰총장",
+   "quote": "전담 검사(이하 이 조에서 \"전담검사\"라 한다)를 지정하도록 하여",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중대범죄수사청장",
+   "quote": "전담수사관\"이라 한다)을 지정하도록 하여",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰청장",
+   "quote": "전담사법경찰관\"이라 한다)을 지정하도록 하여",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "검찰총장, 중대범죄수사청장 및 경찰청장",
+   "quote": "업무 처리 방법 등에 관한 교육을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "검찰총장, 중대범죄수사청장 및 경찰청장",
+   "quote": "예산의 범위에서 수당을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:6",
+   "art": 1300,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "해양경찰청장 및 제주특별자치도지사",
+   "quote": "제3항부터 제5항까지를 따라야 한다",
+   "targets": [
+    [
+     1300,
+     3
+    ],
+    [
+     1300,
+     4
+    ],
+    [
+     1300,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "예방하고 근절하기 위한 대책을 마련하여 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰청장, 해양경찰청장 및 제주특별자치도지사",
+   "quote": "관할 지역을 정기적으로 탐문하고 조사하도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "누구든지",
+   "quote": "발달장애인지원센터 또는 수사기관에 신고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신고의무자",
+   "quote": "즉시 발달장애인지원센터 또는 수사기관에 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 중앙행정기관의 장",
+   "quote": "신고의무와 관련된 교육 내용을 포함하도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "발달장애인지원센터 또는 수사기관의 장이나 직원",
+   "quote": "다른 사람에게 알려주거나 공개하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "발달장애인지원센터의 직원이나 사법경찰관리",
+   "quote": "지체 없이 그 현장에 출동하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "발달장애인지원센터의 장이나 수사기관의 장",
+   "quote": "서로 발달장애인에 대한 유기등의 현장에 동행하여 줄 것을 요청할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "요청받은 발달장애인지원센터의 장이나 수사기관의 장",
+   "quote": "소속 직원이나 사법경찰관리가 동행하도록 조치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "발달장애인지원센터의 직원이나 사법경찰관리",
+   "quote": "조사를 하거나 질문을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "발달장애인지원센터의 직원",
+   "quote": "그 발달장애인의 보호를 위한 범위에서만 조사 또는 질문을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "발달장애인지원센터의 직원이나 사법경찰관리",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 보여 주어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "업무수행을 방해하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "발달장애인지원센터의 장",
+   "quote": "안전한 곳에서 보호받을 수 있도록 조치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "발달장애인지원센터의 장",
+   "quote": "시장ㆍ군수ㆍ구청장(자치구의 구청장을 말한다. 이하 같다)에게 즉시 통보하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "발달장애인지원센터의 장",
+   "quote": "그 격리기간은 7일을 넘을 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "발달장애인지원센터의 장",
+   "quote": "사전 승인을 받아 7일 이내에서 이를 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "발달장애인지원센터의 장",
+   "quote": "시설 입소를 통한 보호조치를 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 의뢰할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위기발달장애인쉼터",
+   "quote": "장애인 거주시설 중에서 지정하여 운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "발달장애인",
+   "quote": "사회서비스를 스스로 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보호자",
+   "quote": "보호자가 제1항에 따른 신청을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "보호자의 신청",
+   "quote": "보호자의 신청은 발달장애인의 신청으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "사회복지전담공무원",
+   "quote": "복지서비스를 직권으로 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사회복지전담공무원",
+   "quote": "발달장애인의 동의를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "사회복지전담공무원",
+   "quote": "그 사실을 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 지체 없이 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:5",
+   "art": 1800,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사회복지전담공무원의 신청",
+   "quote": "제3항에 따른 사회복지전담공무원의 신청은 발달장애인의 신청으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1800:6",
+   "art": 1800,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "신청자",
+   "quote": "개인별지원계획\"이라 한다)을 수립하여 줄 것을 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:7",
+   "art": 1800,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장",
+   "quote": "개인별지원계획의 수립을 의뢰하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "개인별지원계획을 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "의견진술의 기회가 충분히 제공되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "승인을 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 요청하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "개인별지원계획",
+   "quote": "승인을 얻은 경우 효력을 가진다",
+   "targets": []
+  },
+  {
+   "key": "1900:5",
+   "art": 1900,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "적합성 심사 결과를 발달장애인 및 그 보호자에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:6",
+   "art": 1900,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발달장애인과 그 보호자",
+   "quote": "변경ㆍ수정을 지역발달장애인지원센터의 장에게 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:7",
+   "art": 1900,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "개인별지원계획 변경ㆍ수정",
+   "quote": "제4항과 제5항의 절차를 따른다",
+   "targets": [
+    [
+     1900,
+     4
+    ],
+    [
+     1900,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "1900:8",
+   "art": 1900,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "복지서비스 제공기관 등을 연계하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지역발달장애인지원센터의 장",
+   "quote": "관련 정보를 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:3",
+   "art": 2000,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "복지지원 지급자",
+   "quote": "그의 명의로 개설된 예금계좌로 입금하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "발달장애인",
+   "quote": "관리도 발달장애인 스스로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보호자",
+   "quote": "보호자가 제1항에 따른 계좌 관리를 대행할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "계좌를 관리할 사람(이하 \"계좌관리인\"이라 한다)을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "적절하게 관리하는지 점검할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체의 장",
+   "quote": "그 계좌 관리를 점검하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "통장 등 필요한 자료의 열람 또는 제출을 요구할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "발달장애인의 보호자 및 계좌관리인",
+   "quote": "계좌관리인은 점검에 협조하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체의 장",
+   "quote": "사실관계를 조사하여 계좌관리인을 변경하거나 후견인을 선임하도록 하는 등 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 정책을 적극적으로 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "정밀진단 비용을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "해당 영유아와 그 가족에게 발달장애의 예방ㆍ치료에 관한 정보제공",
+   "targets": []
+  },
+  {
+   "key": "2300:4",
+   "art": 2300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "발달재활서비스 등을 제공하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "의료 지원체계를 구축하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "발달장애인 거점병원을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도",
+   "quote": "1개소 이상의 의료기관을 발달장애인 거점병원으로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:4",
+   "art": 2400,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "행동발달증진센터를 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:4",
+   "art": 2400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도",
+   "quote": "1개소 이상의 행동발달증진센터를 설치ㆍ운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:5",
+   "art": 2400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:6",
+   "art": 2400,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "직업생활을 영위할 수 있도록 필요한 조치를 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "직업재활시설을 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "평생교육기관을 지정하여 발달장애인을 위한 교육과정을 적절하게 운영하도록 조치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "교육부장관",
+   "quote": "교육부장관이 보건복지부장관과 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "운영에 필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "발달장애인을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "시설, 놀이기구, 프로그램 및 그 밖의 장비 등을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:3",
+   "art": 2700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "생활체육 행사 및 생활체육 관련 단체를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:4",
+   "art": 2700,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "관련 장애인 복지제도의 개선을 위하여 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 시책을 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "돌봄 지원을 제공하기 위하여 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2902:1",
+   "art": 2902,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "주간활동서비스를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2902:2",
+   "art": 2902,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "방과 후 활동서비스를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2902:3",
+   "art": 2902,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2903:1",
+   "art": 2903,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "통합돌봄서비스\"라 한다)를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2903:2",
+   "art": 2903,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2904:1",
+   "art": 2904,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가",
+   "quote": "재산관리 지원서비스\"라 한다)를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2904:2",
+   "art": 2904,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 정보를 제공하거나 관련 교육을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "발달장애인과 그 보호자를 대상으로 성교육을 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3000:3",
+   "art": 3000,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3000:4",
+   "art": 3000,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "전문적인 심리상담 서비스를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "돌봄 및 일시적 휴식 지원 서비스를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "프로그램 운영을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "지원할 대상 및 내용을 결정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:4",
+   "art": 3200,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "중앙발달장애인지원센터를 설치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "지역발달장애인지원센터를 시ㆍ도에 설치하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "지역발달장애인지원센터를 시ㆍ군ㆍ구에 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "지역발달장애인지원센터를 시ㆍ군ㆍ구에 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "하나의 지역발달장애인지원센터를 설치ㆍ운영할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "3300:4",
+   "art": 3300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3300:5",
+   "art": 3300,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "발달장애인지원센터",
+   "quote": "운영위원회를 구성ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:6",
+   "art": 3300,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3300:7",
+   "art": 3300,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "중앙발달장애인지원센터",
+   "quote": "중앙발달장애인지원센터는 다음 각 호의 업무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역발달장애인지원센터",
+   "quote": "지역발달장애인지원센터는 다음 각 호의 업무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "3400:3",
+   "art": 3400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "발달장애인지원센터",
+   "quote": "필요한 인력을 적절히 배치하여 발달장애인이 복지 및 법률 서비스를 받을 수 있도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3400:4",
+   "art": 3400,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "발달장애인지원센터",
+   "quote": "발달장애인을 채용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3400:5",
+   "art": 3400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지역발달장애인지원센터",
+   "quote": "관련 정보의 제공을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "협조 요청을 받은 기관의 장",
+   "quote": "협조 요청을 받은 기관의 장은 특별한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "발달장애인지원정보시스템을 구축ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "사회서비스이용권으로 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "서비스를 제공하는 기관 등을 지정하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3700:3",
+   "art": 3700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "서비스제공기관의 장",
+   "quote": "지정권자의 변경지정을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "서비스제공기관",
+   "quote": "지정권자에게 신고하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지정권자",
+   "quote": "폐업 또는 휴업 철회를 권고하거나 그 밖의 다른 조치를 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:3",
+   "art": 3800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "서비스제공기관의 지정권자",
+   "quote": "6개월의 범위에서 업무를 정지하거나 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     3700,
+     2
+    ],
+    [
+     3700,
+     3
+    ],
+    [
+     4000,
+     1
+    ]
+   ],
+   "note": "제38조제3항 각 호 사유"
+  },
+  {
+   "key": "3800:3",
+   "art": 3800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "서비스제공기관의 지정권자",
+   "quote": "제1호에 해당하는 경우에는 지정을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:4",
+   "art": 3800,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지정취소를 받은 자",
+   "quote": "서비스제공기관으로 다시 지정될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3800:5",
+   "art": 3800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3802:1",
+   "art": 3802,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "평가한 후 그 결과를 공개하는 등 필요한 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3802:2",
+   "art": 3802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국가와 지방자치단체",
+   "quote": "그 수준을 향상시킬 수 있도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3802:3",
+   "art": 3802,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3900:0",
+   "art": 3900,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "서비스제공기관에 대하여 필요한 지도와 감독을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "필요한 자료제출과 보고를 하게 할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "4000:2",
+   "art": 4000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 공무원",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 보여 주어야 한다",
+   "targets": []
+  },
+  {
+   "key": "4100:1",
+   "art": 4100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관과 시ㆍ도지사",
+   "quote": "시장ㆍ군수ㆍ구청장에게 그 일부를 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장",
+   "quote": "발달장애인지원센터의 운영을 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 등",
+   "quote": "통합하여 운영하도록 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:3",
+   "art": 4100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "직업재활시설의 운영을 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:4",
+   "art": 4100,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사, 시장ㆍ군수ㆍ구청장",
+   "quote": "지역발달장애인지원센터의 장에게 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:5",
+   "art": 4100,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "발달장애인지원정보시스템의 구축ㆍ운영을 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:6",
+   "art": 4100,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "서비스 관리ㆍ평가를 그 업무 수행에 필요한 전문인력과 시설을 갖춘 기관으로서",
+   "targets": []
+  },
+  {
+   "key": "4100:7",
+   "art": 4100,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "재산관리 지원서비스의 제공 업무를 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:7",
+   "art": 4100,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국민연금공단",
+   "quote": "발달장애인 관련 법인 또는 단체에 재위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4200:0",
+   "art": 4200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "서비스 또는 지원을 받거나 받게 한 자",
+   "quote": "거짓이나 그 밖의 부정한 방법으로 제23조부터 제27조까지",
+   "targets": [
+    [
+     4200,
+     0
+    ]
+   ],
+   "note": "벌칙 조항이 행위를 직접 정함"
+  },
+  {
+   "key": "4200:0",
+   "art": 4200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "발달장애인지원센터의 장 또는 직원",
+   "quote": "제15조제4항을 위반하여 신고인의 인적사항 또는 신고인임을 미루어 알 수 있는 사실을 다른 사람에게 알려주거나 공개 또는 보도한",
+   "targets": [
+    [
+     1500,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "4300:0",
+   "art": 4300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     4200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "신고의무자",
+   "quote": "제15조제2항을 위반하여 발달장애인에 대한 유기등을 신고하지 아니한 사람",
+   "targets": [
+    [
+     1500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "업무 수행을 방해한 사람",
+   "quote": "제16조제4항을 위반하여 현장조사를 거부ㆍ기피하는 등 업무 수행을 방해한 사람",
+   "targets": [
+    [
+     1600,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "발달장애인의 보호자 및 계좌관리인",
+   "quote": "제22조제2항을 위반하여 지방자치단체의 장에 대하여 계좌 관리 상황과 관련한 자료열람 또는 제출을 거부하거나 거짓으로 한",
+   "targets": [
+    [
+     2200,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "서비스제공기관의 장",
+   "quote": "제38조제1항을 위반하여 변경지정을 받지 아니한 자",
+   "targets": [
+    [
+     3800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "서비스제공기관",
+   "quote": "제38조제2항을 위반하여 폐업ㆍ휴업 시 신고하지 아니한 자 또는 거짓으로 신고한 자",
+   "targets": [
+    [
+     3800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "서비스제공기관의 장",
+   "quote": "제40조제1항에 따른 자료제출ㆍ보고를 거부하거나 거짓으로 한 자",
+   "targets": [
+    [
+     4000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 부과ㆍ징수한다",
+   "targets": [
+    [
+     4400,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

@@ -1,0 +1,5679 @@
+{
+ "act_id": "000888",
+ "act_name": "사립학교법",
+ "reader": "claude-b002",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "그 자주성을 확보하고 공공성을 높임으로써 사립학교의 건전한 발달을 도모함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인이 아닌 자",
+   "quote": "사립학교를 설치ㆍ경영할 수 없다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "산업체",
+   "quote": "그러하지 아니하다. 1. 초등학교ㆍ중학교ㆍ고",
+   "targets": [
+    [
+     300,
+     0
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사립학교 및 학교법인 등",
+   "quote": "교육감의 지도ㆍ감독을 받는다",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대학교육기관 및 학교법인",
+   "quote": "교육부장관의 지도ㆍ감독을 받는다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "학교의 경영에 필요한 재산을 갖추어야 한다.",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "기준은 대통령령으로 정한다.",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "수익사업\"이라 한다)을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "다음 각 호의 사항을 공고하여야 한다",
+   "targets": [
+    [
+     600,
+     1
+    ]
+   ],
+   "note": "제1호~제6호 읽음"
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "별도 회계로 경리하여야 한다",
+   "targets": [
+    [
+     600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인",
+   "quote": "주소는 그 주된 사무소의 소재지로 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "3주일 이내에 다음 각 호의 사항을 등기하여야 한다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "note": "제1호~제8호 읽음"
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "학교법인",
+   "quote": "제3자에게 대항할 수 없다.",
+   "targets": [
+    [
+     800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법원",
+   "quote": "등기한 사항을 지체 없이 공고하여야 한다",
+   "targets": [
+    [
+     800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "802:0",
+   "art": 802,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "등기한 학교법인",
+   "quote": "재산출연 결과를 보고하여야 한다",
+   "targets": [
+    [
+     800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "900:0",
+   "art": 900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "학교법인",
+   "quote": "「민법」 제34조 및 제35조를 준용한다",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "학교법인 설립 희망자",
+   "quote": "교육부장관의 허가를 받아야 한다",
+   "targets": [],
+   "note": "|제1호~제12호 읽음"
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인 설립 희망자",
+   "quote": "일정한 재산을 출연하고, 다음 각 호의 사항",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "산업체",
+   "quote": "미리 산업체가 일정한 재산을 출연하여야 한다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "note": "후단"
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인 설립자",
+   "quote": "임원은 정관으로 정하여야 한다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기술대학 학교법인",
+   "quote": "산업체에 근무하는 사람을 임원으로 포함하여야 한다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1002:1",
+   "art": 1002,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "정관에 적을 수 있다. 1. 출연자의 성명 ",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "1002:2",
+   "art": 1002,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "1항 각 호의 사항을 정관에 적을 수 있다.",
+   "targets": [
+    [
+     1002,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "그 외의 사항을 정할 수 있다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "직권으로 제1항의 사항을 정할 수 있다",
+   "targets": [
+    [
+     1100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인",
+   "quote": "설립등기를 함으로써 성립한다",
+   "targets": [
+    [
+     800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "학교법인",
+   "quote": "「민법」 제47조, 제48조, 제50조부터 제52조까지",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "7명 이상의 이사와 2명 이상의 감사를 두어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "유치원만을 설치ㆍ경영하는 학교법인",
+   "quote": "5명 이상의 이사와 1명 이상의 감사를 둘 수 있다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인",
+   "quote": "이사 중 1명은 정관으로 정하는 바에 따라 이사장이 된다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "2배수 추천한 인사 중에서 선임하여야 한다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "개방이사추천위원회",
+   "quote": "위원 정수는 5명 이상 홀수로 하고",
+   "targets": [
+    [
+     1400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "종교단체",
+   "quote": "해당 종교단체에서 2분의 1을 추천한다",
+   "targets": [
+    [
+     1400,
+     4
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "추천위원회",
+   "quote": "30일 이내에 추천을 완료하여야 하며",
+   "targets": [
+    [
+     1400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": " 기간에 추천하지 못하면 관할청이 추천한다.",
+   "targets": [
+    [
+     1400,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "1400:6",
+   "art": 1400,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "구체적인 사항은 대통령령으로 정하는 바에 따라 정관으로 정한다",
+   "targets": [
+    [
+     1400,
+     3
+    ],
+    [
+     1400,
+     4
+    ],
+    [
+     1400,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인",
+   "quote": "① 학교법인에 이사회를 둔다.",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "② 이사회는 이사로 구성한다.",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사장",
+   "quote": "이사회를 소집하고 그 의장이 된다",
+   "targets": []
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "감사",
+   "quote": "이사회에 출석하여 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "이사회",
+   "quote": "이사회는 다음 각 호의 사항을 심의ㆍ의결한다",
+   "targets": [],
+   "note": "|제1호~제8호 읽음"
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "이사장 또는 이사",
+   "quote": " 해당 사항에 관한 의결에 참여할 수 없다.",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이사장",
+   "quote": "고 인정할 때에는 이사회를 소집할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사장",
+   "quote": "20일 이내에 이사회를 소집하여야 한다",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사회 소집자",
+   "quote": "회의 7일 전까지 회의의 목적을 밝혀 각 이사에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이사회 소집자",
+   "quote": "이사회 개최를 요구하였을 때는 예외로 한다.",
+   "targets": [
+    [
+     1700,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "재적이사 과반수",
+   "quote": "재적이사 과반수의 찬성으로 소집할 수 있다",
+   "targets": [
+    [
+     1700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "재적이사 과반수",
+   "quote": "관할청의 승인을 받아야 한다",
+   "targets": [
+    [
+     1700,
+     4
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사장",
+   "quote": "소집 일자, 장소 등을 공지하여야 한다",
+   "targets": [
+    [
+     1700,
+     1
+    ],
+    [
+     1700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "재적이사 과반수의 출석으로 개의(開議)하고",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이사회",
+   "quote": "원격영상회의의 방식으로 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "원격 출석 이사",
+   "quote": "이사회에 출석한 것으로 본다",
+   "targets": [
+    [
+     1800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1802:1",
+   "art": 1802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사회",
+   "quote": "회의록을 작성하여야 한다. 다만, 이사회 개",
+   "targets": [],
+   "note": "|제1호~제6호 읽음"
+  },
+  {
+   "key": "1802:1",
+   "art": 1802,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이사회",
+   "quote": "회의조서를 작성할 수 있다. 1. 개의, 회",
+   "targets": [
+    [
+     1802,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1802:2",
+   "art": 1802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "출석 임원",
+   "quote": "자필로 서명하고, 그 회의록 또는 회의조서가",
+   "targets": [
+    [
+     1802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1802:2",
+   "art": 1802,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이사회",
+   "quote": "3명을 호선(互選)하여 대표로",
+   "targets": [
+    [
+     1802,
+     2
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1802:3",
+   "art": 1802,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사회",
+   "quote": "조속한 시일 내에 회의록을 작성하여야 한다",
+   "targets": [
+    [
+     1802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1802:3",
+   "art": 1802,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이사회",
+   "quote": "회의조서를 관할청에 제출할 수 있다",
+   "targets": [
+    [
+     1802,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1802:4",
+   "art": 1802,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이사회",
+   "quote": "회의록은 공개하여야 한다. 다만, 대통령령으",
+   "targets": [
+    [
+     1802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1802:4",
+   "art": 1802,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이사회",
+   "quote": " 이사회의 의결로 공개하지 아니할 수 있다.",
+   "targets": [
+    [
+     1802,
+     4
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "1802:5",
+   "art": 1802,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사장",
+   "quote": "학교법인을 대표하고 이 법과 정관에 규정된 ",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사장 직무대행",
+   "quote": "다른 이사가 이사장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사",
+   "quote": "이사회에 출석하여 학교법인의 업무에 관한 사항을 심의ㆍ결정하며",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "감사",
+   "quote": "감사는 다음 각 호의 직무를 수행한다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "정관으로 정하는 바에 따라 이사회에서 선임한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "임원",
+   "quote": "관할청의 승인을 받아 취임한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "인적사항을 공개하여야 한다.",
+   "targets": [
+    [
+     2000,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2000:3",
+   "art": 2000,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사ㆍ감사",
+   "quote": "이사는 5년을 초과할 수 없고",
+   "targets": []
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "관할청",
+   "quote": "그 취임 승인을 취소할 수 있다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "2002:2",
+   "art": 2002,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "관할청",
+   "quote": "15일이 지나도 이에 따르지 아니한 경우에만 할 수 있다",
+   "targets": [
+    [
+     2002,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2002:2",
+   "art": 2002,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "관할청",
+   "quote": "시정요구 없이 임원 취임의 승인을 취소할 수 있으며",
+   "targets": [
+    [
+     2002,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2003:1",
+   "art": 2003,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "관할청",
+   "quote": "해당 임원의 직무를 정지시킬 수 있으며",
+   "targets": [
+    [
+     2002,
+     1
+    ],
+    [
+     2002,
+     2
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "2003:2",
+   "art": 2003,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할청",
+   "quote": "직무집행정지를 즉시 해제하여야 한다",
+   "targets": [
+    [
+     2003,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이사 정수의 반수 이상은 대한민국 국민이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교법인",
+   "quote": "이사 정수의 3분의 2 미만을 대한민국 국민이 아닌 사람으로 할 수 있다",
+   "targets": [
+    [
+     2100,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "이사 정수의 4분의 1을 초과해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "3년 이상인 사람이어야 한다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "감사",
+   "quote": "서로 「민법」 제777조에 따른 친족이어서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "추천위원회에서 추천하는 사람을 선임한다",
+   "targets": [
+    [
+     1400,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "2100:6",
+   "art": 2100,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "공인회계사 자격을 가진 사람이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:7",
+   "art": 2100,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "재적이사 3분의 2 이상의 찬성을 받아야 한다",
+   "targets": [
+    [
+     2002,
+     1
+    ],
+    [
+     5402,
+     0
+    ],
+    [
+     6100,
+     0
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제1호~제5호 해당자",
+   "quote": "학교법인의 임원이 될 수 없다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "2202:0",
+   "art": 2202,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인의 임원",
+   "quote": "당연히 퇴임된다. 다만, 「국가공무원법」 제",
+   "targets": [
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2202:0",
+   "art": 2202,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인의 임원",
+   "quote": "\"공무원\"은 \"임원\"으로 본다",
+   "targets": [
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "이사장",
+   "quote": "사립학교의 장을 겸할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "이사",
+   "quote": "겸할 수 없다. 다만, 학교의 장은 예외로 ",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교의 장",
+   "quote": "수 없다. 다만, 학교의 장은 예외로 한다.",
+   "targets": [
+    [
+     2300,
+     2
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "감사",
+   "quote": "그 밖의 직원을 포함한다)을 겸할 수 없다.",
+   "targets": []
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "2개월 이내에 보충하여야 한다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2402:1",
+   "art": 2402,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국가",
+   "quote": "사학분쟁조정위원회(이하 \"조정위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2402:2",
+   "art": 2402,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "조정위원회",
+   "quote": "조정위원회는 다음 각 호의 사항을 심의한다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "2402:3",
+   "art": 2402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원회",
+   "quote": "심의 결과를 지체 없이 관할청에 통보하여야 한다",
+   "targets": [
+    [
+     2402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2402:4",
+   "art": 2402,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할청",
+   "quote": "심의 결과에 따라야 한다. 다만, 심의 결과",
+   "targets": [
+    [
+     2402,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2402:4",
+   "art": 2402,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관할청",
+   "quote": "재심을 요청할 수 있고, 그 재심 결과를 수",
+   "targets": [
+    [
+     2402,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2403:1",
+   "art": 2403,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회",
+   "quote": "위원장은 대법원장이 추천하는 사람 중에서 호선한다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "2403:2",
+   "art": 2403,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회 위원",
+   "quote": "위원의 임기는 2년으로 하며",
+   "targets": []
+  },
+  {
+   "key": "2403:3",
+   "art": 2403,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2404:1",
+   "art": 2404,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회 위원",
+   "quote": "위원은 다음 각 호의 어느 하나에 해당하는 사람이어야 한다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "2404:2",
+   "art": 2404,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제22조 각 호 해당자",
+   "quote": "하나에 해당하는 사람은 위원이 될 수 없다.",
+   "targets": [
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할청",
+   "quote": "임시이사를 선임하여야 한다. <개정 2021",
+   "targets": [
+    [
+     2400,
+     0
+    ],
+    [
+     2002,
+     1
+    ],
+    [
+     1800,
+     1
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "임시이사",
+   "quote": " 사유를 해소할 수 있도록 노력하여야 한다.",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임시이사",
+   "quote": "그 임기는 선임된 날부터 3년을 초과할 수 없다",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2500:4",
+   "art": 2500,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "임시이사",
+   "quote": " 제20조에 따른 임원으로 선임될 수 없다.",
+   "targets": [
+    [
+     2000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2500:5",
+   "art": 2500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관할청",
+   "quote": "이사회 소집을 요구할 수 있다",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2500:6",
+   "art": 2500,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가나 지방자치단체",
+   "quote": "지원할 수 있다. <개정 2021.8.10>",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2502:0",
+   "art": 2502,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "임시이사의 전부 또는 일부를 해임할 수 있다",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "2503:1",
+   "art": 2503,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할청",
+   "quote": "지체 없이 임시이사를 해임하고 이사를 선임하여야 한다",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2503:2",
+   "art": 2503,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원회",
+   "quote": "이사 후보자 추천 의견을 청취하여야 한다",
+   "targets": [
+    [
+     2503,
+     1
+    ]
+   ],
+   "note": "제1호~제6호 읽음"
+  },
+  {
+   "key": "2503:3",
+   "art": 2503,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원회",
+   "quote": "다음 각 호의 기준을 지켜야 한다",
+   "targets": [
+    [
+     2503,
+     2
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "2503:4",
+   "art": 2503,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임시이사가 선임된 학교법인",
+   "quote": "매년 1회 이상 조정위원회에 정상화 추진 실적을 보고하여야 한다",
+   "targets": [
+    [
+     2500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2503:5",
+   "art": 2503,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원회",
+   "quote": "해당 학교법인의 임시이사 해임 및 정상화 여부에 관한 사항을 관할청에 통보한다",
+   "targets": [
+    [
+     2503,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "보수를 지급하지 아니한다. 다만, 실비(實費",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교법인",
+   "quote": "실비(實費)의 변상은 예외로 한다",
+   "targets": [
+    [
+     2600,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "생계비ㆍ의료비ㆍ장례비를 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "를 받는 사람에 대해서는 그러하지 아니하다.",
+   "targets": [
+    [
+     2600,
+     2
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "기준과 생계비ㆍ의료비ㆍ장례비의 범위는 대통령령으로 정한다",
+   "targets": [
+    [
+     2600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2602:1",
+   "art": 2602,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대학교육기관",
+   "quote": "대학평의원회를 둔다. 다만, 제3호 및 제4",
+   "targets": [],
+   "note": "|제1호~제6호 읽음"
+  },
+  {
+   "key": "2602:2",
+   "art": 2602,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정하는 바에 따라 정관으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2700:0",
+   "art": 2700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "학교법인의 이사장과 이사",
+   "quote": "「민법」 제59조제2항, 제61조, 제62조",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "학교법인",
+   "quote": "관할청의 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "경미한 사항은 관할청에 신고하여야 한다",
+   "targets": [
+    [
+     2800,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "매도하거나 담보로 제공할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2800:3",
+   "art": 2800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "수업료 등",
+   "quote": "는 수입에 대한 예금채권은 압류할 수 없다.",
+   "targets": [
+    [
+     2900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2800:4",
+   "art": 2800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할청",
+   "quote": " 이 법에 적합하면 신고를 수리하여야 한다.",
+   "targets": [
+    [
+     2800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2800:5",
+   "art": 2800,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "그 사실을 관할청에 신고하여야 한다",
+   "targets": [
+    [
+     2800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "학교법인",
+   "quote": "학교에 속하는 회계와 법인의 업무에 속하는 회계로 구분한다",
+   "targets": [],
+   "note": "|회계 구분 선언"
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교",
+   "quote": "별도 계좌로 관리하여야 한다",
+   "targets": [
+    [
+     2900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "학교법인",
+   "quote": "일반업무회계와 제6조에 따른 수익사업회계로 구분할 수 있다",
+   "targets": [
+    [
+     2900,
+     1
+    ]
+   ],
+   "note": "회계 구분 선언"
+  },
+  {
+   "key": "2900:4",
+   "art": 2900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교의 장",
+   "quote": "예산은 해당 학교의 장이 편성하고",
+   "targets": [
+    [
+     2900,
+     2
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "2900:6",
+   "art": 2900,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "다른 회계로 전출(轉出)ㆍ대여하거나 목적 외로 부정하게 사용할 수 없다",
+   "targets": [
+    [
+     2900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2900:6",
+   "art": 2900,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교법인",
+   "quote": "그러하지 아니하다. <개정 2020.12.2",
+   "targets": [
+    [
+     2900,
+     6
+    ]
+   ],
+   "note": "단서 제1호·제2호 읽음"
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인",
+   "quote": "회계연도는 그가 설치ㆍ경영하는 사립학교의 학년도에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "관할청에 보고하고 공시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "그 시정을 지도할 수 있다.",
+   "targets": [
+    [
+     3100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교",
+   "quote": "다음 각 호의 구분에 따른 절차를 거쳐야 한다",
+   "targets": [
+    [
+     2900,
+     2
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "유치원",
+   "quote": "유치원의 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     3100,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "감사보고서를 첨부하여야 한다",
+   "targets": [
+    [
+     3100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대학교육기관 학교법인",
+   "quote": "학교법인과 독립한 외부감사인",
+   "targets": [
+    [
+     3100,
+     4
+    ]
+   ],
+   "note": "후단"
+  },
+  {
+   "key": "3100:5",
+   "art": 3100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "외부감사보고서 및 부속서류(제4조제1항제1호",
+   "targets": [
+    [
+     3100,
+     1
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "3100:6",
+   "art": 3100,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인",
+   "quote": "외부감사인으로 선임할 수 없다",
+   "targets": [
+    [
+     3100,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3100:7",
+   "art": 3100,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "위탁할 수 있다. <신설 2021.8.10>",
+   "targets": [
+    [
+     3100,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3100:8",
+   "art": 3100,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3102:1",
+   "art": 3102,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "감리(監理)할 수 있다. <개정 2021.8",
+   "targets": [
+    [
+     3100,
+     4
+    ],
+    [
+     3100,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3102:2",
+   "art": 3102,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "성을 갖춘 법인이나 단체에 위탁할 수 있다.",
+   "targets": [
+    [
+     3102,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3102:3",
+   "art": 3102,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "항상 그 사무소에 갖추어 두어야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "교육부령",
+   "quote": " 서류의 종류와 서식은 교육부령으로 정한다.",
+   "targets": [
+    [
+     3200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3202:1",
+   "art": 3202,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "적립금\"이라 한다)을 적립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3202:1",
+   "art": 3202,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "감가상각비 상당액을 교육시설의 신축ㆍ증축 및 개수ㆍ보수 목적으로 적립하는 경우에만 할 수 있다",
+   "targets": [
+    [
+     3202,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "3202:2",
+   "art": 3202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "적립금",
+   "quote": "적립금은 원금보존적립금과 임의적립금으로 구분하고",
+   "targets": [
+    [
+     3202,
+     1
+    ]
+   ],
+   "note": "적립금 종류 구분"
+  },
+  {
+   "key": "3202:3",
+   "art": 3202,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "기금으로 예치하여 관리하고, 그 적립 목적으로만 사용하여야 한다",
+   "targets": [
+    [
+     3202,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3202:3",
+   "art": 3202,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교법인",
+   "quote": "법인에 투자할 수 있다. <개정 2013.1",
+   "targets": [
+    [
+     3202,
+     3
+    ]
+   ],
+   "note": "단서 제1호·제2호 읽음"
+  },
+  {
+   "key": "3202:4",
+   "art": 3202,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "학생지원 목적으로 변경하여 사용할 수 있다",
+   "targets": [
+    [
+     3202,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3202:5",
+   "art": 3202,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "그 투자결과를 교육부장관에게 보고하여야 한다",
+   "targets": [
+    [
+     3202,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3202:6",
+   "art": 3202,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "적립 규모 및 사용내역을 공시하여야 한다",
+   "targets": [
+    [
+     3202,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3202:7",
+   "art": 3202,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교육부장관",
+   "quote": "실태점검을 하여야 한다. <신설 2024.2",
+   "targets": [
+    [
+     3202,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3202:8",
+   "art": 3202,
+   "para": 8,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "필요한 조치를 할 수 있다. <개정 2013",
+   "targets": [
+    [
+     3202,
+     7
+    ]
+   ]
+  },
+  {
+   "key": "3202:9",
+   "art": 3202,
+   "para": 9,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "교육부령",
+   "quote": "교육부령으로 정한다. <개정 2013.3.2",
+   "targets": [
+    [
+     3202,
+     1
+    ],
+    [
+     3202,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3203:1",
+   "art": 3203,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "항을 심의하기 위하여 기금운용심의회를 둔다.",
+   "targets": [
+    [
+     3202,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3203:2",
+   "art": 3203,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기금운용심의회",
+   "quote": "위원장 1명을 포함하여 15명 이내의 위원으로 구성하되",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "3203:3",
+   "art": 3203,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기금운용심의회 위원",
+   "quote": "어떠한 지시나 간섭을 받지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3203:4",
+   "art": 3203,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3204:1",
+   "art": 3204,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "대학교육기관의 장 및 학교법인의 이사장",
+   "quote": "이월금을 최소화하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3204:2",
+   "art": 3204,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "시정요구 등 필요한 조치를 할 수 있다",
+   "targets": [
+    [
+     3204,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3300:0",
+   "art": 3300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "교육부장관",
+   "quote": " 관하여 필요한 사항은 교육부장관이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "학교법인",
+   "quote": "다음 각 호의 어느 하나에 해당하는 사유로 해산한다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "학교법인",
+   "quote": "교육부장관의 인가를 받아야 한다",
+   "targets": [
+    [
+     3400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "경영하는 자 중에서 선정되도록 하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "해산한 학교법인",
+   "quote": "항에 따라 정관으로 지정한 자에게 귀속된다.",
+   "targets": [
+    [
+     3500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "정관으로 지정한 자",
+   "quote": "그 지정이 없는 것으로 본다",
+   "targets": [
+    [
+     3500,
+     1
+    ],
+    [
+     3500,
+     2
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "3500:4",
+   "art": 3500,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "학교법인",
+   "quote": "청산지원계정\"이라 한다)에 귀속되고",
+   "targets": [
+    [
+     3500,
+     2
+    ],
+    [
+     3500,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "3500:5",
+   "art": 3500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체",
+   "quote": "다른 학교법인에 양여ㆍ무상대부 또는 보조금으로 지급하거나 그 밖의 교육사업에 사용한다",
+   "targets": [
+    [
+     3500,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3500:6",
+   "art": 3500,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도 교육감",
+   "quote": "교육부장관의 동의를 미리 받아야 한다",
+   "targets": [
+    [
+     3500,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "3502:1",
+   "art": 3502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "시ㆍ도 교육감의 인가를 받아 해산할 수 있다",
+   "targets": [
+    [
+     3400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3502:2",
+   "art": 3502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "해산인가신청서에 잔여재산 처분계획서를 첨부하여 시ㆍ도 교육감에게 제출하여야 한다",
+   "targets": [
+    [
+     3502,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3502:3",
+   "art": 3502,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이사 정수의 3분의 2 이상의 동의를 받아야 한다",
+   "targets": [
+    [
+     3502,
+     1
+    ],
+    [
+     3502,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3502:4",
+   "art": 3502,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "다음 각 호의 어느 하나에 해당하는 지원을 할 수 있다",
+   "targets": [
+    [
+     3502,
+     1
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "3502:5",
+   "art": 3502,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도 교육감",
+   "quote": " 교육감 소속으로 사학정비심사위원회를 둔다.",
+   "targets": [
+    [
+     3502,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3502:6",
+   "art": 3502,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "구성 및 운영 등에 관한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3502:7",
+   "art": 3502,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "해산한 학교법인",
+   "quote": "을 설립하기 위한 재산으로 출연할 수 있다.",
+   "targets": [
+    [
+     3502,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이사 정수의 3분의 2 이상의 동의가 있어야 한다",
+   "targets": []
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "학교법인",
+   "quote": "교육부장관의 인가를 받아야 한다",
+   "targets": [
+    [
+     3600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3600:3",
+   "art": 3600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "인가신청서에 합병 후 존속하는 학교법인 또는 합병으로 설립되는 학교법인의 정관과 그 밖에 대통령령으로 정하는 서류를 첨부하여야 한다",
+   "targets": [
+    [
+     3600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "15일 이내에 재산목록과 재무상태표를 작성하여야 한다",
+   "targets": [
+    [
+     3600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이의를 제기할 것을 공고하고",
+   "targets": [
+    [
+     3700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "채권자",
+   "quote": "채무인수를 승인한 것으로 본다",
+   "targets": [
+    [
+     3700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "채무를 갚거나 그에 상응하는 담보를 제공하여야 한다",
+   "targets": [
+    [
+     3700,
+     2
+    ],
+    [
+     3800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3900:0",
+   "art": 3900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "합병하는 각 학교법인이 선임한 자",
+   "quote": "인이 선임한 자가 공동으로 수행하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "4000:0",
+   "art": 4000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "합병 후 존속 또는 설립 학교법인",
+   "quote": "권리ㆍ의무(그 학교법인이 그가 경영하는 사업에 관하여",
+   "targets": []
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "학교법인",
+   "quote": "등기함으로써 그 효력이 생긴다",
+   "targets": [
+    [
+     3600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "학교법인의 해산과 청산",
+   "quote": "「민법」 제79조 및 제81조부터 제95조까지의 규정을 준용한다",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "학교법인의 청산인",
+   "quote": "제18조와 「민법」 제59조제2항",
+   "targets": [
+    [
+     1800,
+     1
+    ],
+    [
+     1800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "보조금을 교부하거나 그 밖의 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "다음 각 호의 권한을 가진다",
+   "targets": [
+    [
+     4300,
+     1
+    ],
+    [
+     3500,
+     5
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "그 후의 지원을 중단할 수 있다",
+   "targets": [
+    [
+     4300,
+     1
+    ],
+    [
+     3500,
+     5
+    ],
+    [
+     4300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:0",
+   "art": 4400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "실업학교를 설치ㆍ경영하는 학교법인에 우선권을 주어야 한다",
+   "targets": [
+    [
+     3500,
+     5
+    ],
+    [
+     4300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이사 정수의 3분의 2 이상의 찬성으로 이사회의 의결을 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "14일 이내에 교육부장관에게 보고하여야 한다",
+   "targets": [
+    [
+     4500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "시정 또는 변경을 명할 수 있다",
+   "targets": [
+    [
+     4500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "지체 없이 이를 시정하거나 변경하고",
+   "targets": [
+    [
+     4500,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4600:0",
+   "art": 4600,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "관할청",
+   "quote": "그 사업의 정지를 명할 수 있다",
+   "targets": [
+    [
+     600,
+     1
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "교육부장관",
+   "quote": "해산을 명할 수 있다. 1. 설립허가 조건을",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "교육부장관",
+   "quote": "다른 방법으로는 감독의 목적을 달성할 수 없을 때 또는 관할청이 시정을 지시한 후 6개월이 지나도 이에 따르지 아니하였을 때에만 한다",
+   "targets": [
+    [
+     4700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4702:0",
+   "art": 4702,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교육부장관",
+   "quote": "산을 명하려는 경우에는 청문을 하여야 한다.",
+   "targets": [
+    [
+     4700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:0",
+   "art": 4800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "보고서 제출을 명하거나, 장부ㆍ서류 등을 검",
+   "targets": []
+  },
+  {
+   "key": "4802:1",
+   "art": 4802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "해산된 학교법인 등",
+   "quote": "교육부장관에게 제출하여야 한다",
+   "targets": [
+    [
+     3400,
+     1
+    ],
+    [
+     4700,
+     1
+    ]
+   ],
+   "note": "제1호~제3호 읽음"
+  },
+  {
+   "key": "4802:2",
+   "art": 4802,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "전담기관으로 지정할 수 있다",
+   "targets": [
+    [
+     4802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4802:3",
+   "art": 4802,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5000:0",
+   "art": 5000,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "재단법인",
+   "quote": "그 조직을 변경하여 학교법인이 될 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "5100:0",
+   "art": 5100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "사립학교경영자",
+   "quote": "제5조, 제28조제2항, 제29조, 제31조",
+   "targets": [
+    [
+     500,
+     1
+    ],
+    [
+     2800,
+     2
+    ],
+    [
+     2900,
+     1
+    ],
+    [
+     3100,
+     1
+    ],
+    [
+     3102,
+     1
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     3202,
+     1
+    ],
+    [
+     3300,
+     0
+    ],
+    [
+     4300,
+     1
+    ],
+    [
+     4400,
+     0
+    ],
+    [
+     4800,
+     0
+    ]
+   ],
+   "note": "준용"
+  },
+  {
+   "key": "5100:0",
+   "art": 5100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사립학교경영자",
+   "quote": "그가 설치ㆍ경영하는 사립학교에 관한 부분에 한정하여 준용한다",
+   "targets": [
+    [
+     5100,
+     0
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5200:0",
+   "art": 5200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사립학교 교원",
+   "quote": "국립학교ㆍ공립학교의 교원의 자격에 관한 규정에 따른다",
+   "targets": [],
+   "note": "|다른 법 적용 지시"
+  },
+  {
+   "key": "5300:1",
+   "art": 5300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인 또는 사립학교경영자",
+   "quote": "는 학교법인 또는 사립학교경영자가 임용한다.",
+   "targets": []
+  },
+  {
+   "key": "5300:2",
+   "art": 5300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "이사회의 의결을 거쳐야 한다",
+   "targets": [
+    [
+     5300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5300:3",
+   "art": 5300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "각급 학교의 장",
+   "quote": "4년을 초과할 수 없으며, 중임할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "5300:3",
+   "art": 5300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "초ㆍ중등학교 및 특수학교의 장",
+   "quote": "한 차례만 중임할 수 있다.",
+   "targets": [
+    [
+     5300,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5302:1",
+   "art": 5302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인 또는 사립학교경영자",
+   "quote": "다음 각 호의 구분에 따른 방법으로 하여야 한다",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "5302:2",
+   "art": 5302,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "학교의 장에게 위임할 수 있다",
+   "targets": [
+    [
+     5302,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5302:3",
+   "art": 5302,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교법인",
+   "quote": "계약조건을 정하여 임용할 수 있다",
+   "targets": [
+    [
+     5302,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5302:4",
+   "art": 5302,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "통지(문서에 의한 통지를 말한다. 이하 이 조에서 같다)하여야 한다",
+   "targets": [
+    [
+     5302,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5302:5",
+   "art": 5302,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "통지를 받은 교원",
+   "quote": "재임용 심의를 임용권자에게 신청하여야 한다",
+   "targets": [
+    [
+     5302,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "5302:6",
+   "art": 5302,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "해당 교원에게 통지하여야 한다",
+   "targets": [
+    [
+     5302,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "5302:7",
+   "art": 5302,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원인사위원회",
+   "quote": "학칙에서 정하는 사유에 근거하여야 한다",
+   "targets": [
+    [
+     5302,
+     6
+    ]
+   ],
+   "note": "제1호~제4호 읽음"
+  },
+  {
+   "key": "5302:7",
+   "art": 5302,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원인사위원회",
+   "quote": "의견을 진술하거나 서면으로 의견을 제출할 기회를 주어야 한다",
+   "targets": [
+    [
+     5302,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "5302:8",
+   "art": 5302,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원인사위원회",
+   "quote": "필요한 조치를 하여야 한다.",
+   "targets": [
+    [
+     5302,
+     7
+    ]
+   ]
+  },
+  {
+   "key": "5302:9",
+   "art": 5302,
+   "para": 9,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "재임용이 거부된 교원",
+   "quote": "교원소청심사위원회에 심사를 청구할 수 있다.",
+   "targets": [
+    [
+     5302,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "5302:10",
+   "art": 5302,
+   "para": 10,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원 임용권자",
+   "quote": "공개전형으로 하며, 담당할 직무에 필요한 자",
+   "targets": []
+  },
+  {
+   "key": "5302:10",
+   "art": 5302,
+   "para": 10,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5302:11",
+   "art": 5302,
+   "para": 11,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원의 임용권자",
+   "quote": "필기시험을 포함하여야 하고, 필기시험은 시ㆍ",
+   "targets": [
+    [
+     5302,
+     10
+    ]
+   ]
+  },
+  {
+   "key": "5302:11",
+   "art": 5302,
+   "para": 11,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "교원의 임용권자",
+   "quote": "포함하지 아니하거나 시ㆍ도 교육감에게 위탁하지 아니할 수 있다",
+   "targets": [
+    [
+     5302,
+     11
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5303:0",
+   "art": 5303,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "부정행위를 한 사람",
+   "quote": "「교육공무원법」 제11조의2를 준용한다",
+   "targets": [
+    [
+     5302,
+     10
+    ]
+   ],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "5304:1",
+   "art": 5304,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "각급 학교",
+   "quote": "교원인사위원회를 둔다. <개정 2021.8.",
+   "targets": []
+  },
+  {
+   "key": "5304:2",
+   "art": 5304,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "정관 또는 규칙",
+   "quote": "정관으로 정하고, 사인인 사립학교경영자의 경",
+   "targets": []
+  },
+  {
+   "key": "5305:0",
+   "art": 5305,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "대학교육기관 교원 임용",
+   "quote": "「교육공무원법」 제11조의3을",
+   "targets": [
+    [
+     5304,
+     1
+    ]
+   ],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "5400:1",
+   "art": 5400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원 임용권자",
+   "quote": "7일 이내에 관할청에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:3",
+   "art": 5400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "해임 또는 징계를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5400:3",
+   "art": 5400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": [
+    [
+     5400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5402:1",
+   "art": 5402,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "해당 학교의 장의 해임을 요구할 수 있다",
+   "targets": [
+    [
+     5800,
+     1
+    ]
+   ],
+   "note": "제1호~제4호 읽음"
+  },
+  {
+   "key": "5402:1",
+   "art": 5402,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": [
+    [
+     5402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5402:2",
+   "art": 5402,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "관할청",
+   "quote": "15일이 지나도 이에 따르지 아니한 경우에만 한다",
+   "targets": [
+    [
+     5402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5403:1",
+   "art": 5403,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제1호~제4호 해당자",
+   "quote": "학교의 장에 임명될 수 없다",
+   "targets": [
+    [
+     2002,
+     1
+    ],
+    [
+     5402,
+     1
+    ]
+   ],
+   "note": "제1호~제4호 읽음"
+  },
+  {
+   "key": "5403:2",
+   "art": 5403,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "재적이사 3분의 2 이상의 찬성이 있어야 한다",
+   "targets": [
+    [
+     5403,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5403:3",
+   "art": 5403,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "학교법인의 이사장의 배우자 등",
+   "quote": "학교의 장에 임명될 수 없다",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "5403:3",
+   "art": 5403,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "학교법인의 이사장의 배우자 등",
+   "quote": "그러하지 아니하다. 1. 배우자 2. 직계존",
+   "targets": [
+    [
+     5403,
+     3
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5403:4",
+   "art": 5403,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교의 장",
+   "quote": "3개월 이내에 이사 정수의 3분의 2 이상의 찬성과 관할청의 승인을 받아야 한다",
+   "targets": [
+    [
+     5403,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5403:5",
+   "art": 5403,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제1항제4호 해당자",
+   "quote": " 해당하는 사람은 교원으로 임명될 수 없다.",
+   "targets": [
+    [
+     5403,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5403:6",
+   "art": 5403,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "파면ㆍ해임되거나 금고 이상의 형을 선고받은 사람",
+   "quote": "고등학교 이하 각급 학교의 교원으로 임명될 수 없다",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "5403:6",
+   "art": 5403,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "교원징계위원회",
+   "quote": "그러하지 아니하다. 1. 금품수수 행위 2.",
+   "targets": [
+    [
+     5403,
+     6
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5403:7",
+   "art": 5403,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교원징계위원회",
+   "quote": "재적위원 3분의 2 이상의 출석과 출석위원 과반수의 찬성으로 한다",
+   "targets": [
+    [
+     5403,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "5404:1",
+   "art": 5404,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "각급 학교 교원의 임용권자",
+   "quote": "기간제교원\"이라 한다)을 임용할 수 있다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "5404:1",
+   "art": 5404,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "임용권자",
+   "quote": "그 권한을 학교의 장에게 위임할 수 있다",
+   "targets": [
+    [
+     5404,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5404:2",
+   "art": 5404,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "기간제교원",
+   "quote": "임용기간이 만료되면 당연히 퇴직된다",
+   "targets": [
+    [
+     5404,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5404:2",
+   "art": 5404,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "기간제교원",
+   "quote": "제56조, 제58조제2항, 제58조의2",
+   "targets": [
+    [
+     5404,
+     1
+    ]
+   ],
+   "note": "적용 배제"
+  },
+  {
+   "key": "5404:3",
+   "art": 5404,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기간제교원",
+   "quote": "임용기간은 1년 이내로 하되",
+   "targets": [
+    [
+     5404,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5404:4",
+   "art": 5404,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "기간제교원",
+   "quote": "제54조의3제5항 및 제6항을 준용한다",
+   "targets": [
+    [
+     5403,
+     5
+    ],
+    [
+     5403,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사립학교 교원",
+   "quote": "국립학교ㆍ공립학교 교원에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "|다른 법 준용"
+  },
+  {
+   "key": "5500:2",
+   "art": 5500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의학 등 학과를 두는 대학의 소속 교원",
+   "quote": "는 기준을 충족하는 병원에 겸직할 수 있다.",
+   "targets": [
+    [
+     5500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5500:3",
+   "art": 5500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     5500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5502:0",
+   "art": 5502,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "사립학교의 교원",
+   "quote": "거나 연수할 기회가 균등하게 주어져야 한다.",
+   "targets": [],
+   "note": "|연수 기회 보장 선언"
+  },
+  {
+   "key": "5503:0",
+   "art": 5503,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사립학교의 교원",
+   "quote": " 시설 또는 장소에서 연수를 받을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "5504:0",
+   "art": 5504,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "학교의 장",
+   "quote": "인사관리에 반영할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "5505:1",
+   "art": 5505,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "파견근무하게 할 수 있으며, 교육활동의 교류",
+   "targets": []
+  },
+  {
+   "key": "5505:2",
+   "art": 5505,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "지체 없이 원래의 소속 학교로 복귀시켜야 한다",
+   "targets": [
+    [
+     5505,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5505:3",
+   "art": 5505,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     5505,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5600:1",
+   "art": 5600,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "불리한 처분을 받지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "5600:1",
+   "art": 5600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": " 정원이 초과된 경우에는 그러하지 아니하다.",
+   "targets": [
+    [
+     5600,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5600:2",
+   "art": 5600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "권고에 의하여 사직을 당하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사립학교 교원",
+   "quote": "당연히 퇴직한다. 다만, 「국가공무원법」 제",
+   "targets": []
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사립학교 교원",
+   "quote": "\"공무원\"은 \"교원\"으로 본다",
+   "targets": [
+    [
+     5700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5700:2",
+   "art": 5700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "대학의 교수, 부교수 및 조교수",
+   "quote": "당연히 퇴직한다. <신설 2022.12.13",
+   "targets": []
+  },
+  {
+   "key": "5800:1",
+   "art": 5800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교원의 임용권자",
+   "quote": "그 교원을 면직시킬 수 있다",
+   "targets": [],
+   "note": "|제1호~제6호 읽음"
+  },
+  {
+   "key": "5800:2",
+   "art": 5800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "교원징계위원회의 동의를 받아야 한다",
+   "targets": [
+    [
+     5800,
+     1
+    ],
+    [
+     6200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5802:1",
+   "art": 5802,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "교원의 임용권자",
+   "quote": "직위를 부여하지 아니할 수 있다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "5802:2",
+   "art": 5802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "지체 없이 직위를 부여하여야 한다",
+   "targets": [
+    [
+     5802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5802:3",
+   "art": 5802,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "3개월 이내의 기간대기를 명한다",
+   "targets": [
+    [
+     5802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5802:4",
+   "art": 5802,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "필요한 조치를 하여야 한다.",
+   "targets": [
+    [
+     5802,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5802:5",
+   "art": 5802,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "직위해제 처분을 하여야 한다",
+   "targets": [
+    [
+     5802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5900:1",
+   "art": 5900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교원의 임용권자",
+   "quote": "휴직을 명할 수 있다. 다만, 제1호부터 제",
+   "targets": [],
+   "note": "|제1호~제13호 읽음"
+  },
+  {
+   "key": "5900:1",
+   "art": 5900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교원의 임용권자",
+   "quote": "본인의 의사와 관계없이 휴직을 명하여야 하고",
+   "targets": [
+    [
+     5900,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "5900:2",
+   "art": 5900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "휴직기간",
+   "quote": "휴직기간은 자녀 1명에 대하여 3년 이내로 하되",
+   "targets": [
+    [
+     5900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5900:3",
+   "art": 5900,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "임용권자",
+   "quote": "인사상 불리한 처우를 하여서는 아니 되고",
+   "targets": [
+    [
+     5900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5900:4",
+   "art": 5900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "정관",
+   "quote": "정관(사립학교경영자의 경우에는 그가 정하는 교원의 신분보장 및 징계에 관한 규칙을 말한다. 이하 이 절에서 같다)으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6000:0",
+   "art": 6000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "사립학교 교원",
+   "quote": "없이 학원(學園) 안에서 체포되지 아니한다.",
+   "targets": []
+  },
+  {
+   "key": "6002:1",
+   "art": 6002,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": " 정하는 바에 따라 적절한 급여를 지급한다.",
+   "targets": []
+  },
+  {
+   "key": "6002:2",
+   "art": 6002,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "제1항의 법률",
+   "quote": "다음 각 호의 사항이 규정되어야 한다",
+   "targets": [
+    [
+     6002,
+     1
+    ]
+   ],
+   "note": "제1호~제4호 읽음"
+  },
+  {
+   "key": "6003:1",
+   "art": 6003,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사립학교",
+   "quote": "명예퇴직수당을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6003:2",
+   "art": 6003,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "정관",
+   "quote": ", 그 밖에 필요한 사항은 정관으로 정한다.",
+   "targets": []
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "징계의결을 요구하여야 하고, 징계의결의 결과",
+   "targets": [],
+   "note": "|제1호~제3호 읽음"
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "징계처분을 하여야 한다. 1. 이 법과 그 ",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6100:2",
+   "art": 6100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "징계",
+   "quote": "징계는 파면, 해임, 강등, 정직, 감봉, 견책으로 한다",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ],
+   "note": "징계 종류 열거"
+  },
+  {
+   "key": "6100:3",
+   "art": 6100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "강등",
+   "quote": "보수의 전액을 감한다. 다만, 「고등교육법」",
+   "targets": [
+    [
+     6100,
+     2
+    ]
+   ],
+   "note": "강등의 내용"
+  },
+  {
+   "key": "6100:4",
+   "art": 6100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "정직",
+   "quote": "1개월 이상 3개월 이하의 기간으로 하고",
+   "targets": [
+    [
+     6100,
+     2
+    ]
+   ],
+   "note": "정직의 내용"
+  },
+  {
+   "key": "6100:5",
+   "art": 6100,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "감봉",
+   "quote": "보수의 3분의 1을 감한다. <개정 2021",
+   "targets": [
+    [
+     6100,
+     2
+    ]
+   ],
+   "note": "감봉의 내용"
+  },
+  {
+   "key": "6100:6",
+   "art": 6100,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "견책",
+   "quote": "전과(前過)에 대하여 훈계하고 뉘우치게 한다",
+   "targets": [
+    [
+     6100,
+     2
+    ]
+   ],
+   "note": "견책의 내용"
+  },
+  {
+   "key": "6102:1",
+   "art": 6102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "각급 학교 교원의 임용권자",
+   "quote": "수사기관에 확인하여야 한다. <개정 2026",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "해당 교원의 임용권자",
+   "quote": "지체 없이 제62조에 따른 교원징계위원회에 징계의결을 요구하여야 한다",
+   "targets": [
+    [
+     6102,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6102:2",
+   "art": 6102,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "임용권자",
+   "quote": "직위를 부여하지 아니할 수 있다",
+   "targets": [
+    [
+     5802,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6102:3",
+   "art": 6102,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교원징계위원회",
+   "quote": "다른 징계사건에 우선하여 징계의결을 하여야 한다",
+   "targets": [
+    [
+     6102,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6102:4",
+   "art": 6102,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "각급 학교 교원의 임용권자",
+   "quote": "의원면직을 허용해서는 아니 된다",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "6102:5",
+   "art": 6102,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     6102,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인ㆍ사립학교경영자 및 해당 학교",
+   "quote": "교원징계위원회를 둔다. 다만, 사립유치원 교",
+   "targets": []
+  },
+  {
+   "key": "6200:2",
+   "art": 6200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교원징계위원회",
+   "quote": "위원장 1명을 포함한 5명 이상 11명 이하의 범위에서",
+   "targets": []
+  },
+  {
+   "key": "6200:3",
+   "art": 6200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인 등",
+   "quote": "임명하거나 위촉한다. <개정 2021.9.2",
+   "targets": [],
+   "note": "|제1호·제2호 읽음"
+  },
+  {
+   "key": "6200:4",
+   "art": 6200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교원징계위원회",
+   "quote": "다음 각 호에서 정한 기준에 따라 구성한다",
+   "targets": [],
+   "note": "|제1호~제5호 읽음"
+  },
+  {
+   "key": "6200:5",
+   "art": 6200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6202:1",
+   "art": 6202,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "외부위원",
+   "quote": "임기는 3년으로 하며, 한 차례만 연임할 수",
+   "targets": []
+  },
+  {
+   "key": "6202:2",
+   "art": 6202,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "학교법인 등",
+   "quote": "해당 위원을 해촉(解囑)할 수 있다",
+   "targets": [
+    [
+     6202,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "6203:1",
+   "art": 6203,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도 교육청",
+   "quote": "하여 시ㆍ도 교육청에 징계심의위원회를 둔다.",
+   "targets": [
+    [
+     6602,
+     3
+    ],
+    [
+     7002,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6203:2",
+   "art": 6203,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "징계심의위원회",
+   "quote": "5명 이상 9명 이하의 위원으로 성별을 고려하여 구성한다",
+   "targets": []
+  },
+  {
+   "key": "6203:3",
+   "art": 6203,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도 교육감",
+   "quote": "시ㆍ도 교육감이 위촉한다. 1. 법관, 검사",
+   "targets": [],
+   "note": "|제1호~제4호 읽음"
+  },
+  {
+   "key": "6203:4",
+   "art": 6203,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "징계심의위원회 위원",
+   "quote": "임기는 3년으로 하며, 한 차례만 연임할 수",
+   "targets": []
+  },
+  {
+   "key": "6203:5",
+   "art": 6203,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "교원징계위원회 위원",
+   "quote": "본인이나 친족에 관한 징계사건의 심의에 관여할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "6400:0",
+   "art": 6400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "징계의결을 요구하여야 한다.",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6402:0",
+   "art": 6402,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "징계의결 요구권자",
+   "quote": "징계 사유를 적은 설명서를 보내야 한다",
+   "targets": [
+    [
+     6400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원징계위원회",
+   "quote": "진상을 조사하여야 하며, 징계의결을 하기 전",
+   "targets": []
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "교원징계위원회",
+   "quote": "환하여도 응하지 아니할 때에는 예외로 한다.",
+   "targets": [
+    [
+     6500,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "6500:2",
+   "art": 6500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "교원징계위원회",
+   "quote": "문가를 출석하게 하여 의견을 들을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "6600:1",
+   "art": 6600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원징계위원회",
+   "quote": "징계의결을 하여야 한다. <신설 2019.4",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6600:2",
+   "art": 6600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교원징계위원회",
+   "quote": "징계의결서를 작성하여 임용권자 및 관할청에 보내어 알려야 한다",
+   "targets": [
+    [
+     6600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6600:3",
+   "art": 6600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교원징계위원회",
+   "quote": "재적위원 3분의 2 이상의 출석과 재적위원 과반수의 찬성으로 하여야 한다",
+   "targets": [
+    [
+     6600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6600:4",
+   "art": 6600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "15일 이내에 그 의결 내용에 따라 징계처분을 하여야 한다",
+   "targets": [
+    [
+     6600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6600:4",
+   "art": 6600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "결정서를 해당 교원에게 교부하여야 한다",
+   "targets": [
+    [
+     6600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6600:5",
+   "art": 6600,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "피해자에게 함께 통보하여야 한다",
+   "targets": [
+    [
+     6600,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6602:1",
+   "art": 6602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": " 전에 그 내용을 관할청에 통보하여야 한다.",
+   "targets": [
+    [
+     5400,
+     3
+    ],
+    [
+     6600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6602:2",
+   "art": 6602,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "재심의를 요구하도록 할 수 있다",
+   "targets": [
+    [
+     6602,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6602:3",
+   "art": 6602,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "지체 없이 해당 징계심의위원회 또는 교원징계위원회에 재심의를 요구하여야 한다",
+   "targets": [
+    [
+     6602,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6602:4",
+   "art": 6602,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "징계심의위원회 또는 교원징계위원회",
+   "quote": "관할청과 임용권자에게 각각 통보하여야 한다",
+   "targets": [
+    [
+     6602,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6602:5",
+   "art": 6602,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "15일 이내에 그 의결 내용에 따라 징계처분을 하여야 한다",
+   "targets": [
+    [
+     6602,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6602:5",
+   "art": 6602,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "결정서를 해당 교원에게 교부하여야 한다",
+   "targets": [
+    [
+     6602,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6602:6",
+   "art": 6602,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "징계심의위원회",
+   "quote": "제63조ㆍ제65조 및 제66조제1항ㆍ제3항을 적용 또는 준용한다",
+   "targets": [
+    [
+     6300,
+     0
+    ],
+    [
+     6500,
+     1
+    ],
+    [
+     6500,
+     2
+    ],
+    [
+     6600,
+     1
+    ],
+    [
+     6600,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6603:1",
+   "art": 6603,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "감사원 등 수사기관",
+   "quote": "10일 이내에 해당 교원의 임용권자에게 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6603:2",
+   "art": 6603,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "임용권자",
+   "quote": "징계의결의 요구나 그 밖의 징계 절차를 진행할 수 없다",
+   "targets": [
+    [
+     6603,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6603:3",
+   "art": 6603,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "임용권자",
+   "quote": "징계 절차를 진행하지 아니할 수 있다",
+   "targets": [
+    [
+     6603,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6604:1",
+   "art": 6604,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "징계의결을 요구할 수 없다. 다만, 징계 사",
+   "targets": [
+    [
+     6400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6604:1",
+   "art": 6604,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "징계의결을 요구할 수 있다. <개정 2022",
+   "targets": [
+    [
+     6604,
+     1
+    ]
+   ],
+   "note": "단서"
+  },
+  {
+   "key": "6604:2",
+   "art": 6604,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "징계 시효 기간",
+   "quote": "1개월이 지난 날에 끝나는 것으로 본다",
+   "targets": [
+    [
+     6604,
+     1
+    ],
+    [
+     6603,
+     2
+    ],
+    [
+     6603,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6604:3",
+   "art": 6604,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "임용권자",
+   "quote": "다시 징계의결을 요구할 수 있다",
+   "targets": [
+    [
+     6604,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6605:0",
+   "art": 6605,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "교원징계위원회에 참석한 사람",
+   "quote": "직무상 알게 된 비밀을 누설해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "6606:1",
+   "art": 6606,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "고등학교 이하 각급 학교의 장",
+   "quote": "학급담당교원\"이라 한다)으로 배정할 수 없다",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6606:2",
+   "art": 6606,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "고등학교 이하 각급 학교의 장",
+   "quote": "용에 관한 사항을 관할청에 보고하여야 한다.",
+   "targets": [
+    [
+     6606,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6700:0",
+   "art": 6700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "외국인학교",
+   "quote": "적용하지 아니한다. <개정 2021.9.24",
+   "targets": [],
+   "note": "|적용 배제"
+  },
+  {
+   "key": "7000:0",
+   "art": 7000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "조사를 하거나 통계 또는 그 밖에 필요한 사항에 관한 보고를 하게 할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "7000:0",
+   "art": 7000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "소속 공무원",
+   "quote": "장부나 그 밖의 서류 등을 검사하게 하거나",
+   "targets": []
+  },
+  {
+   "key": "7002:1",
+   "art": 7002,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인 또는 사립학교경영자",
+   "quote": "필요한 사무기구를 두되, 그 설치ㆍ운영과 사",
+   "targets": []
+  },
+  {
+   "key": "7002:2",
+   "art": 7002,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "학교법인 또는 사립학교경영자",
+   "quote": "학교법인 또는 사립학교경영자가 임용한다",
+   "targets": [
+    [
+     7002,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7003:1",
+   "art": 7003,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "초ㆍ중등학교",
+   "quote": "공개전형에 의하도록 하며, 공개전형의 실시에",
+   "targets": [
+    [
+     7002,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7003:2",
+   "art": 7003,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사무직원 채용시험 부정행위자",
+   "quote": "「지방공무원법」 제43조의2를 준용한다",
+   "targets": [
+    [
+     7003,
+     1
+    ]
+   ],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "7003:3",
+   "art": 7003,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지방공무원법 결격자",
+   "quote": "사무직원으로 임용될 수 없다",
+   "targets": [
+    [
+     7003,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7004:0",
+   "art": 7004,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사무직원의 당연퇴직",
+   "quote": "「지방공무원법」 제61조제1호를 준용한다",
+   "targets": [
+    [
+     7002,
+     1
+    ]
+   ],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "7005:1",
+   "art": 7005,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사무직원의 임용권자",
+   "quote": "징계의결을 요구하여야 한다. 다만, 사립유치",
+   "targets": [
+    [
+     7002,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7005:2",
+   "art": 7005,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사무직원의 임용권자",
+   "quote": "징계처분을 하여야 한다. 이 경우 임용권자는",
+   "targets": [
+    [
+     7005,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7005:2",
+   "art": 7005,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "결정서를 해당 사무직원에게 교부하여야 한다",
+   "targets": [
+    [
+     7005,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7005:3",
+   "art": 7005,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "요구하도록 할 수 있다. 이 경우 요구받은 ",
+   "targets": [
+    [
+     4800,
+     0
+    ],
+    [
+     7000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "7005:3",
+   "art": 7005,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": [
+    [
+     7005,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "7006:1",
+   "art": 7006,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사무직원의 임용권자",
+   "quote": "그 내용을 관할청에 통보하여야 한다",
+   "targets": [
+    [
+     7005,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "7006:2",
+   "art": 7006,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "재심의를 요구하도록 할 수 있다",
+   "targets": [
+    [
+     7006,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7006:3",
+   "art": 7006,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사무직원의 임용권자",
+   "quote": "또는 징계위원회에 재심의를 요구하여야 한다.",
+   "targets": [
+    [
+     7006,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "7006:4",
+   "art": 7006,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사무직원의 임용권자",
+   "quote": "재심의 결과를 관할청에 통보하여야 한다",
+   "targets": [
+    [
+     7006,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "7006:5",
+   "art": 7006,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "징계심의위원회",
+   "quote": "제63조, 제65조, 제66조제3항 및 제66조의2제4항ㆍ제5항을 준용한다",
+   "targets": [
+    [
+     6300,
+     0
+    ],
+    [
+     6500,
+     1
+    ],
+    [
+     6500,
+     2
+    ],
+    [
+     6600,
+     3
+    ],
+    [
+     6602,
+     4
+    ],
+    [
+     6602,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "7007:1",
+   "art": 7007,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "해당 사무직원의 해임을 요구할 수 있다",
+   "targets": [
+    [
+     7002,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "7007:1",
+   "art": 7007,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": [
+    [
+     7007,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7007:2",
+   "art": 7007,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "관할청",
+   "quote": "15일이 지나도 이에 따르지 아니한 경우에만 한다",
+   "targets": [
+    [
+     7007,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7100:0",
+   "art": 7100,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "교육부장관",
+   "quote": "시ㆍ도 교육감에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7202:0",
+   "art": 7202,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "조정위원회의 위원",
+   "quote": "지의 규정을 적용할 때에는 공무원으로 본다.",
+   "targets": [
+    [
+     2402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7203:0",
+   "art": 7203,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "학교법인",
+   "quote": "교육부장관이 정하는 바에 따라 공개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7204:0",
+   "art": 7204,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "사학기관 종사자",
+   "quote": "일체의 부패행위와 품위를 손상하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "7205:1",
+   "art": 7205,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "정관 또는 규칙",
+   "quote": "정관으로, 사인인 사립학교경영자의 경우에는 규칙으로 정한다",
+   "targets": [
+    [
+     7204,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "7205:2",
+   "art": 7205,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "사학기관 행동강령",
+   "quote": "사학기관 행동강령은 다음 각 호의 사항을 포함하여야 한다",
+   "targets": [
+    [
+     7205,
+     1
+    ]
+   ],
+   "note": "제1호~제5호 읽음"
+  },
+  {
+   "key": "7205:3",
+   "art": 7205,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "징계 등의 제재 조치를 하여야 한다",
+   "targets": [
+    [
+     7205,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7205:4",
+   "art": 7205,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관할청",
+   "quote": "기간을 정하여 시정을 명할 수 있다",
+   "targets": [
+    [
+     7205,
+     2
+    ],
+    [
+     7205,
+     3
+    ]
+   ],
+   "note": "제1호·제2호 읽음"
+  },
+  {
+   "key": "7300:0",
+   "art": 7300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "학교법인의 이사장 등",
+   "quote": "3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     2900,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "7302:0",
+   "art": 7302,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "학교법인의 이사장 등",
+   "quote": "제28조제1항부터 제4항까지(제51조에 따라 준용되는 경우를 포함한다)를 위반한 경우",
+   "targets": [
+    [
+     2800,
+     1
+    ],
+    [
+     2800,
+     2
+    ],
+    [
+     2800,
+     3
+    ],
+    [
+     2800,
+     4
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "7302:0",
+   "art": 7302,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "학교법인의 이사장 등",
+   "quote": "관할청의 명령을 위반하여 사업을 계속한 경우",
+   "targets": [
+    [
+     4600,
+     0
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "7302:0",
+   "art": 7302,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "학교법인의 이사장 등",
+   "quote": "관할청의 명령을 위반한 경우",
+   "targets": [
+    [
+     4800,
+     0
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "관할청의 해임 또는 징계 요구를 따르지 아니한 경우",
+   "targets": [
+    [
+     5400,
+     3
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "관할청의 해임 요구를 따르지 아니한 경우",
+   "targets": [
+    [
+     5402,
+     1
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "재심의를 요구하지 아니한 경우",
+   "targets": [
+    [
+     6602,
+     3
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "의결 내용에 따라 징계처분을 하지 아니한 경우",
+   "targets": [
+    [
+     6602,
+     5
+    ]
+   ],
+   "note": "제4호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "관할청의 징계의결 요구에 따르지 아니한 경우",
+   "targets": [
+    [
+     7005,
+     3
+    ]
+   ],
+   "note": "제5호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "사무직원의 임용권자",
+   "quote": "재심의를 요구하지 아니한 경우",
+   "targets": [
+    [
+     7006,
+     3
+    ]
+   ],
+   "note": "제6호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "사무직원의 임용권자",
+   "quote": "관할청의 해임 요구를 따르지 아니한 경우",
+   "targets": [
+    [
+     7007,
+     1
+    ]
+   ],
+   "note": "제7호"
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "임용권자",
+   "quote": "시정명령을 특별한 사유 없이 따르지 아니한 경우",
+   "targets": [
+    [
+     7205,
+     4
+    ]
+   ],
+   "note": "제8호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "이 법에 따른 등기를 하지 아니한 경우",
+   "targets": [
+    [
+     800,
+     1
+    ]
+   ],
+   "note": "제1호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "공고를 하지 아니하거나 공고하여야 할 사항을 거짓으로 공고하거나 누락하여 공고한 경우",
+   "targets": [
+    [
+     600,
+     3
+    ]
+   ],
+   "note": "제2호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "재산목록이나 그 밖의 서류를 갖추어 두지 아니하거나",
+   "targets": [
+    [
+     3200,
+     1
+    ],
+    [
+     3700,
+     1
+    ]
+   ],
+   "note": "제3호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "보고를 하지 아니하거나 보고하여야 할 사항을 거짓으로 보고하거나 누락하여 보고한 경우",
+   "targets": [
+    [
+     4800,
+     0
+    ]
+   ],
+   "note": "제4호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "제28조제5항에 따른 신고를 하지 아니한 경우",
+   "targets": [
+    [
+     2800,
+     5
+    ]
+   ],
+   "note": "제4호의2"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "위반한 경우 6. 제42조에 따라 준용되는 ",
+   "targets": [
+    [
+     3100,
+     1
+    ],
+    [
+     3700,
+     2
+    ],
+    [
+     3800,
+     2
+    ]
+   ],
+   "note": "제5호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "파산선고의 신청을 하지 아니한 경우",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ],
+   "note": "제6호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "공고를 하지 아니하거나 공고할 사항을 거짓으로 공고하거나 누락하여 공고한 경우",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ],
+   "note": "제7호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "신고를 게을리하거나 부실한 신고를 한 경우",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ],
+   "note": "제8호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이사장 등",
+   "quote": "제90조를 위반한 경우 10. 제72조의3에",
+   "targets": [
+    [
+     4200,
+     1
+    ]
+   ],
+   "note": "제9호"
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "학교법인",
+   "quote": "공개를 하지 아니하거나 거짓으로 공개한 경우",
+   "targets": [
+    [
+     7203,
+     0
+    ]
+   ],
+   "note": "제10호"
+  },
+  {
+   "key": "7400:3",
+   "art": 7400,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "대학교육기관의 장 등",
+   "quote": "보고를 하지 아니하거나 보고하여야 할 사항을 거짓으로 보고하거나 누락하여 보고한 경우",
+   "targets": [
+    [
+     3202,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "7400:4",
+   "art": 7400,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "사립학교 교원의 임용권자",
+   "quote": "제54조제1항에 따른 보고를 하지 아니하거나 거짓으로 보고한 경우",
+   "targets": [
+    [
+     5400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "7400:5",
+   "art": 7400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "관할청",
+   "quote": " 정하는 바에 따라 관할청이 부과ㆍ징수한다.",
+   "targets": [
+    [
+     7400,
+     1
+    ],
+    [
+     7400,
+     2
+    ],
+    [
+     7400,
+     3
+    ],
+    [
+     7400,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

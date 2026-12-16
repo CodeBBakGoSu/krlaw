@@ -1,0 +1,646 @@
+{
+ "act_id": "014089",
+ "act_name": "국가지식정보 연계 및 활용 촉진에 관한 법률",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "국가지식정보의 연계 및 활용을 촉진하는 데에 필요한 사항을 정함으로써",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등",
+   "quote": "다음 각 호의 기본원칙을 우선적으로 고려하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "적절한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "입법자",
+   "quote": "이 법의 목적과 기본원칙에 맞도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에 따른다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "3년마다 수립ㆍ시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기본계획",
+   "quote": "기본계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "국가지식정보위원회의 심의ㆍ의결을 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등의 장",
+   "quote": "기본계획의 내용이 반영되도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:5",
+   "art": 600,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "수립ㆍ시행에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "장에게 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등의 장",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "국가지식정보위원회(이하 \"위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원장 1명을 포함한 20명 이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원장은 과학기술정보통신부장관이 되고",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원",
+   "quote": "위원의 임기는 2년으로 하되, 한 차례만 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:5",
+   "art": 800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "구성과 운영에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원회는 다음 각 호의 사항을 심의ㆍ의결한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "관계 기관에 그 개선을 권고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "지침을 정하여 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "관리에 관한 지침을 정하여 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "전담기관(이하 \"전담기관\"이라 한다)으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "필요한 비용을 출연할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지정ㆍ운영 등에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "전문기관을 지식정보센터로 지정하고",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지식정보센터",
+   "quote": "있도록 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "등 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "협의체를 구성하여 운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "연계대상이 되는 국가지식정보를 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등의 장",
+   "quote": "계획을 수립하여 과학기술정보통신부장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "통합플랫폼을 구축ㆍ운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "필요한 협력을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등의 장",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "과학기술정보통신부장관",
+   "quote": "개발하기 위하여 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "등에 대하여 조사할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "필요한 자료의 제출 또는 지원을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가기관등",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "위하여 표준화를 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "있는 경우에는 그 표준에 따른다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "표준화에 관련된 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "국가지식정보를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "민간사업자단체 등과 협력할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:0",
+   "art": 1900,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "필요한 행정적ㆍ기술적ㆍ재정적 지원을 할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가기관등의 장",
+   "quote": "위원회에 이견조정을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "그 조정 결과를 해당 국가기관등의 장에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가기관등의 장",
+   "quote": "국가기관등의 장은 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "분쟁이 있는 당사자",
+   "quote": "위원회에 그 조정을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "분쟁이 있는 당사자",
+   "quote": "다른 법률에 특별한 규정이 있는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "조정의 절차, 방법 등에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "및 활용실태를 점검할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "점검결과를 위원회에 보고하고",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "교육ㆍ홍보 등을 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "등을 선정하여 포상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국가기관등의 소속 공무원 등",
+   "quote": "어떠한 불이익이나 근무 조건상의 차별을 받지 아니한다",
+   "targets": []
+  }
+ ],
+ "observations": [
+  {
+   "key": "200:0",
+   "family": "reference",
+   "quote": "제9조에 따라 국가지식정보위원회의 지정을 받은 정보",
+   "note": "제9조는 위원회의 심의ㆍ의결 기능 규정이고 국가지식정보의 지정은 제13조제1항(과학기술정보통신부장관 지정)에서 한다. 인용 조문이 어긋난 것으로 보인다."
+  }
+ ]
+}

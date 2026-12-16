@@ -1,0 +1,1090 @@
+{
+ "act_id": "000920",
+ "act_name": "통합방위법",
+ "reader": "claude-b029",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 적(敵)의 침투ㆍ도발이나 그 위협에 대응하기 위하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "통합방위",
+   "quote": "\"통합방위\"란 적의 침투ㆍ도발이나 그 위협에 대응하기 위하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "국가방위요소",
+   "quote": "\"국가방위요소\"란 통합방위작전의 수행에 필요한 다음 각 목의 방위전력",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "통합방위사태",
+   "quote": "\"통합방위사태\"란 적의 침투ㆍ도발이나 그 위협에 대응하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "통합방위작전",
+   "quote": "\"통합방위작전\"이란 통합방위사태가 선포된 지역에서",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "지역군사령관",
+   "quote": "\"지역군사령관\"이란 통합방위작전 관할구역에 있는 군부대의 장성급",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "갑종사태",
+   "quote": "\"갑종사태\"란 일정한 조직체계를 갖춘 적의 대규모 병력 침투",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "을종사태",
+   "quote": "\"을종사태\"란 일부 또는 여러 지역에서 적이 침투ㆍ도발하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "병종사태",
+   "quote": "\"병종사태\"란 적의 침투ㆍ도발 위협이 예상되거나",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "침투",
+   "quote": "\"침투\"란 적이 특정 임무를 수행하기 위하여 대한민국 영역을 침범한 상태를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "도발",
+   "quote": "\"도발\"이란 적이 특정 임무를 수행하기 위하여 대한민국 국민 또는 영역에 위해",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "위협",
+   "quote": "\"위협\"이란 대한민국을 침투ㆍ도발할 것으로 예상되는",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "방호",
+   "quote": "\"방호\"란 적의 각종 도발과 위협으로부터 인원ㆍ시설 및 장비의 피해를 방지하고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "국가중요시설",
+   "quote": "\"국가중요시설\"이란 공공기관, 공항ㆍ항만, 주요 산업시설 등",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체의 장",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "각급 행정기관 및 군부대의 장",
+   "quote": "서로 지원하고 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:4",
+   "art": 300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "해당 지방자치단체에 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙 통합방위협의회",
+   "quote": "중앙 통합방위협의회(이하 \"중앙협의회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙협의회",
+   "quote": "의장은 국무총리가 되고, 위원은",
+   "targets": []
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙협의회",
+   "quote": "간사 1명을 두고, 간사는 통합방위본부의 부본부장이 된다",
+   "targets": []
+  },
+  {
+   "key": "400:4",
+   "art": 400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "중앙협의회",
+   "quote": "중앙협의회는 다음 각 호의 사항을 심의한다",
+   "targets": []
+  },
+  {
+   "key": "400:5",
+   "art": 400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도 협의회",
+   "quote": "통합방위협의회(이하 \"시ㆍ도 협의회\"라 한다)를 두고",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ군ㆍ구 통합방위협의회",
+   "quote": "시ㆍ군ㆍ구 통합방위협의회를 두고",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역협의회",
+   "quote": "지역협의회\"라 한다)는 다음 각 호의 사항을 심의한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도 협의회",
+   "quote": "제1호 및 제3호의 사항은 시ㆍ도 협의회에 한한다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "조례",
+   "quote": "필요한 사항은 대통령령으로 정하는 기준에 따라 조례로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "직장 통합방위협의회",
+   "quote": "직장협의회\"라 한다)를 두고",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "중앙협의회, 지역협의회 및 직장협의회",
+   "quote": "기구와 통합ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "통합방위본부",
+   "quote": "합동참모본부에 통합방위본부를 둔다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "통합방위본부",
+   "quote": "본부장과 부본부장 1명씩을 두되",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "통합방위본부",
+   "quote": "통합방위본부는 다음 각 호의 사무를 분장한다",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "통합방위본부",
+   "quote": "실무위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "800:5",
+   "art": 800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "통합방위 지원본부",
+   "quote": "ㆍ도 통합방위 지원본부를 두고",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "각 통합방위 지원본부",
+   "quote": "다음 각 호의 사무를 분장한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "조례",
+   "quote": "필요한 사항은 대통령령으로 정하는 기준에 따라 조례로 정한다",
+   "targets": []
+  },
+  {
+   "key": "902:1",
+   "art": 902,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부 각 기관",
+   "quote": "정보센터를 비상설 기구로 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "902:2",
+   "art": 902,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부 각 기관",
+   "quote": "합동정보조사팀을 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "902:3",
+   "art": 902,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "작전지휘관",
+   "quote": "언론기관의 취재 활동을 지원하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "작전지휘관",
+   "quote": "합동보도본부를 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "통합방위작전 수행자",
+   "quote": "련된 사항은 공개하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "통합방위작전 수행자",
+   "quote": "국민이나 지역 주민에게 알릴 필요가 있는 사항은 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "발령권자",
+   "quote": "여 경계태세를 발령할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가방위요소",
+   "quote": "필요한 지휘ㆍ협조체계를 구축하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "발령권자",
+   "quote": "우 경계태세를 해제하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "경계태세",
+   "quote": "경계태세는 해제된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "통합방위사태",
+   "quote": "통합방위사태는 갑종사태, 을종사태 또는 병종사태로 구분하여 선포한다",
+   "targets": [],
+   "note": "사태 구분 선포 규정"
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국방부장관 또는 행정안전부장관",
+   "quote": "통합방위사태의 선포를 건의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "대통령",
+   "quote": "통합방위사태를 선포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도경찰청장, 지역군사령관 또는 함대사령관",
+   "quote": "통합방위사태의 선포를 건의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "을종사태 또는 병종사태를 선포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:6",
+   "art": 1200,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "게 그 사실을 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:7",
+   "art": 1200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "통합방위사태 선포권자",
+   "quote": "관한 사항을 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:8",
+   "art": 1200,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "시ㆍ도지사가 선포한 통합방위사태",
+   "quote": "통합방위사태는 효력을 상실한다",
+   "targets": []
+  },
+  {
+   "key": "1200:9",
+   "art": 1200,
+   "para": 9,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대통령",
+   "quote": "그 사실을 국회에 통고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "그 사실을 시ㆍ도의회에 통고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대통령 또는 시ㆍ도지사",
+   "quote": "면 그 소집을 요구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대통령",
+   "quote": "그 통합방위사태를 해제하고 그 사실을 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대통령",
+   "quote": "국무회의의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "대통령",
+   "quote": "국회가 해제를 요구한 경우에는 그러하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국방부장관 또는 행정안전부장관",
+   "quote": "통합방위사태의 해제를 건의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "지체 없이 통합방위사태를 해제하고 그 사실을 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "쳐 대통령에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "시ㆍ도 협의회의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:5",
+   "art": 1400,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "시ㆍ도지사",
+   "quote": "시ㆍ도의회가 해제를 요구하였을 때에는 그러하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1400:6",
+   "art": 1400,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도경찰청장, 지역군사령관 또는 함대사령관",
+   "quote": "통합방위사태의 해제를 건의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "통합방위작전 관할구역",
+   "quote": "관할구역은 다음 각 호와 같이 구분한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도경찰청장, 지역군사령관 또는 함대사령관",
+   "quote": ")을 신속하게 수행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지역군사령관",
+   "quote": "을종사태가 선포된 경우에는 지역군사령관이 통합방위작전을 수행하고",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가방위요소",
+   "quote": "지휘ㆍ협조체계를 구축하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "통합방위본부장",
+   "quote": "거쳐 통합방위본부장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "1500:5",
+   "art": 1500,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "통합방위작전 임무 수행자",
+   "quote": "에 필요한 검문을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "여 필요한 통제구역을 설정하고",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "출입을 금지ㆍ제한하거나 그 통제구역으로부터 퇴거할 것을 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "게 대피할 것을 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "방법에 따라 공고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도경찰청장 등",
+   "quote": "검문소를 설치ㆍ운용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방해양경찰청장",
+   "quote": "미리 관할 함대사령관과 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:0",
+   "art": 1900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "적의 침투 등을 발견한 사람",
+   "quote": "지체 없이 군부대 또는 행정기관에 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "통합방위본부장",
+   "quote": "여하는 통합방위훈련을 실시한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가중요시설의 관리자",
+   "quote": "자체방호계획을 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가중요시설의 관리자",
+   "quote": "관에게 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도경찰청장 또는 지역군사령관",
+   "quote": "방호지원계획을 수립ㆍ시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계 행정기관의 장과 국가정보원장",
+   "quote": "지도ㆍ감독은 관계 행정기관의 장과 국가정보원장이 수행한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국방부장관",
+   "quote": "국방부장관이 관계 행정기관의 장 및 국가정보원장과 협의하여 지정한다",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "취약지역으로 선정하거나 선정된 취약지역을 해제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "통합방위본부장에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "통합방위본부장",
+   "quote": "취약지역으로 선정하거나 선정된 취약지역을 해제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "통합방위본부장",
+   "quote": "관할 시ㆍ도지사에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "필요한 대비책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지역군사령관",
+   "quote": "민간인의 출입을 제한할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "조례",
+   "quote": "필요한 사항은 대통령령으로 정하는 기준에 따라 시ㆍ도의 조례로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "통합방위본부장",
+   "quote": "당자의 명단을 통보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소속 기관 또는 직장의 장",
+   "quote": "징계 등 적절한 조치를 하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "통합방위본부장",
+   "quote": "계획의 시정을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "출입 금지ㆍ제한 또는 퇴거명령 위반자",
+   "quote": "1년 이하의 징역 또는 1천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "대피명령 위반자",
+   "quote": "300만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

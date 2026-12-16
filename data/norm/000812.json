@@ -1,0 +1,1987 @@
+{
+ "act_id": "000812",
+ "act_name": "한국마사회법",
+ "reader": "claude-b028",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 한국마사회를 설립하여 경마(競馬)의 공정한 시행과",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "경마",
+   "quote": "\"경마\"란 기수가 타고 있는 말의 경주에 대하여 승마투표권(勝馬投票券)을 발매(發賣)하고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "경주마",
+   "quote": "\"경주마\"란 경주에 출전시킬 목적으로 제18조에 따라 설립된 한국마사회",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "마주",
+   "quote": "\"마주\"란 경주마(競走馬)를 소유하거나 소유할 목적으로 마사회에 등록한 자를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "조교사",
+   "quote": "\"조교사\"란 마사회의 면허를 받아 경주마를 관리하고 조련하는 자를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "기수",
+   "quote": "\"기수\"란 마사회의 면허를 받아 경마시행 시 경주마에 타는 자를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "승마투표권",
+   "quote": "\"승마투표권\"이란 경마시행 시 승마(勝馬)를 적중시켜 환급금을 받으려는 자의 청구에 따라",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "환급금",
+   "quote": "\"환급금\"이란 경주에 출전한 말의 도착순위가 확정되었을 때",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "단위투표금액",
+   "quote": "\"단위투표금액\"이란 승마투표권 발매의 기본단위로서 최저발매금액을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "구매권",
+   "quote": "\"구매권\"이란 승마투표권과 교환할 수 있도록 금액ㆍ고유번호 및 소멸시효 등을 기재하여",
+   "targets": []
+  },
+  {
+   "key": "202:0",
+   "art": 202,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "발매에 관하여는 「사행행위 등 규제 및 처벌특례법」을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "마사회",
+   "quote": "경마는 마사회가 개최한다.",
+   "targets": [],
+   "note": "경마 개최 주체를 마사회로 정함"
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "등에 관한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "설비변경이나 그 밖에 필요한 조치를 하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "입장자로부터 입장료를 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "경마를 개최할 때에는 마권을 발매할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "602:1",
+   "art": 602,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "전자적 형태의 마권(이하 \"전자마권\"이라 한다)을 발매할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "602:2",
+   "art": 602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아 시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "603:1",
+   "art": 603,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "이행하지 아니하면 시정을 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "603:2",
+   "art": 603,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "전자마권 발매 규모 축소, 전자마권 발매 중단 등 필요한 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "603:3",
+   "art": 603,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "재개하려면 농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "604:1",
+   "art": 604,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전자마권을 구매하려는 사람",
+   "quote": "본인 명의 및 기기, 계좌 등을 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "604:2",
+   "art": 604,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "결격 사유자",
+   "quote": "제1항에 따른 등록을 할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "604:3",
+   "art": 604,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "마사회",
+   "quote": "다음 각 호의 어느 하나에 해당하는 경우에는 그 등록을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "604:4",
+   "art": 604,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "605:0",
+   "art": 605,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "전자마권 발매 건전화방안을 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "606:0",
+   "art": 606,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "중독 및 과몰입 예방을 위한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "607:0",
+   "art": 607,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "다음 각 호의 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "608:1",
+   "art": 608,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "점검 및 평가를 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "608:2",
+   "art": 608,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "609:1",
+   "art": 609,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "구매하려는 자가 요청하는 경우에 구매권을 발매할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "609:2",
+   "art": 609,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구매권",
+   "quote": "구매권은 마권교환 외의 목적에 사용할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "609:3",
+   "art": 609,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "환매(還賣)를 요구하는 경우에는 마사회는 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "609:4",
+   "art": 609,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "구매권 보유자",
+   "quote": "1년간 행사하지 아니하면 시효로 인하여 소멸한다",
+   "targets": []
+  },
+  {
+   "key": "610:1",
+   "art": 610,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "폐해 등에 관한 경고문구를 표기하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "610:2",
+   "art": 610,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "승마투표방법",
+   "quote": "승마투표방법은 단승식(單勝式)ㆍ복승식(複勝式)",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "해당 경주의 마권 발매 금액 중에서 환급금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "마권을 구매한 자에게 환급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "나머지 승마투표 적중자에게 똑같이 나누어 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "환급금 채권자",
+   "quote": "1년간 행사하지 아니하면 시효로 인하여 소멸한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "마사회",
+   "quote": "마사회의 수입은 발매 수득금",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관이 정하는 비율에 따라 거두어들이는 금액으로 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "마사회",
+   "quote": "발매금액의 100분의 20을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "운영경비 및 이익금 등으로 사용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "마권",
+   "quote": "해당 경주에 대한 투표는 무효로 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "마권",
+   "quote": "해당 승마투표방법에 따른 투표는 무효로 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "마권",
+   "quote": "그 말에 대한 투표는 무효로 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "범위는 각 승마투표방법별로 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:5",
+   "art": 1000,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "무효로 된 마권을 가진 자",
+   "quote": "마사회에 구매금 반환을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:6",
+   "art": 1000,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "권리자",
+   "quote": "1년간 행사하지 아니하면 시효로 인하여 소멸한다",
+   "targets": []
+  },
+  {
+   "key": "1000:7",
+   "art": 1000,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "마권",
+   "quote": "환급금에는 영향을 주지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "말을 경주에 출전시키려는 자",
+   "quote": "말을 경주에 출전시키려는 자는 마사회에 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "결격 사유자",
+   "quote": "제1항의 등록을 할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "마사회",
+   "quote": "제1항에 따른 등록을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "마사회",
+   "quote": "등록을 취소하거나 6개월의 범위에서 기간을 정하여 그 활동의 정지를 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:5",
+   "art": 1100,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "마사회",
+   "quote": "등록의 기준 및 절차 등에 필요한 사항은 마사회가 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "말 소유자",
+   "quote": "마사회에 경주마로 등록된 말이 아니면 경주에 출전시킬 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "경주마",
+   "quote": "경주마의 등록 사항은 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "마사회",
+   "quote": "제1항의 등록을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "마사회",
+   "quote": "경주마의 등록 방법ㆍ절차, 그 밖에 필요한 사항은 마사회가 정한다",
+   "targets": []
+  },
+  {
+   "key": "1202:1",
+   "art": 1202,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "개체식별시스템을 구축ㆍ운영하는 등 기술적ㆍ관리적 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1202:2",
+   "art": 1202,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "마사회",
+   "quote": "필요한 사항은 마사회가 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "기수",
+   "quote": "색상과 무늬는 마사회에 등록된 것으로 한정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "경주마를 관리ㆍ조련하려는 자 등",
+   "quote": "기수 면허를 마사회로부터 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "경주마의 장제를 하려는 자",
+   "quote": "장제(裝蹄)를 하려는 자는 마사회에 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "마사회",
+   "quote": "필요한 사항은 마사회가 정한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "마주로부터 특별등록료를 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "전액을 해당 경주의 상금에 포함시켜야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "그 경마에 관한 사무를 집행할 개최운영위원을 두어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "정부",
+   "quote": "사업을 효율적으로 수행하기 위하여 한국마사회를 설립한다",
+   "targets": []
+  },
+  {
+   "key": "1900:0",
+   "art": 1900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "마사회",
+   "quote": "제19조(법인격) 마사회는 법인으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "주사무소(主事務所)의 소재지는 정관으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "지사무소(支事務所)를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:3",
+   "art": 2000,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "주소는 주사무소의 소재지로 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "마사회",
+   "quote": "다음 각 호의 사항을 등기함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "주사무소 소재지에서 등기하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "마사회",
+   "quote": "등기한 후가 아니면 제3자에게 대항하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "마사회가 아닌 자",
+   "quote": "한국마사회 또는 이와 유사한 명칭을 사용하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "마사회가 아닌 자",
+   "quote": "광고물에 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "마사회",
+   "quote": "정관에는 다음 각 호의 사항을 기재하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 인가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "다음 각 호의 사항을 규정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "마사회에 다음 각 호의 임원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "회장",
+   "quote": "회장은 마사회를 대표하고 마사회의 업무를 총괄하며",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "부회장과 상임이사",
+   "quote": "회장을 보좌하고, 정관으로 정하는 바에 따라 마사회 업무를 집행한다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "부회장",
+   "quote": "정관으로 정하는 상임이사의 순서로 그 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "2600:4",
+   "art": 2600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "비상임이사",
+   "quote": "의안을 심의하고 의결에 참여한다",
+   "targets": []
+  },
+  {
+   "key": "2600:5",
+   "art": 2600,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임감사",
+   "quote": "업무와 회계에 관한 집행상황을 감사한다",
+   "targets": []
+  },
+  {
+   "key": "2700:0",
+   "art": 2700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임원",
+   "quote": "임원의 임명은 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임원",
+   "quote": "임원의 임기는 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "임원 결격 사유자",
+   "quote": "마사회의 임원이 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임원",
+   "quote": "임명 당시 그에 해당하였음이 판명되었을 경우에는 당연히 퇴직한다",
+   "targets": []
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "퇴직한 임원",
+   "quote": "퇴직하기 전에 관여한 행위는 효력을 잃지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "임직원의 겸직제한은 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임감사",
+   "quote": "상임감사가 마사회를 대표한다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "마사회",
+   "quote": "소송에 관하여는 제1항을 준용한다",
+   "targets": [
+    [
+     3100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "15명 이내의 이사로 구성하되",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "회장",
+   "quote": "회장이 소집하며, 회장은 그 의장이 된다",
+   "targets": []
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "다음 각 호의 사항은 이사회의 의결을 얻어야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:4",
+   "art": 3200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "이사회",
+   "quote": "구성원 과반수의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "3200:5",
+   "art": 3200,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "회장ㆍ부회장 및 이사",
+   "quote": "그 안건의 의결에 참여할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3200:6",
+   "art": 3200,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "이해관계가 있는 임원",
+   "quote": "이해관계가 있는 임원은 의결에 참여할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3200:7",
+   "art": 3200,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "비상임이사",
+   "quote": "업무수행에 필요한 자료를 회장에게 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:7",
+   "art": 3200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "회장",
+   "quote": "회장은 특별한 사유가 없으면 요구에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:8",
+   "art": 3200,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "상임감사",
+   "quote": "이사회에 출석하여 의견을 진술할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3202:1",
+   "art": 3202,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "마사회",
+   "quote": "마사회에 말산업발전위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "3202:2",
+   "art": 3202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "말산업발전위원회",
+   "quote": "15명 이내의 위원으로 구성하되",
+   "targets": []
+  },
+  {
+   "key": "3202:3",
+   "art": 3202,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "회장",
+   "quote": "다음 각 호의 자 중에서 회장이 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "3202:4",
+   "art": 3202,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "마사회",
+   "quote": "운영 등에 필요한 사항은 마사회가 정한다",
+   "targets": []
+  },
+  {
+   "key": "3300:0",
+   "art": 3300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "회장",
+   "quote": "마사회의 직원은 회장이 임면한다",
+   "targets": []
+  },
+  {
+   "key": "3400:0",
+   "art": 3400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "회장",
+   "quote": "대리인을 선임(選任)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3500:0",
+   "art": 3500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "마사회",
+   "quote": "「민법」 제35조와 제65조를 준용한다",
+   "targets": [],
+   "note": "준용 대상은 민법(타법)"
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "마사회",
+   "quote": "마사회는 제1조에 따른 목적을 달성하기 위하여 다음 각 호의 사업을 한다",
+   "targets": []
+  },
+  {
+   "key": "3602:1",
+   "art": 3602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "사업계획을 매년 수립ㆍ시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3602:1",
+   "art": 3602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "해당 지방자치단체의 장과 미리 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3602:2",
+   "art": 3602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "인터넷 홈페이지 등을 통하여 공표하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:0",
+   "art": 3700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "예산의 편성은 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "마사회",
+   "quote": "사업연도는 정부의 회계연도에 따른다",
+   "targets": [],
+   "note": "사업연도 정함"
+  },
+  {
+   "key": "3900:0",
+   "art": 3900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "정관으로 정하는 바에 따라 자금을 차입할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4000:0",
+   "art": 4000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "다음 각 호의 순으로 처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "제1항제4호의 특별적립금으로 보전하고",
+   "targets": []
+  },
+  {
+   "key": "4200:3",
+   "art": 4200,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "마사회",
+   "quote": "자본금으로 전입(轉入)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4200:4",
+   "art": 4200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "특별적립금",
+   "quote": "특별적립금은 대통령령으로 정하는 바에 따라 말산업 및 축산 발전사업",
+   "targets": []
+  },
+  {
+   "key": "4200:5",
+   "art": 4200,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "마사회",
+   "quote": "농림축산식품부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:6",
+   "art": 4200,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "농림축산식품부장관",
+   "quote": "국회 소관 상임위원회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4300:0",
+   "art": 4300,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "결산서의 제출은 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "업무에 대하여 지도ㆍ감독한다",
+   "targets": []
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "마사회로 하여금 보고하게 하거나",
+   "targets": []
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "검사를 하는 공무원",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 내보여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4402:1",
+   "art": 4402,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "농림축산식품부장관",
+   "quote": "농림축산식품부장관 소속으로 경마감독위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "4402:2",
+   "art": 4402,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "경마감독위원회",
+   "quote": "위원장 1명을 포함하여 7명 이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "4402:3",
+   "art": 4402,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "농림축산식품부장관이 임명하거나 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "4402:4",
+   "art": 4402,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "공무원이 아닌 위원 중에서 농림축산식품부장관이 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "4402:5",
+   "art": 4402,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위촉위원",
+   "quote": "위촉위원의 임기는 2년으로 하며, 한 차례만 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4402:6",
+   "art": 4402,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4403:1",
+   "art": 4403,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관",
+   "quote": "지역사회에 미치는 영향에 대하여 평가",
+   "targets": []
+  },
+  {
+   "key": "4403:2",
+   "art": 4403,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "농림축산식품부령",
+   "quote": "필요한 사항은 농림축산식품부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4403:3",
+   "art": 4403,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "농림축산식품부장관",
+   "quote": "마사회에 경고를 하거나 개선에 필요한 조치를 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4403:4",
+   "art": 4403,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "개선명령을 이행하고, 그 결과를 지체 없이 농림축산식품부장관에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:0",
+   "art": 4500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "농림축산식품부장관이 지정하는 공무원",
+   "quote": "이사회에 출석하여 의견을 진술할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4600:0",
+   "art": 4600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "임원의 해임은 「공공기관의 운영에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "마사회",
+   "quote": "질서유지와 경마의 공정성 확보를 위하여 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "마사회가 아닌 자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4900:1",
+   "art": 4900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "마사회",
+   "quote": "마권을 발매하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4900:2",
+   "art": 4900,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "구매 제한 대상자",
+   "quote": "마권을 구매ㆍ알선 또는 양수(讓受)하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4902:0",
+   "art": 4902,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "마사회장",
+   "quote": "신고하거나 고발한 자에게는 농림축산식품부령으로 정하는 바에 따라 포상금을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4903:0",
+   "art": 4903,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "경마감독위원회 위원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "행위자",
+   "quote": "7년 이하의 징역 또는 7천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     4800,
+     1
+    ],
+    [
+     4800,
+     2
+    ],
+    [
+     4800,
+     3
+    ],
+    [
+     4900,
+     2
+    ],
+    [
+     5100,
+     0
+    ],
+    [
+     5000,
+     1
+    ]
+   ],
+   "note": "제2호 도박, 제4호 약물, 제5호 기수 행위는 벌칙 조항이 행위를 직접 정함"
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "미수범",
+   "quote": "제5호까지의 미수범은 처벌한다",
+   "targets": [
+    [
+     5000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "징역과 벌금",
+   "quote": "징역과 벌금을 함께 부과할 수 있다",
+   "targets": [
+    [
+     5000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5100:0",
+   "art": 5100,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "행위자",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1100,
+     1
+    ],
+    [
+     1100,
+     4
+    ],
+    [
+     4800,
+     1
+    ],
+    [
+     4800,
+     2
+    ],
+    [
+     4800,
+     3
+    ],
+    [
+     4900,
+     2
+    ],
+    [
+     5100,
+     0
+    ]
+   ],
+   "note": "제4호 내지 제5호 행위는 벌칙 조항이 행위를 직접 정함"
+  },
+  {
+   "key": "5100:0",
+   "art": 5100,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "제8호 및 제9호 해당자",
+   "quote": "징역형과 벌금형을 병과(倂科)할 수 있다",
+   "targets": [
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5300:0",
+   "art": 5300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "행위자",
+   "quote": "3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     4800,
+     3
+    ],
+    [
+     4900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5300:0",
+   "art": 5300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "제1호 해당자",
+   "quote": "제1호의 경우에는 징역형과 벌금형을 병과할 수 있다",
+   "targets": [
+    [
+     5300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "재물",
+   "quote": "및 제8호의 재물은 몰수한다",
+   "targets": [
+    [
+     5000,
+     1
+    ],
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "재물",
+   "quote": "그 가액(價額)을 추징(追徵)한다",
+   "targets": [
+    [
+     5000,
+     1
+    ],
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "해당 범죄자",
+   "quote": "10년 이하의 자격정지를 병과할 수 있다",
+   "targets": [
+    [
+     5000,
+     1
+    ],
+    [
+     5100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "경마장을 설치한 자",
+   "quote": "허가를 받지 아니하고 경마장을 설치한 자",
+   "targets": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "명령 위반자",
+   "quote": "제4조제2항에 따른 명령을 위반한 자",
+   "targets": [
+    [
+     400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "명칭 사용자",
+   "quote": "제22조를 위반하여 한국마사회 또는 이와 유사한 명칭을 사용한 자",
+   "targets": [
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "승인 미이행자",
+   "quote": "농림축산식품부장관의 승인을 받아야 할 사항에 대하여 승인을 받지 아니한 자",
+   "targets": [
+    [
+     602,
+     2
+    ],
+    [
+     603,
+     3
+    ],
+    [
+     4000,
+     0
+    ],
+    [
+     4100,
+     0
+    ],
+    [
+     4200,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "손익금 처리 위반자",
+   "quote": "제42조제1항부터 제4항까지를 위반한 자",
+   "targets": [
+    [
+     4200,
+     1
+    ],
+    [
+     4200,
+     2
+    ],
+    [
+     4200,
+     3
+    ],
+    [
+     4200,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "보고ㆍ검사 위반자",
+   "quote": "제44조제2항에 따른 보고를 하지 아니하거나 거짓으로 보고한 자",
+   "targets": [
+    [
+     4400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "개선명령 불이행자",
+   "quote": "제44조의3제3항에 따른 개선명령을 따르지 아니한 자",
+   "targets": [
+    [
+     4403,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6100:2",
+   "art": 6100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "농림축산식품부장관",
+   "quote": "농림축산식품부장관이 부과ㆍ징수한다",
+   "targets": [
+    [
+     6100,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

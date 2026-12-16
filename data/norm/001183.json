@@ -1,0 +1,653 @@
+{
+ "act_id": "001183",
+ "act_name": "수복지역내소유자미복구토지의복구등록과보존등기등에관한특별조치법",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "간이한 절차에 의하여 등기할 수 있게 함으로써",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 정의는 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 수복지역내의 부동산에 대하여 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "이 법",
+   "quote": "소유권의 귀속에 관하여 법원에 소송이 계속중인 부동산에 대하여는 이 법을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소유자미복구토지의 소유자",
+   "quote": "관할소관청에 소유자복구등록신청을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소유자미복구토지의 소유자",
+   "quote": "3인이상의 보증인의 보증서를 첨부하여 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "보증인",
+   "quote": "결격사유에 해당되지 아니하는 자로 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "시장ㆍ군수",
+   "quote": "인근 리ㆍ동의 범위는 관할 시장ㆍ군수가 정하여 고시한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수·시ㆍ읍ㆍ면장",
+   "quote": "리ㆍ동마다 5인이내를 위촉하되",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수·읍ㆍ면장",
+   "quote": "신망도등을 엄밀히 조사하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국가",
+   "quote": "토지소유자복구심사위원회(이하 \"市ㆍ郡委員會\"라 한다)를",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ군위원회·도위원회",
+   "quote": "도위원회는 시ㆍ군위원회의 결정사항에 대한 이의신청사항을 재심사ㆍ결정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "각 위원회",
+   "quote": "7인이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ군위원회",
+   "quote": "시ㆍ군위원회는 다음의 자로 구성하되",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "도위원회",
+   "quote": "도위원회는 다음의 자로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "700:4",
+   "art": 700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원장과 부위원장은 위원회에서 호선하되",
+   "targets": []
+  },
+  {
+   "key": "700:5",
+   "art": 700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "운영에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "지체없이 대통령령이 정하는 사항을 3월간",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "문서등을 사실조사하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "시ㆍ군위원회의 심사에 회부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소관청",
+   "quote": "대한 의견서를 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ군위원회",
+   "quote": "서류의 제출을 명할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "시ㆍ군위원회",
+   "quote": "민사소송법중 증거조사절차에 관한 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ군위원회",
+   "quote": "6월이내에 결정서로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "시ㆍ군위원회",
+   "quote": "그 기간을 3월간 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원장·위원",
+   "quote": "2인이상이 서명날인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ군위원회",
+   "quote": "결정서 정본을 작성하여 관할소관청과 신청인등 이해당사자에게 송달하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "대통령령",
+   "quote": "심사절차에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이의가 있는 자",
+   "quote": "관할도위원회에 재심사를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "도위원회",
+   "quote": "6월이내에 재심사결정을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "도위원회",
+   "quote": "재심사결정서 정본을 작성하여 관할소관청과 신청인등 이해당사자에게 송달하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "도위원회",
+   "quote": "시ㆍ군위원회의 심사ㆍ결정절차를 준용한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "시ㆍ군위원회",
+   "quote": "그 기간만료일의 익일에 확정된다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "도위원회",
+   "quote": "재심사결정사항은 그 결정일에 확정된다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "토지대장 또는 임야대장에 소유자를 복구등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사실상 양수자와 상속인",
+   "quote": "소유명의인의 변경등록을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "소유명의인의 변경등록을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사실상 양수자·상속인·사실상의 소유자",
+   "quote": "건축물표시변경의 신고나 신청을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신고·신청하는 자",
+   "quote": "의한 보증서를 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "제1항의 자",
+   "quote": "소관청에 그 정정을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "복구등록된 자·변경등록된 자",
+   "quote": "소유권보존등기를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "등기관",
+   "quote": "대하여는 이를 각하하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사실상의 양수자 또는 그 대리인",
+   "quote": "등기소에 출석하여 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "신청인",
+   "quote": "서면은 확인서로 이에 갈음하고",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "경우에는 대장등본을 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "귀속재산 사실상 양수자",
+   "quote": "사실증명서를 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "신청인",
+   "quote": "보증서를 첨부하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사실상의 양수자와 상속인",
+   "quote": "소유권이전등기를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "경우에는 확인서를 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "신청인",
+   "quote": "제92조의 서면을 제출하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "사실상 양수자·상속인",
+   "quote": "관할소관청으로부터 확인서를 발급받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "확인서를 발급받고자 하는 자",
+   "quote": "관할소관청에 서면으로 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관청",
+   "quote": "후 확인서를 발급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "소관청",
+   "quote": "전에는 확인서를 발급하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가",
+   "quote": "의하여 국유재산으로 취득하되",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "국가",
+   "quote": "수의계약의 방법으로 매각 또는 대부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "내용 및 조건은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2100:0",
+   "art": 2100,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "사법서사의 보수는 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "누구든지",
+   "quote": "1년이상 10년이하의 징역 또는 100만원이상 1,000만원이하의 벌금에 처한다",
+   "targets": [
+    [
+     2200,
+     1
+    ],
+    [
+     1900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "보증인",
+   "quote": "한 때에도 제1항의 형과 같다",
+   "targets": [
+    [
+     2200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "보증인",
+   "quote": "1년이하의 징역 또는 100만원이하의 벌금에 처한다",
+   "targets": [
+    [
+     2200,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "누구든지",
+   "quote": "한 자도 제3항의 형과 같다",
+   "targets": [
+    [
+     2200,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

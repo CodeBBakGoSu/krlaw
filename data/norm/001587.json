@@ -1,0 +1,3270 @@
+{
+ "act_id": "001587",
+ "act_name": "사회기반시설에 대한 민간투자법",
+ "reader": "claude-b026",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 사회기반시설에 대한 민간의 투자를 촉진하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"사회기반시설\"이란 각종 생산활동의 기반이 되는 시설",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "이 법",
+   "quote": "민간부문에서 운영하는 경우 공공의 이익을 현저히 해칠 우려가 있는 시설",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"사회기반시설사업\"이란 사회기반시설의 신설ㆍ증설ㆍ개량",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"귀속시설\"이란 제4조 각 호",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"주무관청\"이란 관계 법령에 따라 해당 사회기반시설사업의",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"민간투자사업\"이란 제9조에 따라 민간부문이 제안하는 사업",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "이 법",
+   "quote": "초과시공(국가와 계약상대자가 미리 협의한 한도액 범위에서",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"실시협약\"이란 이 법에 따라 주무관청과",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"사업시행자\"란 공공부문 외의 자로서",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"부대사업\"이란 사업시행자가 민간투자사업과 연계하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"사용료\"란 사용료ㆍ이용료ㆍ요금 등의 명칭에 상관없이",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"공공부문\"이란 국가 및 지방자치단체와",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"민간부문\"이란 공공부문 외의 법인",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"민관합동법인\"이란 공공부문과 민간부문이 공동으로 출자하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"관계법률\"이란 사회기반시설사업을 시행할 때",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"다른 법률\"이란 사업시행자가 민간투자사업을 추진할 때",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"국유ㆍ공유재산\"이란 「국유재산법」 또는",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "\"금융회사등\"이란 다음 각 목의 어느 하나에 해당하는 것을 말한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 민간투자사업에 관하여 관계법률에 우선하여 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법의 다른 규정을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "302:1",
+   "art": 302,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "주무관청",
+   "quote": "이 적용되는 민간투자사업의 범위는 주무관청이",
+   "targets": []
+  },
+  {
+   "key": "302:1",
+   "art": 302,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "주무관청",
+   "quote": "정부조달협정등이 적용되는 민간투자사업의 범위에서 제외한다",
+   "targets": []
+  },
+  {
+   "key": "302:2",
+   "art": 302,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "내용에 따라 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "302:3",
+   "art": 302,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "주무관청",
+   "quote": "공급자를 대한민국의 공급자와 동일하게 대우하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "302:3",
+   "art": 302,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "주무관청",
+   "quote": "차별적으로 제공하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "302:4",
+   "art": 302,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "주무관청",
+   "quote": "정부조달협정등을 적용하여 민간투자사업을 시행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "민간투자사업 추진자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 방식으로 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:0",
+   "art": 500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기획예산처장관",
+   "quote": "민간투자사업심의위원회(이하 \"심의위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "500:0",
+   "art": 500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "심의위원회",
+   "quote": "다음 각 호의 사항을 심의하기 위하여",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의위원회",
+   "quote": "경험이 있는 민간위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기획예산처장관",
+   "quote": "기획예산처장관은 심의위원회의 위원장이 된다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "심의위원회 위원장",
+   "quote": "민간투자사업자문위원단을 구성ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청의 장",
+   "quote": "자체적으로 구성ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:5",
+   "art": 600,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "민간투자사업기본계획을 수립하고, 이를 공고",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "공공성이 유지되도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "702:1",
+   "art": 702,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "120일 전까지 국회에 제출하고",
+   "targets": []
+  },
+  {
+   "key": "702:1",
+   "art": 702,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "회계연도 개시 30일 전까지 의결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "702:2",
+   "art": 702,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "정부",
+   "quote": "100분의 20 이내의 금액으로 한다",
+   "targets": []
+  },
+  {
+   "key": "702:3",
+   "art": 702,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "사용 명세를 함께 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "702:4",
+   "art": 702,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "703:1",
+   "art": 703,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "미리 국회의 의결을 받아 총한도액을 변경할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "703:2",
+   "art": 703,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "100분의 20 이내에서 변경",
+   "targets": []
+  },
+  {
+   "key": "703:2",
+   "art": 703,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "주무관청",
+   "quote": "미리 기획예산처장관과 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "704:0",
+   "art": 704,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국회",
+   "quote": "미리 정부의 동의를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "민간투자사업기본계획",
+   "quote": "다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "802:1",
+   "art": 802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "민간투자대상사업(이하 \"대상사업\"이라 한다)으로 지정하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "802:1",
+   "art": 802,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "주무관청",
+   "quote": "다음 각 호의 요건을 갖추어야 한다",
+   "targets": []
+  },
+  {
+   "key": "802:2",
+   "art": 802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "심의위원회의 심의를 거쳐 지정하고",
+   "targets": []
+  },
+  {
+   "key": "802:3",
+   "art": 802,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "사실을 지체 없이 관보에 고시",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "민간부문",
+   "quote": "있는 사업을 제안할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "제안하려는 자",
+   "quote": "제안서를 작성하여 주무관청에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "경우에는 이를 제안자에게 통지하고",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "협상대상자를 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "정하는 바에 따라 우대할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "협상대상자",
+   "quote": "제13조제3항부터 제5항까지의 규정에 따른다",
+   "targets": [
+    [
+     1300,
+     3
+    ],
+    [
+     1300,
+     4
+    ],
+    [
+     1300,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "900:6",
+   "art": 900,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "\"시설사업기본계획\"이라 한다)을 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "주무관청",
+   "quote": "1년의 범위에서 이를 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "미리 심의위원회의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "바에 따라 이를 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "시설사업기본계획을 재고시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:5",
+   "art": 1000,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "열람할 수 있도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "시설사업기본계획",
+   "quote": "시설사업기본계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "주무관청",
+   "quote": "참여할 수 있도록 배려하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "민간부문",
+   "quote": "내용 변경을 대통령령으로 정하는 바에 따라 제안할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "민간투자사업을 시행하려는 자",
+   "quote": "사업계획을 작성하여 주무관청에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "협상대상자를 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "사업계획을 평가할 때 우대할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "실시협약을 체결함으로써 사업시행자를 지정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "사전에 심의위원회의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사업시행자",
+   "quote": "관계법률에 따른 사업시행자로 본다",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "실시계획의 승인을 신청하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "사업시행자",
+   "quote": "사업시행자 지정의 효력을 상실한다",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "한 번만 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "법인을 설립하여 시행하려는 자",
+   "quote": "법인설립계획을 포함하여 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "법인의 설립을 조건으로 해당 법인을 사업시행자로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "조건부 지정을 받은 자",
+   "quote": "시행할 법인을 설립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "법인",
+   "quote": "다른 사업을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "법인",
+   "quote": "경미한 사업에 대하여는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "사업시행자",
+   "quote": "주무관청의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사업시행자",
+   "quote": "경미한 사항을 변경하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "때에는 이를 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "일부를 민간투자사업으로 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "분할하여 시행하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "주무관청",
+   "quote": "인가ㆍ허가 등을 받은 것으로 보며",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "미리 관계 행정기관의 장과 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 행정기관의 장",
+   "quote": "협의요청을 받은 날부터 20일 이내에",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "관계 행정기관의 장",
+   "quote": "협의가 이루어진 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "일괄협의회를 개최할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "세부사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1700:6",
+   "art": 1700,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "주무관청",
+   "quote": "「행정기본법」 제24조부터 제26조까지를 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사업시행자",
+   "quote": "「국토의 계획 및 이용에 관한 법률」 제130조 및 제131조를 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "미리 관계 행정기관의 장과 협의를 거쳐야 하며",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "관계 행정기관의 장",
+   "quote": "해당 사업 외의 목적으로 이를 매각할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "수의계약으로 매각할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "무상으로 사용ㆍ수익하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "예정지역에 있는 토지를 매입하여",
+   "targets": []
+  },
+  {
+   "key": "1900:5",
+   "art": 1900,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "사용ㆍ수익의 허가 또는 대부를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "사업시행자",
+   "quote": "한다)를 수용 또는 사용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사업시행자",
+   "quote": "사업인정 및 사업인정의 고시가 있는 것으로 보며",
+   "targets": []
+  },
+  {
+   "key": "2000:3",
+   "art": 2000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "지방자치단체의 장에게 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:4",
+   "art": 2000,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "사업시행자",
+   "quote": "「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "부대사업을 해당 민간투자사업과 연계하여 시행하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "실시계획에 해당 부대사업에 관한 사항을 포함시켜야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "실시계획 변경승인을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "사업시행자",
+   "quote": "주무관청에 승인을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "승인 여부를 결정하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "심의위원회의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:6",
+   "art": 2100,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "주무관청",
+   "quote": "주무관청이 인정한 사업으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2100:7",
+   "art": 2100,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "때에는 이를 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:8",
+   "art": 2100,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "주무관청",
+   "quote": "인가ㆍ허가 등을 받은 것으로 본다",
+   "targets": [
+    [
+     1500,
+     2
+    ],
+    [
+     2100,
+     7
+    ],
+    [
+     2100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:9",
+   "art": 2100,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "미리 관계 행정기관의 장(제8항 각 호에 따라",
+   "targets": []
+  },
+  {
+   "key": "2100:10",
+   "art": 2100,
+   "para": 10,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 행정기관의 장",
+   "quote": "30일 이내에 구체적인 이유와 근거를 명시하여 서면으로 의견을 제시하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "2100:10",
+   "art": 2100,
+   "para": 10,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "관계 행정기관의 장",
+   "quote": "협의 또는 승인된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2100:11",
+   "art": 2100,
+   "para": 11,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "주무관청",
+   "quote": "「행정기본법」 제24조부터 제26조까지를 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "2100:12",
+   "art": 2100,
+   "para": 12,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "사업시행자",
+   "quote": "해당 부대사업과 관련된 법률에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2100:13",
+   "art": 2100,
+   "para": 13,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사업시행자",
+   "quote": "따른 국가ㆍ지방자치단체로 본다",
+   "targets": [
+    [
+     2100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:14",
+   "art": 2100,
+   "para": 14,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "부대사업",
+   "quote": "부대사업의 시행에 필요한 요건은 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "2100:15",
+   "art": 2100,
+   "para": 15,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "사용료 인하 등에 사용하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2102:0",
+   "art": 2102,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "다음 각 호의 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "제출하고 준공확인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "준공검사확인증을 그 신청인에게 발급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "주무관청",
+   "quote": "준공인가 등을 받은 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "미리 관계 행정기관의 장과 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "사업시행자",
+   "quote": "사회기반시설은 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사업시행자",
+   "quote": "인가받은 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "한국개발연구원",
+   "quote": "부설로 사회기반시설에 대한 공공투자관리센터",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공공투자관리센터의 장",
+   "quote": "기관에 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "공공투자관리센터의 장",
+   "quote": "기관ㆍ단체로부터 수수료를 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:4",
+   "art": 2300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "실시협약에서 정하는 바에 따라 관리 ㆍ운영되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2402:1",
+   "art": 2402,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "한다)를 매년 작성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2402:2",
+   "art": 2402,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "이를 추계서에 포함하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2402:3",
+   "art": 2402,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "무상으로 사용ㆍ수익할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "일정기간 소유ㆍ수익할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대통령령",
+   "quote": "소유ㆍ수익 기간은 50년 이내로 하되",
+   "targets": []
+  },
+  {
+   "key": "2500:4",
+   "art": 2500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "하여금 사용하게 할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2500:5",
+   "art": 2500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "사용료를 조정하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "그 사업시행자에게 설정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "사업시행자",
+   "quote": "따라 주무관청에 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "사업시행자",
+   "quote": "유지ㆍ관리에 관하여 책임을 진다",
+   "targets": []
+  },
+  {
+   "key": "2600:4",
+   "art": 2600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "관리운영권",
+   "quote": "관리운영권은 물권(物權)으로 보며",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "관리운영권",
+   "quote": "「민법」 중 부동산에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "사업시행자",
+   "quote": "미리 주무관청의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "관리운영권 관계인",
+   "quote": "등록함으로써 그 효력이 발생한다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "주무관청",
+   "quote": "시설사용 내용을 변경할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "주무관청",
+   "quote": "협의하여 시설사용 내용을 변경할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "행정기관",
+   "quote": "따라 그 손해를 보상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국가",
+   "quote": "산업기반신용보증기금(이하 \"기금\"이라 한다)을 설치한다",
+   "targets": []
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "관리기관",
+   "quote": "\"관리기관\"이라 한다)이 관리ㆍ운용한다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 재원으로 조성한다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3200:0",
+   "art": 3200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 용도에 사용한다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "기금",
+   "quote": "회계연도는 정부의 회계연도에 따른다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "구분하여 회계처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "기금운용계획을 작성하여 기획예산처장관에게 제출하고",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "회계연도 개시 전까지 이를 승인한다",
+   "targets": []
+  },
+  {
+   "key": "3300:4",
+   "art": 3300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "결산보고서를 작성하여 기획예산처장관에게 제출하고",
+   "targets": []
+  },
+  {
+   "key": "3300:5",
+   "art": 3300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "때에는 전액 적립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:6",
+   "art": 3300,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "따라 정부가 부족액을 보전한다",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관리기관",
+   "quote": "기금의 부담으로 보증할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "공정하고 성실하게 조사하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "우선적으로 신용보증을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3400:3",
+   "art": 3400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "대통령령",
+   "quote": "20배를 초과하지 아니하는 범위에서 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3400:4",
+   "art": 3400,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "최고한도는 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3400:5",
+   "art": 3400,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "사업시행자등",
+   "quote": "용도 외로 사용하여서는 아니 되며",
+   "targets": []
+  },
+  {
+   "key": "3400:5",
+   "art": 3400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관리기관",
+   "quote": "보증을 해지하거나 제한할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관리기관",
+   "quote": "계약을 대출기관등과 체결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "관리기관",
+   "quote": "보증관계가 성립된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "대출기관등",
+   "quote": "성립되지 아니한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "사업시행자등",
+   "quote": "바에 따라 보증료를 징수한다",
+   "targets": []
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "사업시행자등",
+   "quote": "해당하는 연체보증료를 받는다",
+   "targets": []
+  },
+  {
+   "key": "3700:0",
+   "art": 3700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대출기관등",
+   "quote": "지체 없이 그 사실을 관리기관에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "대출기관등 또는 소지자",
+   "quote": "보증채무의 이행을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관리기관",
+   "quote": "채무를 기금에서 변제하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3900:0",
+   "art": 3900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "사업시행자등",
+   "quote": "정하는 바에 따라 손해금을 받는다",
+   "targets": []
+  },
+  {
+   "key": "3902:1",
+   "art": 3902,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "관리기관의 임원",
+   "quote": "연대하여 손해를 배상할 책임을 진다",
+   "targets": []
+  },
+  {
+   "key": "3902:2",
+   "art": 3902,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "관리기관의 임직원",
+   "quote": "그 손해를 배상할 책임을 진다",
+   "targets": []
+  },
+  {
+   "key": "3902:2",
+   "art": 3902,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관리기관",
+   "quote": "제외하고는 그 책임을 경감할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관리기관",
+   "quote": "위하여 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4000:2",
+   "art": 4000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관리기관",
+   "quote": "구상권 행사를 유예할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4000:3",
+   "art": 4000,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관리기관",
+   "quote": "경영에 참여하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:1",
+   "art": 4100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사회기반시설사업 투자자",
+   "quote": "\"투융자회사\"라 한다)를 설립하거나",
+   "targets": []
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "투융자집합투자기구",
+   "quote": "투자회사와 투자신탁으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4100:3",
+   "art": 4100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자집합투자기구",
+   "quote": "환매금지형집합투자기구로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4100:4",
+   "art": 4100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "투융자집합투자기구",
+   "quote": "「자본시장과 금융투자업에 관한 법률」의 적용을 받는다",
+   "targets": []
+  },
+  {
+   "key": "4100:5",
+   "art": 4100,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "투융자집합투자기구가 아닌 자",
+   "quote": "명칭을 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4102:1",
+   "art": 4102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사",
+   "quote": "정하는 금액 이상이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "4102:2",
+   "art": 4102,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사",
+   "quote": "최저 순자산액은 50억원을 초과하지 아니하는 범위에서",
+   "targets": []
+  },
+  {
+   "key": "4103:0",
+   "art": 4103,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사의 발기인",
+   "quote": "그 인수가액의 전액을 현금으로 납입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4104:1",
+   "art": 4104,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사의 발기인",
+   "quote": "투자설명서를 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4104:2",
+   "art": 4104,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사의 발기인",
+   "quote": "금융위원회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4104:3",
+   "art": 4104,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자회사의 발기인",
+   "quote": "주식청약서를 주식인수의 청약을 하려는 자에게 제공하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "4104:3",
+   "art": 4104,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "주식인수의 청약을 하려는 자",
+   "quote": "기명날인 또는 서명하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4104:4",
+   "art": 4104,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "발기인",
+   "quote": "이상의 주식을 인수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4105:1",
+   "art": 4105,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "투융자집합투자기구",
+   "quote": "차입하거나 사채를 발행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4105:1",
+   "art": 4105,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자집합투자기구",
+   "quote": "수익자총회의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "4105:2",
+   "art": 4105,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "투융자집합투자기구",
+   "quote": "사채발행의 한도를 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "4106:1",
+   "art": 4106,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "금융위원회",
+   "quote": "기획예산처장관에게 등록신청서 또는 보고서와",
+   "targets": []
+  },
+  {
+   "key": "4106:2",
+   "art": 4106,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "투융자집합투자기구",
+   "quote": "영업보고서를 기획예산처장관과 금융위원회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4107:0",
+   "art": 4107,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "투융자집합투자기구",
+   "quote": "발행가액은 해당 투융자집합투자기구가 보유하는 자산의 순자산액에",
+   "targets": []
+  },
+  {
+   "key": "4108:1",
+   "art": 4108,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "집합투자업자",
+   "quote": "절차를 지체 없이 진행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4108:2",
+   "art": 4108,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기획예산처장관",
+   "quote": "정하여 그 이행을 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4109:1",
+   "art": 4109,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기획예산처장관 및 금융위원회",
+   "quote": "제출이나 보고를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4109:2",
+   "art": 4109,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "금융위원회",
+   "quote": "업무를 검사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4200:0",
+   "art": 4200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "투융자집합투자기구",
+   "quote": "외의 업무를 수행할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "투융자집합투자기구",
+   "quote": "다음 각 호의 업무를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "투융자집합투자기구",
+   "quote": "다음 각 호 외의 투자를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "투융자집합투자기구",
+   "quote": "담보로 제공하거나 보증을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "투융자집합투자기구",
+   "quote": "자산총액의 100분의 10을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "투융자집합투자기구",
+   "quote": "다음 각 호의 방법으로 운용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "투융자집합투자기구",
+   "quote": "제238조제7항을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "투융자회사",
+   "quote": "제18조제2항제2호를 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "4402:1",
+   "art": 4402,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "불이익을 받은 자",
+   "quote": "위한 이의신청을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4402:2",
+   "art": 4402,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이의신청인",
+   "quote": "30일 이내 또는 그 행위가 있음을 안 날부터 10일 이내에 해당 주무관청에 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4402:3",
+   "art": 4402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "10일 이내에 심사하여 취소 등 필요한 조치를 하고",
+   "targets": []
+  },
+  {
+   "key": "4402:4",
+   "art": 4402,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이의가 있는 자",
+   "quote": "기획예산처장관에게 분쟁조정을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4403:1",
+   "art": 4403,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "한다)를 구성ㆍ운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4403:2",
+   "art": 4403,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "분쟁조정위원회",
+   "quote": "관련된 분쟁을 심사ㆍ조정한다",
+   "targets": []
+  },
+  {
+   "key": "4403:2",
+   "art": 4403,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "분쟁조정의 당사자",
+   "quote": "기획예산처장관에게 분쟁조정을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4403:3",
+   "art": 4403,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "해당 사건을 회부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4404:1",
+   "art": 4404,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "분쟁조정위원회",
+   "quote": "9명 이내의 위원으로 구성하되",
+   "targets": []
+  },
+  {
+   "key": "4404:2",
+   "art": 4404,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "분쟁조정위원회",
+   "quote": "다음 각 호의 어느 하나에 해당하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4404:3",
+   "art": 4404,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "기획예산처장관",
+   "quote": "위원장은 기획예산처장관이 지명하는 사람이 된다",
+   "targets": []
+  },
+  {
+   "key": "4405:1",
+   "art": 4405,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "그 신청 내용을 상대방에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4405:2",
+   "art": 4405,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "상대방",
+   "quote": "조정에 응할 것인지에 관한 의사를 분쟁조정위원회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4405:3",
+   "art": 4405,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "경우에는 조정에 응하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4406:1",
+   "art": 4406,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "분쟁조정위원회",
+   "quote": "해당 조정을 거부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4406:1",
+   "art": 4406,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "조정 거부의 사유 등을 신청인에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4406:2",
+   "art": 4406,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "상대방에게 서면으로 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4406:3",
+   "art": 4406,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "조정을 중지하고 그 사실을 상대방에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4407:1",
+   "art": 4407,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "90일 이내에 이를 심사하여 조정안을 작성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4407:1",
+   "art": 4407,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "분쟁조정위원회",
+   "quote": "60일의 범위에서 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4407:2",
+   "art": 4407,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "사항을 당사자에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4408:1",
+   "art": 4408,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "분쟁조정위원회",
+   "quote": "출입하여 조사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4408:2",
+   "art": 4408,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "분쟁조정위원회",
+   "quote": "하여 그 의견을 들을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4409:0",
+   "art": 4409,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "즉시 합의서를 작성하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "4410:1",
+   "art": 4410,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "지체 없이 이를 각 당사자에게 제시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4410:2",
+   "art": 4410,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "당사자",
+   "quote": "15일 이내에 그 수락 여부를 분쟁조정위원회에 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4410:3",
+   "art": 4410,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "분쟁조정위원회",
+   "quote": "즉시 조정서를 작성하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "4410:4",
+   "art": 4410,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "당사자",
+   "quote": "내용의 합의가 성립된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4411:1",
+   "art": 4411,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "비용은 신청인이 이를 부담한다",
+   "targets": []
+  },
+  {
+   "key": "4411:1",
+   "art": 4411,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "당사자",
+   "quote": "있는 경우에는 그 약정에 따른다",
+   "targets": []
+  },
+  {
+   "key": "4411:2",
+   "art": 4411,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "분쟁조정위원회",
+   "quote": "비용을 예납하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4412:0",
+   "art": 4412,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "분쟁조정위원회",
+   "quote": "「민사소송법」 제174조부터 제197조까지의 규정을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "4413:0",
+   "art": 4413,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "감독하고 감독에 필요한 명령을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기획예산처장관",
+   "quote": "감독하고 감독에 필요한 명령을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4600:0",
+   "art": 4600,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "주무관청",
+   "quote": "그 밖에 필요한 처분을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4602:0",
+   "art": 4602,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "민간투자사업 참가자격을 제한하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "4602:0",
+   "art": 4602,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "경우 통보를 받은 주무관청은",
+   "targets": []
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "주무관청",
+   "quote": "제46조에 따른 처분을 할 수 있다",
+   "targets": [
+    [
+     4600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "심의위원회의 심의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "대하여 정당한 보상을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "토지수용위원회에 재결을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4800:0",
+   "art": 4800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "하려면 청문을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4900:0",
+   "art": 4900,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "민간투자사업을 직접 시행하거나",
+   "targets": []
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "주무관청",
+   "quote": "대상사업의 지정을 취소할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "주무관청",
+   "quote": "대상사업의 지정을 취소할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "없이 관보에 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "주무관청",
+   "quote": "등 필요한 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공무원",
+   "quote": "증표를 지니고 이를 관계인에게 보여주어야 한다",
+   "targets": []
+  },
+  {
+   "key": "5102:1",
+   "art": 5102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "보고서를 매년 기획예산처장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5102:2",
+   "art": 5102,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "따라 제출받은 보고서를 공개하고",
+   "targets": []
+  },
+  {
+   "key": "5102:3",
+   "art": 5102,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기획예산처장관",
+   "quote": "민간투자사업에 대한 종합평가를 실시하고",
+   "targets": []
+  },
+  {
+   "key": "5102:4",
+   "art": 5102,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5103:1",
+   "art": 5103,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "주무관청",
+   "quote": "대한 정보를 공개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5103:1",
+   "art": 5103,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "주무관청",
+   "quote": "해당하는 정보는 비공개할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5103:2",
+   "art": 5103,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5200:1",
+   "art": 5200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공공부문",
+   "quote": "제외하고는 50퍼센트 미만으로 한다",
+   "targets": []
+  },
+  {
+   "key": "5200:2",
+   "art": 5200,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "공공부문",
+   "quote": "제외하고는 의결권을 행사하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "5200:3",
+   "art": 5200,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "재산을 현물로 출자할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5200:4",
+   "art": 5200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "수익성 등을 고려하여 산정한다",
+   "targets": []
+  },
+  {
+   "key": "5300:0",
+   "art": 5300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "보조금을 지급하거나 장기대부를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5400:0",
+   "art": 5400,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "차관(借款)을 도입할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5500:0",
+   "art": 5500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공공부문",
+   "quote": "추가하여 배당하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5600:1",
+   "art": 5600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "대체산림자원조성비를 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5600:2",
+   "art": 5600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "과밀부담금을 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5700:0",
+   "art": 5700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "따라 조세를 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:1",
+   "art": 5800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사업시행자",
+   "quote": "채권(이하 \"사회기반시설채권\"이라 한다)을 발행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:2",
+   "art": 5800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "사업시행자등",
+   "quote": "용도 외로 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "5900:0",
+   "art": 5900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "귀속시설의 사업시행자",
+   "quote": "매수하여 줄 것을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "귀속시설사업자",
+   "quote": "기술자문위원회의 심의를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "귀속시설사업",
+   "quote": "제39조제2항에 따라 시행한다",
+   "targets": []
+  },
+  {
+   "key": "6100:0",
+   "art": 6100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "주무관청",
+   "quote": "지방자치단체의 장에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6102:0",
+   "art": 6102,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "6103:0",
+   "art": 6103,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "주무관청",
+   "quote": "재정낭비 및 손해를 방지할 직무상의 의무를 진다",
+   "targets": []
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "거짓으로 지정을 받은 자",
+   "quote": "거짓이나 그 밖의 부정한 방법으로 제13조에 따른 사업시행자 지정을 받은 자",
+   "targets": [
+    [
+     6200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "거짓으로 승인을 받은 자",
+   "quote": "거짓이나 그 밖의 부정한 방법으로 제15조제1항에 따른 실시계획의 승인",
+   "targets": [
+    [
+     6200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "무승인 시행자",
+   "quote": "승인 또는 변경승인을 받지 아니하고 민간투자사업을 시행한 자",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자산운용자",
+   "quote": "제43조를 위반하여 자산을 운용한 자",
+   "targets": [
+    [
+     4300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "준공확인 전 사용자",
+   "quote": "준공검사확인증을 발급받지 아니하고 토지 및 사회기반시설을 사용한 자",
+   "targets": [
+    [
+     2200,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "명칭 사용자",
+   "quote": "이와 유사한 명칭을 사용한 자",
+   "targets": [
+    [
+     4100,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "투자설명서 미제공자",
+   "quote": "투자설명서를 제공하지 아니하거나",
+   "targets": [
+    [
+     4104,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "차입자",
+   "quote": "한도를 위반하여 자금을 차입하거나 사채를 발행한 자",
+   "targets": [
+    [
+     4105,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "처분 위반자",
+   "quote": "법령 위반 등에 대한 처분을 위반한 자",
+   "targets": [
+    [
+     4600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6300:0",
+   "art": 6300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "처분 위반자",
+   "quote": "공익을 위한 처분을 위반한 자",
+   "targets": [
+    [
+     4700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6400:0",
+   "art": 6400,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     6200,
+     0
+    ],
+    [
+     6300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6400:0",
+   "art": 6400,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "법인 또는 개인",
+   "quote": "아니한 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "토지출입 방해자",
+   "quote": "제거를 거부하거나 방해한 자",
+   "targets": [
+    [
+     1800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "이행명령 불이행자",
+   "quote": "이행명령을 이행하지 아니한 자",
+   "targets": [
+    [
+     4108,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "감독ㆍ명령 위반자",
+   "quote": "따른 감독ㆍ명령을 위반한 자",
+   "targets": [
+    [
+     4500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "보고 불이행자",
+   "quote": "보고를 하지 아니하거나 거짓으로 한 자",
+   "targets": [
+    [
+     5100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "검사 거부자",
+   "quote": "검사 등을 거부ㆍ방해 또는 기피한 자",
+   "targets": [
+    [
+     5100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6500:2",
+   "art": 6500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "주무관청",
+   "quote": "지방자치단체의 장이 부과ㆍ징수한다",
+   "targets": [
+    [
+     6500,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

@@ -1,0 +1,2343 @@
+{
+ "act_id": "000311",
+ "act_name": "변리사법",
+ "reader": "claude-b017",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 변리사 제도를 확립하여 발명가의 권익을 보호하고 산업재산권 제도 및 산업의 발전에 이바지함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "변리사",
+   "quote": "변리사는 지식재산처 또는 법원에 대하여 특허, 실용신안, 디자인 또는 상표에 관한 사항을 대리하고 그 사항에 관한 감정(鑑定)과 그 밖의 사무를 수행하는 것을 업(業)으로 한다",
+   "targets": [],
+   "note": "업무 범위"
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "변리사시험 합격자 또는 변호사 자격자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 사람으로서 대통령령으로 정하는 실무수습을 마친 사람은 변리사의 자격이 있다",
+   "targets": [],
+   "note": "자격 요건 규정"
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "결격사유 해당자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 사람은 변리사가 되지 못한다",
+   "targets": []
+  },
+  {
+   "key": "402:1",
+   "art": 402,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지식재산처장",
+   "quote": "변리사시험은 지식재산처장이 실시한다",
+   "targets": []
+  },
+  {
+   "key": "402:2",
+   "art": 402,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지식재산처장",
+   "quote": "제1차 시험과 제2차 시험으로 구분하여 실시한다",
+   "targets": []
+  },
+  {
+   "key": "402:3",
+   "art": 402,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "결격사유 해당자",
+   "quote": "변리사시험에 응시할 자격이 없다",
+   "targets": [
+    [
+     400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "402:4",
+   "art": 402,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시험 응시자",
+   "quote": "실비의 범위에서 대통령령으로 정하는 수수료를 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "402:4",
+   "art": 402,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "수수료의 납부 및 반환에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     402,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "402:5",
+   "art": 402,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "변리사시험의 과목과 그 밖에 시험에 관한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "403:1",
+   "art": 403,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "대하여는 제1차 시험을 면제한다",
+   "targets": [],
+   "note": "시험 면제"
+  },
+  {
+   "key": "403:2",
+   "art": 403,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "제1차 시험의 전과목을 면제하고, 제2차 시험의 과목 중 일부를 면제하되",
+   "targets": []
+  },
+  {
+   "key": "403:3",
+   "art": 403,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "제1차 시험 합격자",
+   "quote": "제1차 시험에 합격한 사람에 대하여는 다음 회에만 제1차 시험을 면제한다",
+   "targets": [],
+   "note": "시험 면제 범위"
+  },
+  {
+   "key": "403:4",
+   "art": 403,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "징계처분 받은 사람",
+   "quote": "제1항 및 제2항을 적용하지 아니한다",
+   "targets": [
+    [
+     403,
+     1
+    ],
+    [
+     403,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "405:0",
+   "art": 405,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지식재산처장",
+   "quote": "해당 시험을 정지시키거나 합격결정을 취소하고 그 처분을 한 날부터 3년간 시험응시자격을 정지한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사 자격자",
+   "quote": "지식재산처장에게 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "변리사의 등록신청과 그 밖에 등록에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "제4조 각 호의 어느 하나에 해당하면 등록을 거부하여야 한다",
+   "targets": [
+    [
+     500,
+     1
+    ],
+    [
+     400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "인정하면 등록을 거부할 수 있다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "502:3",
+   "art": 502,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "지체 없이 그 사유를 구체적으로 밝혀 신청인에게 알려야 한다",
+   "targets": [
+    [
+     502,
+     1
+    ],
+    [
+     502,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "503:0",
+   "art": 503,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "때에는 그 등록을 취소하여야 한다",
+   "targets": [
+    [
+     400,
+     0
+    ],
+    [
+     602,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사 등록자",
+   "quote": "총리령으로 정하는 바에 따라 등록료를 내야 한다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "602:1",
+   "art": 602,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변리사",
+   "quote": "변리사 한 사람당 1개소만 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "602:2",
+   "art": 602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사",
+   "quote": "지체 없이 지식재산처장에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "602:3",
+   "art": 602,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사",
+   "quote": "합동사무소를 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "602:4",
+   "art": 602,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사",
+   "quote": "지식재산처장에게 신고하여야 한다",
+   "targets": [
+    [
+     602,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "602:5",
+   "art": 602,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "합동사무소의 신고에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     602,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "603:1",
+   "art": 603,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사",
+   "quote": "하는 특허법인을 설립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "603:2",
+   "art": 603,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "구성원이 될 변리사",
+   "quote": "지식재산처장의 인가를 받아야 한다",
+   "targets": [
+    [
+     603,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "603:2",
+   "art": 603,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "특허법인",
+   "quote": "정관을 변경할 때에도 또한 같다",
+   "targets": [
+    [
+     603,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "603:3",
+   "art": 603,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "10일 이내에 인가ㆍ변경인가 여부를 신청인에게 통지하여야 한다",
+   "targets": [
+    [
+     603,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "603:4",
+   "art": 603,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지식재산처장",
+   "quote": "그 기간이 끝난 날의 다음 날에 인가를 한 것으로 본다",
+   "targets": [
+    [
+     603,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "603:5",
+   "art": 603,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "특허법인",
+   "quote": "정관에는 다음 각 호의 사항을 적어야 한다",
+   "targets": []
+  },
+  {
+   "key": "603:6",
+   "art": 603,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "대통령령으로 정하는 바에 따라 등기하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "603:7",
+   "art": 603,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특허법인",
+   "quote": "주사무소의 소재지에서 설립등기를 함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "604:1",
+   "art": 604,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특허법인의 구성원",
+   "quote": "하나에 해당하면 당연 탈퇴한다",
+   "targets": []
+  },
+  {
+   "key": "604:2",
+   "art": 604,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특허법인",
+   "quote": "구성원이 아닌 소속 변리사(이하 \"소속변리사\"라 한다)를 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "604:2",
+   "art": 604,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "지체 없이 지식재산처장에게 신고하여야 한다",
+   "targets": [
+    [
+     604,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "605:1",
+   "art": 605,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특허법인",
+   "quote": "특허법인은 분사무소를 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "605:1",
+   "art": 605,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "분사무소에는 1명 이상의 구성원이 상근(常勤)하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "605:2",
+   "art": 605,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구성원과 소속변리사",
+   "quote": "다른 특허법인ㆍ특허법인(유한)의 구성원 또는 소속변리사가 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "606:1",
+   "art": 606,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "그 업무를 담당할 변리사를 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "606:1",
+   "art": 606,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "다만, 소속변리사를 업무담당 변리사로 지정할 경우에는 구성원과 공동으로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "606:2",
+   "art": 606,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정된 구성원 또는 소속변리사",
+   "quote": "해당 업무에 관하여 각자가 그 특허법인을 대표한다",
+   "targets": [
+    [
+     606,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "606:3",
+   "art": 606,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "특허법인의 명의를 표시하고, 그 업무를 담당하는 구성원 및 소속변리사가 기명날인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "607:1",
+   "art": 607,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "특허법인의 구성원 및 소속변리사",
+   "quote": "특허법인의 업무범위에 속하는 업무를 수행할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "607:2",
+   "art": 607,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "특허법인 출신 변리사",
+   "quote": "변리사 업무를 수행할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "607:2",
+   "art": 607,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "특허법인 출신 변리사",
+   "quote": "다만, 그 특허법인이 동의한 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     607,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "608:1",
+   "art": 608,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지식재산처장",
+   "quote": "그 설립인가를 취소할 수 있다",
+   "targets": [
+    [
+     603,
+     2
+    ],
+    [
+     603,
+     1
+    ],
+    [
+     604,
+     2
+    ],
+    [
+     605,
+     0
+    ],
+    [
+     606,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "608:1",
+   "art": 608,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "다만, 제1호 또는 제2호에 해당하는 경우에는 그 인가를 취소하여야 한다",
+   "targets": [
+    [
+     603,
+     1
+    ],
+    [
+     603,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "608:2",
+   "art": 608,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "취소하려면 청문을 하여야 한다",
+   "targets": [
+    [
+     608,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "609:1",
+   "art": 609,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "특허법인",
+   "quote": "특허법인은 다음 각 호의 어느 하나에 해당하는 경우에는 해산한다",
+   "targets": [],
+   "note": "해산 사유 열거"
+  },
+  {
+   "key": "609:2",
+   "art": 609,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청산인",
+   "quote": "지체 없이 지식재산처장에게 신고하여야 한다",
+   "targets": [
+    [
+     609,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "610:1",
+   "art": 610,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특허법인",
+   "quote": "지식재산처장의 인가를 받아 특허법인(유한)으로 조직 변경을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "610:2",
+   "art": 610,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인",
+   "quote": "2주일 이내에 주사무소 소재지에서 특허법인의 해산등기 및 특허법인(유한)의 설립등기를 하여야 한다",
+   "targets": [
+    [
+     610,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "610:3",
+   "art": 610,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "구성원들",
+   "quote": "구성원들이 연대하여 그 차액을 보충하여야 한다",
+   "targets": [
+    [
+     610,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "610:4",
+   "art": 610,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "종전 구성원",
+   "quote": "등기 후 2년간 특허법인의 구성원으로서 책임을 진다",
+   "targets": [
+    [
+     610,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "611:1",
+   "art": 611,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "특허법인",
+   "quote": "특허법인에 관하여는 제6조의2제2항, 제7조, 제7조의2, 제7조의3, 제8조, 제8조의2부터 제8조의4까지, 제15조의2 및 제17조(제17조제2항제4호는 제외한다)를 준용한다",
+   "targets": [
+    [
+     602,
+     2
+    ]
+   ],
+   "note": "다른 조항 준용(제7조 등은 다른 조항)"
+  },
+  {
+   "key": "611:2",
+   "art": 611,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "특허법인",
+   "quote": "「상법」 중 합명회사(合名會社)에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "612:1",
+   "art": 612,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사",
+   "quote": "특허법인(유한)을 설립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "612:2",
+   "art": 612,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "구성원이 될 변리사",
+   "quote": "지식재산처장의 인가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "612:2",
+   "art": 612,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "특허법인(유한)",
+   "quote": "정관을 변경할 때에도 또한 같다",
+   "targets": [
+    [
+     612,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "612:3",
+   "art": 612,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "10일 이내에 인가ㆍ변경인가 여부를 신청인에게 통지하여야 한다",
+   "targets": [
+    [
+     612,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "612:4",
+   "art": 612,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지식재산처장",
+   "quote": "그 기간이 끝난 날의 다음 날에 인가를 한 것으로 본다",
+   "targets": [
+    [
+     612,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "612:5",
+   "art": 612,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "특허법인(유한)",
+   "quote": "정관에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "612:6",
+   "art": 612,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "대통령령으로 정하는 바에 따라 등기하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "612:7",
+   "art": 612,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특허법인(유한)",
+   "quote": "주사무소의 소재지에서 설립등기를 함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "613:1",
+   "art": 613,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특허법인(유한)의 구성원",
+   "quote": "하나에 해당하면 당연 탈퇴한다",
+   "targets": []
+  },
+  {
+   "key": "613:2",
+   "art": 613,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특허법인(유한)",
+   "quote": "특허법인(유한)은 소속변리사를 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "613:2",
+   "art": 613,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "지체 없이 지식재산처장에게 신고하여야 한다",
+   "targets": [
+    [
+     613,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "613:3",
+   "art": 613,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "3명 이상의 이사를 두어야 한다",
+   "targets": []
+  },
+  {
+   "key": "613:3",
+   "art": 613,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구성원이 아닌 사람 등",
+   "quote": "다음 각 호의 어느 하나에 해당하는 사람은 이사가 될 수 없다",
+   "targets": [
+    [
+     613,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "614:1",
+   "art": 614,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특허법인(유한)",
+   "quote": "특허법인(유한)은 분사무소를 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "614:1",
+   "art": 614,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "분사무소에는 1명 이상의 이사가 상근하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "614:2",
+   "art": 614,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구성원과 소속변리사",
+   "quote": "다른 특허법인ㆍ특허법인(유한)의 구성원 또는 소속변리사가 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "615:1",
+   "art": 615,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "그 업무를 담당할 변리사를 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "615:1",
+   "art": 615,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "이 경우 이사가 아닌 구성원이나 소속변리사를 업무담당 변리사로 지정할 경우에는 이사와 공동으로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "615:2",
+   "art": 615,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정된 이사 등",
+   "quote": "해당 업무에 관하여 각자가 그 특허법인(유한)을 대표한다",
+   "targets": [
+    [
+     615,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "615:3",
+   "art": 615,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "특허법인(유한)의 명의를 표시하고, 그 업무를 담당하는 구성원 및 소속변리사가 기명날인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "616:1",
+   "art": 616,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "자본금은 3억원 이상이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "616:2",
+   "art": 616,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "특허법인(유한)",
+   "quote": "출자 1좌(座)의 금액은 1만원으로 한다",
+   "targets": []
+  },
+  {
+   "key": "616:3",
+   "art": 616,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "각 구성원",
+   "quote": "출자좌수는 1천좌 이상이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "616:4",
+   "art": 616,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "부족한 금액을 매 사업연도가 끝난 후 6개월 이내에 증자(增資)를 하거나 구성원의 증여로 보전(補塡)하여야 한다",
+   "targets": [
+    [
+     616,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "616:5",
+   "art": 616,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "특허법인(유한)",
+   "quote": "증여받은 경우에는 영업외수익으로 계상(計上)한다",
+   "targets": [
+    [
+     616,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "616:6",
+   "art": 616,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "기간을 정하여 증자나 보전을 명할 수 있다",
+   "targets": [
+    [
+     616,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "617:1",
+   "art": 617,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "특허법인(유한)",
+   "quote": "다른 법인에 출자하거나 다른 사람을 위한 채무보증을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "617:2",
+   "art": 617,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "자기자본",
+   "quote": "\"자기자본\"이란 직전 사업연도 말 재무상태표의 자산총액에서 부채총액(제6조의18에 따른 손해배상준비금은 제외한다)을 뺀 금액을 말한다",
+   "targets": [
+    [
+     617,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "618:1",
+   "art": 618,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "손해배상준비금을 적립하거나 손해배상책임보험에 가입하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "618:2",
+   "art": 618,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "특허법인(유한)",
+   "quote": "지식재산처장의 승인 없이는 손해배상 외의 다른 용도로 사용하거나 그 보험계약을 해제 또는 해지하여서는 아니 된다",
+   "targets": [
+    [
+     618,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "619:1",
+   "art": 619,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지식재산처장",
+   "quote": "그 설립인가를 취소할 수 있다",
+   "targets": [
+    [
+     612,
+     2
+    ],
+    [
+     612,
+     1
+    ],
+    [
+     613,
+     3
+    ],
+    [
+     616,
+     1
+    ],
+    [
+     613,
+     2
+    ],
+    [
+     614,
+     0
+    ],
+    [
+     615,
+     0
+    ],
+    [
+     616,
+     6
+    ],
+    [
+     617,
+     1
+    ],
+    [
+     618,
+     0
+    ],
+    [
+     1100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "619:1",
+   "art": 619,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "다만, 제1호부터 제4호까지의 어느 하나에 해당하는 경우에는 인가를 취소하여야 한다",
+   "targets": [
+    [
+     612,
+     2
+    ],
+    [
+     612,
+     1
+    ],
+    [
+     613,
+     3
+    ],
+    [
+     616,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "619:2",
+   "art": 619,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "취소하려면 청문을 하여야 한다",
+   "targets": [
+    [
+     619,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "620:1",
+   "art": 620,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "특허법인(유한)",
+   "quote": "특허법인(유한)은 다음 각 호의 어느 하나에 해당하는 경우에는 해산한다",
+   "targets": [],
+   "note": "해산 사유 열거"
+  },
+  {
+   "key": "620:2",
+   "art": 620,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청산인",
+   "quote": "지체 없이 지식재산처장에게 신고하여야 한다",
+   "targets": [
+    [
+     620,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "621:1",
+   "art": 621,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "회계처리기준에 따라 회계처리를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "621:2",
+   "art": 621,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "특허법인(유한)",
+   "quote": "재무상태표를 작성하여 매 사업연도가 끝난 후 3개월 이내에 지식재산처장에게 제출하여야 한다",
+   "targets": [
+    [
+     621,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "621:3",
+   "art": 621,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "적정하게 작성되었는지를 검사할 수 있다",
+   "targets": [
+    [
+     621,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "622:1",
+   "art": 622,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "특허법인(유한)",
+   "quote": "특허법인(유한)에 관하여는 제6조의2제2항, 제6조의7, 제7조, 제7조의2, 제7조의3, 제8조, 제8조의2부터 제8조의4까지, 제15조의2 및 제17조(제17조제2항제4호는 제외한다)를 준용한다",
+   "targets": [
+    [
+     602,
+     2
+    ],
+    [
+     607,
+     0
+    ]
+   ],
+   "note": "다른 조항 준용(제7조 등은 다른 조항)"
+  },
+  {
+   "key": "622:2",
+   "art": 622,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "특허법인(유한)",
+   "quote": "「상법」 중 유한회사에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변리사",
+   "quote": "상대방의 대리인으로서 취급한 사건에 대하여는 업무를 수행하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "702:0",
+   "art": 702,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변리사나 사무직원",
+   "quote": "청탁이나 주선을 받을 수 없으며 이들에게 자기의 명칭을 사용하게 할 수 없다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "703:1",
+   "art": 703,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "다음 각 호의 어느 하나에 해당하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "703:2",
+   "art": 703,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사나 그 사무직원",
+   "quote": "금품ㆍ향응 또는 그 밖의 이익을 제공하거나 제공하기로 약속하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "703:3",
+   "art": 703,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사가 아닌 자",
+   "quote": "보수나 그 밖의 이익을 분배받아서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사",
+   "quote": "사항의 소송대리인이 될 수 있다",
+   "targets": []
+  },
+  {
+   "key": "802:0",
+   "art": 802,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사",
+   "quote": "품위를 손상하는 행위를 하여서는 아니 되며",
+   "targets": []
+  },
+  {
+   "key": "802:0",
+   "art": 802,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사",
+   "quote": "법령에 따라 성실ㆍ공정하게 그 업무를 수행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "803:1",
+   "art": 803,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사",
+   "quote": "변리사 업무를 수행하게 하여서는 아니 되며 자격증이나 등록증을 대여하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "803:2",
+   "art": 803,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "변리사 자격증이나 등록증을 대여받아서는 아니 되며, 이를 알선하여서도 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "803:3",
+   "art": 803,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사",
+   "quote": "상대방으로부터 이익을 받아서는 아니 되며, 이익을 요구하거나 약속하여서도 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "803:4",
+   "art": 803,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사",
+   "quote": "쟁송 중인 권리를 양수(讓受)하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "804:0",
+   "art": 804,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사",
+   "quote": "변리사는 사무직원을 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "804:0",
+   "art": 804,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사",
+   "quote": "사무직원을 지도ㆍ감독할 책임이 있다",
+   "targets": []
+  },
+  {
+   "key": "805:1",
+   "art": 805,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사ㆍ특허법인ㆍ특허법인(유한)",
+   "quote": "매체를 이용하여 광고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "805:2",
+   "art": 805,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사등",
+   "quote": "다음 각 호의 어느 하나에 해당하는 광고를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "805:3",
+   "art": 805,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대한변리사회",
+   "quote": "대한변리사회에 광고심사위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "805:4",
+   "art": 805,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대한변리사회",
+   "quote": "광고심사위원회의 운영과 그 밖에 광고에 관하여 필요한 사항은 제9조에 따른 대한변리사회가 정한다",
+   "targets": [
+    [
+     805,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대한변리사회",
+   "quote": "대한변리사회(이하 \"변리사회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "변리사회",
+   "quote": "② 변리사회는 법인으로 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "변리사회",
+   "quote": "「민법」 중 사단법인에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "다른 법 준용"
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "변리사회",
+   "quote": "지식재산처장의 승인을 받아 지회 또는 지부를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "변리사회의 조직과 그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "변리사회",
+   "quote": "회칙을 정하고 지식재산처장의 인가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "변리사회",
+   "quote": "회칙에는 다음 각 호의 사항을 적어야 한다",
+   "targets": [
+    [
+     1000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "등록한 변리사와 특허법인ㆍ특허법인(유한)",
+   "quote": "특허법인(유한)은 변리사회에 가입하여야 한다",
+   "targets": [
+    [
+     500,
+     1
+    ],
+    [
+     603,
+     1
+    ],
+    [
+     612,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "변리사회",
+   "quote": "직업윤리에 관한 규정을 제정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "회원",
+   "quote": "제1항에 따른 직업윤리에 관한 규정을 준수하여야 한다",
+   "targets": [
+    [
+     1200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "지식재산처장은 변리사회를 감독한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "보고서 제출을 요구하거나 소속 공무원으로 하여금 변리사회의 업무상황 기록과 그 밖의 서류를 검사하게 할 수 있다",
+   "targets": [
+    [
+     1300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "검사 7일 전까지 검사의 일시, 이유 및 내용 등을 포함한 검사계획을 관계인에게 통보하여야 한다",
+   "targets": [
+    [
+     1300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "지식재산처장",
+   "quote": "다만, 긴급히 검사하여야 하거나 사전에 알리면 증거인멸 등으로 검사 목적을 달성하기 어렵다고 인정할 때에는 그러하지 아니하다",
+   "targets": [
+    [
+     1300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "검사 공무원",
+   "quote": "그 권한을 표시하는 증표를 지니고 이를 관계인에게 보여 주어야 하며",
+   "targets": [
+    [
+     1300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "변리사회",
+   "quote": "필요한 정보를 공개하여야 한다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "등록된 변리사",
+   "quote": "정보 공개를 위하여 필요한 정보를 변리사회에 제공하여야 한다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "변리사",
+   "quote": "이 경우 변리사는 거짓정보를 제공하여서는 아니된다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "변리사 등록정보를 변리사회에 제공할 수 있다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "정보의 공개범위, 공개방법 및 그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "등록된 변리사",
+   "quote": "변리사회가 시행하는 연수교육을 대통령령으로 정하는 시간 이상 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "등록된 변리사",
+   "quote": "다만, 질병ㆍ휴업 등으로 연수교육을 받기에 적당하지 아니한 경우로서 대통령령으로 정하는 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "변리사회",
+   "quote": "연수규칙을 제정하여 지식재산처장의 승인을 받아야 한다",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "변리사회",
+   "quote": "연수교육을 위탁하여 운영할 수 있다",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "변리사 등록정보를 변리사회에 제공할 수 있다",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1502:1",
+   "art": 1502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "변리사",
+   "quote": "연간 일정 시간 이상 공익활동에 참여하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:2",
+   "art": 1502,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "변리사회",
+   "quote": "공익활동의 범위와 그 시행 방법 등에 필요한 사항은 변리사회가 정한다",
+   "targets": [
+    [
+     1502,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지식재산처",
+   "quote": "변리사자격ㆍ징계위원회(이하 \"위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원회는 위원장 1명을 포함한 9명의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지식재산처장",
+   "quote": "위원장은 지식재산처 차장이 되고, 위원은 다음 각 호의 어느 하나에 해당하는 사람 중에서 지식재산처장이 임명하거나 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원회의 의결방법은 다음 각 호의 구분에 따른다",
+   "targets": [
+    [
+     1700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1600:5",
+   "art": 1600,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위원회 위원",
+   "quote": "「형법」 제127조 및 제129조부터 제132조까지의 규정을 적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1600:6",
+   "art": 1600,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "위원회의 운영 및 그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": [
+    [
+     1600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지식재산처장",
+   "quote": "위원회의 의결에 따라 징계를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "변리사",
+   "quote": "징계의 종류는 다음 각 호와 같다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "변리사회",
+   "quote": "지식재산처장에게 그 변리사의 징계를 요구할 수 있다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지식재산처장",
+   "quote": "징계는 징계사유가 발생한 날부터 3년이 지나면 할 수 없다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1702:0",
+   "art": 1702,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변호사 자격 변리사",
+   "quote": "해당 기간 동안 변리사의 업무를 수행할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지식재산처장",
+   "quote": "5년 이내의 기간을 정하여 자격정지를 명할 수 있다",
+   "targets": [
+    [
+     503,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "지식재산처장",
+   "quote": "자격정지처분은 그 사유가 발생한 날부터 3년이 지나면 할 수 없다",
+   "targets": [
+    [
+     1800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:0",
+   "art": 2100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변리사가 아닌 자",
+   "quote": "제2조에 따른 대리 업무를 하지 못한다",
+   "targets": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "변리사가 아닌 자",
+   "quote": "이와 유사한 명칭을 사용하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "특허법인 또는 특허법인(유한)이 아닌 자",
+   "quote": "이와 유사한 명칭을 사용하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "2300:0",
+   "art": 2300,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "변리사이거나 변리사였던 사람",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     2300,
+     0
+    ]
+   ],
+   "note": "처벌 행위를 벌칙이 직접 정함"
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "위반자",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     703,
+     0
+    ],
+    [
+     803,
+     0
+    ],
+    [
+     2100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "위반자",
+   "quote": "제22조를 위반한 자는 2년 이하의 징역 또는 2천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     2200,
+     1
+    ],
+    [
+     2200,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "위반자",
+   "quote": "1년 이하의 징역 또는 1천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     805,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "변리사 자격자",
+   "quote": "2년 이하의 징역 또는 2천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2600:0",
+   "art": 2600,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "특허법인ㆍ특허법인(유한)",
+   "quote": "그 특허법인ㆍ특허법인(유한)에도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     2300,
+     0
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     2400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2600:0",
+   "art": 2600,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "특허법인ㆍ특허법인(유한)",
+   "quote": "다만, 특허법인ㆍ특허법인(유한)이 그 위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니한 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     2300,
+     0
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     2400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2602:0",
+   "art": 2602,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "범죄 수익을 받은 자",
+   "quote": "금품이나 그 밖의 이익은 몰수한다",
+   "targets": [
+    [
+     2300,
+     0
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     2400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2602:0",
+   "art": 2602,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN4",
+   "subject": "범죄 수익을 받은 자",
+   "quote": "이를 몰수할 수 없을 때에는 그 가액을 추징한다",
+   "targets": [
+    [
+     2300,
+     0
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     2400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "연수교육 미이수자",
+   "quote": "500만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "지식재산처장",
+   "quote": "과태료는 대통령령으로 정하는 바에 따라 지식재산처장이 부과ㆍ징수한다",
+   "targets": [
+    [
+     2700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지식재산처장",
+   "quote": "업무의 일부를 대통령령으로 정하는 바에 따라 변리사회 또는 시험운영 관련 전문기관ㆍ단체에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2900:0",
+   "art": 2900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지식재산처장",
+   "quote": "3년마다 그 타당성을 검토하여 개선 등의 조치를 하여야 한다",
+   "targets": [
+    [
+     400,
+     0
+    ],
+    [
+     502,
+     0
+    ],
+    [
+     503,
+     0
+    ],
+    [
+     602,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

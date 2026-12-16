@@ -1,0 +1,629 @@
+{
+ "act_id": "012825",
+ "act_name": "해양환경 보전 및 활용에 관한 법률",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "해양환경 보전 및 활용에 관한 정책의 기본방향과 그 수립 및 추진체계에 관한 사항을 규정함으로써",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "필요한 계획과 시책을 수립하여 시행할 책무를 진다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체",
+   "quote": "필요한 계획과 시책을 수립하여 시행할 책무를 진다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "국민",
+   "quote": "해양오염 및 해양생태계 훼손이 발생하지 아니하도록 노력하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국민",
+   "quote": "국가 및 지방자치단체의 해양환경 보전 및 활용 시책에 협력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "해양환경에 영향을 미치는 행위·사업을 하는 자",
+   "quote": "해양오염 및 해양생태계 훼손을 최소화하도록 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "해양환경이 수용할 수 있는 범위에서 이루어지도록 관리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해양건강성 평가체계를 구축하고 그 평가결과를 제10조에 따른 해양환경종합계획에 반영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "해양자산의 보호를 위한 계획과 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "영향을 최소화하기 위한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "필요한 대책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "오염원인자",
+   "quote": "오염ㆍ훼손된 해양환경을 복원할 책임을 지며",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "이 법에 부합하도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "한다)을 10년마다 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "시ㆍ도지사의 의견을 들은 후 관계 중앙행정기관의 장과 협의하고",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "해양수산부장관",
+   "quote": "대통령령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "해양수산부장관",
+   "quote": "공청회 등을 열어 국민, 관계 전문가 등의 의견을 수렴할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "필요한 자료의 제출을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "해양환경종합계획",
+   "quote": "해양환경종합계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "이를 관계 중앙행정기관의 장 및 시ㆍ도지사에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 중앙행정기관의 장·시ㆍ도지사",
+   "quote": "시행에 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해역별ㆍ용도별로 설정ㆍ고시하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "시ㆍ도지사",
+   "quote": "지역해양환경기준을 설정 또는 변경하고 이를 고시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "시ㆍ도지사",
+   "quote": "미리 해양수산부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "설정 또는 변경하는 방법 등 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "다음 각 호의 사항을 고려하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "공간으로 구분하여 관리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해양공간계획의 수립 등 필요한 대책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "위한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "기술적, 행정적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해양환경종합조사를 정기적으로 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "관할해역의 해양환경조사를 실시할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "조사계획 및 조사결과를 해양수산부장관에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "조사에 관한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "위하여 해양의 환경적 가치를 평가",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "기준 및 방법 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "반영될 수 있도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해양이용협의 및 해양이용영향평가를 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "필요한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "통합적 관리체계를 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "기준을 정하고 기술지도, 능력인증 등 이행에 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "관련 산업을 진흥하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "필요한 시책을 마련ㆍ이행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "외국 정부 또는 해양환경 관련 국제기구 등과 협력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "대통령령으로 정하는 사업을 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "공동으로 참여하게 할 수 있고 예산의 범위에서 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "해양환경교육 진흥에 관한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해양환경교육 진흥계획을 5년마다 수립하여 시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "필요한 경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국가",
+   "quote": "해양환경보전협회(이하 \"협회\"라 한다)를 설립한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "협회",
+   "quote": "② 협회는 법인으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "협회의 조직ㆍ운영, 그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2600:4",
+   "art": 2600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "협회",
+   "quote": "「민법」 중 사단법인에 관한 사항을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "필요한 행정적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "그 일부를 시ㆍ도지사 또는 지방해양수산청장에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "그 일부를 관련 전문기관 및 공공기관의 장에게 위탁할 수 있다",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

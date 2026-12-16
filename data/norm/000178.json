@@ -1,0 +1,583 @@
+{
+ "act_id": "000178",
+ "act_name": "의사상자 등 예우 및 지원에 관한 법률",
+ "reader": "claude-b029",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 직무 외의 행위로 위해(危害)에 처한 다른 사람의",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "구조행위",
+   "quote": "\"구조행위\"란 자신의 생명 또는 신체상의 위험을 무릅쓰고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "의사자",
+   "quote": "\"의사자(義死者)\"란 직무 외의 행위로서 구조행위를 하다가 사망",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "의상자",
+   "quote": "\"의상자(義傷者)\"란 직무 외의 행위로서 구조행위를 하다가",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "의사상자",
+   "quote": "\"의사상자\"란 의사자 및 의상자를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "의사자유족",
+   "quote": "\"의사자유족\"이란 의사자의 배우자(사실상의 혼인관계에 있는 자를 포함한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "의상자가족",
+   "quote": "\"의상자가족\"이란 의상자의 배우자, 자녀, 부모, 조부모 또는 형제자매를 말한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 다음 각 호의 어느 하나에 해당하는 때에 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "는 이 법을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의사상자심사위원회",
+   "quote": "의사상자심사위원회(이하 \"위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "15인 이내의 위원으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관",
+   "quote": "공무원이 아닌 위원이 전체 위원의 과반수가 되도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원",
+   "quote": "임기는 2년으로 하며, 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "400:4",
+   "art": 400,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "관계자를 출석시키거나 조사할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "400:5",
+   "art": 400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이 법의 적용을 받으려는 사람",
+   "quote": "의사상자 인정신청을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "의사상자 인정 여부의 결정을 청구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "여부의 결정을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "경찰관서의 장",
+   "quote": "따른 청구를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:5",
+   "art": 500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관",
+   "quote": "60일 이내에 의사상자 인정 여부를 결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:5",
+   "art": 500,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "서 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:6",
+   "art": 500,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관",
+   "quote": "한다)을 함께 결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "부상등급의 변경을 원하는 의상자",
+   "quote": "부상등급 변경신청을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "부상등급 변경의 신청절차 및 인정 여부",
+   "quote": "제5조제2항 및 제5항은 제1항에 따른 부상등급 변경의 신청절차 및 인정 여부에 관하여 준용한다",
+   "targets": []
+  },
+  {
+   "key": "602:1",
+   "art": 602,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "보건복지부장관의 결정에 이의가 있는 사람",
+   "quote": "관에게 이의를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "602:2",
+   "art": 602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관",
+   "quote": "60일 이내에 결정하고, 그 결과를 이의신청을 한 사람에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "602:2",
+   "art": 602,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "위에서 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "602:3",
+   "art": 602,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이의신청을 한 사람",
+   "quote": "른 행정심판을 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가",
+   "quote": "영전의 수여 등 필요한 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "702:1",
+   "art": 702,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가와 지방자치단체",
+   "quote": "기념사업\"이라 한다)을 수행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "702:2",
+   "art": 702,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가",
+   "quote": "또는 일부를 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "사자유족에게 보상금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "국가",
+   "quote": "한 보상금을 지급하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보상금 지급수준 결정자",
+   "quote": "도에 상응하게 결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "액에 상당한 보상금을 지급한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "보상금액",
+   "quote": "교환가격 또는 필요한 수리비로 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "보상금",
+   "quote": "항의 보상금은 일시금으로 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지급범위ㆍ 지급절차 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "보상금",
+   "quote": "및 형제자매의 순으로 지급한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "태아",
+   "quote": "어서 이미 출생한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "이 정하는 의료급여를 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "의료급여",
+   "quote": "구조행위를 한 때부터 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "로 정하는 교육급여를 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "바에 따라 취업보호를 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가",
+   "quote": "로 정하는 장제급여를 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1500:0",
+   "art": 1500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가나 지방자치단체",
+   "quote": "이용하게 하거나 그 요금을 할인할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 행한다",
+   "targets": [],
+   "note": "보호 실시 주체"
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보상금의 지급을 받을 권리",
+   "quote": "양도 또는 담보로 제공하거나 압류할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "신청기간 경과자",
+   "quote": "3년이 지나면 신청할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관 또는 보호기관",
+   "quote": "보호에 사용된 비용을 환수한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "보건복지부장관 또는 보호기관",
+   "quote": "체납처분의 예에 따라 징수한다",
+   "targets": []
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "공무원이 아닌 위원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "부정수급자",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     2100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "미수범",
+   "quote": "② 제1항의 미수범은 처벌한다",
+   "targets": [
+    [
+     2100,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "key": "900:4",
+   "family": "wording",
+   "quote": "지급범위ㆍ 지급절차",
+   "note": "\"지급범위ㆍ\" 뒤에 불필요한 공백이 있다."
+  },
+  {
+   "key": "1900:2",
+   "family": "wording",
+   "quote": "반환하지 아니 한 때",
+   "note": "\"아니 한\"은 \"아니한\"으로 붙여 써야 한다."
+  }
+ ]
+}

@@ -1,0 +1,679 @@
+{
+ "act_id": "014121",
+ "act_name": "수산부산물 재활용 촉진에 관한 법률",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "수산부산물을 친환경적이며 위생적으로 처리하고 그 재활용을 촉진하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "사항은 이 법을 우선하여 적용하고",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "이 법",
+   "quote": "이 법에 규정되지 아니한 사항은 관계 법률의 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "「폐기물관리법」의 해당 조항만을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "이 법",
+   "quote": "「폐기물관리법」 제2조제1호의 폐기물로 보아 「폐기물관리법」의 해당 조항만을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:4",
+   "art": 300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령·해양수산부령",
+   "quote": "이 법의 적용대상 수산부산물 종류는 대통령령으로 정하고",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "필요한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "5년마다 관계 중앙행정기관의 장 및 시ㆍ도지사와 협의하여",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기본계획",
+   "quote": "기본계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "연차별 시행계획(이하 \"시행계획\"이라 한다)을 수립하여 시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "수립ㆍ시행에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별자치시장·특별자치도지사·시장·군수·구청장",
+   "quote": "다음 각 호의 사항을 조사하고",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별자치시장·특별자치도지사·시ㆍ도지사",
+   "quote": "이를 종합하여 해양수산부장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "기후에너지환경부장관에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "해양수산부령",
+   "quote": "자료의 작성방법, 제출시기 등에 관하여 필요한 사항은 해양수산부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "수산부산물분리배출의무자",
+   "quote": "수산부산물을 다른 폐기물과 분리하여 배출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "분리배출 기준 및 절차 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "이행명령 등의 필요한 조치를 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "필요한 비용을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지원대상, 지원기준 및 절차 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "수산부산물 처리업을 하려는 자",
+   "quote": "시ㆍ도지사에게 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "처리업자",
+   "quote": "다음 각 호의 사항을 지켜야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "처리업자",
+   "quote": "경우에는 변경신고를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "해양수산부령",
+   "quote": "방법 및 절차 등에 관하여 필요한 사항은 해양수산부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "양수인·상속인·합병법인",
+   "quote": "종전의 처리업자의 권리ㆍ의무를 승계한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "인수한 자",
+   "quote": "종전의 처리업자의 권리ㆍ의무를 승계한다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "승계한 자",
+   "quote": "그 사유가 발생한 날부터 30일 이내에",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "상속인",
+   "quote": "6개월 이내에 그 처리업을 다른 사람에게 양도하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "처리업자",
+   "quote": "다음 각 호에 관하여 대통령령으로 정하는 사항을 준수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "처리 방법의 변경 또는 그 밖의 조치를 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "결격사유 해당자",
+   "quote": "수산부산물 처리업의 허가를 받을 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사",
+   "quote": "그 허가를 취소하거나 6개월 이내의 기간을 정하여 그 영업의 정지를 명할 수 있다",
+   "targets": [
+    [
+     900,
+     1
+    ],
+    [
+     900,
+     2
+    ],
+    [
+     1100,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "제1호부터 제3호까지의 어느 하나에 해당하는 경우에는 그 허가를 취소하여야 한다",
+   "targets": [
+    [
+     900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "세부적인 행정처분 기준은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "허가취소 처분을 하려면 청문을 실시하여야 한다",
+   "targets": [
+    [
+     1300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사",
+   "quote": "1억원 이하의 과징금을 부과할 수 있다",
+   "targets": [
+    [
+     1300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "과징금의 금액 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "「지방행정제재ㆍ부과금의 징수 등에 관한 법률」에 따라 징수한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "대통령령으로 정하는 용도로 사용하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "처리업자",
+   "quote": "그 사실을 시ㆍ도지사에게 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "휴업·폐업 신고자",
+   "quote": "적절한 처리 등 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "수산부산물 자원화시설(이하 \"자원화시설\"이라 한다)을 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "수요에 맞게 시설ㆍ장비 등을 갖추어 설치하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "그 사실을 시장ㆍ군수ㆍ구청장에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "재정적ㆍ기술적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:5",
+   "art": 1600,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "자원화시설",
+   "quote": "자원화시설은 다음 각 호의 기능을 수행한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "판로확대를 위한 지원시책을 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지원대상 및 지원내용 등에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "소속 기관의 장 또는 시ㆍ도지사에게",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관·시ㆍ도지사",
+   "quote": "수산부산물 관련 기관 또는 단체에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "누구든지",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     900,
+     1
+    ],
+    [
+     2000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "누구든지",
+   "quote": "3년 이하의 징역 또는 3천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     900,
+     1
+    ],
+    [
+     1300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2000:3",
+   "art": 2000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "처리업자",
+   "quote": "2년 이하의 징역 또는 2천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "수산부산물분리배출의무자",
+   "quote": "1천만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "누구든지",
+   "quote": "300만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     700,
+     3
+    ],
+    [
+     900,
+     3
+    ],
+    [
+     1000,
+     3
+    ],
+    [
+     1100,
+     2
+    ],
+    [
+     1500,
+     1
+    ],
+    [
+     1500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "시ㆍ도지사",
+   "quote": "대통령령으로 정하는 바에 따라 시ㆍ도지사가 부과ㆍ징수한다",
+   "targets": [
+    [
+     2100,
+     1
+    ],
+    [
+     2100,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

@@ -1,11 +1,200 @@
 [
  {
+  "id": "L00432",
+  "check": "penaltyWithoutRule",
+  "act_id": "000030",
+  "act_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+  "source": "7400:1",
+  "target": "5300:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00433",
+  "check": "penaltyWithoutRule",
+  "act_id": "000030",
+  "act_name": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
+  "source": "7600:4",
+  "target": "5300:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00434",
+  "check": "penaltyWithoutRule",
+  "act_id": "000129",
+  "act_name": "최저임금법",
+  "source": "2800:2",
+  "target": "600:7",
+  "verdict": ""
+ },
+ {
+  "id": "L00435",
+  "check": "penaltyWithoutRule",
+  "act_id": "000187",
+  "act_name": "장애인복지법",
+  "source": "8600:4",
+  "target": "5906:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00436",
+  "check": "penaltyWithoutRule",
+  "act_id": "000187",
+  "act_name": "장애인복지법",
+  "source": "8802:1",
+  "target": "200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00437",
+  "check": "penaltyWithoutRule",
+  "act_id": "000187",
+  "act_name": "장애인복지법",
+  "source": "8802:2",
+  "target": "200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00438",
+  "check": "penaltyWithoutRule",
+  "act_id": "000187",
+  "act_name": "장애인복지법",
+  "source": "8803:0",
+  "target": "200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00439",
+  "check": "penaltyWithoutRule",
+  "act_id": "000239",
+  "act_name": "건설기계관리법",
+  "source": "4400:3",
+  "target": "600:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00440",
+  "check": "penaltyWithoutRule",
+  "act_id": "000354",
+  "act_name": "방문판매 등에 관한 법률",
+  "source": "6400:0",
+  "target": "5700:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00441",
+  "check": "penaltyWithoutRule",
+  "act_id": "000354",
+  "act_name": "방문판매 등에 관한 법률",
+  "source": "6600:1",
+  "target": "5700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00442",
+  "check": "penaltyWithoutRule",
+  "act_id": "000354",
+  "act_name": "방문판매 등에 관한 법률",
+  "source": "6600:4",
+  "target": "5700:1",
+  "verdict": ""
+ },
+ {
   "id": "L00002",
   "check": "penaltyWithoutRule",
   "act_id": "000534",
   "act_name": "금융산업의 구조개선에 관한 법률",
   "source": "2700:0",
   "target": "1400:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00443",
+  "check": "penaltyWithoutRule",
+  "act_id": "000794",
+  "act_name": "방송법",
+  "source": "10800:1",
+  "target": "402:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00444",
+  "check": "penaltyWithoutRule",
+  "act_id": "000794",
+  "act_name": "방송법",
+  "source": "10800:1",
+  "target": "7300:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00445",
+  "check": "penaltyWithoutRule",
+  "act_id": "000794",
+  "act_name": "방송법",
+  "source": "10800:1",
+  "target": "7400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00446",
+  "check": "penaltyWithoutRule",
+  "act_id": "000794",
+  "act_name": "방송법",
+  "source": "10800:1",
+  "target": "7802:7",
+  "verdict": ""
+ },
+ {
+  "id": "L00447",
+  "check": "penaltyWithoutRule",
+  "act_id": "000812",
+  "act_name": "한국마사회법",
+  "source": "6100:1",
+  "target": "4200:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00448",
+  "check": "penaltyWithoutRule",
+  "act_id": "000888",
+  "act_name": "사립학교법",
+  "source": "7302:0",
+  "target": "2800:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00449",
+  "check": "penaltyWithoutRule",
+  "act_id": "000888",
+  "act_name": "사립학교법",
+  "source": "7400:2",
+  "target": "4200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00450",
+  "check": "penaltyWithoutRule",
+  "act_id": "001133",
+  "act_name": "특정강력범죄의 처벌에 관한 특례법",
+  "source": "300:0",
+  "target": "200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00451",
+  "check": "penaltyWithoutRule",
+  "act_id": "001133",
+  "act_name": "특정강력범죄의 처벌에 관한 특례법",
+  "source": "400:1",
+  "target": "200:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00452",
+  "check": "penaltyWithoutRule",
+  "act_id": "001133",
+  "act_name": "특정강력범죄의 처벌에 관한 특례법",
+  "source": "400:2",
+  "target": "200:1",
   "verdict": ""
  },
  {
@@ -24,6 +213,168 @@
   "act_name": "산업집적활성화 및 공장설립에 관한 법률",
   "source": "5200:2",
   "target": "3800:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00453",
+  "check": "penaltyWithoutRule",
+  "act_id": "001478",
+  "act_name": "염업조합법",
+  "source": "5800:0",
+  "target": "500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00454",
+  "check": "penaltyWithoutRule",
+  "act_id": "001478",
+  "act_name": "염업조합법",
+  "source": "5800:0",
+  "target": "1200:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00455",
+  "check": "penaltyWithoutRule",
+  "act_id": "001478",
+  "act_name": "염업조합법",
+  "source": "5800:0",
+  "target": "1900:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00456",
+  "check": "penaltyWithoutRule",
+  "act_id": "001478",
+  "act_name": "염업조합법",
+  "source": "5800:0",
+  "target": "2100:8",
+  "verdict": ""
+ },
+ {
+  "id": "L00457",
+  "check": "penaltyWithoutRule",
+  "act_id": "001478",
+  "act_name": "염업조합법",
+  "source": "6000:2",
+  "target": "500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00458",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "3500:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00459",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "4300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00460",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "5400:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00461",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "8200:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00462",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "11002:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00463",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "12300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00464",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "12500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00465",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "12502:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00466",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "5700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00467",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "10600:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00468",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "11100:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00469",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "13400:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00470",
+  "check": "penaltyWithoutRule",
+  "act_id": "001519",
+  "act_name": "농업협동조합법",
+  "source": "17100:0",
+  "target": "10200:0",
   "verdict": ""
  },
  {
@@ -153,6 +504,33 @@
   "verdict": ""
  },
  {
+  "id": "L00471",
+  "check": "penaltyWithoutRule",
+  "act_id": "001587",
+  "act_name": "사회기반시설에 대한 민간투자법",
+  "source": "6500:1",
+  "target": "1800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00472",
+  "check": "penaltyWithoutRule",
+  "act_id": "001655",
+  "act_name": "주민등록법",
+  "source": "3700:2",
+  "target": "2902:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00473",
+  "check": "penaltyWithoutRule",
+  "act_id": "001700",
+  "act_name": "민사소송법",
+  "source": "36600:2",
+  "target": "36600:1",
+  "verdict": ""
+ },
+ {
   "id": "L00123",
   "check": "penaltyWithoutRule",
   "act_id": "001707",
@@ -279,6 +657,15 @@
   "verdict": ""
  },
  {
+  "id": "L00474",
+  "check": "penaltyWithoutRule",
+  "act_id": "001740",
+  "act_name": "선원법",
+  "source": "16400:0",
+  "target": "1600:0",
+  "verdict": ""
+ },
+ {
   "id": "L00382",
   "check": "penaltyWithoutRule",
   "act_id": "001743",
@@ -339,6 +726,15 @@
   "act_name": "화물자동차 운수사업법",
   "source": "7000:2",
   "target": "2600:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00475",
+  "check": "penaltyWithoutRule",
+  "act_id": "001760",
+  "act_name": "산업재해보상보험법",
+  "source": "12900:3",
+  "target": "10900:1",
   "verdict": ""
  },
  {
@@ -405,6 +801,42 @@
   "verdict": ""
  },
  {
+  "id": "L00476",
+  "check": "penaltyWithoutRule",
+  "act_id": "001809",
+  "act_name": "주택법",
+  "source": "10600:1",
+  "target": "7800:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00477",
+  "check": "penaltyWithoutRule",
+  "act_id": "001814",
+  "act_name": "주차장법",
+  "source": "2900:1",
+  "target": "1900:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00478",
+  "check": "penaltyWithoutRule",
+  "act_id": "001814",
+  "act_name": "주차장법",
+  "source": "2900:2",
+  "target": "200:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00479",
+  "check": "penaltyWithoutRule",
+  "act_id": "001814",
+  "act_name": "주차장법",
+  "source": "3000:2",
+  "target": "1909:3",
+  "verdict": ""
+ },
+ {
   "id": "L00387",
   "check": "penaltyWithoutRule",
   "act_id": "001815",
@@ -447,6 +879,33 @@
   "act_name": "하수도법",
   "source": "8000:4",
   "target": "6600:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00480",
+  "check": "penaltyWithoutRule",
+  "act_id": "001818",
+  "act_name": "수도법",
+  "source": "8300:0",
+  "target": "1400:8",
+  "verdict": ""
+ },
+ {
+  "id": "L00481",
+  "check": "penaltyWithoutRule",
+  "act_id": "001818",
+  "act_name": "수도법",
+  "source": "8400:0",
+  "target": "6100:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00482",
+  "check": "penaltyWithoutRule",
+  "act_id": "001818",
+  "act_name": "수도법",
+  "source": "8700:3",
+  "target": "7400:4",
   "verdict": ""
  },
  {
@@ -495,6 +954,24 @@
   "verdict": ""
  },
  {
+  "id": "L00483",
+  "check": "penaltyWithoutRule",
+  "act_id": "001870",
+  "act_name": "상표법",
+  "source": "23700:1",
+  "target": "14100:7",
+  "verdict": ""
+ },
+ {
+  "id": "L00484",
+  "check": "penaltyWithoutRule",
+  "act_id": "002033",
+  "act_name": "어장관리법",
+  "source": "2800:0",
+  "target": "2100:0",
+  "verdict": ""
+ },
+ {
   "id": "L00234",
   "check": "penaltyWithoutRule",
   "act_id": "002044",
@@ -510,6 +987,78 @@
   "act_name": "부동산투자회사법",
   "source": "5100:0",
   "target": "1900:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00485",
+  "check": "penaltyWithoutRule",
+  "act_id": "009295",
+  "act_name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "source": "9700:0",
+  "target": "2700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00486",
+  "check": "penaltyWithoutRule",
+  "act_id": "009367",
+  "act_name": "가맹사업거래의 공정화에 관한 법률",
+  "source": "4100:2",
+  "target": "3700:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00487",
+  "check": "penaltyWithoutRule",
+  "act_id": "009367",
+  "act_name": "가맹사업거래의 공정화에 관한 법률",
+  "source": "4300:1",
+  "target": "3700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00488",
+  "check": "penaltyWithoutRule",
+  "act_id": "009367",
+  "act_name": "가맹사업거래의 공정화에 관한 법률",
+  "source": "4300:5",
+  "target": "3700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00489",
+  "check": "penaltyWithoutRule",
+  "act_id": "009371",
+  "act_name": "기술의 이전 및 사업화 촉진에 관한 법률",
+  "source": "4100:1",
+  "target": "400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00490",
+  "check": "penaltyWithoutRule",
+  "act_id": "009371",
+  "act_name": "기술의 이전 및 사업화 촉진에 관한 법률",
+  "source": "4100:4",
+  "target": "400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00491",
+  "check": "penaltyWithoutRule",
+  "act_id": "009631",
+  "act_name": "특수임무유공자 예우 및 단체설립에 관한 법률",
+  "source": "8200:1",
+  "target": "7502:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00492",
+  "check": "penaltyWithoutRule",
+  "act_id": "009846",
+  "act_name": "철도사업법",
+  "source": "5100:3",
+  "target": "2000:4",
   "verdict": ""
  },
  {
@@ -555,6 +1104,15 @@
   "act_name": "채무자 회생 및 파산에 관한 법률",
   "source": "66000:3",
   "target": "62500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00493",
+  "check": "penaltyWithoutRule",
+  "act_id": "009997",
+  "act_name": "불법정치자금 등의 몰수에 관한 특례법",
+  "source": "300:1",
+  "target": "200:0",
   "verdict": ""
  },
  {
@@ -657,6 +1215,24 @@
   "verdict": "articleDeleted"
  },
  {
+  "id": "L00494",
+  "check": "penaltyWithoutRule",
+  "act_id": "010444",
+  "act_name": "가족관계의 등록 등에 관한 법률",
+  "source": "12100:0",
+  "target": "10800:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00495",
+  "check": "penaltyWithoutRule",
+  "act_id": "010479",
+  "act_name": "용산공원 조성 특별법",
+  "source": "6300:1",
+  "target": "4800:2",
+  "verdict": ""
+ },
+ {
   "id": "L00282",
   "check": "penaltyWithoutRule",
   "act_id": "010513",
@@ -756,6 +1332,105 @@
   "verdict": "articleDeleted"
  },
  {
+  "id": "L00496",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4600:0",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00497",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4600:0",
+  "target": "3533:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00498",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4800:0",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00499",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4800:0",
+  "target": "3533:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00500",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4900:0",
+  "target": "3100:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00501",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4900:0",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00502",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "4900:0",
+  "target": "3533:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00503",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "5300:2",
+  "target": "2000:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00504",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "5300:2",
+  "target": "3500:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00505",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "5300:2",
+  "target": "3514:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00506",
+  "check": "penaltyWithoutRule",
+  "act_id": "010947",
+  "act_name": "외국법자문사법",
+  "source": "5300:2",
+  "target": "3533:1",
+  "verdict": ""
+ },
+ {
   "id": "L00369",
   "check": "penaltyOnDeleted",
   "act_id": "011152",
@@ -789,6 +1464,51 @@
   "act_name": "석면안전관리법",
   "source": "4900:3",
   "target": "2800:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00507",
+  "check": "penaltyWithoutRule",
+  "act_id": "011433",
+  "act_name": "생활주변방사선 안전관리법",
+  "source": "3100:2",
+  "target": "1300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00508",
+  "check": "penaltyWithoutRule",
+  "act_id": "011435",
+  "act_name": "원자력안전법",
+  "source": "11700:0",
+  "target": "8400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00509",
+  "check": "penaltyWithoutRule",
+  "act_id": "011528",
+  "act_name": "협동조합 기본법",
+  "source": "11700:2",
+  "target": "5800:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00510",
+  "check": "penaltyWithoutRule",
+  "act_id": "011528",
+  "act_name": "협동조합 기본법",
+  "source": "11700:2",
+  "target": "10300:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00511",
+  "check": "penaltyWithoutRule",
+  "act_id": "011528",
+  "act_name": "협동조합 기본법",
+  "source": "11700:2",
+  "target": "10400:0",
   "verdict": ""
  },
  {
@@ -828,6 +1548,105 @@
   "verdict": "paraDeleted"
  },
  {
+  "id": "L00512",
+  "check": "penaltyWithoutRule",
+  "act_id": "012268",
+  "act_name": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+  "source": "2200:1",
+  "target": "1500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00513",
+  "check": "penaltyWithoutRule",
+  "act_id": "012268",
+  "act_name": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+  "source": "2200:2",
+  "target": "1500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00514",
+  "check": "penaltyWithoutRule",
+  "act_id": "012268",
+  "act_name": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+  "source": "2300:1",
+  "target": "1500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00515",
+  "check": "penaltyWithoutRule",
+  "act_id": "012268",
+  "act_name": "부정청탁 및 금품등 수수의 금지에 관한 법률",
+  "source": "2300:2",
+  "target": "1500:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00516",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1600:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00517",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00518",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1700:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00519",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1900:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00520",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1900:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00521",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:1",
+  "target": "1900:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00522",
+  "check": "penaltyWithoutRule",
+  "act_id": "012338",
+  "act_name": "금융회사의 지배구조에 관한 법률",
+  "source": "4300:2",
+  "target": "2200:5",
+  "verdict": ""
+ },
+ {
   "id": "L00412",
   "check": "penaltyWithoutRule",
   "act_id": "012805",
@@ -852,6 +1671,24 @@
   "act_name": "양식산업발전법",
   "source": "8100:1",
   "target": "3800:4",
+  "verdict": ""
+ },
+ {
+  "id": "L00523",
+  "check": "penaltyWithoutRule",
+  "act_id": "013617",
+  "act_name": "선박교통관제에 관한 법률",
+  "source": "2700:1",
+  "target": "1400:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00524",
+  "check": "penaltyWithoutRule",
+  "act_id": "014473",
+  "act_name": "국제입양에 관한 법률",
+  "source": "3400:1",
+  "target": "800:0",
   "verdict": ""
  }
 ]

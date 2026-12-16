@@ -1,0 +1,7870 @@
+{
+ "act_id": "001416",
+ "act_name": "국회법",
+ "reader": "claude-b011",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "국회",
+   "quote": "국회의 민주적이고 효율적인 운영에 기여함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙선거관리위원회 위원장",
+   "quote": "그 명단을 즉시 국회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국회의원 당선인",
+   "quote": "당선증서를 국회사무처에 제시하고 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국회의장",
+   "quote": "의석은 국회의장(이하 \"의장\"이라 한다)이 각 교섭단체 대표의원과 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회의장",
+   "quote": "다만, 협의가 이루어지지 아니할 때에는 의장이 잠정적으로 이를 정한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "정기회",
+   "quote": "정기회는 매년 9월 1일에 집회한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "정기회",
+   "quote": "다만, 그 날이 공휴일인 때에는 그 다음 날에 집회한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "집회기일 3일 전에 공고한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "집회기일 1일 전에 공고할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임시회",
+   "quote": "임기 개시 후 7일에 집회하며",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "임시회",
+   "quote": "다만, 그 날이 공휴일인 때에는 그 다음 날에 집회한다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회 운영 기본일정(국정감사를 포함한다)을 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 국회의원 총선거 후 처음 구성되는 국회의 해당 연도 국회 운영 기본일정은 6월 30일까지 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회 운영 기본일정",
+   "quote": "다음 각 호의 기준에 따라 작성한다",
+   "targets": []
+  },
+  {
+   "key": "503:1",
+   "art": 503,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "법률안에 관한 계획을 국회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "503:2",
+   "art": 503,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "분기별로 주요 사항을 국회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회",
+   "quote": "는 집회일에 개회식을 실시한다",
+   "targets": []
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "다만, 임시회의 경우에는 개회식을 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국회",
+   "quote": "회기는 의결로 정하되, 의결로 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "집회 후 즉시 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국회",
+   "quote": "의결로 기간을 정하여 휴회할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "본회의\"라 한다)를 재개한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의장과 부의장",
+   "quote": "의장의 임기는 2년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장과 부의장",
+   "quote": "다만, 국회의원 총선거 후 처음 선출된 의장과 부의장의 임기는",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "보궐선거 당선자",
+   "quote": "전임자 임기의 남은 기간으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의장",
+   "quote": "의장은 국회를 대표하고 의사를 정리하며, 질서를 유지하고 사무를 감독한다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "위원회에 출석하여 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장",
+   "quote": "다만, 표결에는 참가할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "부의장",
+   "quote": "부의장이 그 직무를 대리한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "부의장",
+   "quote": "순으로 의장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "임시의장을 선출하여 의장의 직무를 대행하게 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "사무총장",
+   "quote": "임시회 집회 공고에 관하여 의장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의장과 부의장",
+   "quote": "재적의원 과반수의 득표로 당선된다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "선거",
+   "quote": "거 후 첫 집회일에 실시하며",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "선거",
+   "quote": "다만, 그 날이 공휴일인 경우에는 그 다음 날에 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "선거",
+   "quote": "자에 대하여 결선투표를 하되",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "지체 없이 보궐선거를 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "임시의장",
+   "quote": "임시의장은 무기명투표로 선거하고",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "최다선 의원",
+   "quote": "자가 의장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "1900:0",
+   "art": 1900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장과 부의장",
+   "quote": "국회의 동의를 받아 그 직을 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장과 부의장",
+   "quote": "의원 외의 직을 겸할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "겸직 의원",
+   "quote": "그 직에서 해직된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장",
+   "quote": "당적(黨籍)을 가질 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": ". 다만, 국회의원 총선거에서",
+   "targets": []
+  },
+  {
+   "key": "2002:2",
+   "art": 2002,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "의장",
+   "quote": "시의 소속 정당으로 복귀한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회사무처",
+   "quote": "위하여 국회에 사무처를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회사무처",
+   "quote": "사무총장 1명과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "본회의의 승인을 받아 임면(任免)한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "사무총장",
+   "quote": "국회의 사무를 총괄하고 소속 공무원을 지휘ㆍ감독한다",
+   "targets": []
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회사무처",
+   "quote": "필요한 자료 등을 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:6",
+   "art": 2100,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사무총장",
+   "quote": "위원회에서 보고 또는 설명할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "2100:6",
+   "art": 2100,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "사무총장",
+   "quote": "정부, 행정기관 등에 대하여 필요한 자료의 제공을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:7",
+   "art": 2100,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회도서관",
+   "quote": "기 위하여 국회도서관을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회도서관",
+   "quote": "도서관장 1명과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "국회운영위원회의 동의를 받아 임면한다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "도서관장",
+   "quote": "ㆍ보존 및 도서관봉사를 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2202:1",
+   "art": 2202,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회예산정책처",
+   "quote": "위하여 국회예산정책처를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2202:2",
+   "art": 2202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회예산정책처",
+   "quote": "처장 1명과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2202:3",
+   "art": 2202,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "국회운영위원회의 동의를 받아 임면한다",
+   "targets": []
+  },
+  {
+   "key": "2202:4",
+   "art": 2202,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2203:1",
+   "art": 2203,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회입법조사처",
+   "quote": "위하여 국회입법조사처를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2203:2",
+   "art": 2203,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회입법조사처",
+   "quote": "처장 1명과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2203:3",
+   "art": 2203,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "국회운영위원회의 동의를 받아 임면한다",
+   "targets": []
+  },
+  {
+   "key": "2203:4",
+   "art": 2203,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2204:1",
+   "art": 2204,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회기록원",
+   "quote": "기 위하여 국회기록원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2204:2",
+   "art": 2204,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회기록원",
+   "quote": "원장 1명과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2204:3",
+   "art": 2204,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "국회운영위원회의 동의를 받아 임면한다",
+   "targets": []
+  },
+  {
+   "key": "2204:4",
+   "art": 2204,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2205:1",
+   "art": 2205,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회",
+   "quote": "세종의사당(이하 \"국회세종의사당\"이라 한다)을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2205:2",
+   "art": 2205,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회의 예산",
+   "quote": "독립하여 국가예산에 계상(計上)한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회운영위원회의 심사를 거쳐 정부에 제출한다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "의장은 직접 국회 소관 예산요구서를 정부에 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회의 예산",
+   "quote": "국회의 예산에 예비금을 둔다",
+   "targets": []
+  },
+  {
+   "key": "2300:4",
+   "art": 2300,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "사무총장",
+   "quote": "예비금은 사무총장이 관리하되",
+   "targets": []
+  },
+  {
+   "key": "2300:4",
+   "art": 2300,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사무총장",
+   "quote": "다만, 폐회 중일 때에는 의장의 승인을 받아 지출하고",
+   "targets": []
+  },
+  {
+   "key": "2300:5",
+   "art": 2300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "국무회의 7일 전까지 의장에게 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:6",
+   "art": 2300,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국무회의 1일 전까지 정부에 송부한다",
+   "targets": []
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "임기 초에 국회에서 다음의 선서를 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "서의 품위를 유지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할법원의 판사",
+   "quote": "체포동의 요구서를 정부에 제출하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "에 체포동의를 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "24시간 이후 72시간 이내에 표결한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "는 본회의에 상정하여 표결한다",
+   "targets": []
+  },
+  {
+   "key": "2700:0",
+   "art": 2700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "의장에게 영장 사본을 첨부하여 이를 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "요구서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "국무위원 직 외의 다른 직을 겸할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "그 직을 휴직하거나 사직하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "임기개시일 전까지 그 직을 사직하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "의장에게 서면으로 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:4",
+   "art": 2900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "\"윤리심사자문위원회\"라 한다)의 의견을 들어 결정하고",
+   "targets": []
+  },
+  {
+   "key": "2900:5",
+   "art": 2900,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "1개월 이내에 그 의견을 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:5",
+   "art": 2900,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "윤리심사자문위원회",
+   "quote": "다만, 필요한 경우에는 1개월의 범위에서 한 차례만",
+   "targets": []
+  },
+  {
+   "key": "2900:6",
+   "art": 2900,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "3개월 이내에 그 직을 휴직하거나 사직하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:7",
+   "art": 2900,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "겸직 내용을 국회공보 또는 국회 인터넷 홈페이지 등에 게재하는 방법으로 공개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:8",
+   "art": 2900,
+   "para": 8,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "그에 따른 보수를 받을 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2900:8",
+   "art": 2900,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "다만, 실비 변상은 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2902:1",
+   "art": 2902,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "영리를 목적으로 하는 업무에 종사할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2902:1",
+   "art": 2902,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "다만, 의원 본인 소유의 토지ㆍ건물 등의 재산을 활용한 임대업 등",
+   "targets": []
+  },
+  {
+   "key": "2902:2",
+   "art": 2902,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "그 영리업무를 휴업하거나 폐업하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2902:3",
+   "art": 2902,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "지체 없이 이를 의장에게 서면으로 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2902:4",
+   "art": 2902,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "윤리심사자문위원회의 의견을 들어 결정하고",
+   "targets": []
+  },
+  {
+   "key": "2902:5",
+   "art": 2902,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "1개월 이내에 그 의견을 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2902:5",
+   "art": 2902,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "윤리심사자문위원회",
+   "quote": "다만, 필요한 경우에는 1개월의 범위에서 한 차례만",
+   "targets": []
+  },
+  {
+   "key": "2902:6",
+   "art": 2902,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "6개월 이내에 그 영리업무를 휴업하거나 폐업하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "따로 법률에서 정하는 바에 따라 수당과 여비를 받는다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "청가서(請暇書) 또는 결석신고서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "결석 의원",
+   "quote": "그 결석한 회의일수에 상당하는 금액을 감액한다",
+   "targets": []
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3202:1",
+   "art": 3202,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원 당선인",
+   "quote": "윤리심사자문위원회에 등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3202:2",
+   "art": 3202,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "윤리심사자문위원회에 변경등록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3202:2",
+   "art": 3202,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "다만, 국회의원 총선거가 있는 해의 경우",
+   "targets": []
+  },
+  {
+   "key": "3202:3",
+   "art": 3202,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "국회공보 또는 국회 인터넷 홈페이지 등에 게재하는 방법으로 공개한다",
+   "targets": []
+  },
+  {
+   "key": "3202:4",
+   "art": 3202,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "윤리심사자문위원회",
+   "quote": "소명자료의 제출을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3202:5",
+   "art": 3202,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원, 배우자 및 직계존비속",
+   "quote": "검토 과정에 성실하게 응하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3202:6",
+   "art": 3202,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3203:1",
+   "art": 3203,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "그 의견을 의장, 해당 의원 및 소속 교섭단체 대표의원에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3203:2",
+   "art": 3203,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "다음 각 호에서 정하고 있는 기한까지 의장, 해당 의원 및 소속 교섭단체 대표의원에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3203:2",
+   "art": 3203,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "의장이 선출되는 즉시 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3203:3",
+   "art": 3203,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3204:1",
+   "art": 3204,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "안 날부터 10일 이내에 윤리심사자문위원회에 그 사실을 신고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3204:2",
+   "art": 3204,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리심사자문위원회",
+   "quote": "신고를 받은 날부터 10일 이내에 의장, 해당 의원 및 소속 교섭단체 대표의원에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3204:3",
+   "art": 3204,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3205:1",
+   "art": 3205,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "언의 회피를 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3205:2",
+   "art": 3205,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원장",
+   "quote": "간사와 협의하여 회피를 허가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3205:3",
+   "art": 3205,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "윤리심사자문위원회",
+   "quote": "그 의견을 의장, 해당 의원 및 소속 교섭단체 대표의원에게 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3206:1",
+   "art": 3206,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의원",
+   "quote": "른 의무를 이행한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "3206:2",
+   "art": 3206,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "사적 이해관계 자료 공개",
+   "quote": "에 따라 공개한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교섭단체",
+   "quote": "당은 하나의 교섭단체가 된다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "20명 이상의 의원",
+   "quote": "다만, 다른 교섭단체에 속하지 아니하는 20명 이상의 의원으로 따로 교섭단체를 구성할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교섭단체 대표의원",
+   "quote": "명부를 의장에게 제출하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교섭단체 대표의원",
+   "quote": "그 사실을 지체 없이 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "해당 의원",
+   "quote": "다만, 특별한 사유가 있을 때에는 해당 의원이",
+   "targets": []
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "그 사실을 즉시 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교섭단체",
+   "quote": "섭단체에 정책연구위원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "請)에 따라 의장이 임면한다",
+   "targets": []
+  },
+  {
+   "key": "3400:3",
+   "art": 3400,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3500:0",
+   "art": 3500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "상임위원회와 특별위원회 두 종류로 한다",
+   "targets": []
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원회",
+   "quote": "그 소관에 속하는 의안과 청원 등의 심사",
+   "targets": []
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "상임위원회",
+   "quote": "상임위원회의 종류와 소관 사항은 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "여 소관 상임위원회를 정한다",
+   "targets": []
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "定數)는 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "정보위원회",
+   "quote": "정보위원회의 위원 정수는 12명으로 한다",
+   "targets": []
+  },
+  {
+   "key": "3900:1",
+   "art": 3900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "둘 이상의 상임위원이 될 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3900:2",
+   "art": 3900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교섭단체 대표의원",
+   "quote": "국회운영위원회의 위원이 된다",
+   "targets": []
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장",
+   "quote": "장은 상임위원이 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3900:4",
+   "art": 3900,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국무총리 또는 국무위원 겸직 의원",
+   "quote": "은 상임위원을 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원",
+   "quote": "위원의 임기는 2년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "상임위원",
+   "quote": "다만, 국회의원 총선거 후 처음 선임된 위원의 임기는",
+   "targets": []
+  },
+  {
+   "key": "4000:2",
+   "art": 4000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원",
+   "quote": "전임자 임기의 남은 기간으로 한다",
+   "targets": []
+  },
+  {
+   "key": "4002:0",
+   "art": 4002,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "상임위원",
+   "quote": "영리행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4100:1",
+   "art": 4100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원회",
+   "quote": "위원장(이하 \"상임위원장\"이라 한다) 1명을 둔다",
+   "targets": []
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원장",
+   "quote": "에 준하여 본회의에서 선거한다",
+   "targets": []
+  },
+  {
+   "key": "4100:3",
+   "art": 4100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원장 선거",
+   "quote": "첫 집회일부터 3일 이내에 실시하며",
+   "targets": []
+  },
+  {
+   "key": "4100:4",
+   "art": 4100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "상임위원장",
+   "quote": "임기는 상임위원의 임기와 같다",
+   "targets": []
+  },
+  {
+   "key": "4100:5",
+   "art": 4100,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "상임위원장",
+   "quote": "본회의의 동의를 받아 그 직을 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4100:5",
+   "art": 4100,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "상임위원장",
+   "quote": "다만, 폐회 중에는 의장의 허가를 받아 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "전문위원\"이라 한다)과 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전문위원과 공무원",
+   "quote": "정치적 중립성을 유지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:3",
+   "art": 4200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "사무총장의 제청으로 의장이 임명한다",
+   "targets": []
+  },
+  {
+   "key": "4200:4",
+   "art": 4200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "전문위원",
+   "quote": "검토보고 및 관련 자료의 수집ㆍ조사ㆍ연구를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "4200:5",
+   "art": 4200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "전문위원",
+   "quote": "자료의 제공을 정부, 행정기관 등에 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4200:5",
+   "art": 4200,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전문위원",
+   "quote": "위원장의 허가를 받아 위원장 명의로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4200:6",
+   "art": 4200,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "전문위원",
+   "quote": "위원회에서 발언할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "심사보조자로 위촉할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "위원장이 의장에게 이를 요청한다",
+   "targets": []
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "그 인원이나 위촉기간 등을 조정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "심사보조자",
+   "quote": "결격사유에 해당하지 아니하는 사람이어야 하며",
+   "targets": []
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "심사보조자",
+   "quote": "「국가공무원법」 제7장 복무에 관한 규정이 준용된다",
+   "targets": []
+  },
+  {
+   "key": "4300:4",
+   "art": 4300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "의장",
+   "quote": "필요한 사항은 의장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국회",
+   "quote": "로 특별위원회를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "그 활동기간을 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "다만, 본회의 의결로 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "특별위원회",
+   "quote": "활동기한의 종료 시까지 존속한다",
+   "targets": []
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "특별위원회",
+   "quote": "다만, 활동기한의 종료 시까지",
+   "targets": []
+  },
+  {
+   "key": "4400:4",
+   "art": 4400,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "본회의",
+   "quote": "특별위원회의 활동을 종료시킬 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4400:5",
+   "art": 4400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별위원회",
+   "quote": "국회운영위원회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4400:6",
+   "art": 4400,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "특별위원회",
+   "quote": "활동결과보고서를 국회운영위원회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4400:6",
+   "art": 4400,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회운영위원회",
+   "quote": "국회 인터넷 홈페이지 등에 게재하는 방법으로 공개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "예산결산특별위원회",
+   "quote": "여 예산결산특별위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "예산결산특별위원회",
+   "quote": "의 위원 수는 50명으로 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "의 요청으로 위원을 선임한다",
+   "targets": []
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "예산결산특별위원회 위원",
+   "quote": "위원의 임기는 1년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "예산결산특별위원회 위원",
+   "quote": "다만, 국회의원 총선거 후 처음 선임된 위원의 임기는",
+   "targets": []
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "예산결산특별위원회 위원장",
+   "quote": "에 준하여 본회의에서 선거한다",
+   "targets": []
+  },
+  {
+   "key": "4500:5",
+   "art": 4500,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "예산결산특별위원회",
+   "quote": "제44조제2항 및 제3항을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "4500:6",
+   "art": 4500,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "예산결산특별위원회",
+   "quote": "제41조제3항부터 제5항까지, 제48조제1항 후단 및 제2항을 준용한다",
+   "targets": [
+    [
+     4100,
+     3
+    ],
+    [
+     4100,
+     4
+    ],
+    [
+     4100,
+     5
+    ],
+    [
+     4800,
+     1
+    ],
+    [
+     4800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4600:1",
+   "art": 4600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "라 윤리특별위원회를 구성한다",
+   "targets": []
+  },
+  {
+   "key": "4600:3",
+   "art": 4600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리특별위원회",
+   "quote": "윤리심사자문위원회의 의견을 청취하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4600:6",
+   "art": 4600,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4602:1",
+   "art": 4602,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회",
+   "quote": "에 윤리심사자문위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "4602:2",
+   "art": 4602,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "윤리심사자문위원회",
+   "quote": "8명의 자문위원으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "4602:3",
+   "art": 4602,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "자문위원",
+   "quote": "위원의 임기는 2년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "4602:4",
+   "art": 4602,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "교섭단체 대표의원",
+   "quote": "추천하는 자문위원 수는 교섭단체 소속 의원 수의 비율에 따른다",
+   "targets": []
+  },
+  {
+   "key": "4602:5",
+   "art": 4602,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "윤리심사자문위원회 위원장",
+   "quote": "은 자문위원 중에서 호선하되",
+   "targets": []
+  },
+  {
+   "key": "4602:6",
+   "art": 4602,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "회의 자문위원이 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4602:7",
+   "art": 4602,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "자문위원",
+   "quote": "용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4602:8",
+   "art": 4602,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회",
+   "quote": "에 따라 필요한 공무원을 둔다",
+   "targets": []
+  },
+  {
+   "key": "4602:9",
+   "art": 4602,
+   "para": 9,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "자문위원",
+   "quote": "에는 심사에 참여할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "4602:9",
+   "art": 4602,
+   "para": 9,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "윤리심사자문위원회",
+   "quote": "의 심사를 중지시킬 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4602:10",
+   "art": 4602,
+   "para": 10,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4603:1",
+   "art": 4603,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "여 인사청문특별위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "4603:2",
+   "art": 4603,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "특별위원회",
+   "quote": "위원회에 위원장 1명을 두되",
+   "targets": []
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "연장자",
+   "quote": "연장자가 위원장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "4700:3",
+   "art": 4700,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특별위원회 위원장",
+   "quote": "아 그 직을 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4700:3",
+   "art": 4700,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "특별위원회 위원장",
+   "quote": "다만, 폐회 중에는 의장의 허가를 받아 사임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "로 의장이 선임하거나 개선한다",
+   "targets": []
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교섭단체 대표의원",
+   "quote": "의장에게 상임위원 선임을 요청하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "4800:1",
+   "art": 4800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "의장이 상임위원을 선임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4800:2",
+   "art": 4800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "상임위원 선임은 의장이 한다",
+   "targets": []
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "협의하여 선임하거나 개선한다",
+   "targets": []
+  },
+  {
+   "key": "4800:3",
+   "art": 4800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "교섭단체 대표의원",
+   "quote": "은 정보위원회의 위원이 된다",
+   "targets": []
+  },
+  {
+   "key": "4800:4",
+   "art": 4800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "터 5일 이내에 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4800:5",
+   "art": 4800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "하여 위원을 개선할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4800:6",
+   "art": 4800,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장",
+   "quote": "는 회기 중에 개선될 수 없고",
+   "targets": []
+  },
+  {
+   "key": "4800:6",
+   "art": 4800,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 위원이 질병 등 부득이한 사유로",
+   "targets": []
+  },
+  {
+   "key": "4802:1",
+   "art": 4802,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장과 교섭단체 대표의원",
+   "quote": "선임하거나 선임을 요청하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "4802:2",
+   "art": 4802,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "윤리심사자문위원회",
+   "quote": "게 그 의견을 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4802:3",
+   "art": 4802,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장과 교섭단체 대표의원",
+   "quote": "개선하거나 개선하도록 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4802:4",
+   "art": 4802,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장과 교섭단체 대표의원",
+   "quote": "하여 자문을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4900:1",
+   "art": 4900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "위원회를 대표하고 의사를 정리하며",
+   "targets": []
+  },
+  {
+   "key": "4900:2",
+   "art": 4900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "시를 간사와 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "4902:1",
+   "art": 4902,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "면 다음 각 호의 기준에 따라",
+   "targets": []
+  },
+  {
+   "key": "4902:2",
+   "art": 4902,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "는 매월 2회 이상 개회한다",
+   "targets": []
+  },
+  {
+   "key": "4902:2",
+   "art": 4902,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 다음 각 호의 어느 하나에 해당하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "4902:3",
+   "art": 4902,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "위원장이 개회 횟수를 달리 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4903:0",
+   "art": 4903,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "회의 출석 여부를 국회공보 또는 인터넷 홈페이지 등에 게재하는 방법으로 공개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "섭단체별로 간사 1명을 둔다",
+   "targets": []
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "간사",
+   "quote": "② 간사는 위원회에서 호선하고",
+   "targets": []
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "간사",
+   "quote": "가 위원장의 직무를 대리한다",
+   "targets": []
+  },
+  {
+   "key": "5000:4",
+   "art": 5000,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "간사",
+   "quote": "로 위원장의 직무를 대리한다",
+   "targets": []
+  },
+  {
+   "key": "5000:5",
+   "art": 5000,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "간사",
+   "quote": "로 위원장의 직무를 대행한다",
+   "targets": []
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "법률안과 그 밖의 의안을 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "안은 위원장이 제안자가 된다",
+   "targets": []
+  },
+  {
+   "key": "5200:0",
+   "art": 5200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "다음 각 호의 어느 하나에 해당할 때에 개회한다",
+   "targets": []
+  },
+  {
+   "key": "5400:0",
+   "art": 5400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "재적위원 과반수의 출석과 출석위원 과반수의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "5402:1",
+   "art": 5402,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "정보위원회",
+   "quote": "정보위원회의 회의는 공개하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "5402:1",
+   "art": 5402,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "정보위원회",
+   "quote": "위원회의 의결로 이를 공개할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5402:2",
+   "art": 5402,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "정보위원회의 위원 및 소속 공무원",
+   "quote": "공개하거나 타인에게 누설해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "5402:3",
+   "art": 5402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "국가정보원장에게 신원조사를 의뢰하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5402:4",
+   "art": 5402,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원이 아닌 사람",
+   "quote": "위원장의 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "5500:2",
+   "art": 5500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원장",
+   "quote": "방청인의 퇴장을 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "본회의 중에는 개회할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회운영위원회",
+   "quote": "다만, 국회운영위원회는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "여 상설소위원회를 둘 수 있고",
+   "targets": []
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "필요한 인원 및 예산 등을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5700:2",
+   "art": 5700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "상임위원회",
+   "quote": "둘 이상의 소위원회를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5700:3",
+   "art": 5700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "소위원회 위원장",
+   "quote": "소위원회의 위원 중에서 선출하고",
+   "targets": []
+  },
+  {
+   "key": "5700:4",
+   "art": 5700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "소위원회",
+   "quote": "위원회가 의결로 정하는 범위에 한정한다",
+   "targets": []
+  },
+  {
+   "key": "5700:5",
+   "art": 5700,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소위원회",
+   "quote": "⑤ 소위원회의 회의는 공개한다",
+   "targets": []
+  },
+  {
+   "key": "5700:5",
+   "art": 5700,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "소위원회",
+   "quote": "다만, 소위원회의 의결로 공개하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5700:6",
+   "art": 5700,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "소위원회",
+   "quote": "폐회 중에도 활동할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "5700:6",
+   "art": 5700,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소위원회",
+   "quote": "는 매월 3회 이상 개회한다",
+   "targets": []
+  },
+  {
+   "key": "5700:6",
+   "art": 5700,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "소위원장",
+   "quote": "소위원장이 개회 횟수를 달리 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5700:7",
+   "art": 5700,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "소위원회",
+   "quote": "제출을 정부ㆍ행정기관 등에 요구할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "5700:8",
+   "art": 5700,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "소위원회",
+   "quote": "위원회에 관한 규정을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "5700:8",
+   "art": 5700,
+   "para": 8,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "소위원회",
+   "quote": "축조심사(逐條審査)를 생략해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "5700:9",
+   "art": 5700,
+   "para": 9,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "예산결산특별위원회",
+   "quote": "여러 개의 분과위원회로 나눌 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5702:1",
+   "art": 5702,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "위원회",
+   "quote": "안건조정위원회(이하 이 조에서",
+   "targets": []
+  },
+  {
+   "key": "5702:1",
+   "art": 5702,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "그 심사를 위한 조정위원회를 구성할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "5702:2",
+   "art": 5702,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회",
+   "quote": "활동기한은 그 구성일부터 90일로 한다",
+   "targets": []
+  },
+  {
+   "key": "5702:2",
+   "art": 5702,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "활동기한을 따로 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5702:3",
+   "art": 5702,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회",
+   "quote": "한 6명의 조정위원회의 위원",
+   "targets": []
+  },
+  {
+   "key": "5702:4",
+   "art": 5702,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원회",
+   "quote": "는 조정위원의 수를 같게 한다",
+   "targets": []
+  },
+  {
+   "key": "5702:4",
+   "art": 5702,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "위원장이 간사와 합의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "5702:5",
+   "art": 5702,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원",
+   "quote": "위원장이 소속 위원 중에서 간사와 협의하여 선임하고",
+   "targets": []
+  },
+  {
+   "key": "5702:6",
+   "art": 5702,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회",
+   "quote": "3분의 2 이상의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "5702:6",
+   "art": 5702,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원장",
+   "quote": "지체 없이 위원회에 보고한다",
+   "targets": []
+  },
+  {
+   "key": "5702:7",
+   "art": 5702,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "조정안이 의결된 안건",
+   "quote": "소위원회의 심사를 거친 것으로 보며",
+   "targets": []
+  },
+  {
+   "key": "5702:7",
+   "art": 5702,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "30일 이내에 그 안건을 표결한다",
+   "targets": []
+  },
+  {
+   "key": "5702:8",
+   "art": 5702,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조정위원장",
+   "quote": "심사경과를 위원회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5702:8",
+   "art": 5702,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "한다)을 소위원회에 회부한다",
+   "targets": []
+  },
+  {
+   "key": "5702:9",
+   "art": 5702,
+   "para": 9,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "조정위원회",
+   "quote": "았더라도 그 활동을 종료한다",
+   "targets": []
+  },
+  {
+   "key": "5702:10",
+   "art": 5702,
+   "para": 10,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "조정위원회",
+   "quote": "위원회 또는 소위원회에 관한 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "5800:1",
+   "art": 5800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "및 찬반토론을 거쳐 표결한다",
+   "targets": []
+  },
+  {
+   "key": "5800:2",
+   "art": 5800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "상임위원회",
+   "quote": "소위원회에 회부하여 이를 심사ㆍ보고하도록 한다",
+   "targets": []
+  },
+  {
+   "key": "5800:3",
+   "art": 5800,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "위원회",
+   "quote": "대체토론이 끝난 후에만 안건을 소위원회에 회부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:4",
+   "art": 5800,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "바로 해당 소위원회에 회부하여 함께 심사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:5",
+   "art": 5800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "위원회의 의결로 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:5",
+   "art": 5800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 제정법률안과 전부개정법률안에 대해서는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "5800:6",
+   "art": 5800,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "공청회 또는 청문회를 개최하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5800:6",
+   "art": 5800,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 위원회의 의결로 이를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:7",
+   "art": 5800,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "는 정부의 의견을 들어야 하며",
+   "targets": []
+  },
+  {
+   "key": "5800:7",
+   "art": 5800,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "국회예산정책처의 의견을 들을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:8",
+   "art": 5800,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "국회사무처의 의견을 들을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5800:9",
+   "art": 5800,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "소속 위원에게 배부되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "5800:10",
+   "art": 5800,
+   "para": 10,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "법제사법위원회",
+   "quote": "제5항 단서와 제6항을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "5802:1",
+   "art": 5802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "헌법재판소",
+   "quote": "그 결정서 등본을 국회로 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5802:2",
+   "art": 5802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "소관 위원회와 관련위원회에 송부한다",
+   "targets": []
+  },
+  {
+   "key": "5802:3",
+   "art": 5802,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "소위원회에 회부하여 이를 심사하도록 한다",
+   "targets": []
+  },
+  {
+   "key": "5900:0",
+   "art": 5900,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "는 그 의안을 상정할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "5900:0",
+   "art": 5900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 긴급하고 불가피한 사유로 위원회의 의결이 있는 경우에는",
+   "targets": []
+  },
+  {
+   "key": "5902:0",
+   "art": 5902,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의안 및 청원",
+   "quote": "위원회에 상정된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "5902:0",
+   "art": 5902,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "다만, 위원장이 간사와 합의하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원",
+   "quote": "횟수 및 시간 등에 제한 없이 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "발언시간을 균등하게 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "일문일답(一問一答)의 방식으로 한다",
+   "targets": []
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "일괄질의의 방식으로 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6100:0",
+   "art": 6100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "의원의 발언을 들을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "없으면 이를 허용하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6200:0",
+   "art": 6200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "열람자",
+   "quote": "국회 밖으로는 대출할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "6300:1",
+   "art": 6300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소관 위원회",
+   "quote": "를 열고 의견을 교환할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6300:1",
+   "art": 6300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "연석회의",
+   "quote": ". 다만, 표결은 할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "6300:2",
+   "art": 6300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회 위원장",
+   "quote": "다른 위원회의 위원장에게 요구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6300:3",
+   "art": 6300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "연석회의",
+   "quote": "안건의 소관 위원회의 회의로 한다",
+   "targets": []
+  },
+  {
+   "key": "6300:4",
+   "art": 6300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "에는 연석회의를 열어야 한다",
+   "targets": []
+  },
+  {
+   "key": "6302:1",
+   "art": 6302,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국회",
+   "quote": "전원위원회(全院委員會)를 개회할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6302:1",
+   "art": 6302,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "전원위원회를 개회하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6302:2",
+   "art": 6302,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "전원위원회",
+   "quote": "한 수정안을 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6302:3",
+   "art": 6302,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "전원위원회",
+   "quote": "위원회에 위원장 1명을 두되",
+   "targets": []
+  },
+  {
+   "key": "6302:4",
+   "art": 6302,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "전원위원회",
+   "quote": "재적위원 5분의 1 이상의 출석으로 개회하고",
+   "targets": []
+  },
+  {
+   "key": "6302:5",
+   "art": 6302,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6400:1",
+   "art": 6400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "공청회를 열고 이해관계자 또는 학식ㆍ경험이 있는 사람 등",
+   "targets": []
+  },
+  {
+   "key": "6400:2",
+   "art": 6400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "문서로 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6400:3",
+   "art": 6400,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "진술인",
+   "quote": "범위를 벗어나서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "6400:4",
+   "art": 6400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공청회",
+   "quote": "는 그 위원회의 회의로 한다",
+   "targets": []
+  },
+  {
+   "key": "6400:5",
+   "art": 6400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6500:1",
+   "art": 6500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "위원회 의결로 청문회를 열 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6500:2",
+   "art": 6500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "재적위원 3분의 1 이상의 요구로 개회할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6500:3",
+   "art": 6500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "회는 청문회 개회 5일 전에",
+   "targets": []
+  },
+  {
+   "key": "6500:4",
+   "art": 6500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "④ 청문회는 공개한다. 다만",
+   "targets": []
+  },
+  {
+   "key": "6500:4",
+   "art": 6500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 위원회의 의결로 청문회의 전부 또는 일부를 공개하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6500:5",
+   "art": 6500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "사전조사를 실시하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6500:6",
+   "art": 6500,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "청문회",
+   "quote": "「국회에서의 증언ㆍ감정 등에 관한 법률」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "6500:7",
+   "art": 6500,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "청문회",
+   "quote": "제64조제2항부터 제4항까지를 준용한다",
+   "targets": [
+    [
+     6400,
+     2
+    ],
+    [
+     6400,
+     3
+    ],
+    [
+     6400,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6500:8",
+   "art": 6500,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6502:1",
+   "art": 6502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "인사청문회\"라 한다)를 연다",
+   "targets": []
+  },
+  {
+   "key": "6502:2",
+   "art": 6502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "상임위원회",
+   "quote": "하여 각각 인사청문회를 연다",
+   "targets": []
+  },
+  {
+   "key": "6502:3",
+   "art": 6502,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "특별위원회",
+   "quote": "서 인사청문을 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6502:3",
+   "art": 6502,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "특별위원",
+   "quote": "「인사청문회법」 제3조제3항 및 제4항을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "6502:4",
+   "art": 6502,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "인사청문",
+   "quote": "소관 상임위원회의 인사청문회로 본다",
+   "targets": []
+  },
+  {
+   "key": "6502:5",
+   "art": 6502,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "인사청문특별위원회의 인사청문회를 연다",
+   "targets": []
+  },
+  {
+   "key": "6502:5",
+   "art": 6502,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "인사청문회",
+   "quote": "청문회를 겸하는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "6502:6",
+   "art": 6502,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "법률",
+   "quote": "한 사항은 따로 법률로 정한다",
+   "targets": []
+  },
+  {
+   "key": "6600:1",
+   "art": 6600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "서면으로 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6600:2",
+   "art": 6600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "소수의견의 요지 및 관련위원회의 의견요지를 적어야 한다",
+   "targets": []
+  },
+  {
+   "key": "6600:3",
+   "art": 6600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "한 추계서를 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6600:3",
+   "art": 6600,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 긴급한 사유가 있는 경우 위원회 의결로 추계서 첨부를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6600:4",
+   "art": 6600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "는 방법으로 의원에게 배부한다",
+   "targets": []
+  },
+  {
+   "key": "6600:4",
+   "art": 6600,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 긴급할 때에는 배부를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6700:1",
+   "art": 6700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "한 사항을 본회의에 보고한다",
+   "targets": []
+  },
+  {
+   "key": "6700:2",
+   "art": 6700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "의 보고를 하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6700:3",
+   "art": 6700,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "보충보고를 하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6700:4",
+   "art": 6700,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원장",
+   "quote": "자기의 의견을 덧붙일 수 없다",
+   "targets": []
+  },
+  {
+   "key": "6800:0",
+   "art": 6800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소위원회 위원장",
+   "quote": "그 심사 경과 및 결과를 위원회에 보고한다",
+   "targets": []
+  },
+  {
+   "key": "6800:0",
+   "art": 6800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소위원회 위원장",
+   "quote": "회의록 또는 그 요지를 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6900:1",
+   "art": 6900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "위원회 회의록을 작성하고 다음 사항을 적는다",
+   "targets": []
+  },
+  {
+   "key": "6900:2",
+   "art": 6900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "회의 의사는 속기로 기록한다",
+   "targets": []
+  },
+  {
+   "key": "6900:3",
+   "art": 6900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "대리한 간사가 서명ㆍ날인한다",
+   "targets": []
+  },
+  {
+   "key": "6900:4",
+   "art": 6900,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "소위원회 회의록",
+   "quote": "제1항부터 제3항까지를 준용한다",
+   "targets": [
+    [
+     6900,
+     1
+    ],
+    [
+     6900,
+     2
+    ],
+    [
+     6900,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "7000:1",
+   "art": 7000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위원회 제출 서류",
+   "quote": "은 해당 위원회의 문서로 한다",
+   "targets": []
+  },
+  {
+   "key": "7000:2",
+   "art": 7000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "와 분리하여 보관하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7000:3",
+   "art": 7000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원",
+   "quote": "열람하거나 비밀이 아닌 문서를 복사할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7000:3",
+   "art": 7000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "위원장의 허가를 받은 경우에는 위원이 아닌 의원도",
+   "targets": []
+  },
+  {
+   "key": "7000:4",
+   "art": 7000,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "발간하여 의원에게 배부하고 일반에 배포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7000:5",
+   "art": 7000,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "의장",
+   "quote": "국회운영위원회의 동의를 받아 의장이 이를 정한다",
+   "targets": []
+  },
+  {
+   "key": "7000:6",
+   "art": 7000,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "위원장",
+   "quote": "요한 사항은 위원장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "7100:0",
+   "art": 7100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "위원회",
+   "quote": "위원회에 관하여는 이 장에서 규정한 사항 외에 제6장과 제7장의 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "7100:0",
+   "art": 7100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": ", 표결은 거수로 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7200:0",
+   "art": 7200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본회의",
+   "quote": "오후 2시(토요일은 오전 10시)에 개의한다",
+   "targets": []
+  },
+  {
+   "key": "7200:0",
+   "art": 7200,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "그 개의시(開議時)를 변경할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7300:1",
+   "art": 7300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본회의",
+   "quote": "재적의원 5분의 1 이상의 출석으로 개의한다",
+   "targets": []
+  },
+  {
+   "key": "7300:2",
+   "art": 7300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "제1항의 정족수에 미치지 못할 때에는 유회",
+   "targets": []
+  },
+  {
+   "key": "7300:3",
+   "art": 7300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "회의의 중지 또는 산회를 선포한다",
+   "targets": []
+  },
+  {
+   "key": "7300:3",
+   "art": 7300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "효율적인 의사진행을 위하여 회의를 계속할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7302:1",
+   "art": 7302,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "본회의를 원격영상회의(의원이 동영상과 음성을 동시에 송수신하는 장치가 갖추어진 복수의 장소에 출석하여 진행하는 회의를 말한다. 이하 이 조에서 같다) 방식으로 개의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7302:2",
+   "art": 7302,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "당일 의사일정을 작성하거나 변경한다",
+   "targets": []
+  },
+  {
+   "key": "7302:3",
+   "art": 7302,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "의장",
+   "quote": "합의한 경우에만 제1항에 따른 본회의에 상정된 안건을 표결할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7302:4",
+   "art": 7302,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "원격영상회의 출석 의원",
+   "quote": "동일한 회의장에 출석한 것으로 보며",
+   "targets": []
+  },
+  {
+   "key": "7302:5",
+   "art": 7302,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "원격영상회의시스템을 이용하여",
+   "targets": []
+  },
+  {
+   "key": "7302:5",
+   "art": 7302,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 의장이 필요하다고 인정하는 경우에는 거수로 표결할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7302:6",
+   "art": 7302,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "원격영상회의시스템을 운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7302:7",
+   "art": 7302,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "에는 의장은 산회를 선포한다",
+   "targets": []
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국회",
+   "quote": "회의를 다시 개의할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "의장이 각 교섭단체 대표의원과 합의한 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "7500:1",
+   "art": 7500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "① 본회의는 공개한다. 다만",
+   "targets": []
+  },
+  {
+   "key": "7500:1",
+   "art": 7500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "본회의",
+   "quote": "는 공개하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7500:2",
+   "art": 7500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본회의",
+   "quote": "토론을 하지 아니하고 표결한다",
+   "targets": []
+  },
+  {
+   "key": "7600:1",
+   "art": 7600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "고 이를 매주 공표하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7600:2",
+   "art": 7600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "은 당일 의사일정을 작성한다",
+   "targets": []
+  },
+  {
+   "key": "7600:3",
+   "art": 7600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "는 국회운영위원회와 협의하되",
+   "targets": []
+  },
+  {
+   "key": "7600:4",
+   "art": 7600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "지체 없이 의원에게 통지하고",
+   "targets": []
+  },
+  {
+   "key": "7600:5",
+   "art": 7600,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "회의의 일시만을 의원에게 통지하고 개의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7602:0",
+   "art": 7602,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "면 다음 각 호의 기준에 따라",
+   "targets": []
+  },
+  {
+   "key": "7700:0",
+   "art": 7700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "회기 전체 의사일정의 일부를 변경하거나",
+   "targets": []
+  },
+  {
+   "key": "7700:0",
+   "art": 7700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "동의 의원",
+   "quote": "는 이유서를 첨부하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "7800:0",
+   "art": 7800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "에는 다시 그 일정을 정한다",
+   "targets": []
+  },
+  {
+   "key": "7900:1",
+   "art": 7900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "10명 이상의 찬성으로 의안을 발의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7900:2",
+   "art": 7900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "이를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7900:3",
+   "art": 7900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "로 발의의원의 성명을 기재한다",
+   "targets": []
+  },
+  {
+   "key": "7900:4",
+   "art": 7900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "대표발의의원 1명을 명시(明示)하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7900:4",
+   "art": 7900,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "3명 이내의 범위에서 명시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7900:5",
+   "art": 7900,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "부제를 함께 표기할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7902:1",
+   "art": 7902,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "구서를 함께 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7902:2",
+   "art": 7902,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회예산정책처",
+   "quote": "비용추계서를 의장과 비용추계를 요구한 의원에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7902:2",
+   "art": 7902,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의원",
+   "quote": "비용추계서를 제출한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "7902:3",
+   "art": 7902,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "추계서를 함께 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7902:3",
+   "art": 7902,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 긴급한 사유가 있는 경우 위원회의 의결로 추계서 제출을 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "7902:4",
+   "art": 7902,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "료를 의안에 첨부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7902:5",
+   "art": 7902,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "7903:1",
+   "art": 7903,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원이나 위원회",
+   "quote": "평가한 자료를 함께 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7903:1",
+   "art": 7903,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원회",
+   "quote": "다만, 위원회에서 제안하는 법률안에 대해서는",
+   "targets": []
+  },
+  {
+   "key": "7903:2",
+   "art": 7903,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "8000:1",
+   "art": 8000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회공보를 특별한 사정이 없으면 회기 중 매일 발간하고",
+   "targets": []
+  },
+  {
+   "key": "8000:2",
+   "art": 8000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "의장",
+   "quote": "필요한 사항은 의장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "8100:1",
+   "art": 8100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": ", 소관 상임위원회에 회부하여",
+   "targets": []
+  },
+  {
+   "key": "8100:1",
+   "art": 8100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "보고를 생략하고 회부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8100:2",
+   "art": 8100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회운영위원회와 협의하여 상임위원회에 회부하되",
+   "targets": []
+  },
+  {
+   "key": "8100:3",
+   "art": 8100,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "다른 위원회에 회부하여 심사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8100:4",
+   "art": 8100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "이용할 수 있도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8200:1",
+   "art": 8200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "쳐 이를 특별위원회에 회부한다",
+   "targets": []
+  },
+  {
+   "key": "8200:2",
+   "art": 8200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "그 특별위원회에 회부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8202:1",
+   "art": 8202,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "법 등으로 입법예고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8202:1",
+   "art": 8202,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "입법예고를 하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8202:2",
+   "art": 8202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "입법예고",
+   "quote": "기간은 10일 이상으로 한다",
+   "targets": []
+  },
+  {
+   "key": "8202:2",
+   "art": 8202,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "입법예고",
+   "quote": "다만, 특별한 사정이 있는 경우에는 단축할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8202:3",
+   "art": 8202,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "8300:1",
+   "art": 8300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "관련위원회에 그 안건을 회부하되",
+   "targets": []
+  },
+  {
+   "key": "8300:2",
+   "art": 8300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "의견을 제시할 기간을 정하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "8300:3",
+   "art": 8300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소관 위원회",
+   "quote": "바로 심사보고를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8300:4",
+   "art": 8300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회",
+   "quote": "시한 의견을 존중하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8300:5",
+   "art": 8300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회",
+   "quote": "에 그 내용을 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8302:1",
+   "art": 8302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회",
+   "quote": "원회와의 협의를 거쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "8302:2",
+   "art": 8302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회 위원장",
+   "quote": "회에 협의를 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8302:3",
+   "art": 8302,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회",
+   "quote": "에는 연석회의를 열어야 한다",
+   "targets": []
+  },
+  {
+   "key": "8302:4",
+   "art": 8302,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소관 위원회",
+   "quote": "바로 심사보고를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8302:5",
+   "art": 8302,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "8400:1",
+   "art": 8400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 상임위원회",
+   "quote": "예비심사를 하여 그 결과를 의장에게 보고한다",
+   "targets": []
+  },
+  {
+   "key": "8400:2",
+   "art": 8400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "예산결산특별위원회에 회부하고",
+   "targets": []
+  },
+  {
+   "key": "8400:2",
+   "art": 8400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부 또는 해당 기관",
+   "quote": "지체 없이 처리하여 그 결과를 국회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8400:3",
+   "art": 8400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "예산결산특별위원회",
+   "quote": "및 찬반토론을 거쳐 표결한다",
+   "targets": []
+  },
+  {
+   "key": "8400:4",
+   "art": 8400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정보위원회",
+   "quote": "그 결과를 해당 부처별 총액으로 하여 의장에게 보고하고",
+   "targets": []
+  },
+  {
+   "key": "8400:4",
+   "art": 8400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "정보위원회의 심사",
+   "quote": "예산결산특별위원회의 심사로 본다",
+   "targets": []
+  },
+  {
+   "key": "8400:5",
+   "art": 8400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "예산결산특별위원회",
+   "quote": "예비심사 내용을 존중하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "8400:5",
+   "art": 8400,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "소관 상임위원회",
+   "quote": "소관 상임위원회의 동의가 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "8400:6",
+   "art": 8400,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "는 심사기간을 정할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "8400:7",
+   "art": 8400,
+   "para": 7,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "산안은 이를 심사할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "8402:1",
+   "art": 8402,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "회계연도 개시 30일 전까지 심의ㆍ확정한다",
+   "targets": []
+  },
+  {
+   "key": "8402:2",
+   "art": 8402,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "기금운용계획안",
+   "quote": "제84조 중 예산안 관련 규정을 준용한다",
+   "targets": [
+    [
+     8400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "8402:3",
+   "art": 8402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 상임위원회",
+   "quote": "에 대한 의견을 들어야 한다",
+   "targets": []
+  },
+  {
+   "key": "8402:3",
+   "art": 8402,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "소관 상임위원회",
+   "quote": "다만, 기금을 운용ㆍ관리하는 부처의 소관 상임위원회의 의결일 전날까지",
+   "targets": []
+  },
+  {
+   "key": "8402:4",
+   "art": 8402,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "소관 상임위원회",
+   "quote": "은 후 의견을 제시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8403:0",
+   "art": 8403,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "예산결산특별위원회",
+   "quote": "여 공청회를 개최하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8403:0",
+   "art": 8403,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "예산결산특별위원회",
+   "quote": "로 공청회를 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8404:1",
+   "art": 8404,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "회계연도 개시 30일 전까지 심의ㆍ확정한다",
+   "targets": []
+  },
+  {
+   "key": "8404:2",
+   "art": 8404,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "임대형 민자사업 한도액안",
+   "quote": "제84조 중 예산안 관련 규정을 준용한다",
+   "targets": [
+    [
+     8400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "8500:1",
+   "art": 8500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "여 심사기간을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8500:2",
+   "art": 8500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "바로 본회의에 부의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8502:1",
+   "art": 8502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "은 재적의원 과반수가 서명한",
+   "targets": []
+  },
+  {
+   "key": "8502:1",
+   "art": 8502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장 또는 소관 위원회 위원장",
+   "quote": "동의를 무기명투표로 표결하되",
+   "targets": []
+  },
+  {
+   "key": "8502:2",
+   "art": 8502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "그 안건을 제3항의 기간 내에 심사를 마쳐야 하는 안건으로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8502:3",
+   "art": 8502,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "그 지정일부터 60일 이내에 마쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "8502:3",
+   "art": 8502,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법제사법위원회",
+   "quote": "터 30일 이내에 마쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "8502:4",
+   "art": 8502,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "신속처리대상안건",
+   "quote": "법제사법위원회로 회부된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "8502:5",
+   "art": 8502,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "신속처리대상안건",
+   "quote": "바로 본회의에 부의된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "8502:6",
+   "art": 8502,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "신속처리대상안건",
+   "quote": "처음으로 개의되는 본회의에 상정된다",
+   "targets": []
+  },
+  {
+   "key": "8502:8",
+   "art": 8502,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "신속처리대상안건",
+   "quote": "제2항부터 제6항까지를 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "8503:1",
+   "art": 8503,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "매년 11월 30일까지 마쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "8503:2",
+   "art": 8503,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "예산안등",
+   "quote": "바로 본회의에 부의된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "8503:2",
+   "art": 8503,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 의장이 각 교섭단체 대표의원과 합의한 경우에는",
+   "targets": []
+  },
+  {
+   "key": "8503:3",
+   "art": 8503,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "일부 법률안만을 본회의에 부의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8503:4",
+   "art": 8503,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원이나 정부",
+   "quote": "세입예산안 부수 법률안 여부를 표시하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "8503:4",
+   "art": 8503,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회예산정책처의 의견을 들어",
+   "targets": []
+  },
+  {
+   "key": "8503:5",
+   "art": 8503,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "대안",
+   "quote": "률안으로 지정된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "8600:1",
+   "art": 8600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "는 법제사법위원회에 회부하여",
+   "targets": []
+  },
+  {
+   "key": "8600:1",
+   "art": 8600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "법제사법위원회 위원장",
+   "quote": "명과 토론을 생략할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8600:2",
+   "art": 8600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "바로 본회의에 부의할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8600:3",
+   "art": 8600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소관 위원회 위원장",
+   "quote": "본회의 부의를 서면으로 요구한다",
+   "targets": []
+  },
+  {
+   "key": "8600:4",
+   "art": 8600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "하여 바로 본회의에 부의한다",
+   "targets": []
+  },
+  {
+   "key": "8600:5",
+   "art": 8600,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "법제사법위원회",
+   "quote": "어나 심사하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "8700:1",
+   "art": 8700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "은 본회의에 부의하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "8700:1",
+   "art": 8700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "그 의안을 본회의에 부의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "8700:2",
+   "art": 8700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의안",
+   "quote": "을 때에는 그 의안은 폐기된다",
+   "targets": []
+  },
+  {
+   "key": "8800:0",
+   "art": 8800,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "그 위원회에 회부하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "8800:0",
+   "art": 8800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다른 위원회에 회부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "8900:0",
+   "art": 8900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "동의",
+   "quote": "이상의 찬성으로 의제가 된다",
+   "targets": []
+  },
+  {
+   "key": "9000:1",
+   "art": 9000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "의(動議)를 철회할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9000:1",
+   "art": 9000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "발의의원 2분의 1 이상이 철회의사를 표시하는 경우에 철회할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9000:2",
+   "art": 9000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "본회의 또는 위원회의 동의(同意)를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "9000:3",
+   "art": 9000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정부",
+   "quote": "본회의 또는 위원회의 동의를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "9100:1",
+   "art": 9100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "번안동의",
+   "quote": "3분의 2 이상의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "9100:1",
+   "art": 9100,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "번안동의",
+   "quote": "송된 후에는 번안할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "9100:2",
+   "art": 9100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "번안동의",
+   "quote": "3분의 2 이상의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "9100:2",
+   "art": 9100,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "번안동의",
+   "quote": "가 된 후에는 번안할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "9200:0",
+   "art": 9200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국회",
+   "quote": "같은 회기 중에 다시 발의하거나 제출할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "9300:0",
+   "art": 9300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "고 질의ㆍ토론을 거쳐 표결한다",
+   "targets": []
+  },
+  {
+   "key": "9300:0",
+   "art": 9300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "제안자",
+   "quote": "제안자가 그 취지를 설명하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "9302:0",
+   "art": 9302,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "본회의",
+   "quote": "그 법률안을 의사일정으로 상정할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "9302:0",
+   "art": 9302,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 의장이 특별한 사유로",
+   "targets": []
+  },
+  {
+   "key": "9400:0",
+   "art": 9400,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "다시 안건을 같은 위원회 또는 다른 위원회에 회부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9500:1",
+   "art": 9500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "수정동의 발의자",
+   "quote": "미리 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9500:1",
+   "art": 9500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "예산안 수정동의",
+   "quote": "의원 50명 이상의 찬성이 있어야 한다",
+   "targets": []
+  },
+  {
+   "key": "9500:2",
+   "art": 9500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위원회 수정안",
+   "quote": "안은 찬성 없이 의제가 된다",
+   "targets": []
+  },
+  {
+   "key": "9500:3",
+   "art": 9500,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "위원회",
+   "quote": "는 수정안을 제출할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "9500:4",
+   "art": 9500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원회",
+   "quote": "위원회에서 그 원안을 심사하는 동안에 제출하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "9500:5",
+   "art": 9500,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "수정동의 발의자",
+   "quote": "과 직접 관련이 있어야 한다",
+   "targets": []
+  },
+  {
+   "key": "9500:5",
+   "art": 9500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 의장이 각 교섭단체 대표의원과 합의를 하는 경우에는",
+   "targets": []
+  },
+  {
+   "key": "9600:1",
+   "art": 9600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "다음 각 호의 기준에 따라 표결의 순서를 정한다",
+   "targets": []
+  },
+  {
+   "key": "9600:2",
+   "art": 9600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "었을 때에는 원안을 표결한다",
+   "targets": []
+  },
+  {
+   "key": "9700:0",
+   "art": 9700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "이를 의장 또는 위원회에 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9800:1",
+   "art": 9800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "안은 의장이 정부에 이송한다",
+   "targets": []
+  },
+  {
+   "key": "9800:2",
+   "art": 9800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "지체 없이 국회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9800:3",
+   "art": 9800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "공포하고, 대통령에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:1",
+   "art": 9802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙행정기관의 장",
+   "quote": "10일 이내에 이를 국회 소관 상임위원회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:2",
+   "art": 9802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙행정기관의 장",
+   "quote": "그 이유를 소관 상임위원회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:3",
+   "art": 9802,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "상임위원회",
+   "quote": "법률 위반 여부 등을 검토하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:4",
+   "art": 9802,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "상임위원회",
+   "quote": "검토결과보고서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:5",
+   "art": 9802,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "과보고서를 본회의에 보고하고",
+   "targets": []
+  },
+  {
+   "key": "9802:6",
+   "art": 9802,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "그 처리결과(송부받은 검토결과에 따르지 못하는 경우 그 사유를 포함한다)를 국회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:7",
+   "art": 9802,
+   "para": 7,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "상임위원회",
+   "quote": "게 그 내용을 통보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9802:8",
+   "art": 9802,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙행정기관의 장",
+   "quote": "지체 없이 소관 상임위원회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "9802:9",
+   "art": 9802,
+   "para": 9,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "전문위원",
+   "quote": "그 결과를 해당 위원회 위원에게 제공한다",
+   "targets": []
+  },
+  {
+   "key": "9900:1",
+   "art": 9900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "미리 의장에게 통지하여 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "9900:2",
+   "art": 9900,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "의장의 허가를 받아 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "9900:3",
+   "art": 9900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "발언 요지를 의장에게 미리 통지하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "9900:3",
+   "art": 9900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "인정되는 것은 즉시 허가하고",
+   "targets": []
+  },
+  {
+   "key": "10000:1",
+   "art": 10000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의원의 발언",
+   "quote": "에 의하여 정지되지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "10000:2",
+   "art": 10000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "게 먼저 발언을 계속하게 한다",
+   "targets": []
+  },
+  {
+   "key": "10100:0",
+   "art": 10100,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "우선적으로 발언하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10200:0",
+   "art": 10200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의원",
+   "quote": "른 발언을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "10300:0",
+   "art": 10300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "여 두 차례만 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10300:0",
+   "art": 10300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "다만, 질의에 대하여 답변할 때와",
+   "targets": []
+  },
+  {
+   "key": "10400:1",
+   "art": 10400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "발언 시간은 15분을 초과하지 아니하는 범위에서 의장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "10400:1",
+   "art": 10400,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "언은 3분을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "10400:2",
+   "art": 10400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "교섭단체 대표의원",
+   "quote": "는 40분까지 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10400:2",
+   "art": 10400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "정기회에서 한 번씩 실시하되",
+   "targets": []
+  },
+  {
+   "key": "10400:3",
+   "art": 10400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "총 발언시간을 정하여 교섭단체별로 소속 의원 수의 비율에 따라 할당한다",
+   "targets": []
+  },
+  {
+   "key": "10400:3",
+   "art": 10400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교섭단체 대표의원",
+   "quote": "미리 의장에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10400:4",
+   "art": 10400,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "라 발언자 수를 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10400:5",
+   "art": 10400,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "의장이 각 교섭단체 대표의원과 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "10400:6",
+   "art": 10400,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "서 회의록에 게재할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10500:1",
+   "art": 10500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "5분자유발언\"이라 한다)을 허가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10500:2",
+   "art": 10500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "어 의장에게 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10500:3",
+   "art": 10500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "의장이 각 교섭단체 대표의원과 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "10600:1",
+   "art": 10600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "을 의장에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10600:2",
+   "art": 10600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "반대자에게 먼저 발언하게 한다",
+   "targets": []
+  },
+  {
+   "key": "10602:1",
+   "art": 10602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "요구서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10602:1",
+   "art": 10602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "무제한토론을 실시하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "10602:2",
+   "art": 10602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "그 안건이 의사일정에 기재된 본회의가 개의되기 전까지 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10602:2",
+   "art": 10602,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "지 요구서를 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10602:3",
+   "art": 10602,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "여 무제한토론을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10602:4",
+   "art": 10602,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "산회하지 아니하고 회의를 계속한다",
+   "targets": []
+  },
+  {
+   "key": "10602:5",
+   "art": 10602,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "종결동의(終結動議)를 의장에게 제출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "10602:6",
+   "art": 10602,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "종결동의",
+   "quote": "재적의원 5분의 3 이상의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "10602:7",
+   "art": 10602,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "을 지체 없이 표결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "10602:8",
+   "art": 10602,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "무제한토론",
+   "quote": "의 종결이 선포된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "10602:9",
+   "art": 10602,
+   "para": 9,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "무제한토론을 요구할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "10602:10",
+   "art": 10602,
+   "para": 10,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "무제한토론",
+   "quote": "매년 12월 1일까지 적용하고",
+   "targets": []
+  },
+  {
+   "key": "10700:0",
+   "art": 10700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "는 의장석에서 물러나야 하며",
+   "targets": []
+  },
+  {
+   "key": "10800:1",
+   "art": 10800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "의나 토론의 종결을 선포한다",
+   "targets": []
+  },
+  {
+   "key": "10800:2",
+   "art": 10800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "본회의 의결로 의장은 질의나 토론의 종결을 선포한다",
+   "targets": []
+  },
+  {
+   "key": "10800:2",
+   "art": 10800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "질의나 토론에 참가한 의원",
+   "quote": "론의 종결동의를 할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "10800:3",
+   "art": 10800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "종결동의",
+   "quote": "토론을 하지 아니하고 표결한다",
+   "targets": []
+  },
+  {
+   "key": "10900:0",
+   "art": 10900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의사",
+   "quote": "재적의원 과반수의 출석과 출석의원 과반수의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "11000:1",
+   "art": 11000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "을 의장석에서 선포하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "11000:2",
+   "art": 11000,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "누구든지",
+   "quote": "그 안건에 관하여 발언할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "11100:1",
+   "art": 11100,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "회의장에 있지 아니한 의원",
+   "quote": "원은 표결에 참가할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "11100:1",
+   "art": 11100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "투표함이 폐쇄될 때까지 표결에 참가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11100:2",
+   "art": 11100,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "표시한 의사를 변경할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "11200:1",
+   "art": 11200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "전자투표에 의한 기록표결로 가부(可否)를 결정한다",
+   "targets": []
+  },
+  {
+   "key": "11200:1",
+   "art": 11200,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "정이 있을 때에는 기립표결로",
+   "targets": []
+  },
+  {
+   "key": "11200:2",
+   "art": 11200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": ") 또는 무기명투표로 표결한다",
+   "targets": []
+  },
+  {
+   "key": "11200:3",
+   "art": 11200,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "가결되었음을 선포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11200:3",
+   "art": 11200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "제1항이나 제2항의 방법으로 표결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "11200:4",
+   "art": 11200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "개정안은 기명투표로 표결한다",
+   "targets": []
+  },
+  {
+   "key": "11200:5",
+   "art": 11200,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "안건은 무기명투표로 표결한다",
+   "targets": []
+  },
+  {
+   "key": "11200:5",
+   "art": 11200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "다만, 겸직으로 인한 의원 사직과 위원장 사임에 대하여",
+   "targets": []
+  },
+  {
+   "key": "11200:6",
+   "art": 11200,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "법률에 특별한 규정이 없으면 무기명투표로 한다",
+   "targets": []
+  },
+  {
+   "key": "11200:7",
+   "art": 11200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "이내에 무기명투표로 표결한다",
+   "targets": []
+  },
+  {
+   "key": "11200:7",
+   "art": 11200,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "해임건의안",
+   "quote": "건의안은 폐기된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "11200:8",
+   "art": 11200,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "정당한 투표권자임을 확인한 후 투표한다",
+   "targets": []
+  },
+  {
+   "key": "11200:9",
+   "art": 11200,
+   "para": 9,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "전자장치를 이용하여 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11300:0",
+   "art": 11300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "그 결과를 의장석에서 선포한다",
+   "targets": []
+  },
+  {
+   "key": "11400:1",
+   "art": 11400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "은 먼저 명패를 명패함에 넣고",
+   "targets": []
+  },
+  {
+   "key": "11400:2",
+   "art": 11400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "감표위원(監票委員)을 지명하고",
+   "targets": []
+  },
+  {
+   "key": "11400:3",
+   "art": 11400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "다 많을 때에는 재투표를 한다",
+   "targets": []
+  },
+  {
+   "key": "11400:3",
+   "art": 11400,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "다만, 투표의 결과에 영향을 미치지 아니할 때에는",
+   "targets": []
+  },
+  {
+   "key": "11402:0",
+   "art": 11402,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의원",
+   "quote": "니하고 양심에 따라 투표한다",
+   "targets": []
+  },
+  {
+   "key": "11500:1",
+   "art": 11500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "회의록을 작성하고 다음 사항을 적는다",
+   "targets": []
+  },
+  {
+   "key": "11500:2",
+   "art": 11500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "의의 의사는 속기로 기록한다",
+   "targets": []
+  },
+  {
+   "key": "11500:3",
+   "art": 11500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장 등",
+   "quote": "서명ㆍ날인하여 국회에 보존한다",
+   "targets": []
+  },
+  {
+   "key": "11600:0",
+   "art": 11600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "는 의장의 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "11700:1",
+   "art": 11700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "발언한 의원",
+   "quote": "자구의 정정을 의장에게 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11700:1",
+   "art": 11700,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "발언한 의원",
+   "quote": "발언의 취지를 변경할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "11700:2",
+   "art": 11700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "국무총리 등",
+   "quote": "자의 경우에도 제1항과 같다",
+   "targets": []
+  },
+  {
+   "key": "11700:3",
+   "art": 11700,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국회",
+   "quote": "의 내용은 삭제할 수 없으며",
+   "targets": []
+  },
+  {
+   "key": "11700:4",
+   "art": 11700,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "여 이의를 신청하였을 때에는",
+   "targets": []
+  },
+  {
+   "key": "11800:1",
+   "art": 11800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "의원에게 배부하고 일반인에게 배포한다",
+   "targets": []
+  },
+  {
+   "key": "11800:1",
+   "art": 11800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "여 게재하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11800:2",
+   "art": 11800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "은 이를 거절해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "11800:3",
+   "art": 11800,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "허가받은 의원",
+   "quote": "열람하게 하거나 전재(轉載)ㆍ복사하게 해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "11800:4",
+   "art": 11800,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "누구든지",
+   "quote": "용은 공표되어서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "11800:4",
+   "art": 11800,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "는 경우에는 공표할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11800:5",
+   "art": 11800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국회",
+   "quote": "게 유상으로 배포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "11800:6",
+   "art": 11800,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "11900:0",
+   "art": 11900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "때에는 이를 국회에 통지한다",
+   "targets": []
+  },
+  {
+   "key": "12000:1",
+   "art": 12000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국무총리, 국무위원 또는 정부위원",
+   "quote": "미리 의장이나 위원장의 허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "12000:2",
+   "art": 12000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "법원행정처장 등",
+   "quote": "소관 사무에 관하여 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12100:1",
+   "art": 12100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "원의 출석을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12100:1",
+   "art": 12100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "로 밝힌 서면으로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12100:2",
+   "art": 12100,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "원의 출석을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12100:2",
+   "art": 12100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "의장에게 그 사실을 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12100:3",
+   "art": 12100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국무총리, 국무위원 또는 정부위원",
+   "quote": "출석하여 답변을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12100:4",
+   "art": 12100,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국무총리나 국무위원",
+   "quote": "대리하여 출석ㆍ답변하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12100:4",
+   "art": 12100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장과 위원장",
+   "quote": "장은 간사와 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12100:5",
+   "art": 12100,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의나 위원회",
+   "quote": "인의 출석을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12100:5",
+   "art": 12100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "의장에게 그 사실을 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12200:1",
+   "art": 12200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "질문서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12200:2",
+   "art": 12200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "지체 없이 이를 정부에 이송한다",
+   "targets": []
+  },
+  {
+   "key": "12200:3",
+   "art": 12200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "10일 이내에 서면으로 답변하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12200:4",
+   "art": 12200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "구분하여 국회에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12200:5",
+   "art": 12200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "서면으로 다시 질문할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12202:1",
+   "art": 12202,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "대정부질문\"이라 한다)을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12202:2",
+   "art": 12202,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대정부질문",
+   "quote": "은 일문일답의 방식으로 하되",
+   "targets": []
+  },
+  {
+   "key": "12202:2",
+   "art": 12202,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "질문시간은 20분을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "12202:3",
+   "art": 12202,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "별도의 추가 질문시간을 허가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12202:4",
+   "art": 12202,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "의장이 각 교섭단체 대표의원과 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "12202:5",
+   "art": 12202,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "교섭단체별로 그 소속 의원 수의 비율에 따라 배정한다",
+   "targets": []
+  },
+  {
+   "key": "12202:6",
+   "art": 12202,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "균형 있게 유지되도록 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12202:7",
+   "art": 12202,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "여 의장에게 제출하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "12202:7",
+   "art": 12202,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "정부에 도달되도록 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12202:8",
+   "art": 12202,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교섭단체 대표의원",
+   "quote": "질문일 전날까지 의장에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12202:8",
+   "art": 12202,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "각 교섭단체 대표의원과 정부에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12203:1",
+   "art": 12203,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "을 의장에게 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12203:2",
+   "art": 12203,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "질문요구서를 본회의 개의 24시간 전까지 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12203:3",
+   "art": 12203,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "국회운영위원회와 협의하여 정한다",
+   "targets": []
+  },
+  {
+   "key": "12203:3",
+   "art": 12203,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "를 표결에 부쳐 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12203:4",
+   "art": 12203,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의장의 결정",
+   "quote": "출석 요구의 의결이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "12203:5",
+   "art": 12203,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "긴급현안질문",
+   "quote": "시간은 총 120분으로 한다",
+   "targets": []
+  },
+  {
+   "key": "12203:5",
+   "art": 12203,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "하여 시간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12203:6",
+   "art": 12203,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의원",
+   "quote": "질문시간은 10분을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "12203:7",
+   "art": 12203,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "긴급현안질문",
+   "quote": "는 제122조의2를 준용한다",
+   "targets": [
+    [
+     12202,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "12300:1",
+   "art": 12300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청원하려는 자",
+   "quote": "아 청원서를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12300:2",
+   "art": 12300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청원자",
+   "quote": "서명한 문서(「전자정부법」 제2조제7호에 따른 전자문서를 포함한다)로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12300:3",
+   "art": 12300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청원자",
+   "quote": "전자적 방법을 통하여 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12300:3",
+   "art": 12300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "전자문서 청원",
+   "quote": "우 서명이 대체된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "12300:4",
+   "art": 12300,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국회",
+   "quote": "에는 이를 접수하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "12300:5",
+   "art": 12300,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "12302:1",
+   "art": 12302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "전자청원시스템\"이라 한다)을 구축ㆍ운영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12302:2",
+   "art": 12302,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "12400:1",
+   "art": 12400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "소관 위원회에 회부하여 심사하게 한다",
+   "targets": []
+  },
+  {
+   "key": "12400:2",
+   "art": 12400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "청원요지서에는 청원자의 주소ㆍ성명",
+   "targets": []
+  },
+  {
+   "key": "12500:1",
+   "art": 12500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "하여 청원심사소위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "12500:2",
+   "art": 12500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "청원심사소위원회에 회부하여 심사보고하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12500:3",
+   "art": 12500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "청원 소개 의원",
+   "quote": "청원의 취지를 설명하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12500:4",
+   "art": 12500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "로부터 진술을 들을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12500:5",
+   "art": 12500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "90일 이내에 심사 결과를 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12500:5",
+   "art": 12500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장",
+   "quote": "한 차례만 심사기간의 연장을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12500:6",
+   "art": 12500,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "심사기간의 추가연장을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12500:7",
+   "art": 12500,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "의견서를 첨부하여 의장에게 보고한다",
+   "targets": []
+  },
+  {
+   "key": "12500:8",
+   "art": 12500,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "장은 청원인에게 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "12500:8",
+   "art": 12500,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "에는 이를 본회의에 부의한다",
+   "targets": []
+  },
+  {
+   "key": "12500:9",
+   "art": 12500,
+   "para": 9,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "12600:1",
+   "art": 12600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "의견서를 첨부하여 정부에 이송한다",
+   "targets": []
+  },
+  {
+   "key": "12600:2",
+   "art": 12600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "처리 결과를 지체 없이 국회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12700:0",
+   "art": 12700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국정감사와 국정조사",
+   "quote": "「국정감사 및 조사에 관한 법률」에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "12702:1",
+   "art": 12702,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국회",
+   "quote": "하여 감사를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12702:1",
+   "art": 12702,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "감사원",
+   "quote": "3개월 이내에 감사 결과를 국회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12702:2",
+   "art": 12702,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "감사원",
+   "quote": "감사기간 연장을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12702:2",
+   "art": 12702,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "서 감사기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12703:1",
+   "art": 12703,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "원의 조사를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12703:1",
+   "art": 12703,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국민권익위원회",
+   "quote": "3개월 이내에 조사 및 처리 결과를",
+   "targets": []
+  },
+  {
+   "key": "12703:2",
+   "art": 12703,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국민권익위원회",
+   "quote": "에는 중간보고를 하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "12703:2",
+   "art": 12703,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원장",
+   "quote": "을 한 차례만 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12800:1",
+   "art": 12800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의, 위원회 또는 소위원회",
+   "quote": "제출을 정부, 행정기관 등에 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12800:2",
+   "art": 12800,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의, 위원회 또는 소위원회",
+   "quote": "제출할 것을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12800:3",
+   "art": 12800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장 또는 위원장",
+   "quote": "의하여 이를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12800:4",
+   "art": 12800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "의장에게 그 사실을 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12800:5",
+   "art": 12800,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부, 행정기관 등",
+   "quote": "10일 이내에 보고 또는 서류등을 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12800:5",
+   "art": 12800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "정부, 행정기관 등",
+   "quote": "고 그 기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12800:6",
+   "art": 12800,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "다른 법률",
+   "quote": "다른 법률에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "12802:0",
+   "art": 12802,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "정기회 개회 전까지 완료하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12900:1",
+   "art": 12900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의나 위원회",
+   "quote": "인의 출석을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "12900:2",
+   "art": 12900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원회",
+   "quote": "는 의장에게 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "12900:3",
+   "art": 12900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "다른 법률",
+   "quote": "다른 법률에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "13000:1",
+   "art": 13000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "음 개의하는 본회의에 보고하고",
+   "targets": []
+  },
+  {
+   "key": "13000:1",
+   "art": 13000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "법제사법위원회에 회부하여 조사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "13000:2",
+   "art": 13000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "탄핵소추 여부를 무기명투표로 표결한다",
+   "targets": []
+  },
+  {
+   "key": "13000:2",
+   "art": 13000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "탄핵소추안",
+   "quote": "소추안은 폐기된 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "13000:3",
+   "art": 13000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "탄핵소추 발의자",
+   "quote": "만한 자료를 제시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13100:1",
+   "art": 13100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법제사법위원회",
+   "quote": "지체 없이 조사ㆍ보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13100:2",
+   "art": 13100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "탄핵소추 조사",
+   "quote": "「국정감사 및 조사에 관한 법률」에 따른 조사의 방법 및 주의의무 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "13200:0",
+   "art": 13200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "조사를 받는 국가기관",
+   "quote": "도록 충분히 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13300:0",
+   "art": 13300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본회의",
+   "quote": "소추의결서\"라 한다)로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13400:1",
+   "art": 13400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "소추의결서 정본(正本)을 법제사법위원장인 소추위원에게 송달하고",
+   "targets": []
+  },
+  {
+   "key": "13400:2",
+   "art": 13400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "소추의결서 송달",
+   "quote": "사람의 권한 행사는 정지되며",
+   "targets": []
+  },
+  {
+   "key": "13400:2",
+   "art": 13400,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "임명권자",
+   "quote": "추된 사람을 해임할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "13500:1",
+   "art": 13500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국회",
+   "quote": "의원의 사직을 허가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "13500:1",
+   "art": 13500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "에는 의장이 허가할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "13500:2",
+   "art": 13500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "사직서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13500:3",
+   "art": 13500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "사직 허가",
+   "quote": "토론을 하지 아니하고 표결한다",
+   "targets": []
+  },
+  {
+   "key": "13600:1",
+   "art": 13600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의원",
+   "quote": "을 때에는 의원직에서 퇴직한다",
+   "targets": []
+  },
+  {
+   "key": "13600:2",
+   "art": 13600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "의원",
+   "quote": "없게 되었을 때에는 퇴직한다",
+   "targets": []
+  },
+  {
+   "key": "13600:3",
+   "art": 13600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법원",
+   "quote": "그 사실을 지체 없이 국회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13700:0",
+   "art": 13700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "15일 이내에 대통령과 중앙선거관리위원회에 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "13800:0",
+   "art": 13800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "게 자격심사를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "13900:1",
+   "art": 13900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "를 윤리특별위원회에 회부하고",
+   "targets": []
+  },
+  {
+   "key": "13900:2",
+   "art": 13900,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "다시 기일을 정하여 답변서를 제출하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14000:1",
+   "art": 14000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "를 윤리특별위원회에 회부한다",
+   "targets": []
+  },
+  {
+   "key": "14000:2",
+   "art": 14000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "윤리특별위원회",
+   "quote": "청구서와 답변서에 의하여 심사한다",
+   "targets": []
+  },
+  {
+   "key": "14000:3",
+   "art": 14000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "윤리특별위원회",
+   "quote": "청구서만으로 심사를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14100:1",
+   "art": 14100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "윤리특별위원회",
+   "quote": "출석하게 하여 심문할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14100:2",
+   "art": 14100,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "자격심사 청구의원과 심사대상 의원",
+   "quote": "아 출석하여 발언할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14200:1",
+   "art": 14200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "은 본회의에 부의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "14200:2",
+   "art": 14200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "심사대상 의원",
+   "quote": "하여금 변명하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14200:3",
+   "art": 14200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본회의",
+   "quote": "재적의원 3분의 2 이상의 찬성이 있어야 한다",
+   "targets": []
+  },
+  {
+   "key": "14200:4",
+   "art": 14200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "서면으로 자격심사 청구의원과 심사대상 의원에게 송부한다",
+   "targets": []
+  },
+  {
+   "key": "14300:0",
+   "art": 14300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "의장",
+   "quote": "회 안에서 경호권을 행사한다",
+   "targets": []
+  },
+  {
+   "key": "14400:1",
+   "art": 14400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국회",
+   "quote": "여 국회에 경위(警衛)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "14400:2",
+   "art": 14400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "경찰공무원의 파견을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14400:3",
+   "art": 14400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "경호업무",
+   "quote": "경호업무는 의장의 지휘를 받아 수행하되",
+   "targets": []
+  },
+  {
+   "key": "14500:1",
+   "art": 14500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장이나 위원장",
+   "quote": "은 경고나 제지를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14500:2",
+   "art": 14500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장이나 위원장",
+   "quote": "금지하거나 퇴장시킬 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14500:3",
+   "art": 14500,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장이나 위원장",
+   "quote": "회의를 중지하거나 산회를 선포할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14600:0",
+   "art": 14600,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의원",
+   "quote": "모욕하거나 다른 사람의 사생활에 대한 발언을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14700:0",
+   "art": 14700,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의원",
+   "quote": "발언을 방해해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14800:0",
+   "art": 14800,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의원",
+   "quote": "식물을 반입해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14802:0",
+   "art": 14802,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "의원",
+   "quote": "장석을 점거해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14803:0",
+   "art": 14803,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "는 것을 방해해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14900:1",
+   "art": 14900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "제도를 마련하여 운용하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "14900:2",
+   "art": 14900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국회",
+   "quote": "은 공정하고 객관적이어야 하며",
+   "targets": []
+  },
+  {
+   "key": "14900:2",
+   "art": 14900,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국회 방송",
+   "quote": "으로 사용되어서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "14900:3",
+   "art": 14900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "면해설 등을 제공하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "14900:4",
+   "art": 14900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회운영위원회",
+   "quote": "리 등 필요한 사항을 심의한다",
+   "targets": []
+  },
+  {
+   "key": "14900:5",
+   "art": 14900,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "국회규칙",
+   "quote": "한 사항은 국회규칙으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "14902:1",
+   "art": 14902,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장이나 위원장",
+   "quote": "는 바에 따라 허용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "14902:2",
+   "art": 14902,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "녹음ㆍ녹화ㆍ촬영 및 중계방송을 하는 사람",
+   "quote": "서를 어지럽혀서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "15000:0",
+   "art": 15000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경위나 경찰공무원",
+   "quote": "체포한 후 의장의 지시를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "15000:0",
+   "art": 15000,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "경위나 경찰공무원",
+   "quote": "없이 의원을 체포할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "15100:0",
+   "art": 15100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "누구든지",
+   "quote": "사람 외에는 출입할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "15200:1",
+   "art": 15200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "의장",
+   "quote": "방청권을 발행하여 방청을 허가한다",
+   "targets": []
+  },
+  {
+   "key": "15200:2",
+   "art": 15200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "방청인 수를 제한할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "15300:1",
+   "art": 15300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "의장",
+   "quote": "는 방청을 허가하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "15300:2",
+   "art": 15300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "방청인의 신체를 검사하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "15400:1",
+   "art": 15400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "인의 퇴장을 명할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "15400:2",
+   "art": 15400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의장",
+   "quote": "모든 방청인을 퇴장시킬 수 있다",
+   "targets": []
+  },
+  {
+   "key": "15500:0",
+   "art": 15500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "국회",
+   "quote": "그 의결로써 징계할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "15500:0",
+   "art": 15500,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "윤리특별위원회의 심사를 거치지 아니하고",
+   "targets": []
+  },
+  {
+   "key": "15600:1",
+   "art": 15600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "윤리특별위원회에 회부하고 본회의에 보고한다",
+   "targets": []
+  },
+  {
+   "key": "15600:2",
+   "art": 15600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "위원장",
+   "quote": "을 때에는 의장에게 보고하며",
+   "targets": []
+  },
+  {
+   "key": "15600:3",
+   "art": 15600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "요구서를 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "15600:4",
+   "art": 15600,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의원",
+   "quote": "찬성의원을 필요로 하지 아니하며",
+   "targets": []
+  },
+  {
+   "key": "15600:5",
+   "art": 15600,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "이를 윤리특별위원회에 회부하고 본회의에 보고한다",
+   "targets": []
+  },
+  {
+   "key": "15600:6",
+   "art": 15600,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "윤리특별위원회",
+   "quote": "이를 의장에게 보고하고 심사할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "15600:7",
+   "art": 15600,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "바로 본회의에 부의하여 지체 없이 의결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "15700:1",
+   "art": 15700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "3일 이내에 윤리특별위원회에 징계",
+   "targets": []
+  },
+  {
+   "key": "15700:1",
+   "art": 15700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "의장",
+   "quote": "다만, 윤리특별위원회가 구성되지 아니하여",
+   "targets": []
+  },
+  {
+   "key": "15700:2",
+   "art": 15700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원장 또는 의원",
+   "quote": "터 10일 이내에 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "15700:2",
+   "art": 15700,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "위원장 또는 의원",
+   "quote": "한다. 다만, 폐회기간 중에",
+   "targets": []
+  },
+  {
+   "key": "15800:0",
+   "art": 15800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국회",
+   "quote": "징계에 관한 회의는 공개하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "15800:0",
+   "art": 15800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "국회",
+   "quote": "다만, 본회의나 위원회의 의결이 있을 때에는",
+   "targets": []
+  },
+  {
+   "key": "15900:0",
+   "art": 15900,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "윤리특별위원회",
+   "quote": "출석하게 하여 심문할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "16000:0",
+   "art": 16000,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의원",
+   "quote": "변명하거나 다른 의원으로 하여금 변명하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "16000:0",
+   "art": 16000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의원",
+   "quote": "후 회의장에서 퇴장하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "16200:0",
+   "art": 16200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "지체 없이 본회의에 부의하여 의결하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "16200:0",
+   "art": 16200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "지체 없이 본회의에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "16300:1",
+   "art": 16300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "징계",
+   "quote": "른 징계의 종류는 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "16300:1",
+   "art": 16300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "출석정지 의원",
+   "quote": "다)는 2분의 1을 감액한다",
+   "targets": []
+  },
+  {
+   "key": "16300:2",
+   "art": 16300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "징계",
+   "quote": "한 징계의 종류는 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "16300:3",
+   "art": 16300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "윤리특별위원회",
+   "quote": "그 문안을 작성하여 보고서와 함께 의장에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "16300:3",
+   "art": 16300,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "윤리특별위원회",
+   "quote": "다만, 제155조제10호에 해당하여",
+   "targets": []
+  },
+  {
+   "key": "16300:4",
+   "art": 16300,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "본회의",
+   "quote": "다른 징계의 종류를 의결할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "16300:5",
+   "art": 16300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "의장",
+   "quote": "공개회의에서 그 사실을 선포한다",
+   "targets": []
+  },
+  {
+   "key": "16400:0",
+   "art": 16400,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "제명된 사람",
+   "quote": "거에서 후보자가 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "16500:0",
+   "art": 16500,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "폭력행위 등을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "16600:1",
+   "art": 16600,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "국회 회의 방해자",
+   "quote": "5년 이하의 징역 또는 1천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     16500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "16600:2",
+   "art": 16600,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "국회 회의 방해자",
+   "quote": "7년 이하의 징역 또는 2천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     16500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "16700:0",
+   "art": 16700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법원",
+   "quote": "확정판결 내용을 확정판결을 받은 사람의 소속 기관 등에 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "16800:0",
+   "art": 16800,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "기간",
+   "quote": "산할 때에는 첫날을 산입한다",
+   "targets": []
+  },
+  {
+   "key": "16900:1",
+   "art": 16900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국회",
+   "quote": "관한 규칙을 제정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "16900:2",
+   "art": 16900,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "위원회",
+   "quote": "위원회의 운영규칙을 정할 수 있다",
+   "targets": []
+  }
+ ],
+ "observations": [
+  {
+   "key": "3700:1",
+   "family": "wording",
+   "quote": "8. 국방위원회국방부 소관에 속하는 사항",
+   "note": "제37조제1항제8호·제10호·제15호·제17호에서 위원회명과 소관 부처명 사이에 띄어쓰기·가목 표기가 없어 붙어 있다(예: \"국방위원회국방부\")."
+  },
+  {
+   "key": "4902:2",
+   "family": "wording",
+   "quote": "②위원회(소위원회는 제외한다)는 매월 2회 이상 개회한다",
+   "note": "항 번호 \"②\" 뒤에 공백이 빠져 있다."
+  },
+  {
+   "key": "10602:10",
+   "family": "reference",
+   "quote": "같은 항에 따라 실시 중인 무제한토론",
+   "note": "\"같은 항\"이 직전에 나온 \"제1항부터 제9항까지\"가 아니라 제85조의3제4항을 가리키는 것으로 읽혀, 무제한토론을 정하는 제1항을 뜻하는지 불명확하다."
+  }
+ ]
+}

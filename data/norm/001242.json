@@ -1,0 +1,609 @@
+{
+ "act_id": "001242",
+ "act_name": "국가배상법",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "국가나 지방자치단체의 손해배상(損害賠償)의 책임과 배상절차를 규정함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "이 법에 따라 그 손해를 배상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "군인ㆍ군무원ㆍ경찰공무원 또는 예비군대원",
+   "quote": "이 법 및 「민법」에 따른 손해배상을 청구할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "그 공무원에게 구상(求償)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "200:3",
+   "art": 200,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "유족",
+   "quote": "자신의 정신적 고통에 대한 위자료를 청구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "다음 각 호의 기준에 따라 배상한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "다음 각 호의 기준에 따라 배상한다",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "다음 각 호의 기준에 따라 배상한다",
+   "targets": []
+  },
+  {
+   "key": "300:4",
+   "art": 300,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "불법행위와 상당한 인과관계가 있는 범위에서 배상한다",
+   "targets": []
+  },
+  {
+   "key": "300:5",
+   "art": 300,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "그 정신적 고통에 대한 위자료를 배상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:6",
+   "art": 300,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "노동력 상실률은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "300:7",
+   "art": 300,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "이를 증명할 수 없을 때에는 대통령령으로 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "302:1",
+   "art": 302,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "국가·지방자치단체",
+   "quote": "그 이익에 상당하는 금액을 빼야 한다",
+   "targets": []
+  },
+  {
+   "key": "302:2",
+   "art": 302,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "국가·지방자치단체",
+   "quote": "경우에는 중간이자를 빼야 한다",
+   "targets": []
+  },
+  {
+   "key": "302:3",
+   "art": 302,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "빼는 방식은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "국가배상을 받을 권리자",
+   "quote": "권리는 양도하거나 압류하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "지방자치단체는 그 손해를 배상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "국가·지방자치단체",
+   "quote": "제2조제1항 단서, 제3조 및 제3조의2를 준용한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "국가·지방자치단체",
+   "quote": "지방자치단체는 그 자에게 구상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "비용부담자",
+   "quote": "그 비용을 부담하는 자도 손해를 배상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "손해를 배상한 자",
+   "quote": "배상할 책임이 있는 자에게 구상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "해당 국가와 상호 보증이 있을 때에만 적용한다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법에 규정된 사항 외에는 「민법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "900:0",
+   "art": 900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "배상신청을 하지 아니하고도 제기할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "법무부",
+   "quote": "위하여 법무부에 본부심의회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "국방부",
+   "quote": "위하여 국방부에 특별심의회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본부심의회·특별심의회",
+   "quote": "지구심의회(地區審議會)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "심의회",
+   "quote": "법무부장관의 지휘를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "위원장은 심의회의 업무를 총괄하고 심의회를 대표한다",
+   "targets": []
+  },
+  {
+   "key": "1000:5",
+   "art": 1000,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "공무원이 아닌 위원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1000:6",
+   "art": 1000,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "본부심의회·특별심의회",
+   "quote": "다음 각 호의 사항을 심의ㆍ처리한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지구심의회",
+   "quote": "배상신청사건을 심의ㆍ처리한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "배상금을 지급받으려는 자",
+   "quote": "지구심의회에 배상신청을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "공무원의 소속 기관의 장",
+   "quote": "제1항의 신청을 권장하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의회의 위원장",
+   "quote": "상당한 기간을 정하여 보정을 요구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "신청인",
+   "quote": "적법하게 배상신청을 한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "심의회",
+   "quote": "배상결정 기간에 산입하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지구심의회",
+   "quote": "4주일 이내에 배상금 지급결정, 기각결정 또는 각하결정",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지구심의회",
+   "quote": "사전에 지급하도록 결정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "지구심의회",
+   "quote": "지급할 때에 그 금액을 빼야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지구심의회의 위원장",
+   "quote": "직권으로 사전 지급을 결정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "위원장",
+   "quote": "보고하고 추인(追認)을 받아야 하며",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의회",
+   "quote": "배상금 지급을 심의ㆍ결정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:6",
+   "art": 1300,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지구심의회",
+   "quote": "본부심의회나 특별심의회에 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:7",
+   "art": 1300,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본부심의회·특별심의회",
+   "quote": "4주일 이내에 배상결정을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:8",
+   "art": 1300,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의회",
+   "quote": "해당하면 배상신청을 각하(却下)한다",
+   "targets": []
+  },
+  {
+   "key": "1300:8",
+   "art": 1300,
+   "para": 8,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "신청인",
+   "quote": "소명(疏明)하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의회",
+   "quote": "그 결정정본(決定正本)을 신청인에게 송달하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "심의회",
+   "quote": "「민사소송법」의 송달에 관한 규정을 준용한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "배상금 지급을 청구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "신청인",
+   "quote": "그 결정에 동의하지 아니한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1502:1",
+   "art": 1502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "신청인",
+   "quote": "재심(再審)을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:2",
+   "art": 1502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지구심의회",
+   "quote": "1주일 이내에 배상신청기록 일체를 본부심의회나 특별심의회에 송부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:3",
+   "art": 1502,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "본부심의회·특별심의회",
+   "quote": "4주일 이내에 다시 배상결정을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1502:4",
+   "art": 1502,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "본부심의회·특별심의회",
+   "quote": "사건을 그 지구심의회에 환송(還送)할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:5",
+   "art": 1502,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "본부심의회·특별심의회",
+   "quote": "사건을 해당 지구심의회에 환송할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:6",
+   "art": 1502,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "본부심의회·특별심의회",
+   "quote": "제14조와 제15조를 준용한다",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

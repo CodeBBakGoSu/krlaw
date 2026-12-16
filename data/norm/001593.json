@@ -1,0 +1,1051 @@
+{
+ "act_id": "001593",
+ "act_name": "국가채권 관리법",
+ "reader": "claude-b029",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 국가의 채권에 대한 관리기관, 관리 절차, 채권의 내용 변경 및 면제 등에 관한 기준을 정함으로써",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "채권",
+   "quote": "\"채권\"이란 금전의 지급을 목적으로 하는 국가의 권리를 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "중앙관서의 장",
+   "quote": "\"중앙관서의 장\"이란 국회의장, 대법원장, 헌법재판소장",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "채권관리사무",
+   "quote": "\"채권관리사무\"란 국가채권에 대하여 채권자로서 하는 채권의 보전(保全), 행사(行使)",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "채권관리관",
+   "quote": "\"채권관리관\"이란 채권관리사무를 담당하는 사람으로서",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다음 각 호의 채권에 대하여는 이 법을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "대통령령으로 정하는 채권에 대하여는 제36조와 제37조를 적용한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법의 일부를 적용하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 것을 제외하고는 이 법에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "재정경제부장관",
+   "quote": "재정경제부장관은 채권관리를 적정하게 하기 위하여 다음 각 호의 사무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "그 소관에 속하는 채권을 관리하고 채권관리관의 사무를 감독한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재정경제부장관",
+   "quote": "보고를 요구하거나, 소속 직원으로 하여금 실지(實地) 지도ㆍ조사를 하게 하며 그 밖에 필요한 조치를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "502:1",
+   "art": 502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "총괄채권관리관\"이라 한다)을 임명하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "502:2",
+   "art": 502,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "총괄채권관리관",
+   "quote": "다음 각 호의 사무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "채권관리사무를 그 소속 공무원, 다른 중앙관서의 소속 공무원, 지방자치단체의 장 또는 그 소속 공무원에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "그 사무를 대리할 공무원을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "어 맡을 공무원을 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "중앙관서의 장",
+   "quote": "관직을 지정함으로써 이를 갈음할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "각 중앙관서의 장",
+   "quote": "미리 해당 중앙관서의 장 또는 지방자치단체의 장의 동의를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "다른 채권관리관에게 인계하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "그 다른 중앙관서의 장에게 인계하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "채권관리관",
+   "quote": "현금출납 직무를 겸할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "채권관리관",
+   "quote": "대통령령으로 정하는 경우는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리사무 담당자",
+   "quote": "재정상 국가의 이익에 적합하도록 처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1102:0",
+   "art": 1102,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "채권을 발생하게 하거나 안 자",
+   "quote": "지체 없이 채권관리관에게 채권이 발생하였음을 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "을 기록할 장부를 갖추어 두고",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "수입징수관에게 채무자에 대한 납입고지를 할 것을 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "채권관리관이 스스로 채무자에게 납입고지를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "수입징수관",
+   "quote": "지체 없이 납입고지를 하고 그 사실을 해당 채권관리관에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "제1항과 제2항",
+   "quote": "에 대하여는 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "수입징수관에게 이행의 독촉을 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "독촉",
+   "quote": "독촉장은 납입기한이 지난 날부터 7일 이내에 발급하고",
+   "targets": [],
+   "note": "독촉장 발급·독촉기한 기준"
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "독촉",
+   "quote": "제13조제1항 단서 및 같은 조 제2항을 준용한다",
+   "targets": [
+    [
+     1300,
+     1
+    ],
+    [
+     1300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1402:1",
+   "art": 1402,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "체납액 회수업무\"라 한다)를 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1402:2",
+   "art": 1402,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "수탁기관",
+   "quote": "제3자에게 다시 위탁할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "1402:3",
+   "art": 1402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "재정경제부장관과 미리 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1402:3",
+   "art": 1402,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재정경제부장관",
+   "quote": "위탁받을 수 있는 자의 범위를 제한할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1402:4",
+   "art": 1402,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1403:1",
+   "art": 1403,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "보고하게 하거나 위탁사무 처리 결과에 대하여 감사를 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1403:2",
+   "art": 1403,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "시정조치 또는 관계 임원과 직원에 대한 문책을 요구할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1403:3",
+   "art": 1403,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재정경제부장관",
+   "quote": "위탁사무에 관한 자료를 요구하거나 필요한 조치를 하도록 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1403:4",
+   "art": 1403,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1500:0",
+   "art": 1500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "다음 각 호의 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:0",
+   "art": 1500,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "각 중앙관서의 장",
+   "quote": "체납액 회수업무를 위탁한 경우",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "지체 없이 제13조에 따른 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "채권관리관",
+   "quote": "이행기한을 연장할 수 있는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "배당(配當)을 요구하거나 채권신고를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "담보 제공이나 보증인을 세울 것을 요구하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "지체 없이 그 담보권의 설정에 관하여 등기 또는 등록을 하거나",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "선량한 관리자의 주의로써 다루고 보존하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "담보물",
+   "quote": "이에 관계되는 법령에서 정하는 바에 따라 이를 다루어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "담보물",
+   "quote": "물품출납공무원이 이를 보관하며",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "출납명령은 채권관리관이 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "가압류 또는 가처분 절차를 밟을 것을 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:0",
+   "art": 2100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "채권자대위권을 행사하기 위한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙관서의 장",
+   "quote": "지체 없이 법무부장관에게 그 취소를 법원에 청구할 것을 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:0",
+   "art": 2300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "지체 없이 시효중단을 위한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "그 채권의 보전이나 추심(推尋)에 관한 사무를 정지할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "채권관리관",
+   "quote": "담보 또는 증거물건 등의 보존에 관한 사무는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "지체 없이 이를 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "수입징수관 등",
+   "quote": "그 사실을 채권관리관에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2502:1",
+   "art": 2502,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "해당 자료를 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2502:1",
+   "art": 2502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "각 중앙관서의 장",
+   "quote": "체납 또는 관리정지 자료를 제공하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "2502:2",
+   "art": 2502,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "자료를 제공받은 자",
+   "quote": "업무목적 외의 목적으로 누설하거나 이용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2502:3",
+   "art": 2502,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권 이행기한",
+   "quote": "일정한 기한으로 명시되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "분할하여 이행기한을 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "이행연기특약\"이라 한다)을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "이행기한이 지난 후에도 이행연기특약을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "그 특약 전에 미리 징수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2700:3",
+   "art": 2700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "이행기한도 동시에 연기할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "채권관리관",
+   "quote": "로부터 5년을 초과할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "분할하여 이행하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "담보를 제공하게 하고, 그 채권에 대하여 이자를 붙여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "채권관리관",
+   "quote": "담보 제공이나 이자를 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "집행권원을 취득하기 위하여 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "대통령령으로 정하는 조건을 붙여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "법무부장관에게 그 절차를 밟을 것을 요청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "그 채무(연체금 및 이자를 포함한다. 이하 이 조에서 같다)를 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW4",
+   "subject": "채권관리관",
+   "quote": "한 경우에는 제1항을 준용한다",
+   "targets": [
+    [
+     3100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "채권관리관",
+   "quote": "채무자의 제3자에 대한 대부금을 면제할 것을 조건으로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "그 채무의 전부 또는 일부를 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "대통령의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "미리 국회의 의결을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "정부",
+   "quote": "에 대하여는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "3100:4",
+   "art": 3100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "채무 면제 결과를 지체 없이 국회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:5",
+   "art": 3100,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "고 이행기한을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "채권관리관",
+   "quote": "연체금을 붙이지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국립학교 수업료 등 채권의 관리자",
+   "quote": "연체금의 전부 또는 일부를 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "계약담당공무원",
+   "quote": "채권의 감면이나 이행기한의 연장에 관하여 규정할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "계약담당공무원",
+   "quote": "계약의 내용을 정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "각 중앙관서의 장",
+   "quote": "재정경제부장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재정경제부장관",
+   "quote": "채권현재액 총계산서를 작성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재정경제부장관",
+   "quote": "감사원에 제출하여 그 검사를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:3",
+   "art": 3700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "일까지 국회에 보고하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "각 중앙관서의 장",
+   "quote": "에서 포상금을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "각 중앙관서의 장",
+   "quote": "는 포상금을 지급하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "은닉재산",
+   "quote": "은닉재산은 체납자가 은닉한 현금, 예금, 주식",
+   "targets": []
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "은닉재산",
+   "quote": "다음 각 호의 재산은 제외한다",
+   "targets": []
+  },
+  {
+   "key": "3800:3",
+   "art": 3800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신고자",
+   "quote": "서명 또는 날인한 문서로 하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "3800:4",
+   "art": 3800,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "포상금 지급 업무 담당 공무원",
+   "quote": "타인에게 제공 또는 누설하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "3800:5",
+   "art": 3800,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  }
+ ],
+ "observations": [
+  {
+   "key": "2800:1",
+   "family": "wording",
+   "quote": "그 이행기간으로부터 5년을 초과할 수 없다",
+   "note": "연장 한도는 이행기한을 기준으로 하는데 \"이행기간으로부터\"라 적어 같은 조·장의 \"이행기한\"과 용어가 어긋난다."
+  }
+ ]
+}

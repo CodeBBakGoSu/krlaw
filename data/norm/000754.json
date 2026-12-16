@@ -1,0 +1,924 @@
+{
+ "act_id": "000754",
+ "act_name": "생명공학육성법",
+ "reader": "claude-b029",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 생명공학연구의 기반을 조성하여 생명공학을 효율적으로 육성ㆍ발전시키고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "생명공학",
+   "quote": "\"생명공학\"이란 각종 생물체의 생물학적 시스템, 생체, 유전체",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "기초의과학",
+   "quote": "\"기초의과학\"이란 생명현상의 기전(起傳), 질병의 원인",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "관계중앙행정기관",
+   "quote": "\"관계중앙행정기관\"이란 기획재정부, 교육부, 과학기술정보통신부",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "종합적인 시책을 세우고 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방자치단체",
+   "quote": "진흥시책을 세우고 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "기업ㆍ대학ㆍ연구기관 등",
+   "quote": "활용될 수 있도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에 의한다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "과학기술정보통신부장관에게 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "생명공학육성기본계획(이하 \"기본계획\"이라 한다)을 수립한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기본계획",
+   "quote": "기본계획에는 다음의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "심의를 거쳐 기본계획을 확정한다",
+   "targets": []
+  },
+  {
+   "key": "500:5",
+   "art": 500,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "시행계획\"이라 한다)을 수립하고 시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "농림축산식품부장관",
+   "quote": "농림축산식품부장관이 총괄하여 수립하고 시행한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "미리 과학기술정보통신부장관과 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "기본지침을 작성하여 관계중앙행정기관의 장에게 통보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "생명공학종합정책심의회",
+   "quote": "생명공학종합정책심의회(이하 \"심의회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "심의회",
+   "quote": "심의회는 다음 사항을 심의 결정한다",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의회",
+   "quote": "17인 이내의 위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "700:4",
+   "art": 700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의회",
+   "quote": "위원장은 과학기술정보통신부장관이 되고",
+   "targets": []
+  },
+  {
+   "key": "700:5",
+   "art": 700,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "심의회",
+   "quote": "회에 실무위원회를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:6",
+   "art": 700,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "종합적인 시책을 세우고 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "과학기술정보통신부장관 및 보건복지부장관",
+   "quote": "기초의과학 분야의 연구개발 촉진 및 육성업무는 과학기술정보통신부장관 및 보건복지부장관의 소관으로 하고",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관과 보건복지부장관",
+   "quote": "수립하려는 때에는 협의하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "별 세부시책을 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "관련된 실태조사를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "자료의 제출을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자료의 제출을 요청받은 자",
+   "quote": "특별한 사유가 없으면 이에 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 결과를 정책에 반영하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "연구개발사업을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "협약을 맺어 연구하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1102:1",
+   "art": 1102,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "유망 생명공학기술을 지정하여 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1102:2",
+   "art": 1102,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "다음 각 호의 사항을 종합적으로 고려할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1102:3",
+   "art": 1102,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "변경 또는 지정 해제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1102:4",
+   "art": 1102,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "경우에는 이를 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1102:5",
+   "art": 1102,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "공동ㆍ융복합연구를 촉진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "다음 각 호의 사업을 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "국제협력을 적극 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "다음 각 호의 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "공동으로 참여하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "서 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "실험지침을 작성ㆍ시행하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "실험지침",
+   "quote": "실험지침에서는 생명공학의 연구와 이의 산업화 과정에서 예견될 수 있는",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "한 지원시책을 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "다음 각 호의 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "위한 시책을 강구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "관한 사업을 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "임상 및 검정체제를 확립한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "전문인력 양성에 관한 시책을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "과학기술정보통신부장관",
+   "quote": "에 반영하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "다음 각 호의 사업을 추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "용하는 방안을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "정보를 주기적으로 조사하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "관련된 자료를 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 세부사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "생명공학 분류체계를 수립하고 지속적으로 보완ㆍ발전시켜야 한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "시책을 수립ㆍ추진할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "생명공학기술 표준",
+   "quote": "한국산업표준이 제정되어 있는 사항에 대해서는 그 표준에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2002:2",
+   "art": 2002,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "관련 통계를 조사ㆍ분석ㆍ유지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "관계중앙행정기관의 장",
+   "quote": "관련 자료를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자료의 제출을 요청받은 자",
+   "quote": "특별한 사유가 없으면 이에 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "제도나 규정을 마련하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계중앙행정기관의 장",
+   "quote": ", 개선방안을 검토하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "연구원\"이라 한다)을 설립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "한국생명공학연구원",
+   "quote": "을 받는 특정연구기관으로 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "정책센터\"라 한다)을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "과학기술정보통신부장관",
+   "quote": "우 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     2400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2400:4",
+   "art": 2400,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "필요한 사항은 과학기술정보통신부장관이 정한다",
+   "targets": []
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": ")를 지정하여 운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "운영에 필요한 경비를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "생명공학연구활동 수입자",
+   "quote": "수입신고 수리 전에 반출할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 일부를 다른 행정기관이나 그 소속 기관의 장에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 일부를 생명공학 관련 기관ㆍ단체에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:3",
+   "art": 2700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:0",
+   "art": 2800,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "위탁받은 업무에 종사하는 임직원",
+   "quote": "적용할 때에는 공무원으로 본다",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

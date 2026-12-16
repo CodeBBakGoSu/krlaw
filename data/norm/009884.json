@@ -1,0 +1,624 @@
+{
+ "act_id": "009884",
+ "act_name": "공무원의 노동조합 설립 및 운영 등에 관한 법률",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "공무원의 노동조합 설립 및 운영 등에 관한 사항을 정함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 \"공무원\"이란 「국가공무원법」 제2조 및 「지방공무원법」 제2조에서 규정하고 있는 공무원을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "이 법",
+   "quote": "사실상 노무에 종사하는 공무원과 「교원의 노동조합 설립 및 운영 등에 관한 법률」의 적용을 받는 교원인 공무원은 제외한다",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "공무원",
+   "quote": "「국가공무원법」 제66조제1항 본문 및 「지방공무원법」 제58조제1항 본문을 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "공무원",
+   "quote": "공무원의 의무에 반하는 행위를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "노동조합과 그 조합원",
+   "quote": "정치활동을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공무원",
+   "quote": "노동조합을 설립하려는 경우에는 국회ㆍ법원ㆍ헌법재판소",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노동조합을 설립하려는 사람",
+   "quote": "고용노동부장관에게 설립신고서를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "공무원",
+   "quote": "노동조합에 가입할 수 있는 사람의 범위는 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "공무원",
+   "quote": "공무원은 노동조합에 가입할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "공무원의 범위는 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공무원",
+   "quote": "임용권자의 동의를 받아 노동조합으로부터 급여를 지급받으면서 노동조합의 업무에만 종사할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "임용권자",
+   "quote": "따라 휴직명령을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:4",
+   "art": 700,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "국가·지방자치단체",
+   "quote": "불리한 처우를 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "702:1",
+   "art": 702,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공무원",
+   "quote": "보수의 손실 없이 정부교섭대표와의 협의ㆍ교섭, 고충처리",
+   "targets": []
+  },
+  {
+   "key": "702:2",
+   "art": 702,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "경제사회노동위원회",
+   "quote": "공무원근무시간면제심의위원회(이하 이 조에서 \"심의위원회\"라 한다)를 「경제사회노동위원회법」에 따른 경제사회노동위원회에 둔다",
+   "targets": []
+  },
+  {
+   "key": "702:3",
+   "art": 702,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의위원회",
+   "quote": "근무시간 면제 한도를 심의ㆍ의결하고, 3년마다 그 적정성 여부를 재심의하여 의결할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "702:4",
+   "art": 702,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "이 법",
+   "quote": "그 부분에 한정하여 무효로 한다",
+   "targets": []
+  },
+  {
+   "key": "703:0",
+   "art": 703,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정부교섭대표",
+   "quote": "국민이 알 수 있도록 전년도에 노동조합별로 근무시간을 면제받은 시간",
+   "targets": []
+  },
+  {
+   "key": "703:0",
+   "art": 703,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "임용권자",
+   "quote": "정부교섭대표가 아닌 임용권자는 정부교섭대표에게 해당 기관의 근무시간 면제 관련 자료를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "노동조합의 대표자",
+   "quote": "단체협약을 체결할 권한을 가진다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "노동조합의 대표자",
+   "quote": "사항은 교섭의 대상이 될 수 없다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정부교섭대표",
+   "quote": "정당한 사유가 없으면 그 요구에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부교섭대표",
+   "quote": "다른 정부교섭대표와 공동으로 교섭하거나",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부교섭대표",
+   "quote": "관계 기관의 장으로 하여금 교섭에 참여하게 할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "800:5",
+   "art": 800,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "정부교섭대표",
+   "quote": "소속 공무원으로 하여금 교섭 및 단체협약 체결을 하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노동조합",
+   "quote": "조합원으로 교섭위원을 구성하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노동조합의 대표자",
+   "quote": "서면으로 교섭을 요구하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정부교섭대표",
+   "quote": "교섭을 요구받은 사실을 공고하여",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부교섭대표",
+   "quote": "교섭창구를 단일화하도록 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정부교섭대표",
+   "quote": "교섭창구가 단일화된 때에는 교섭에 응하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "정부교섭대표",
+   "quote": "요구하더라도 이를 거부할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:6",
+   "art": 900,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "단체협약",
+   "quote": "단체협약으로서의 효력을 가지지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "정부교섭대표",
+   "quote": "이행될 수 있도록 성실하게 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "노동조합과 그 조합원",
+   "quote": "어떠한 행위도 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "당사자",
+   "quote": "(이하 \"중앙노동위원회\"라 한다)에 조정(調停)을 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙노동위원회",
+   "quote": "지체 없이 조정을 시작하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "당사자",
+   "quote": "조정에 성실하게 임하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중앙노동위원회",
+   "quote": "수락을 권고하는 동시에 그 조정안에 이유를 붙여 공표할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙노동위원회",
+   "quote": "날부터 30일 이내에 마쳐야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "중앙노동위원회",
+   "quote": "범위에서 조정기간을 연장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙노동위원회",
+   "quote": "지체 없이 중재(仲裁)를 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙노동위원회",
+   "quote": "공무원 노동관계 조정위원회(이하 \"위원회\"라 한다)를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "7명 이내의 공익위원으로 구성한다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "대통령",
+   "quote": "고용노동부장관의 제청으로 대통령이 위촉한다",
+   "targets": []
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "이 법",
+   "quote": "정원이 따로 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원회",
+   "quote": "위원회에는 전원회의와 소위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "전원회의",
+   "quote": "따른 공익위원 전원으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "소위원회",
+   "quote": "협의하여 지명하는 3명으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "관계 당사자",
+   "quote": "하여 행정소송을 제기할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "중재재정",
+   "quote": "아니하면 그 중재재정은 확정된다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 당사자",
+   "quote": "관계 당사자는 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "중재재정",
+   "quote": "그 효력이 정지되지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1600:5",
+   "art": 1600,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "중재재정",
+   "quote": "단체협약과 같은 효력을 가진다",
+   "targets": []
+  },
+  {
+   "key": "1600:6",
+   "art": 1600,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중앙노동위원회",
+   "quote": "확정된 중재재정의 내용을 국회, 지방의회, 지방자치단체의 장 등에게 통보할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "설립ㆍ운영하는 것을 방해하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "이 법",
+   "quote": "「노동조합 및 노동관계조정법」에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "이 법",
+   "quote": "제94조 중 \"제88조 내지 제93조\"는 \"제93조\"로 보고",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법에 따른 노동조합에 대해서는 적용하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "1800:0",
+   "art": 1800,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "누구든지",
+   "quote": "5년 이하의 징역 또는 5천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     1100,
+     0
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

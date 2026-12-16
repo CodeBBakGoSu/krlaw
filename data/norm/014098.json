@@ -1,0 +1,692 @@
+{
+ "act_id": "014098",
+ "act_name": "녹색융합클러스터의 조성 및 육성에 관한 법률",
+ "reader": "claude-b019",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "국가",
+   "quote": "이 법은 녹색융합클러스터의 조성 및 육성을 통하여",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "필요한 시책을 마련하여 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 다른 법률에 우선하여 적용한다",
+   "targets": []
+  },
+  {
+   "key": "500:0",
+   "art": 500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "녹색융합클러스터를 조성ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색융합클러스터 기본계획(이하 \"기본계획\"이라 한다)을 5년마다 수립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기후에너지환경부장관",
+   "quote": "시ㆍ도지사의 의견을 듣고 관계 중앙행정기관의 장과 협의를 한 후",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "경우에는 기본계획을 변경할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "기후에너지환경부장관",
+   "quote": "기본계획의 변경에 관하여는 제2항을 준용한다",
+   "targets": [
+    [
+     600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "600:4",
+   "art": 600,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "기후에너지환경부장관",
+   "quote": "기후에너지환경부령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "600:5",
+   "art": 600,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관",
+   "quote": "그 내용을 관보에 고시하고, 관계 시ㆍ도지사에게 지체 없이 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기본계획",
+   "quote": "기본계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "대한 실태조사를 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "실태조사의 범위와 방법, 그 밖에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색융합클러스터를 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "예정 지역을 선정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관",
+   "quote": "그 내용을 관보에 고시하고 지체 없이 관할 시ㆍ도지사에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "그 내용을 14일 이상 주민이 열람할 수 있게 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지정 등에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색융합클러스터는 다음 각 호의 요건을 갖춘 지역에 대하여 지정한다",
+   "targets": []
+  },
+  {
+   "key": "1100:0",
+   "art": 1100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "조성계획",
+   "quote": "조성계획에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "경우에는 조성계획을 변경할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색융합클러스터의 지정을 전부 또는 일부 해제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "시ㆍ도지사",
+   "quote": "변경이나 해제를 기후에너지환경부장관에게 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시ㆍ도지사",
+   "quote": "기후에너지환경부령으로 정하는 서류를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW4",
+   "subject": "기후에너지환경부장관",
+   "quote": "변경이나 해제의 절차에 관하여는 제9조를 준용한다",
+   "targets": [
+    [
+     900,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "기후에너지환경부장관",
+   "quote": "기후에너지환경부령으로 정하는 경미한 사항을 변경하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "시ㆍ도지사는 조성계획을 추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "기반시설 등의 설치를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지원 대상 등과 관련하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색혁신산업으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "대통령령으로 정하는 바에 따라 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "다음 각 호의 사항을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체",
+   "quote": "따라 지방세를 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체",
+   "quote": "공유재산을 수의계약으로 대부ㆍ사용ㆍ수익하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "다음의 요건을 모두 갖춘 기업을 녹색혁신기업으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "재정적ㆍ기술적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "기후에너지환경부장관",
+   "quote": "경우에는 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관",
+   "quote": "제1호에 해당하는 경우에는 지정을 취소하여야 한다",
+   "targets": [
+    [
+     1700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "기후에너지환경부장관",
+   "quote": "녹색혁신기업으로 지정을 하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지정 및 지정 취소에 관하여 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "전문연구기관으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "기후에너지환경부장관",
+   "quote": "경우에는 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     1800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관",
+   "quote": "제1호에 해당하는 경우에는 지정을 취소하여야 한다",
+   "targets": [
+    [
+     1800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지정 요건ㆍ절차 및 지정 취소 등에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가·지방자치단체",
+   "quote": "양성을 위한 시책을 수립ㆍ추진하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "국가·지방자치단체",
+   "quote": "제1항에 따른 시책에는 다음 각 호의 사항이 포함되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "전문인력 양성기관으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:5",
+   "art": 1900,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "경우에는 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     1900,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1900:5",
+   "art": 1900,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "제1호에 해당하는 경우에는 지정을 취소하여야 한다",
+   "targets": [
+    [
+     1900,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1900:6",
+   "art": 1900,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지정 요건ㆍ절차 및 지정 취소 등에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가·지방자치단체",
+   "quote": "사업을 시행하거나 이에 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "배출시설 설치자 등",
+   "quote": "녹색융합클러스터의 연구ㆍ실험ㆍ실증화 시설에 공급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "이 법",
+   "quote": "다음 각 호의 관계 법률 규정을 준수한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "입주기업",
+   "quote": "제2항 각 호의 관계 법률 규정을 준수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "실증화 시설 운영자",
+   "quote": "방류수수질기준을 충족할 경우에는 「물환경보전법」 제2조제9호에 따른 공공수역에 방류할 수 있고",
+   "targets": []
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "다음 각 호의 어느 하나에 해당하는 처분을 하려는 경우에는 청문을 하여야 한다",
+   "targets": [
+    [
+     1700,
+     3
+    ],
+    [
+     1800,
+     3
+    ],
+    [
+     1900,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관",
+   "quote": "그 일부를 시ㆍ도지사 또는 소속기관의 장에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "그 일부를 전문운영기관 등에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2300:3",
+   "art": 2300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "필요한 비용의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기후에너지환경부장관·시ㆍ도지사",
+   "quote": "따라 사용료를 징수할 수 있다",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

@@ -1,0 +1,4026 @@
+{
+ "act_id": "000218",
+ "act_name": "응급의료에 관한 법률",
+ "reader": "claude-b025",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "응급환자의 생명과 건강을 보호하고 국민의료를 적정하게 함을 목적으로 한다"
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이 법",
+   "quote": "이 법에서 사용하는 용어의 뜻은 다음과 같다"
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "모든 국민",
+   "quote": "차별받지 아니하고 응급의료를 받을 권리를 가진다"
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "국내에 체류하고 있는 외국인",
+   "quote": "국내에 체류하고 있는 외국인도 또한 같다"
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "모든 국민",
+   "quote": "응급의료기관등의 안내 등 기본적인 대응방법을 알 권리가 있으며"
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "교육ㆍ홍보 등 필요한 조치를 마련하여야 한다"
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "모든 국민",
+   "quote": "응급의료에 대한 시책에 대하여 알 권리를 가진다"
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "누구든지",
+   "quote": "응급환자를 발견하면 즉시 응급의료기관등에 신고하여야 한다"
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "누구든지",
+   "quote": "필요한 협조를 요청하면 누구든지 적극 협조하여야 한다"
+  },
+  {
+   "key": "502:0",
+   "art": 502,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "행위자",
+   "quote": "그 행위자는 민사책임과 상해(傷害)에 대한 형사책임을 지지 아니하며"
+  },
+  {
+   "key": "502:0",
+   "art": 502,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "행위자",
+   "quote": "사망에 대한 형사책임은 감면한다"
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "응급의료업무에 성실히 종사하여야 한다"
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "응급환자를 발견하면 즉시 응급의료를 하여야 하며"
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "응급의료종사자",
+   "quote": "정당한 사유 없이 이를 거부하거나 기피하지 못한다"
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료인",
+   "quote": "다른 의료기관에 이송할 수 있다"
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "기준 및 절차 등에 관하여 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "다른 환자보다 우선하여 상담ㆍ구조 및 응급처치를 하고 진료를 위하여 필요한 최선의 조치를 하여야 한다"
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "더 위급한 환자부터 응급의료를 실시하여야 한다"
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "응급환자에게 응급의료에 관하여 설명하고 그 동의를 받아야 한다"
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "응급의료종사자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 경우를 제외하고는 응급환자에게"
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "그 법정대리인에게 응급의료에 관하여 설명하고 그 동의를 받아야 하며"
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "응급의료종사자",
+   "quote": "동행한 사람에게 설명한 후 응급처치를 하고 의사의 의학적 판단에 따라 응급진료를 할 수 있다"
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "내용 및 절차 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급의료종사자",
+   "quote": "응급환자에 대한 응급의료를 중단하여서는 아니 된다"
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료인",
+   "quote": "지체 없이 그 환자를 적절한 응급의료가 가능한 다른 의료기관으로 이송하여야 한다"
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관의 장",
+   "quote": "응급환자의 안전한 이송에 필요한 의료기구와 인력을 제공하여야 하며"
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관의 장",
+   "quote": "진료에 필요한 의무기록(醫務記錄)을 제공하여야 한다"
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료기관의 장",
+   "quote": "이송에 든 비용을 환자에게 청구할 수 있다"
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "비용의 청구 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "그 밖의 기물(器物)을 파괴ㆍ손상하거나 점거하여서는 아니 된다"
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장 또는 응급의료기관 개설자",
+   "quote": "수사기관에 즉시 신고하여야 하고"
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장 또는 응급의료기관 개설자",
+   "quote": "구청장(자치구의 구청장을 말한다. 이하 같다)에게 통보하여야 한다"
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장 또는 응급의료기관 개설자",
+   "quote": "보건복지부령으로 정하는 바에 따라 보호 조치를 하여야 한다"
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 및 지방자치단체",
+   "quote": "응급의료를 제공하기 위한 시책을 마련하고 시행하여야 한다"
+  },
+  {
+   "key": "1302:1",
+   "art": 1302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "응급의료기본계획(이하 \"기본계획\"이라 한다)을 5년마다 수립하여야 한다"
+  },
+  {
+   "key": "1302:2",
+   "art": 1302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "공공보건의료 기본계획과 연계하여 수립하여야 하며"
+  },
+  {
+   "key": "1302:2",
+   "art": 1302,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기본계획",
+   "quote": "다음 각 호의 사항을 포함하여야 한다"
+  },
+  {
+   "key": "1302:3",
+   "art": 1302,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "지체 없이 이를 관계 중앙행정기관의 장과 시ㆍ도지사에게 통보하여야 한다"
+  },
+  {
+   "key": "1302:4",
+   "art": 1302,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "심의를 거쳐 기본계획을 변경할 수 있다"
+  },
+  {
+   "key": "1302:5",
+   "art": 1302,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "기본계획에 따른 연차별 시행계획을 수립하여야 한다"
+  },
+  {
+   "key": "1303:1",
+   "art": 1303,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "지역응급의료시행계획을 수립하여 시행하여야 한다"
+  },
+  {
+   "key": "1303:2",
+   "art": 1303,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역응급의료시행계획",
+   "quote": "다음 각 호의 사항을 포함하여야 한다"
+  },
+  {
+   "key": "1303:3",
+   "art": 1303,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "지역응급의료시행계획 및 그 시행결과를 평가할 수 있다"
+  },
+  {
+   "key": "1303:4",
+   "art": 1303,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "계획 및 사업의 변경 또는 시정을 요구할 수 있다"
+  },
+  {
+   "key": "1303:5",
+   "art": 1303,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "평가에 관하여는 대통령령으로 정한다"
+  },
+  {
+   "key": "1304:1",
+   "art": 1304,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 및 시ㆍ도지사",
+   "quote": "장에게 자료제공 등의 협조를 요청할 수 있다"
+  },
+  {
+   "key": "1304:2",
+   "art": 1304,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "협조요청을 받은 기관의 장 등",
+   "quote": "특별한 사유가 없는 한 이에 응하여야 한다"
+  },
+  {
+   "key": "1304:3",
+   "art": 1304,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "그 관리 및 활용 등은 대통령령으로 정한다"
+  },
+  {
+   "key": "1305:1",
+   "art": 1305,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "보건복지부",
+   "quote": "보건복지부에 중앙응급의료위원회(이하 \"중앙위원회\"라 한다)를 둔다"
+  },
+  {
+   "key": "1305:2",
+   "art": 1305,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙위원회",
+   "quote": "위원장 1명과 부위원장 1명을 포함한 15명 이내의 위원으로 구성한다"
+  },
+  {
+   "key": "1305:3",
+   "art": 1305,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙위원회",
+   "quote": "위원장은 보건복지부장관이 되고 부위원장은 위원 중 위원장이 지명하며"
+  },
+  {
+   "key": "1305:4",
+   "art": 1305,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙위원회",
+   "quote": "당연직 위원은 다음 각 호의 사람으로 한다"
+  },
+  {
+   "key": "1305:5",
+   "art": 1305,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중앙위원회",
+   "quote": "위촉 위원은 다음 각 호의 사람으로서 위원장이 위촉한다"
+  },
+  {
+   "key": "1305:6",
+   "art": 1305,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "중앙위원회",
+   "quote": "중앙위원회는 다음 각 호의 사항을 심의한다"
+  },
+  {
+   "key": "1305:7",
+   "art": 1305,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙위원회",
+   "quote": "중앙위원회는 매년 2회 이상 개최하여야 한다"
+  },
+  {
+   "key": "1305:8",
+   "art": 1305,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "회의 및 운영에 관한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "1306:1",
+   "art": 1306,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "시ㆍ도",
+   "quote": "시ㆍ도응급의료위원회(이하 \"시ㆍ도위원회\"라 한다)를 둔다"
+  },
+  {
+   "key": "1306:2",
+   "art": 1306,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "시ㆍ도위원회",
+   "quote": "시ㆍ도위원회는 해당 시ㆍ도의 응급의료에 관한 다음 각 호의 사항을 심의한다"
+  },
+  {
+   "key": "1306:3",
+   "art": 1306,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "시ㆍ도 응급의료지원단을 설치ㆍ운영한다"
+  },
+  {
+   "key": "1306:3",
+   "art": 1306,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "시ㆍ도지사",
+   "quote": "공공보건의료 지원단과 통합하여 운영할 수 있다"
+  },
+  {
+   "key": "1306:4",
+   "art": 1306,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도위원회",
+   "quote": "시ㆍ도위원회는 매년 2회 이상 개최하여야 한다"
+  },
+  {
+   "key": "1306:5",
+   "art": 1306,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "시ㆍ도 조례",
+   "quote": "대통령령으로 정하는 기준에 따라 해당 시ㆍ도의 조례로 정한다"
+  },
+  {
+   "key": "1307:1",
+   "art": 1307,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "5년마다 응급의료 실태조사를 실시하고, 그 결과를 공표하여야 한다"
+  },
+  {
+   "key": "1307:2",
+   "art": 1307,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "자료의 제출 또는 의견의 진술을 요청할 수 있다"
+  },
+  {
+   "key": "1307:2",
+   "art": 1307,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "요청을 받은 자는 정당한 사유가 없으면 이에 협조하여야 한다"
+  },
+  {
+   "key": "1307:3",
+   "art": 1307,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "내용, 방법 및 공표 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 또는 시ㆍ도지사",
+   "quote": "구조 및 응급처치에 관한 교육을 받도록 명할 수 있다"
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "교육을 받도록 명받은 사람",
+   "quote": "교육을 받도록 명받은 사람은 정당한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관 및 시ㆍ도지사",
+   "quote": "교육ㆍ홍보를 위한 계획을 매년 수립하고 실시하여야 한다"
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "교육ㆍ홍보 계획의 수립 시 소방청장과 협의하여야 한다"
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "실시한 결과를 보건복지부장관에게 통보하여야 한다"
+  },
+  {
+   "key": "1400:4",
+   "art": 1400,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "통보 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가 및 지방자치단체",
+   "quote": "정보통신망(이하 \"응급의료정보통신망\"이라 한다)을 구축하여야 한다"
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "운용비용 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "다음 각 호의 정보의 제공을 요청할 수 있다"
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "보건복지부장관",
+   "quote": "업무를 수행하기 위하여 필요한 경우로 한정한다"
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 중앙행정기관의 장등",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "1500:5",
+   "art": 1500,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "보건복지부장관",
+   "quote": "고유식별정보(주민등록번호를 포함한다)가 포함된 자료를 처리할 수 있다"
+  },
+  {
+   "key": "1500:6",
+   "art": 1500,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관계 중앙행정기관의 장등",
+   "quote": "사전에 보건복지부장관과 협의하여야 한다"
+  },
+  {
+   "key": "1500:6",
+   "art": 1500,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "해당 정보 수집의 목적 범위에서 정보를 제공할 수 있고"
+  },
+  {
+   "key": "1500:6",
+   "art": 1500,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "관계 중앙행정기관의 장등",
+   "quote": "제공받은 목적의 범위에서만 이를 보유ㆍ활용할 수 있다"
+  },
+  {
+   "key": "1500:7",
+   "art": 1500,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "개인정보 보호를 위하여 필요한 시책을 마련하여야 한다"
+  },
+  {
+   "key": "1502:0",
+   "art": 1502,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "조사ㆍ통계사업을 시행할 수 있다"
+  },
+  {
+   "key": "1502:0",
+   "art": 1502,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "-",
+   "quote": "통계자료의 수집 및 통계의 작성 등에 관하여는 「통계법」을 준용한다",
+   "note": "다른 법(통계법) 준용"
+  },
+  {
+   "key": "1503:1",
+   "art": 1503,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가와 지방자치단체",
+   "quote": "비상대응매뉴얼을 마련하고 의료인에게 이에 대한 교육을 실시하여야 한다"
+  },
+  {
+   "key": "1503:2",
+   "art": 1503,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "교육 참가자에 대한 비용지원 등에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "응급의료기관등 및 응급의료시설에 대하여 필요한 재정 지원을 할 수 있다"
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "응급장비를 갖추어야 하는 시설 등에 대하여 필요한 재정 지원을 할 수 있다"
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "지원한 응급의료기관등에 대하여 필요한 재정 지원을 할 수 있다"
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "업무의 내용ㆍ결과 등에 대하여 평가를 할 수 있다"
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관등의 장",
+   "quote": "특별한 사유가 없으면 평가에 응하여야 한다"
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "필요한 자료의 제공을 요청할 수 있다"
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자료의 제공을 요청받은 응급의료기관등",
+   "quote": "정당한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "응급의료기관등에 대한 평가 결과를 공표할 수 있다"
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "행정적ㆍ재정적 지원을 할 수 있다"
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "평가결과 공표 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "응급의료종사자에게 응급의료 업무에 종사할 것을 명하거나"
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "중앙행정기관의 장 또는 관계 기관의 장에게 협조를 요청할 수 있다"
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "응급의료종사자, 의료기관의 장 및 구급차등을 운용하는 자",
+   "quote": "정당한 사유가 없으면 제1항에 따른 명령을 거부할 수 없다"
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "응급처치 등에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "보건복지부장관",
+   "quote": "응급의료기금(이하 \"기금\"이라 한다)을 설치한다"
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "기금의 관리ㆍ운용을 대통령령으로 정하는 의료 관련 기관 또는 의료 관련 단체"
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "기금의 관리ㆍ운용에 관한 사무를 감독하며 이에 필요한 명령을 할 수 있다"
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "관리ㆍ운용에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 재원으로 조성한다"
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "매 회계연도의 세출예산에 계상하여야 한다"
+  },
+  {
+   "key": "2100:0",
+   "art": 2100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 용도로 사용한다"
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료기관과 구급차등을 운용하는 자",
+   "quote": "대신 지급하여 줄 것을 청구할 수 있다"
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기금관리기관의 장",
+   "quote": "심사하여 그 미수금을 기금에서 대신 지급하여야 한다"
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가나 지방자치단체",
+   "quote": "대지급에 필요한 비용을 기금관리기관의 장에게 보조할 수 있다"
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금관리기관의 장",
+   "quote": "그 대지급금(代支給金)을 구상(求償)할 수 있다."
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금관리기관의 장",
+   "quote": "기한을 정하여 독촉할 수 있다"
+  },
+  {
+   "key": "2200:6",
+   "art": 2200,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금관리기관의 장",
+   "quote": "국세 체납처분의 예에 따라 이를 징수할 수 있다"
+  },
+  {
+   "key": "2200:7",
+   "art": 2200,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금관리기관의 장",
+   "quote": "대지급금을 결손으로 처리할 수 있다"
+  },
+  {
+   "key": "2200:8",
+   "art": 2200,
+   "para": 8,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "결손처분 절차 등에 관하여 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "2202:1",
+   "art": 2202,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금관리기관의 장",
+   "quote": "등에 관한 자료의 제공을 요청할 수 있다"
+  },
+  {
+   "key": "2202:2",
+   "art": 2202,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 기관",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "2202:3",
+   "art": 2202,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "-",
+   "quote": "사용료와 수수료 등을 면제한다",
+   "note": "수수료 면제"
+  },
+  {
+   "key": "2203:1",
+   "art": 2203,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "기금관리기관의 장",
+   "quote": "3년 동안 행사하지 아니하면 소멸시효가 완성된다"
+  },
+  {
+   "key": "2203:2",
+   "art": 2203,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "-",
+   "quote": "그 밖의 소멸시효에 관하여는 「민법」에 따른다",
+   "note": "민법에 따른다는 규정"
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "보건복지부장관",
+   "quote": "지급기준은 보건복지부장관이 정한다"
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "응급의료수가에 차등(差等)을 둘 수 있다"
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "구급차등을 운용하는 자",
+   "quote": "이송처치료를 그 응급환자로부터 받을 수 있다"
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "구급차등을 운용하는 자",
+   "quote": "별도의 비용을 받아서는 아니 된다"
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "중앙응급의료센터를 설치ㆍ운영할 수 있다"
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "중앙응급의료센터",
+   "quote": "응급의료에 관한 다음 각 호의 업무를 수행하게 하기 위하여"
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "의료기관ㆍ관계전문기관ㆍ법인ㆍ단체에 위탁할 수 있다"
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "예산의 범위에서 그 운영에 필요한 경비를 지원할 수 있다"
+  },
+  {
+   "key": "2500:3",
+   "art": 2500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "운영의 위탁 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "권역응급의료센터를 지정할 수 있다"
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "권역응급의료센터",
+   "quote": "응급의료에 관한 다음 각 호의 업무를 수행하게 하기 위하여"
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "업무와 중증응급환자의 기준 등은 권역 내 응급의료 수요와 공급 등을 고려하여 보건복지부령으로 정한다"
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "지역별로 응급의료지원센터를 설치ㆍ운영하여야 한다"
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "응급의료지원센터",
+   "quote": "응급의료지원센터의 업무는 다음 각 호와 같다"
+  },
+  {
+   "key": "2700:3",
+   "art": 2700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "관계 전문기관ㆍ법인ㆍ단체에 위탁할 수 있다"
+  },
+  {
+   "key": "2700:4",
+   "art": 2700,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "그 운영에 드는 비용을 지원할 수 있다"
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "응급의료지원센터의 장",
+   "quote": "응급의료정보관리체계를 구축하여야 하며"
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "응급의료지원센터의 장",
+   "quote": "응급의료에 관한 정보제공을 요청할 수 있다"
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "응급의료지원센터의 장",
+   "quote": "구급차등의 출동 등 응급의료에 필요한 조치를 요청할 수 있다"
+  },
+  {
+   "key": "2800:3",
+   "art": 2800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "특별한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "2800:4",
+   "art": 2800,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "정보제공 등에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "분야별로 전문응급의료센터를 지정할 수 있다"
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "기준ㆍ방법 및 절차 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "지역응급의료센터를 지정할 수 있다"
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역응급의료센터",
+   "quote": "응급의료에 관한 다음 각 호의 업무를 수행하게 하기 위하여"
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "업무 등에 필요한 사항은 시ㆍ도의 응급의료 수요와 공급 등을 고려하여 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3002:1",
+   "art": 3002,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "권역외상센터를 지정할 수 있다"
+  },
+  {
+   "key": "3002:1",
+   "art": 3002,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "권역외상센터",
+   "quote": "외상환자의 응급의료에 관한 다음 각 호의 업무를 수행하게 하기 위하여"
+  },
+  {
+   "key": "3002:2",
+   "art": 3002,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "권역외상센터",
+   "quote": "다음 각 호의 요건을 갖추어야 한다"
+  },
+  {
+   "key": "3002:3",
+   "art": 3002,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "지정의 기준ㆍ방법 및 절차 등에 관한 구체적인 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3003:1",
+   "art": 3003,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "지역외상센터를 지정할 수 있다"
+  },
+  {
+   "key": "3003:2",
+   "art": 3003,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "구체적인 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3004:0",
+   "art": 3004,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가 및 지방자치단체",
+   "quote": "행정적ㆍ재정적 지원을 실시할 수 있다"
+  },
+  {
+   "key": "3005:1",
+   "art": 3005,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "정신질환자응급의료센터를 지정할 수 있다"
+  },
+  {
+   "key": "3005:2",
+   "art": 3005,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "구체적인 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "지역응급의료기관을 지정할 수 있다"
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "지역응급의료기관",
+   "quote": "응급의료에 관한 다음 각 호의 업무를 수행하게 하기 위하여"
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "「의료법」 제3조제2항제3호가목의 병원 중에서 지정할 수 있다"
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "업무 등에 필요한 사항은 시ㆍ군ㆍ구의 응급의료 수요와 공급 등을 고려하여 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3102:1",
+   "art": 3102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관",
+   "quote": "시설, 인력 및 장비 등을 유지하여 운영하여야 한다"
+  },
+  {
+   "key": "3102:2",
+   "art": 3102,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "-",
+   "quote": "인력 및 장비에는 보안인력과 보안장비가 포함되어야 한다"
+  },
+  {
+   "key": "3102:3",
+   "art": 3102,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "세부적인 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3102:4",
+   "art": 3102,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "보건복지부장관이 정하는 절차에 따라 그 예외를 인정할 수 있다"
+  },
+  {
+   "key": "3102:5",
+   "art": 3102,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "중앙응급의료센터에 통보하여야 하고"
+  },
+  {
+   "key": "3102:5",
+   "art": 3102,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중앙응급의료센터",
+   "quote": "응급의료정보통신망을 통하여 공개하여야 한다"
+  },
+  {
+   "key": "3102:6",
+   "art": 3102,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "응급의료기관등에 대한 평가에 반영할 수 있다"
+  },
+  {
+   "key": "3103:1",
+   "art": 3103,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 및 시ㆍ도지사, 시장ㆍ군수ㆍ구청장",
+   "quote": "재지정하거나 지정을 취소할 수 있다"
+  },
+  {
+   "key": "3103:1",
+   "art": 3103,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관 및 시ㆍ도지사, 시장ㆍ군수ㆍ구청장",
+   "quote": "제1호를 충족하지 못한 경우에는 지정을 취소하여야 한다"
+  },
+  {
+   "key": "3103:2",
+   "art": 3103,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "재지정 절차 및 방법 등은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3104:1",
+   "art": 3104,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장 및 구급차등의 운용자",
+   "quote": "응급환자 등의 중증도를 분류하고 감염병 의심환자 등을 선별하여야 한다"
+  },
+  {
+   "key": "3104:2",
+   "art": 3104,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "격리 진료할 수 있도록 시설 등을 확보하여야 한다"
+  },
+  {
+   "key": "3104:3",
+   "art": 3104,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자",
+   "quote": "종합적으로 고려하여 이송하여야 한다"
+  },
+  {
+   "key": "3104:4",
+   "art": 3104,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "권역응급의료센터의 장",
+   "quote": "경증에 해당하는 응급환자를 다른 응급의료기관에 이송할 수 있다"
+  },
+  {
+   "key": "3104:4",
+   "art": 3104,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "-",
+   "quote": "관련 절차는 제7조제2항을 준용한다",
+   "targets": [
+    [
+     700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3104:5",
+   "art": 3104,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "격리 시설 기준 등에 관한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3105:1",
+   "art": 3105,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급실 출입 제한 대상자",
+   "quote": "응급실에 출입하여서는 아니 된다"
+  },
+  {
+   "key": "3105:2",
+   "art": 3105,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "출입할 수 없도록 관리하여야 하고"
+  },
+  {
+   "key": "3105:2",
+   "art": 3105,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "응급실에 출입하는 사람의 성명 등을 기록ㆍ관리하여야 한다"
+  },
+  {
+   "key": "3105:3",
+   "art": 3105,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "기록ㆍ관리에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3105:4",
+   "art": 3105,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "응급실을 출입하도록 할 수 있다"
+  },
+  {
+   "key": "3105:5",
+   "art": 3105,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급실을 출입하는 자",
+   "quote": "증표를 지니고 이를 관계인에게 보여주어야 한다"
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관",
+   "quote": "비상진료체계\"라 한다)를 갖추어야 한다"
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료종사자",
+   "quote": "이를 성실히 이행하여야 한다"
+  },
+  {
+   "key": "3200:3",
+   "art": 3200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "당직전문의등\"이라 한다)를 두어야 한다"
+  },
+  {
+   "key": "3200:4",
+   "art": 3200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "응급환자를 직접 진료하게 하여야 한다"
+  },
+  {
+   "key": "3200:5",
+   "art": 3200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관",
+   "quote": "응급환자를 위한 예비병상을 확보하여야 하며"
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급의료기관",
+   "quote": "응급환자가 아닌 사람이 사용하게 하여서는 아니 된다"
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3302:1",
+   "art": 3302,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "신속하게 입원되도록 조치하여야 한다"
+  },
+  {
+   "key": "3302:2",
+   "art": 3302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "권역응급의료센터 및 지역응급의료센터의 장",
+   "quote": "기준 미만으로 유지하여야 한다"
+  },
+  {
+   "key": "3400:0",
+   "art": 3400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "이들로 하여금 응급의료를 하게 할 수 있다"
+  },
+  {
+   "key": "3402:1",
+   "art": 3402,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "야간ㆍ휴일 소아 진료기관을 지정할 수 있다"
+  },
+  {
+   "key": "3402:2",
+   "art": 3402,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "행정적ㆍ재정적 지원을 할 수 있다"
+  },
+  {
+   "key": "3402:3",
+   "art": 3402,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "지정권자",
+   "quote": "해당 지정권자가 그 지정을 취소할 수 있다"
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "위반한 사항을 시정하도록 명하여야 한다"
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "재정 지원의 전부 또는 일부를 중단할 수 있다",
+   "targets": [
+    [
+     1600,
+     1
+    ],
+    [
+     1700,
+     4
+    ],
+    [
+     3004,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3500:4",
+   "art": 3500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "응급의료수가를 차감할 수 있다",
+   "targets": [
+    [
+     2300,
+     1
+    ],
+    [
+     2300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3502:1",
+   "art": 3502,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "응급의료시설을 설치ㆍ운영하려는 의료기관",
+   "quote": "시장ㆍ군수ㆍ구청장에게 신고하여야 한다"
+  },
+  {
+   "key": "3502:1",
+   "art": 3502,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "종합병원",
+   "quote": "종합병원의 경우에는 신고를 생략할 수 있다"
+  },
+  {
+   "key": "3502:2",
+   "art": 3502,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "이 법에 적합하면 신고를 수리하여야 한다"
+  },
+  {
+   "key": "3600:1",
+   "art": 3600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "응급구조사",
+   "quote": "업무의 범위에 따라 1급 응급구조사와 2급 응급구조사로 구분한다",
+   "note": "자격 등급 구분 규정으로 다른 분류에 맞지 않음"
+  },
+  {
+   "key": "3600:2",
+   "art": 3600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "1급 응급구조사가 되려는 사람",
+   "quote": "보건복지부장관이 실시하는 시험에 합격한 후 보건복지부장관의 자격인정을 받아야 한다"
+  },
+  {
+   "key": "3600:3",
+   "art": 3600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "2급 응급구조사가 되려는 사람",
+   "quote": "보건복지부장관이 실시하는 시험에 합격한 후 보건복지부장관의 자격인정을 받아야 한다"
+  },
+  {
+   "key": "3600:4",
+   "art": 3600,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "한국보건의료인국가시험원에 위탁할 수 있다"
+  },
+  {
+   "key": "3600:5",
+   "art": 3600,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3602:1",
+   "art": 3602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "응급구조사 자격증을 교부하여야 한다"
+  },
+  {
+   "key": "3602:1",
+   "art": 3602,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "보건복지부장관",
+   "quote": "자격증을 교부해서는 아니 된다"
+  },
+  {
+   "key": "3602:2",
+   "art": 3602,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "응급구조사 자격증을 교부받은 사람",
+   "quote": "보건복지부장관에게 재교부 신청을 할 수 있다"
+  },
+  {
+   "key": "3602:3",
+   "art": 3602,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급구조사",
+   "quote": "수행하게 하여서는 아니 된다"
+  },
+  {
+   "key": "3602:4",
+   "art": 3602,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "관리에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3602:5",
+   "art": 3602,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "자격증을 교부받은 사람",
+   "quote": "다른 사람에게 그 자격증을 빌려주어서는 아니 되고"
+  },
+  {
+   "key": "3602:5",
+   "art": 3602,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "누구든지 그 자격증을 빌려서는 아니 된다"
+  },
+  {
+   "key": "3602:6",
+   "art": 3602,
+   "para": 6,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "금지된 행위를 알선하여서는 아니 된다"
+  },
+  {
+   "key": "3603:1",
+   "art": 3603,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급구조사",
+   "quote": "그 실태와 취업상황을 보건복지부장관에게 신고하여야 한다"
+  },
+  {
+   "key": "3603:2",
+   "art": 3603,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "제1항에 따른 신고를 반려할 수 있다"
+  },
+  {
+   "key": "3603:3",
+   "art": 3603,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "관련 기관 등에 위탁할 수 있다"
+  },
+  {
+   "key": "3604:1",
+   "art": 3604,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "1급 응급구조사 양성대학으로 지정할 수 있다"
+  },
+  {
+   "key": "3604:2",
+   "art": 3604,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "2급 응급구조사 양성기관으로 지정할 수 있다"
+  },
+  {
+   "key": "3604:3",
+   "art": 3604,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "지정서를 발급하고 그 사실을 관보 또는 보건복지부 인터넷홈페이지에 공고하여야 한다"
+  },
+  {
+   "key": "3604:4",
+   "art": 3604,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "제1항 또는 제2항에 따른 지정을 취소할 수 있다"
+  },
+  {
+   "key": "3604:4",
+   "art": 3604,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "제1호에 해당하는 경우에는 지정을 취소하여야 한다"
+  },
+  {
+   "key": "3604:5",
+   "art": 3604,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "관련 전문기관 또는 단체에 위탁할 수 있다"
+  },
+  {
+   "key": "3604:6",
+   "art": 3604,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "기준, 교육인력, 과목 등에 관한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "3604:7",
+   "art": 3604,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "절차, 방법 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "3700:0",
+   "art": 3700,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "다음 각 호의 어느 하나에 해당하는 사람",
+   "quote": "다음 각 호의 어느 하나에 해당하는 사람은 응급구조사가 될 수 없다"
+  },
+  {
+   "key": "3700:0",
+   "art": 3700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "전문의가 적합하다고 인정하는 사람",
+   "quote": "전문의가 응급구조사로서 적합하다고 인정하는 사람은 그러하지 아니하다"
+  },
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "그 수험을 정지시키거나 합격을 무효로 한다"
+  },
+  {
+   "key": "3800:2",
+   "art": 3800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "응시를 3회의 범위에서 제한할 수 있다"
+  },
+  {
+   "key": "3900:0",
+   "art": 3900,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급구조사",
+   "quote": "보건복지부령으로 정하는 사항을 지켜야 한다"
+  },
+  {
+   "key": "4000:0",
+   "art": 4000,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급구조사",
+   "quote": "직무상 알게 된 비밀을 누설하거나 공개하여서는 아니 된다"
+  },
+  {
+   "key": "4100:1",
+   "art": 4100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "응급구조사",
+   "quote": "상담ㆍ구조 및 이송 업무를 수행하며"
+  },
+  {
+   "key": "4100:1",
+   "art": 4100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "응급구조사",
+   "quote": "응급처치의 업무에 종사할 수 있다"
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "5년마다 제1항에 따른 응급구조사 업무범위의 적절성에 대한 조사를 실시하고"
+  },
+  {
+   "key": "4100:2",
+   "art": 4100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "응급구조사 업무범위 조정을 위하여 필요한 조치를 할 수 있다"
+  },
+  {
+   "key": "4102:1",
+   "art": 4102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "응급구조사 업무지침을 작성하여 보급하여야 한다"
+  },
+  {
+   "key": "4102:2",
+   "art": 4102,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "업무지침에 이를 반영하여야 한다"
+  },
+  {
+   "key": "4102:3",
+   "art": 4102,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급구조사",
+   "quote": "제1항에 따른 업무지침을 활용하여야 한다"
+  },
+  {
+   "key": "4200:0",
+   "art": 4200,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "응급구조사",
+   "quote": "의사로부터 구체적인 지시를 받지 아니하고는"
+  },
+  {
+   "key": "4200:0",
+   "art": 4200,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "응급구조사",
+   "quote": "보건복지부령으로 정하는 응급처치를 하는 경우와"
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "필요한 보수교육을 매년 실시하여야 한다"
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "관계 기관 또는 단체에 위탁할 수 있다"
+  },
+  {
+   "key": "4300:3",
+   "art": 4300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관",
+   "quote": "평가 및 점검을 매년 1회 이상 정기적으로 실시하여야 한다"
+  },
+  {
+   "key": "4300:4",
+   "art": 4300,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4302:0",
+   "art": 4302,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "응급구조학을 전공하는 학생",
+   "quote": "의사로부터 구체적인 지시를 받아 응급처치를 할 수 있다"
+  },
+  {
+   "key": "4302:0",
+   "art": 4302,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "응급구조학을 전공하는 학생",
+   "quote": "응급구조사에 관한 규정을 준용한다",
+   "targets": [
+    [
+     3900,
+     0
+    ],
+    [
+     4000,
+     0
+    ],
+    [
+     4100,
+     1
+    ],
+    [
+     4100,
+     2
+    ],
+    [
+     4102,
+     1
+    ],
+    [
+     4102,
+     2
+    ],
+    [
+     4102,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구급차등 운용자가 아닌 자",
+   "quote": "다음 각 호의 어느 하나에 해당하는 자 외에는 구급차등을 운용할 수 없다"
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "의료기관",
+   "quote": "제1항제5호에 따른 비영리법인에 위탁할 수 있다"
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의료기관과 위탁을 받은 자",
+   "quote": "위탁에 대한 기준 및 절차를 지켜야 한다"
+  },
+  {
+   "key": "4402:1",
+   "art": 4402,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "국가 또는 지방자치단체",
+   "quote": "시장ㆍ군수ㆍ구청장에게 통보하여야 한다"
+  },
+  {
+   "key": "4402:2",
+   "art": 4402,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등 운용자",
+   "quote": "보건복지부령으로 정하는 바에 따라 시장ㆍ군수ㆍ구청장에게 신고하여야 한다"
+  },
+  {
+   "key": "4402:3",
+   "art": 4402,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "이 법에 적합하면 신고를 수리하여야 한다"
+  },
+  {
+   "key": "4403:1",
+   "art": 4403,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등 운용자(국가 또는 지방자치단체)",
+   "quote": "구급차등의 말소 통보를 하여야 한다"
+  },
+  {
+   "key": "4403:2",
+   "art": 4403,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등 운용자",
+   "quote": "구급차등의 말소 신고를 하여야 한다"
+  },
+  {
+   "key": "4403:3",
+   "art": 4403,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "말소 통보 또는 신고를 하지 아니할 경우 직권으로 말소할 수 있다"
+  },
+  {
+   "key": "4404:0",
+   "art": 4404,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구급차등 운용자",
+   "quote": "자기 명의로 다른 사람에게 구급차등을 운용하게 할 수 없다"
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구급차등",
+   "quote": "구급차등은 다음 각 호의 용도 외에는 사용할 수 없다"
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "그 운용의 정지를 명하거나 구급차등의 등록기관의 장에게 해당 구급차등의 말소등록을 요청할 수 있다",
+   "targets": [
+    [
+     4500,
+     1
+    ],
+    [
+     4402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "등록기관의 장",
+   "quote": "해당 구급차등에 대한 등록을 말소하여야 한다"
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "교통법규 위반사항 확인을 요청할 수 있다"
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시ㆍ도경찰청장 또는 경찰서장",
+   "quote": "정당한 사유가 없으면 이에 따라야 한다"
+  },
+  {
+   "key": "4600:1",
+   "art": 4600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등",
+   "quote": "적합하게 설계ㆍ제작되어야 한다"
+  },
+  {
+   "key": "4600:1",
+   "art": 4600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등",
+   "quote": "간이침대 사이에 70센티미터 이상의 공간을 확보하여야 한다"
+  },
+  {
+   "key": "4600:2",
+   "art": 4600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "공동부령",
+   "quote": "형태, 표시, 내부장치 등에 관한 기준은 보건복지부와 국토교통부의 공동부령으로 정한다"
+  },
+  {
+   "key": "4602:1",
+   "art": 4602,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "구급차",
+   "quote": "운행연한 및 운행거리를 초과하여 운행하지 못한다"
+  },
+  {
+   "key": "4602:1",
+   "art": 4602,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "2년의 범위에서 운행연한을 연장할 수 있다"
+  },
+  {
+   "key": "4602:2",
+   "art": 4602,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시장ㆍ군수ㆍ구청장",
+   "quote": "6개월의 범위에서 제1항에 따른 운행연한을 초과하여 운행하게 할 수 있다"
+  },
+  {
+   "key": "4603:1",
+   "art": 4603,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 또는 시ㆍ도지사",
+   "quote": "응급의료 전용헬기\"라 한다)를 운용할 수 있다"
+  },
+  {
+   "key": "4603:2",
+   "art": 4603,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관 또는 시ㆍ도지사",
+   "quote": "알리는 안내표지를 설치할 수 있다"
+  },
+  {
+   "key": "4603:3",
+   "art": 4603,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "관리 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등",
+   "quote": "구급차등에는 응급환자에게 응급처치를 할 수 있도록 의료장비 및 구급의약품 등을 갖추어야 하며"
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등",
+   "quote": "통화할 수 있는 통신장비를 갖추어야 한다"
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등",
+   "quote": "구급의약품의 적정상태를 유지하기 위하여 필요한 조치를 시행하여야 한다"
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차",
+   "quote": "다음 각 호의 장비를 장착하여야 한다"
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차",
+   "quote": "장비 장착에 따른 정보를 수집ㆍ보관하여야 하며"
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차",
+   "quote": "해당 정보의 제출을 요구하는 때에는 이에 따라야 한다"
+  },
+  {
+   "key": "4700:3",
+   "art": 4700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "장착ㆍ관리 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4700:4",
+   "art": 4700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차",
+   "quote": "동의 절차를 거쳐 개인영상정보를 수집하도록 하고"
+  },
+  {
+   "key": "4700:4",
+   "art": 4700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "-",
+   "quote": "고정형 영상정보처리기기의 설치 등에 관한 사항은 「개인정보 보호법」에 따른다",
+   "note": "다른 법(개인정보 보호법) 적용"
+  },
+  {
+   "key": "4702:1",
+   "art": 4702,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시설 등의 소유자ㆍ점유자 또는 관리자",
+   "quote": "심폐소생술을 할 수 있는 응급장비를 갖추어야 한다"
+  },
+  {
+   "key": "4702:2",
+   "art": 4702,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "시설 등의 소유자ㆍ점유자 또는 관리자",
+   "quote": "보건복지부령으로 정하는 바에 따라 시장ㆍ군수ㆍ구청장에게 신고하여야 한다"
+  },
+  {
+   "key": "4702:3",
+   "art": 4702,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급장비를 설치한 자",
+   "quote": "매월 1회 이상 점검하고 그 결과를 관할 시장ㆍ군수ㆍ구청장에게 통보하여야 한다"
+  },
+  {
+   "key": "4702:4",
+   "art": 4702,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급장비를 설치한 자",
+   "quote": "사용에 관한 안내표지판을 부착하여야 한다"
+  },
+  {
+   "key": "4702:5",
+   "art": 4702,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "관리 등에 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4703:1",
+   "art": 4703,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "중앙행정기관의 장",
+   "quote": "응급처치 의약품을 구비하도록 노력하여야 한다"
+  },
+  {
+   "key": "4703:2",
+   "art": 4703,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "응급처치 의약품 구비에 대한 기준을 마련하여 제시할 수 있으며"
+  },
+  {
+   "key": "4703:2",
+   "art": 4703,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "해당 중앙행정기관의 장에게 이를 권고할 수 있다"
+  },
+  {
+   "key": "4703:2",
+   "art": 4703,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "-",
+   "quote": "다른 법령에서 특별히 정하는 사항이 있는 경우에는 그 법령에서 정하는 바에 따른다",
+   "note": "다른 법령과의 관계"
+  },
+  {
+   "key": "4800:0",
+   "art": 4800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자",
+   "quote": "응급구조사를 탑승시켜야 한다"
+  },
+  {
+   "key": "4800:0",
+   "art": 4800,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "구급차등의 운용자",
+   "quote": "의사나 간호사가 탑승한 경우는 제외한다"
+  },
+  {
+   "key": "4802:1",
+   "art": 4802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급환자 등을 이송하는 자",
+   "quote": "이송하고자 하는 응급의료기관의 응급환자 수용 능력을 확인하고"
+  },
+  {
+   "key": "4802:1",
+   "art": 4802,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급환자 등을 이송하는 자",
+   "quote": "응급환자의 상태와 이송 중 응급처치의 내용 등을 미리 통보하여야 한다"
+  },
+  {
+   "key": "4802:2",
+   "art": 4802,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "응급의료기관의 장",
+   "quote": "정당한 사유 없이 응급의료를 거부 또는 기피할 수 없으며"
+  },
+  {
+   "key": "4802:2",
+   "art": 4802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "지체 없이 관련 내용을 통보하여야 한다"
+  },
+  {
+   "key": "4802:3",
+   "art": 4802,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4803:1",
+   "art": 4803,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "전용 수신전화번호(이하 \"응급의료 전용회선\"이라 한다)를 개설ㆍ운영하여야 한다"
+  },
+  {
+   "key": "4803:2",
+   "art": 4803,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "담당부서를 지정하거나 담당인력을 배치하여야 한다"
+  },
+  {
+   "key": "4803:3",
+   "art": 4803,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급의료기관의 장",
+   "quote": "보건복지부장관에게 신고하여야 한다"
+  },
+  {
+   "key": "4803:4",
+   "art": 4803,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "개설ㆍ운영하는 데 드는 비용을 지원할 수 있다"
+  },
+  {
+   "key": "4803:5",
+   "art": 4803,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "4900:1",
+   "art": 4900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "응급구조사",
+   "quote": "이를 소속 구급차등의 운용자와 해당 응급환자의 진료의사에게 제출하여야 한다"
+  },
+  {
+   "key": "4900:1",
+   "art": 4900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "탑승한 의사 또는 간호사",
+   "quote": "응급구조사의 임무를 수행하여야 한다"
+  },
+  {
+   "key": "4900:2",
+   "art": 4900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자",
+   "quote": "운행기록대장을 작성하여야 한다"
+  },
+  {
+   "key": "4900:3",
+   "art": 4900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자",
+   "quote": "그 소재지를 관할하는 응급의료지원센터에 제출하여야 한다"
+  },
+  {
+   "key": "4900:4",
+   "art": 4900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자 및 의료기관의 장",
+   "quote": "보건복지부령으로 정하는 기간 동안 보존하여야 한다"
+  },
+  {
+   "key": "4900:5",
+   "art": 4900,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "시정명령ㆍ정지명령 등 필요한 조치를 할 수 있다"
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "응급장비의 구비현황과 관리실태를 점검하여야 하며"
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "그 결과에 따라 시정명령 등 필요한 조치를 할 수 있다"
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "이송업을 하려는 자",
+   "quote": "관할 시ㆍ도지사의 허가를 받아야 한다"
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "이송업을 하려는 자",
+   "quote": "해당 시ㆍ도별로 시ㆍ도지사의 허가를 받아야 한다"
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "시ㆍ도지사",
+   "quote": "영업지역을 제한하여 허가할 수 있다"
+  },
+  {
+   "key": "5100:3",
+   "art": 5100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "이송업자",
+   "quote": "관할 시ㆍ도지사의 변경허가를 받아야 한다"
+  },
+  {
+   "key": "5100:4",
+   "art": 5100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "변경허가 여부를 신청인에게 통지하여야 한다"
+  },
+  {
+   "key": "5100:5",
+   "art": 5100,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "-",
+   "quote": "이 끝난 날의 다음 날에 변경허가를 한 것으로 본다"
+  },
+  {
+   "key": "5100:6",
+   "art": 5100,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이송업자",
+   "quote": "관할 시ㆍ도지사에게 신고하여야 한다"
+  },
+  {
+   "key": "5100:6",
+   "art": 5100,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "시ㆍ도지사",
+   "quote": "이 법에 적합하면 신고를 수리하여야 한다"
+  },
+  {
+   "key": "5100:7",
+   "art": 5100,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이송업자",
+   "quote": "시설 등의 기준을 지켜야 한다"
+  },
+  {
+   "key": "5200:1",
+   "art": 5200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "구급차등의 운용자",
+   "quote": "응급의료기관의 의사를 지도의사로 위촉하여야 한다"
+  },
+  {
+   "key": "5200:2",
+   "art": 5200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "선임(選任) 등에 관하여 필요한 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "5300:0",
+   "art": 5300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이송업자",
+   "quote": "관할 시ㆍ도지사에게 신고하여야 한다"
+  },
+  {
+   "key": "5400:1",
+   "art": 5400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "상속인, 양수인, 합병 후 법인",
+   "quote": "다음 각 호의 어느 하나에 해당하는 자는 이송업자의 지위를 승계한다"
+  },
+  {
+   "key": "5400:2",
+   "art": 5400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "영업시설의 전부를 인수한 자",
+   "quote": "영업시설의 전부를 인수한 자는 그 이송업자의 지위를 승계한다"
+  },
+  {
+   "key": "5400:3",
+   "art": 5400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "이송업자의 지위를 승계한 자",
+   "quote": "60일 이내에 보건복지부령으로 정하는 바에 따라 관할 시ㆍ도지사에게 신고하여야 한다"
+  },
+  {
+   "key": "5402:0",
+   "art": 5402,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "구급차등의 운용자",
+   "quote": "유인하거나 사주하는 행위를 하여서는 아니 된다"
+  },
+  {
+   "key": "5403:0",
+   "art": 5403,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "대규모 행사를 개최하려는 자",
+   "quote": "응급의료 인력 및 응급이송수단 등을 확보하여야 한다"
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "그 면허 또는 자격을 취소하거나 6개월 이내의 기간을 정하여 그 면허 또는 자격을 정지시킬 수 있다",
+   "targets": [
+    [
+     600,
+     2
+    ],
+    [
+     800,
+     1
+    ],
+    [
+     800,
+     2
+    ],
+    [
+     1800,
+     2
+    ],
+    [
+     3900,
+     0
+    ],
+    [
+     4000,
+     0
+    ],
+    [
+     4900,
+     1
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     3200,
+     2
+    ],
+    [
+     3602,
+     3
+    ],
+    [
+     3602,
+     5
+    ],
+    [
+     3700,
+     0
+    ],
+    [
+     4200,
+     0
+    ],
+    [
+     4300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5500:2",
+   "art": 5500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관",
+   "quote": "신고할 때까지 그 자격을 정지시킬 수 있다",
+   "targets": [
+    [
+     3603,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5500:3",
+   "art": 5500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "6개월 이내의 기간을 정하여 그 업무의 정지를 명할 수 있다",
+   "targets": [
+    [
+     1800,
+     2
+    ],
+    [
+     2800,
+     3
+    ],
+    [
+     3200,
+     1
+    ],
+    [
+     3300,
+     1
+    ],
+    [
+     3502,
+     1
+    ],
+    [
+     4400,
+     3
+    ],
+    [
+     4402,
+     2
+    ],
+    [
+     4404,
+     0
+    ],
+    [
+     4500,
+     1
+    ],
+    [
+     4602,
+     1
+    ],
+    [
+     4700,
+     1
+    ],
+    [
+     4700,
+     2
+    ],
+    [
+     4800,
+     0
+    ],
+    [
+     4900,
+     3
+    ],
+    [
+     4900,
+     4
+    ],
+    [
+     5100,
+     3
+    ],
+    [
+     5100,
+     4
+    ],
+    [
+     5100,
+     5
+    ],
+    [
+     5200,
+     1
+    ],
+    [
+     5300,
+     0
+    ],
+    [
+     5400,
+     3
+    ],
+    [
+     5402,
+     0
+    ],
+    [
+     5900,
+     1
+    ],
+    [
+     5900,
+     2
+    ],
+    [
+     2200,
+     1
+    ],
+    [
+     2400,
+     1
+    ],
+    [
+     2400,
+     2
+    ],
+    [
+     3400,
+     0
+    ],
+    [
+     5000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5500:4",
+   "art": 5500,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "영업허가의 취소처분을 받은 자",
+   "quote": "그 처분을 받은 날부터 1년 이내에는 그 업을 개설ㆍ운영하지 못한다"
+  },
+  {
+   "key": "5500:5",
+   "art": 5500,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "보건복지부령",
+   "quote": "행정처분의 세부 사항은 보건복지부령으로 정한다"
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "다음 각 호의 어느 하나에 해당하는 처분을 하려면 청문을 하여야 한다"
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "업무정지처분을 갈음하여 3억원 이하의 과징금을 부과할 수 있다",
+   "targets": [
+    [
+     5500,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "과징금의 부과 횟수는 세 번을 초과할 수 없다"
+  },
+  {
+   "key": "5700:2",
+   "art": 5700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "금액과 그 밖에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "key": "5700:3",
+   "art": 5700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "보건복지부장관, 시ㆍ도지사 및 시장ㆍ군수ㆍ구청장",
+   "quote": "보건복지부장관은 국세 체납처분의 예에 따라 징수하고",
+   "targets": [
+    [
+     5700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5800:0",
+   "art": 5800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장에게 위임할 수 있다"
+  },
+  {
+   "key": "5900:1",
+   "art": 5900,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "응급구조사 등이 아닌 자",
+   "quote": "각각의 명칭 또는 이와 유사한 명칭을 사용하지 못한다"
+  },
+  {
+   "key": "5900:2",
+   "art": 5900,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "다음 각 호 외의 의료기관",
+   "quote": "응급환자 진료와 관련된 명칭이나 표현을 사용하거나 외부에 표기하여서는 아니 된다"
+  },
+  {
+   "key": "5902:1",
+   "art": 5902,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "서류를 검사하게 하거나 관계인에게서 진술을 들어 사실을 확인하게 할 수 있으며"
+  },
+  {
+   "key": "5902:1",
+   "art": 5902,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "필요한 사항의 보고 또는 관계 서류의 제출을 명할 수 있다"
+  },
+  {
+   "key": "5902:1",
+   "art": 5902,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "응급의료종사자 및 응급의료기관등",
+   "quote": "정당한 사유 없이 이를 거부하지 못한다"
+  },
+  {
+   "key": "5902:2",
+   "art": 5902,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "관계 공무원",
+   "quote": "조사명령서를 지니고 이를 관계인에게 보여주어야 한다"
+  },
+  {
+   "key": "5902:3",
+   "art": 5902,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "보건복지부장관",
+   "quote": "업무 검사와 보고 등을 실시할 것을 요구할 수 있다"
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "응급의료종사자를 폭행한 사람",
+   "quote": "폭행한 사람은 5년 이하의 징역 또는 5천만원 이하의 벌금에 처하고",
+   "targets": [
+    [
+     6000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "폭행하여 상해에 이르게 한 사람",
+   "quote": "폭행하여 상해에 이르게 한 사람은 10년 이하의 징역 또는 1천만원 이상 1억원 이하의 벌금에 처하며",
+   "targets": [
+    [
+     6000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "중상해에 이르게 한 사람",
+   "quote": "중상해에 이르게 한 사람은 3년 이상의 유기징역에 처하고",
+   "targets": [
+    [
+     6000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:1",
+   "art": 6000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "사망에 이르게 한 사람",
+   "quote": "사망에 이르게 한 사람은 무기 또는 5년 이상의 징역에 처한다",
+   "targets": [
+    [
+     6000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "응급의료를 방해한 사람",
+   "quote": "제12조제1항을 위반하여 응급의료를 방해하거나 의료용 시설 등을 파괴ㆍ손상 또는 점거한 사람",
+   "targets": [
+    [
+     1200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "응급구조사 사칭자",
+   "quote": "응급구조사를 사칭하여 제41조에 따른 응급구조사의 업무를 한 사람",
+   "targets": [
+    [
+     6000,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6000:2",
+   "art": 6000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "이송업 무허가 영업자",
+   "quote": "제51조제1항을 위반하여 이송업 허가를 받지 아니하고 이송업을 한 자",
+   "targets": [
+    [
+     5100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "응급의료 거부ㆍ기피자",
+   "quote": "제6조제2항을 위반하여 응급의료를 거부 또는 기피한 응급의료종사자",
+   "targets": [
+    [
+     600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "성명 대여 응급구조사",
+   "quote": "제36조의2제3항을 위반하여 다른 사람에게 자기의 성명을 사용하여 제41조에 따른 응급구조사의 업무를 수행하게 한 자",
+   "targets": [
+    [
+     3602,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자격증 대여자",
+   "quote": "제36조의2제5항을 위반하여 다른 사람에게 자격증을 빌려주거나 빌린 자",
+   "targets": [
+    [
+     3602,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자격증 대여 알선자",
+   "quote": "제36조의2제6항을 위반하여 자격증을 빌려주거나 빌리는 것을 알선한 자",
+   "targets": [
+    [
+     3602,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "비밀 누설자",
+   "quote": "제40조의 비밀 준수 의무를 위반한 사람",
+   "targets": [
+    [
+     4000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "-",
+   "quote": "고소가 있어야 공소를 제기할 수 있다",
+   "note": "친고죄 규정으로 기존 분류에 맞지 않아 OTH6"
+  },
+  {
+   "key": "6000:3",
+   "art": 6000,
+   "para": 3,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "무지시 응급처치 응급구조사",
+   "quote": "제42조를 위반하여 의사로부터 구체적인 지시를 받지 아니하고 응급처치를 한 응급구조사",
+   "targets": [
+    [
+     4200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6000:4",
+   "art": 6000,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "명령 거부자",
+   "quote": "제18조제2항을 위반한 응급의료종사자, 의료기관의 장 및 구급차등을 운용하는 자",
+   "targets": [
+    [
+     1800,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6000:4",
+   "art": 6000,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "구급차등 무자격 운용자",
+   "quote": "제44조제1항을 위반하여 구급차등을 운용한 자",
+   "targets": [
+    [
+     4400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6000:4",
+   "art": 6000,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "명의 대여 운용자",
+   "quote": "제44조의4를 위반하여 자기 명의로 다른 사람에게 구급차등을 운용하게 한 자",
+   "targets": [
+    [
+     4404,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6000:4",
+   "art": 6000,
+   "para": 4,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "용도 외 사용자",
+   "quote": "제45조제1항을 위반하여 구급차등을 다른 용도에 사용한 자",
+   "targets": [
+    [
+     4500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6100:0",
+   "art": 6100,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "그 법인 또는 개인에게도 해당 조문의 벌금형을 과(科)한다",
+   "targets": [
+    [
+     6000,
+     1
+    ],
+    [
+     6000,
+     2
+    ],
+    [
+     6000,
+     3
+    ],
+    [
+     6000,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6100:0",
+   "art": 6100,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN3",
+   "subject": "법인 또는 개인",
+   "quote": "상당한 주의와 감독을 게을리하지 아니한 경우에는 그러하지 아니하다",
+   "targets": [
+    [
+     6000,
+     1
+    ],
+    [
+     6000,
+     2
+    ],
+    [
+     6000,
+     3
+    ],
+    [
+     6000,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급의료기관",
+   "quote": "제31조의2를 위반하여 응급의료기관의 지정기준에 따른 시설ㆍ인력ㆍ장비 등을 유지ㆍ운영하지 아니한 자",
+   "targets": [
+    [
+     3102,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급의료기관의 장",
+   "quote": "제31조의5제2항을 위반하여 응급실에 출입하는 보호자 등의 명단을 기록 또는 관리하지 아니한 자",
+   "targets": [
+    [
+     3105,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급의료기관의 장",
+   "quote": "제32조제4항을 위반하여 당직전문의등 또는 당직전문의등과 동등한 자격을 갖춘 것으로 인정되는 자로 하여금 응급환자를 진료하게 하지 아니한 자",
+   "targets": [
+    [
+     3200,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급의료기관",
+   "quote": "제33조를 위반하여 예비병상을 확보하지 아니하거나 응급환자가 아닌 사람에게 예비병상을 사용하게 한 자",
+   "targets": [
+    [
+     3300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "시설 등의 소유자ㆍ점유자 또는 관리자",
+   "quote": "제47조의2제1항을 위반하여 자동심장충격기 등 심폐소생술을 할 수 있는 응급장비를 갖추지 아니한 자",
+   "targets": [
+    [
+     4702,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "구급차등의 운용자",
+   "quote": "제48조 본문을 위반하여 응급구조사를 탑승시키지 아니한 자",
+   "targets": [
+    [
+     4800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "시설 등의 소유자ㆍ점유자 또는 관리자",
+   "quote": "제47조의2제2항을 위반하여 자동심장충격기 등 심폐소생술을 할 수 있는 응급장비의 설치 신고 또는 변경 신고를 하지 아니한 자",
+   "targets": [
+    [
+     4702,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급장비를 설치한 자",
+   "quote": "제47조의2제3항을 위반하여 점검 결과를 통보하지 아니한 자",
+   "targets": [
+    [
+     4702,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급구조사 등",
+   "quote": "제39조 또는 제49조제1항부터 제4항까지를 위반하여 준수 사항을 지키지 아니하거나 출동 및 처치 기록 등에 관한 의무를 이행하지 아니한 자",
+   "targets": [
+    [
+     3900,
+     0
+    ],
+    [
+     4900,
+     1
+    ],
+    [
+     4900,
+     2
+    ],
+    [
+     4900,
+     3
+    ],
+    [
+     4900,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "구급차등 운용자",
+   "quote": "제44조의2제2항에 따른 신고를 하지 아니하고 구급차등을 운용한 자",
+   "targets": [
+    [
+     4402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "구급차등 운용자",
+   "quote": "제44조의3제1항 및 제2항을 위반하여 말소 통보 또는 신고를 하지 아니한 자",
+   "targets": [
+    [
+     4403,
+     1
+    ],
+    [
+     4403,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "구급차 운용자",
+   "quote": "제46조의2에 따른 운행연한 또는 운행거리를 초과하여 구급차를 운용한 자",
+   "targets": [
+    [
+     4602,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "이송업자",
+   "quote": "제51조제3항, 제53조 또는 제54조제3항에 따른 변경허가를 받지 아니하거나 신고를 하지 아니한 자",
+   "targets": [
+    [
+     5100,
+     3
+    ],
+    [
+     5300,
+     0
+    ],
+    [
+     5400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "명칭 사용자",
+   "quote": "제59조를 위반하여 응급구조사ㆍ중앙응급의료센터 등의 명칭 또는 이와 비슷한 명칭을 사용하거나",
+   "targets": [
+    [
+     5900,
+     1
+    ],
+    [
+     5900,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "검사 거부자",
+   "quote": "제59조의2제1항에 따른 검사 등을 거부ㆍ방해 또는 기피하거나, 보고 또는 관계 서류 제출을 하지 아니한 자",
+   "targets": [
+    [
+     5902,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "6200:2",
+   "art": 6200,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "응급장비를 설치한 자",
+   "quote": "사용에 관한 안내표지판을 부착하지 아니한 자에게는 100만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     4702,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "6200:3",
+   "art": 6200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장",
+   "quote": "대통령령으로 정하는 바에 따라 보건복지부장관, 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 부과ㆍ징수한다",
+   "targets": [
+    [
+     6200,
+     1
+    ],
+    [
+     6200,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6300:1",
+   "art": 6300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "응급의료종사자",
+   "quote": "응급의료행위자에게 중대한 과실이 없는 경우에는 정상을 고려하여"
+  },
+  {
+   "key": "6300:2",
+   "art": 6300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "응급처치 제공의무를 가진 자",
+   "quote": "응급처치행위자에게 중대한 과실이 없는 경우에는 정상을 고려하여 형을 감경하거나 면제할 수 있다"
+  },
+  {
+   "key": "6400:0",
+   "art": 6400,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "-",
+   "quote": "제12조제1항을 위반하는 죄를 범한 때에는",
+   "note": "형법 감경규정 적용 배제 특례"
+  }
+ ],
+ "observations": []
+}

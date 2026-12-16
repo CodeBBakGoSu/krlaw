@@ -1,0 +1,1895 @@
+{
+ "act_id": "000360",
+ "act_name": "소상공인 보호 및 지원에 관한 법률",
+ "reader": "claude-b028",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "이 법은 소상공인의 자유로운 기업 활동을 촉진하고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "소상공인",
+   "quote": "\"소상공인\"이란 「소상공인기본법」 제2조에 따른 소상공인을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "백년소상공인",
+   "quote": "\"백년소상공인\"이란 장기간 사업을 운영하면서 사회에 기여한 바가 크고",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "사업승계",
+   "quote": "\"사업승계\"란 소상공인이 대통령령으로 정하는 바에 따라 동일성을 유지하면서",
+   "targets": []
+  },
+  {
+   "key": "500:0",
+   "art": 500,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법에서 정하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인 창업을 지원하기 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:0",
+   "art": 900,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인의 경영안정과 성장을 지원하기 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "구조고도화\"라 한다)를 지원하기 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "조직화 및 협업화를 위하여 다음 각 호의 사항에 관한 지원사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "필요한 행정적ㆍ재정적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "시설기준 등에 관한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "폐업 소상공인\"이라 한다)을 지원하기 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인폐업지원센터를 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "경비의 전부 또는 일부를 출연하거나 보조할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "설치ㆍ운영에 필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "온라인 플랫폼을 구축ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:1",
+   "art": 1202,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "그 부담을 완화하기 위한 손실보상을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1202:2",
+   "art": 1202,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인 외의 자로서 「중소기업기본법」에 따른 중소기업에 해당하는 자에게도 손실보상을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:3",
+   "art": 1202,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "신청인",
+   "quote": "중소벤처기업부장관에게 손실보상금의 지급을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1202:4",
+   "art": 1202,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "손실보상금의 지급 여부 및 금액을 결정한 후 신청인에게 손실보상금을 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1202:4",
+   "art": 1202,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "손실보상금을 감액하거나 지급하지 아니할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:5",
+   "art": 1202,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "제4항에 따른 손실보상금을 산정할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1202:5",
+   "art": 1202,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "우선 지원액과의 차액이 있는 경우 상환 또는 반납하게 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1202:6",
+   "art": 1202,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "그 손실보상금의 전부 또는 일부를 환수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1202:7",
+   "art": 1202,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정하며",
+   "targets": []
+  },
+  {
+   "key": "1202:7",
+   "art": 1202,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "중소벤처기업부장관",
+   "quote": "구체적인 사항은 심의위원회의 심의를 거쳐 중소벤처기업부장관이 고시한다",
+   "targets": []
+  },
+  {
+   "key": "1203:1",
+   "art": 1203,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "신청인",
+   "quote": "중소벤처기업부장관에게 이의를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1203:2",
+   "art": 1203,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "그 결과를 이의를 신청한 자에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1204:1",
+   "art": 1204,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중소벤처기업부",
+   "quote": "중소벤처기업부에 손실보상 심의위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "1204:2",
+   "art": 1204,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의위원회",
+   "quote": "15명 이내의 위원으로 구성하며",
+   "targets": []
+  },
+  {
+   "key": "1204:3",
+   "art": 1204,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중소벤처기업부장관",
+   "quote": "위원은 다음 각 호의 사람 중에서 대통령령으로 정하는 바에 따라",
+   "targets": []
+  },
+  {
+   "key": "1204:4",
+   "art": 1204,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "심의위원회",
+   "quote": "심의위원회는 다음 각 호의 사항을 심의한다",
+   "targets": []
+  },
+  {
+   "key": "1204:5",
+   "art": 1204,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "심의위원회",
+   "quote": "신청인의 사업상 소득, 사업 규모 등을 종합적으로 고려하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1204:6",
+   "art": 1204,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "심의위원회",
+   "quote": "심의위원회에 실무위원회를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1204:7",
+   "art": 1204,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1205:1",
+   "art": 1205,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "손실보상의 대상에 관한 다음 각 호의 정보 제공을 요청할 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1205:1",
+   "art": 1205,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "요청을 받은 자는 정당한 사유가 없으면 이에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1205:2",
+   "art": 1205,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "제1항 각 호의 정보가 포함된 자료를 처리할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1205:3",
+   "art": 1205,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "수집한 정보를 심의위원회, 관계 중앙행정기관의 장",
+   "targets": []
+  },
+  {
+   "key": "1205:3",
+   "art": 1205,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "중소벤처기업부장관",
+   "quote": "제공하는 정보의 범위는 손실보상의 처리를 위하여 해당 기관의 업무에 관련된 정보로 한정한다",
+   "targets": []
+  },
+  {
+   "key": "1205:4",
+   "art": 1205,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "정보를 제공받은 자",
+   "quote": "손실보상 관련 업무 이외의 목적으로 정보를 사용할 수 없으며",
+   "targets": []
+  },
+  {
+   "key": "1205:4",
+   "art": 1205,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "정보를 제공받은 자",
+   "quote": "업무 종료 시 지체 없이 해당 정보를 파기하고 중소벤처기업부장관에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1205:5",
+   "art": 1205,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "「개인정보 보호법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "1206:1",
+   "art": 1206,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중소벤처기업부장관",
+   "quote": "필요한 경우 전담조직을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1206:2",
+   "art": 1206,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "전담조직",
+   "quote": "전담조직은 다음 각 호의 업무를 수행한다",
+   "targets": []
+  },
+  {
+   "key": "1206:3",
+   "art": 1206,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1207:1",
+   "art": 1207,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "고용보험료의 일부를 예산의 범위에서 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1207:2",
+   "art": 1207,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "산업재해보상보험료의 일부를 예산의 범위에서 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1207:3",
+   "art": 1207,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "지원 대상은 대통령령으로 정하며",
+   "targets": []
+  },
+  {
+   "key": "1207:3",
+   "art": 1207,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "중소벤처기업부장관",
+   "quote": "중소벤처기업부장관 고시로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1208:1",
+   "art": 1208,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "예산의 범위에서 필요한 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1208:2",
+   "art": 1208,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1209:1",
+   "art": 1209,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관과 지방자치단체의 장",
+   "quote": "범죄 위험으로부터 보호하기 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1209:2",
+   "art": 1209,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "경비의 전부 또는 일부를 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1209:3",
+   "art": 1209,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관과 지방자치단체의 장",
+   "quote": "범죄 피해 우려가 높은 업종을 우선적으로 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1209:4",
+   "art": 1209,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "상권정보시스템\"이라 한다)을 구축ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "다음 각 호의 자료 또는 정보의 제공을 해당 호의 구분에 따른 자에게 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "요청을 받은 자는 특별한 사유가 없으면 그 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "상권정보시스템 업무 담당 공무원",
+   "quote": "제공받은 목적 외의 다른 용도로 사용하거나 다른 사람 또는 기관에 제공하거나 누설하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "구축ㆍ운영에 필요한 조사를 실시할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "국가나 지방자치단체",
+   "quote": "소득세, 법인세, 취득세, 재산세 및 등록면허세 등을 감면할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관과 지방자치단체의 장",
+   "quote": "피해상담센터(이하 이 조에서 \"상담센터\"라 한다)를 설치ㆍ운영할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "상담센터",
+   "quote": "상담센터의 업무는 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관과 지방자치단체의 장",
+   "quote": "필요한 경비를 예산의 범위에서 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1502:0",
+   "art": 1502,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "디지털 경쟁력 제고를 위하여 다음 각 호의 사항에 관한 사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1503:0",
+   "art": 1503,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인 디지털 전환 업무를 전담하는 조직을 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1504:1",
+   "art": 1504,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중소벤처기업부장관",
+   "quote": "디지털전환자문위원회(이하 \"자문위원회\"라 한다)를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1504:2",
+   "art": 1504,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "자문위원회",
+   "quote": "자문위원회의 운영에 관하여는 「소상공인기본법」 제10조제7항",
+   "targets": [],
+   "note": "준용 대상은 소상공인기본법(타법)"
+  },
+  {
+   "key": "1505:1",
+   "art": 1505,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "필요한 시책을 마련할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1505:2",
+   "art": 1505,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "제공을 해당 호의 구분에 따른 자에게 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1505:2",
+   "art": 1505,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "요청을 받은 자는 특별한 사유가 없으면 그 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1505:3",
+   "art": 1505,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "플랫폼 업무 담당자",
+   "quote": "제공받은 목적 외의 다른 용도로 사용하거나 다른 사람 또는 기관에 제공하거나 누설하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1506:1",
+   "art": 1506,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "플랫폼 관련 데이터",
+   "quote": "소상공인의 이익에 기여하는 방향으로 활용되어야 함을 원칙으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1506:2",
+   "art": 1506,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "누구든지",
+   "quote": "정보주체의 권리를 침해하거나 공정한 상거래 관행과 경쟁질서에 반하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1506:3",
+   "art": 1506,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "계약을 체결하도록 권장할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1506:4",
+   "art": 1506,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "데이터등을 사용ㆍ수익할 권리를 가지는 자",
+   "quote": "대통령령으로 정하는 바에 따라 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1506:5",
+   "art": 1506,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "가이드라인을 마련할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1507:1",
+   "art": 1507,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "행정적ㆍ기술적ㆍ재정적 지원을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1507:2",
+   "art": 1507,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "백년소상공인",
+   "quote": "백년소상공인은 다음 각 호의 구분에 따른 요건에 해당하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "세부사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1602:1",
+   "art": 1602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "백년소상공인으로 지정되고자 하는 소상공인",
+   "quote": "백년소상공인의 지정을 중소벤처기업부장관에게 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1602:2",
+   "art": 1602,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "백년소상공인으로 지정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1602:2",
+   "art": 1602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "백년소상공인지정서를 발급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1602:3",
+   "art": 1602,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "백년소상공인",
+   "quote": "백년소상공인 지정의 표시를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1602:4",
+   "art": 1602,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "지정되지 않은 자",
+   "quote": "그 지정의 표시 또는 이와 유사한 표시를 하여서는 아니 되며",
+   "targets": []
+  },
+  {
+   "key": "1602:5",
+   "art": 1602,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "중소벤처기업부령",
+   "quote": "필요한 사항은 중소벤처기업부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1603:1",
+   "art": 1603,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "중소벤처기업부장관",
+   "quote": "다음 각 호의 어느 하나에 해당하면 그 지정을 취소할 수 있다",
+   "targets": [
+    [
+     1600,
+     1
+    ]
+   ],
+   "note": "제16조의 요건 등"
+  },
+  {
+   "key": "1603:1",
+   "art": 1603,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "제1호의 경우에는 그 지정을 취소하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1603:2",
+   "art": 1603,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "지정을 취소하려면 청문을 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1603:3",
+   "art": 1603,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "그 사실을 지체 없이 관계 중앙행정기관의 장 및 관할 지방자치단체의 장에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1603:4",
+   "art": 1603,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "백년소상공인의 운영실태를 정기적으로 점검하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1603:5",
+   "art": 1603,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "중소벤처기업부령",
+   "quote": "구체적 기준 및 세부절차는 중소벤처기업부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1604:1",
+   "art": 1604,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "다음 각 호의 사항에 관한 지원사업을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1604:2",
+   "art": 1604,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소상공인시장진흥공단에 사업을 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1604:3",
+   "art": 1604,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "사업의 수행에 필요한 비용의 전부 또는 일부를 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1604:4",
+   "art": 1604,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "중소벤처기업부령",
+   "quote": "필요한 사항은 중소벤처기업부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1605:1",
+   "art": 1605,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "백년소상공인",
+   "quote": "지역의 경제 발전에 기여하도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1605:2",
+   "art": 1605,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "공이 큰 백년소상공인에 대하여 포상할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1605:3",
+   "art": 1605,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1606:1",
+   "art": 1606,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "백년소상공인",
+   "quote": "제2조제13호에 따른 가맹점으로 등록할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1606:2",
+   "art": 1606,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "가맹점",
+   "quote": "가맹점의 등록, 준수사항, 등록의 취소 등에 관하여는",
+   "targets": [],
+   "note": "준용 대상은 전통시장 및 상점가 육성을 위한 특별법(타법)"
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "정부",
+   "quote": "소상공인시장진흥공단(이하 \"공단\"이라 한다)을 설립한다",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "공단",
+   "quote": "공단은 법인으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "공단",
+   "quote": "설립등기를 함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공단",
+   "quote": "지역별 소상공인지원센터를 설치ㆍ운영하며",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공단",
+   "quote": "지부, 연수원 또는 부설기관을 설치할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "공단",
+   "quote": "공단은 다음 각 호의 사업을 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:6",
+   "art": 1700,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "관련 기관ㆍ단체에 협조를 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:6",
+   "art": 1700,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 기관ㆍ단체",
+   "quote": "요청을 받은 기관ㆍ단체는 특별한 사유가 없으면 협조하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:7",
+   "art": 1700,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부",
+   "quote": "공단의 사업 수행에 필요한 경비를 출연하거나 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1700:8",
+   "art": 1700,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "공단",
+   "quote": "「민법」 중 재단법인에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "준용 대상은 민법(타법)"
+  },
+  {
+   "key": "1700:9",
+   "art": 1700,
+   "para": 9,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "공단이 아닌 자",
+   "quote": "소상공인시장진흥공단 또는 이와 유사한 명칭을 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1702:1",
+   "art": 1702,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "업무 수행에 필요한 자료의 제공을 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1702:2",
+   "art": 1702,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "과세정보(종합소득세 및 지방세 과세자료",
+   "targets": []
+  },
+  {
+   "key": "1702:2",
+   "art": 1702,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "공단",
+   "quote": "필요한 최소한의 범위에서 하여야 하며 다른 목적을 위하여 남용해서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "1702:3",
+   "art": 1702,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "특별한 사유가 없으면 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "1703:0",
+   "art": 1703,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단 이사장",
+   "quote": "재판 외의 모든 행위를 할 권한이 있는 대리인을 선임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "공단의 업무를 지도ㆍ감독하며, 필요한 경우에는 사업에 관한 지시나 명령을 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1900:0",
+   "art": 1900,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "정부",
+   "quote": "소상공인시장진흥기금(이하 \"기금\"이라 한다)을 설치한다",
+   "targets": []
+  },
+  {
+   "key": "2000:1",
+   "art": 2000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 재원으로 조성한다",
+   "targets": []
+  },
+  {
+   "key": "2000:2",
+   "art": 2000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "출연금을 세출예산에 포함시켜야 한다",
+   "targets": []
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "기금",
+   "quote": "기금은 다음 각 호의 사업을 위하여 사용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "기금에서 보조금을 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:3",
+   "art": 2100,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "지출된 기금을 환수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2100:4",
+   "art": 2100,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "지출된 기금의 환수",
+   "quote": "국세 체납처분의 예에 따른다",
+   "targets": [],
+   "note": "국세 체납처분 준용"
+  },
+  {
+   "key": "2100:5",
+   "art": 2100,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "고용보험에 가입한 소상공인을 우대할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2102:1",
+   "art": 2102,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "자료 또는 정보의 제공을 해당 호의 구분에 따른 자에게 요청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2102:1",
+   "art": 2102,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "요청을 받은 자",
+   "quote": "요청을 받은 자는 특별한 사유가 없으면 그 요청에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "2102:2",
+   "art": 2102,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "제1항 각 호의 정보가 포함된 자료를 처리할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2102:3",
+   "art": 2102,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "관계 중앙행정기관의 장, 지방자치단체의 장, 공공기관의 장 및 그 밖에 대통령령으로 정하는 자에게 제공할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2102:3",
+   "art": 2102,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "중소벤처기업부장관",
+   "quote": "제공하는 자료 또는 정보의 범위는 소상공인재난지원의 처리를 위하여 해당 기관의 업무와 관련된 자료 또는 정보로 한정한다",
+   "targets": []
+  },
+  {
+   "key": "2102:4",
+   "art": 2102,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "자료 또는 정보를 제공받은 자 등",
+   "quote": "소상공인재난지원 관련 업무 외의 목적으로 자료 또는 정보를 사용할 수 없다",
+   "targets": []
+  },
+  {
+   "key": "2102:5",
+   "art": 2102,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "자료 또는 정보를 제공받은 자",
+   "quote": "해당 자료 또는 정보를 파기하고 중소벤처기업부장관에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2102:6",
+   "art": 2102,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 법",
+   "quote": "「개인정보 보호법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "기금은 중소벤처기업부장관이 관리ㆍ운용한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "기금의 관리ㆍ운용에 관한 업무의 일부를 공단 등에 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "기금의 관리ㆍ운용자",
+   "quote": "기금을 대출 등의 방법으로 운용할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "기금",
+   "quote": "기금의 회계연도는 정부의 회계연도에 따른다",
+   "targets": [],
+   "note": "기금 회계연도 정함"
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기금의 관리ㆍ운용자",
+   "quote": "기금의 회계를 다른 회계와 구분하여 회계처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:6",
+   "art": 2200,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2202:1",
+   "art": 2202,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "상환기간의 연장, 상환 유예 또는 장기분할상환을 하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2202:2",
+   "art": 2202,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "개선을 위한 컨설팅을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2202:3",
+   "art": 2202,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "소상공인으로서 계속하여 상환하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2202:4",
+   "art": 2202,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2203:1",
+   "art": 2203,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기금 관리자",
+   "quote": "이익금이 생겼을 때에는 이를 전액 적립하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2203:2",
+   "art": 2203,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "정부",
+   "quote": "그 적립금으로 보전하고도 부족할 때에는 정부가 이를 보전한다",
+   "targets": []
+  },
+  {
+   "key": "2204:1",
+   "art": 2204,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "공단",
+   "quote": "부실채권을 상각 또는 매각할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2204:2",
+   "art": 2204,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공단",
+   "quote": "부실채권을 매각하는 경우 다음 각 호의 자에게 매각할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2205:0",
+   "art": 2205,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT6",
+   "subject": "공단",
+   "quote": "소상공인이 신속하게 지원받을 수 있도록 노력하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "중소벤처기업부",
+   "quote": "중소벤처기업부에 기금운용위원회를 둔다",
+   "targets": []
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "대통령령",
+   "quote": "필요한 사항은 대통령령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "법인ㆍ조합 및 단체",
+   "quote": "소상공인연합회(이하 \"연합회\"라 한다)를 설립할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "연합회",
+   "quote": "연합회는 법인으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "연합회",
+   "quote": "설립등기를 함으로써 성립한다",
+   "targets": []
+  },
+  {
+   "key": "2400:4",
+   "art": 2400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "연합회를 설립하려는 자",
+   "quote": "중소벤처기업부장관에게 제출하여 설립허가를 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "2400:5",
+   "art": 2400,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "연합회",
+   "quote": "정관으로 정하는 바에 따라 지회(支會)를 둘 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:6",
+   "art": 2400,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "연합회",
+   "quote": "「민법」 중 사단법인에 관한 규정을 준용한다",
+   "targets": [],
+   "note": "준용 대상은 민법(타법)"
+  },
+  {
+   "key": "2400:7",
+   "art": 2400,
+   "para": 7,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "중소벤처기업부령",
+   "quote": "필요한 사항은 중소벤처기업부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "2400:8",
+   "art": 2400,
+   "para": 8,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "연합회가 아닌 자",
+   "quote": "소상공인연합회 또는 이와 유사한 명칭을 사용하여서는 아니 된다",
+   "targets": []
+  },
+  {
+   "key": "2500:1",
+   "art": 2500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "연합회",
+   "quote": "연합회는 다음 각 호의 사업을 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:2",
+   "art": 2500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "정부와 지방자치단체",
+   "quote": "필요한 비용을 지원할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2502:1",
+   "art": 2502,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "연합회 운영에 필요한 경비를 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2502:2",
+   "art": 2502,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "연합회 지회의 운영에 필요한 경비의 일부를 연합회를 통하여 보조할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "연합회의 사무에 관하여 지도ㆍ감독할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "연합회에 서류 등의 제출을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연합회",
+   "quote": "연합회는 특별한 사유가 없으면 그 요구에 따라야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연합회",
+   "quote": "연합회 정회원의 업무나 회계에 관하여 지도ㆍ감독하고",
+   "targets": []
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "업무의 시정과 그 밖에 필요한 조치를 명할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "중소벤처기업부장관",
+   "quote": "임원의 해임 또는 연합회의 해산을 명할 수 있다",
+   "targets": [
+    [
+     2700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2700:3",
+   "art": 2700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "중소벤처기업부장관",
+   "quote": "연합회의 해산을 명하려면 청문을 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "소속 기관의 장이나 시ㆍ도지사에게 위임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "중소벤처기업부장관",
+   "quote": "다음 각 호의 자에게 위탁할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2802:0",
+   "art": 2802,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "심의위원회 위원",
+   "quote": "제132조까지의 규정을 적용할 때에는 공무원으로 본다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "정보를 제공받은 자",
+   "quote": "제12조의5제4항을 위반하여 제공받은 정보를 이 법에 따른 손실보상 관련 업무 외의 목적으로 사용한 자",
+   "targets": [
+    [
+     1205,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "자료 또는 정보를 제공받은 자",
+   "quote": "제21조의2제4항을 위반하여 제공받은 자료 또는 정보를 이 법에 따른 소상공인재난지원 관련 업무 외의 목적으로 사용한 자",
+   "targets": [
+    [
+     2102,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN1",
+   "subject": "연합회",
+   "quote": "제27조제1항에 따른 명령을 위반한 경우에는 1천만원 이하의 벌금에 처한다",
+   "targets": [
+    [
+     2700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "공단이 아닌 자",
+   "quote": "제17조제9항을 위반하여 소상공인시장진흥공단 또는 이와 유사한 명칭을 사용한 자에게는 1천만원 이하의 과태료를 부과한다",
+   "targets": [
+    [
+     1700,
+     9
+    ]
+   ]
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "지정되지 않은 자",
+   "quote": "제16조의2제4항을 위반하여 백년소상공인 지정의 표시",
+   "targets": [
+    [
+     1602,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "연합회가 아닌 자",
+   "quote": "제24조제8항을 위반하여 소상공인연합회 또는 이와 유사한 명칭을 사용한 자",
+   "targets": [
+    [
+     2400,
+     8
+    ]
+   ]
+  },
+  {
+   "key": "3000:3",
+   "art": 3000,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO2",
+   "subject": "중소벤처기업부장관",
+   "quote": "중소벤처기업부장관이 부과ㆍ징수한다",
+   "targets": [
+    [
+     3000,
+     1
+    ],
+    [
+     3000,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}
