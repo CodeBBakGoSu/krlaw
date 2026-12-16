@@ -34,7 +34,9 @@ and one finished example such as `data/norm/000156.json`.
   builds). Do not edit any tracked file, any other act's parts, or anything outside `data/norm/parts/`.
 - Commit, push, or touch git.
 - Use a shared scratch file. Put any helper script under your own folder (`<scratchpad>/<worker name>/`); helpers
-  may only reshape what you decided (JSON assembly, quote padding), never decide a kind or rule.
+  may only reshape what you decided (JSON assembly, quote padding), never decide a kind or rule. A helper that
+  locates a quote from an anchor must fail loudly when the anchor is not found, never fall back to another
+  sentence (such as the start of the unit): each quote must be the sentence that carries that norm.
 - Print the law.go.kr key.
 
 ## Done when
