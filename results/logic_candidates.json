@@ -270,6 +270,15 @@
   "verdict": ""
  },
  {
+  "id": "L00730",
+  "check": "penaltyWithoutRule",
+  "act_id": "000519",
+  "act_name": "자산유동화에 관한 법률",
+  "source": "4000:0",
+  "target": "2200:1",
+  "verdict": ""
+ },
+ {
   "id": "L00002",
   "check": "penaltyWithoutRule",
   "act_id": "000534",
@@ -1071,6 +1080,105 @@
   "verdict": ""
  },
  {
+  "id": "L00731",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "19600:3",
+  "target": "19600:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00732",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "19700:1",
+  "target": "7000:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00733",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "19700:1",
+  "target": "5900:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00734",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "19700:2",
+  "target": "7300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00735",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "5900:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00736",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "7300:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00737",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "4400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00738",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "6400:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00739",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "7900:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00740",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "15300:3",
+  "verdict": ""
+ },
+ {
+  "id": "L00741",
+  "check": "penaltyWithoutRule",
+  "act_id": "001532",
+  "act_name": "보험업법",
+  "source": "20900:6",
+  "target": "7000:1",
+  "verdict": ""
+ },
+ {
   "id": "L00009",
   "check": "penaltyWithoutRule",
   "act_id": "001539",
@@ -1212,6 +1320,42 @@
   "act_name": "공연법",
   "source": "4300:2",
   "target": "1102:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00742",
+  "check": "penaltyWithoutRule",
+  "act_id": "001638",
+  "act_name": "도로교통법",
+  "source": "15102:0",
+  "target": "1700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00743",
+  "check": "penaltyWithoutRule",
+  "act_id": "001638",
+  "act_name": "도로교통법",
+  "source": "15300:2",
+  "target": "1700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00744",
+  "check": "penaltyWithoutRule",
+  "act_id": "001638",
+  "act_name": "도로교통법",
+  "source": "15400:0",
+  "target": "1700:1",
+  "verdict": ""
+ },
+ {
+  "id": "L00745",
+  "check": "penaltyWithoutRule",
+  "act_id": "001638",
+  "act_name": "도로교통법",
+  "source": "15600:0",
+  "target": "6100:2",
   "verdict": ""
  },
  {
@@ -1581,6 +1725,24 @@
   "act_name": "항만법",
   "source": "11300:1",
   "target": "3400:2",
+  "verdict": ""
+ },
+ {
+  "id": "L00746",
+  "check": "penaltyWithoutRule",
+  "act_id": "001739",
+  "act_name": "선박직원법",
+  "source": "2700:0",
+  "target": "1002:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00747",
+  "check": "penaltyWithoutRule",
+  "act_id": "001739",
+  "act_name": "선박직원법",
+  "source": "2800:0",
+  "target": "1002:6",
   "verdict": ""
  },
  {
@@ -2592,6 +2754,24 @@
   "verdict": ""
  },
  {
+  "id": "L00748",
+  "check": "penaltyWithoutRule",
+  "act_id": "010208",
+  "act_name": "주민소환에 관한 법률",
+  "source": "3300:0",
+  "target": "1900:0",
+  "verdict": ""
+ },
+ {
+  "id": "L00749",
+  "check": "penaltyWithoutRule",
+  "act_id": "010208",
+  "act_name": "주민소환에 관한 법률",
+  "source": "3500:3",
+  "target": "1900:0",
+  "verdict": ""
+ },
+ {
   "id": "L00671",
   "check": "penaltyWithoutRule",
   "act_id": "010297",
@@ -2943,6 +3123,24 @@
   "verdict": ""
  },
  {
+  "id": "L00750",
+  "check": "penaltyWithoutRule",
+  "act_id": "011181",
+  "act_name": "장애인연금법",
+  "source": "2500:2",
+  "target": "1002:5",
+  "verdict": ""
+ },
+ {
+  "id": "L00751",
+  "check": "penaltyWithoutRule",
+  "act_id": "011181",
+  "act_name": "장애인연금법",
+  "source": "2500:2",
+  "target": "1100:3",
+  "verdict": ""
+ },
+ {
   "id": "L00583",
   "check": "penaltyWithoutRule",
   "act_id": "011184",
@@ -2958,6 +3156,15 @@
   "act_name": "개인정보 보호법",
   "source": "7500:2",
   "target": "3100:10",
+  "verdict": ""
+ },
+ {
+  "id": "L00752",
+  "check": "penaltyWithoutRule",
+  "act_id": "011359",
+  "act_name": "전기통신금융사기 피해 방지 및 피해자산 환급에 관한 특별법",
+  "source": "1502:1",
+  "target": "200:0",
   "verdict": ""
  },
  {
@@ -3267,6 +3474,15 @@
   "verdict": ""
  },
  {
+  "id": "L00753",
+  "check": "penaltyWithoutRule",
+  "act_id": "013481",
+  "act_name": "체외진단의료기기법",
+  "source": "2900:1",
+  "target": "1100:5",
+  "verdict": ""
+ },
+ {
   "id": "L00589",
   "check": "penaltyWithoutRule",
   "act_id": "013563",
@@ -3363,6 +3579,15 @@
   "act_name": "전기안전관리법",
   "source": "5200:1",
   "target": "2200:6",
+  "verdict": ""
+ },
+ {
+  "id": "L00754",
+  "check": "penaltyWithoutRule",
+  "act_id": "013779",
+  "act_name": "역사문화권 정비 등에 관한 특별법",
+  "source": "3300:0",
+  "target": "1800:0",
   "verdict": ""
  },
  {
