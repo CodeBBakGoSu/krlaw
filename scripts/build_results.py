@@ -9,8 +9,10 @@ Every row has
 
 Inputs : results/api_findings.json, api_future_check.json, api_unresolved.json, api_text.json, logic_candidates.json,
          verify/final.json (3-reader adjudication of proved findings), verify/outdated.json (224 name rows, read one by one),
-         data/norm/*.json observations, verify/second_queue.json, verify/second/s*.json,
-         verify/logic_formal/c-logic*.json (formalisation of logic faults; wins over earlier readings),
+         data/norm/*.json observations, verify/second_queue.json and verify/observation_ids.json (observation IDs),
+         verify/second/s*.json, verify/second3 (+ check/, via scripts/second3_final.py),
+         verify/logic_formal/c-logic*.json and verify/logic_specs/formal_d.json (formalisation of logic faults;
+         wins over earlier readings),
          verify/logic_adjudication.json (third reading of disputed logic faults, where not formalised),
          verify/second2/*.json with verify/<source>_reading.json and candidates/<source>.json (A-stage candidates)
 Outputs: results/errors.csv, results/errors.json, results/summary.json, results/retracted.json and the published rows
@@ -20,6 +22,7 @@ import csv
 import json
 import re
 import urllib.parse
+from pathlib import Path
 from collections import Counter, defaultdict
 
 from fault_kinds import KINDS, kind_for_row, validate_kind
@@ -42,6 +45,8 @@ A_STAGE = {  # source: {candidate prefix: published prefix}
     "text": {"E": "TE", "F": "TF"}, "homok": {"HM": "H"}, "defs": {"DEF-": "D"},
     "ccourt": {"CC-": "C"}, "const": {"CONST-": "Z"}, "numbering": {"M": "M"},
 }
+# Rows that report the same fault as another row: id -> the row that is kept.
+DUPLICATES = {"D9fb2b09286622fb1": "R01462"}  # 지방세특례제한법 제153조 감면한도 정의 충돌 (둘 다 형식화됨)
 # Numbering duplicates with a kernel-checked witness (scripts/check_numbering.py --prove).
 NUMBERING_LEAN = ROOT / "KrLaw" / "Gen" / "Numbering.lean"
 
@@ -61,12 +66,26 @@ def observation_rows():
             if key in queued_ids:
                 raise ValueError(f"{item['id']}: duplicate queued observation")
             queued_ids[key] = item["id"]
-    next_id = max((int(rid[1:]) for rid in queued_ids.values()), default=0)
+    # Observations outside the queue keep the ID they were first given (verify/observation_ids.json, by second3
+    # ID O<act>:<key>:<n>); the quote must still match, so an edited Norm file cannot silently move an ID.
+    pinned = {}
+    for item in json.loads((VERIFY / "observation_ids.json").read_text(encoding="utf-8")):
+        if item["id"] in queued_ids.values() or item["oid"] in pinned:
+            raise ValueError(f"{item['id']}: pinned observation ID clashes")
+        pinned[item["oid"]] = item
+    next_id = max((int(rid[1:]) for rid in [*queued_ids.values(), *(i["id"] for i in pinned.values())]), default=0)
     for p in sorted(NORM.glob("*.json")):
         d = json.loads(p.read_text(encoding="utf-8"))
+        count = Counter()
         for o in d.get("observations", []):
+            count[o["key"]] += 1
+            oid = f"O{p.stem}:{o['key']}:{count[o['key']]}"
             key = (p.stem, o["key"], o["quote"])
             rid = queued_ids.get(key)
+            if rid is None and oid in pinned:
+                if pinned[oid]["quote"] != o["quote"]:
+                    raise ValueError(f"{oid}: quote differs from the pinned {pinned[oid]['id']}")
+                rid = pinned[oid]["id"]
             if rid is None:
                 next_id += 1
                 rid = f"R{next_id:05d}"
@@ -78,6 +97,7 @@ def observation_rows():
                 "citing": citing, "citing_art": desig_str(art) + (f"제{para}항" if para else ""),
                 "target": "", "target_art": "", "target_deleted_on": "", "fix_scheduled": "", "saving_clause": "",
                 "quote": o["quote"], "theorem": "", "citing_url": law_url(citing, desig_str(art)), "target_url": "",
+                "_oid": oid,  # second3 ID
             }
 
 
@@ -318,6 +338,34 @@ def main():
         if v.get("decree_quote"):
             r["decree_quote"] = v["decree_quote"]
     retracted = []
+    # second3 rereadings and their checks (scripts/second3_final.py): logic candidates and new observations take
+    # the second3 verdict; observations graded before change only through a dispute check.
+    from second3_final import decisions as second3_decisions
+    s3 = second3_decisions()
+    for r in rows:
+        d = s3.get(r.get("_oid") or r["id"])
+        if not d:
+            continue
+        if d["grade"] == "excluded":
+            if d["was"] and d["was"] != "excluded":
+                retracted.append({
+                    "id": r["id"], "candidate": r.get("_oid", ""), "former_grade": d["was"],
+                    "former_family": r["family"], "former_kind": "", "published_before": True,
+                    "excluded_by": d["by"], "reason": d["note"], "citing": r["citing"],
+                    "citing_art": r["citing_art"], "quote": d["evidence_quote"],
+                })
+            r.update(grade="excluded", family="-", verdict="second3:excluded")
+            continue
+        r.update(grade=d["grade"], family=d["family"], kind=d["kind"], note=d["note"],
+                 verdict=f"second3: {d['by']}")
+        if r["basis"] == "reading":
+            r["quote"] = d["evidence_quote"]
+        if d.get("target_act_id"):
+            r["target"] = act_name(d["target_act_id"])
+        if d["kind"] == "staleSaved":
+            r["saving_clause"] = d.get("target_quote", "")
+        if d.get("decree_quote"):
+            r["decree_quote"] = d["decree_quote"]
     # A later second reading that excluded a row an earlier reading had kept (e.g. R01050 after reading the decree).
     by_id = {r["id"]: r for r in rows}
     for rid, hist in second_hist.items():
@@ -335,7 +383,7 @@ def main():
     # Fix the kind from the earlier readings before the logic readings below overwrite the verdict.
     for r in rows:
         r.setdefault("decree_quote", "")
-        if r["grade"] != "excluded":
+        if r["grade"] != "excluded" and "kind" not in r:
             r["kind"] = kind_for_row(r, observation=observations.get(r["id"]))
             r["family"] = KINDS[r["kind"]].family
 
@@ -348,17 +396,21 @@ def main():
         r["grade"], r["family"] = "excluded", "-"
 
     # Formalisation of logic faults (verify/logic_formal): the formal result wins over earlier readings.
+    # The definition-stage (D) faults are formalised in verify/logic_specs/formal_d.json; their rows come from
+    # the A-stage below, so they are applied after those rows exist.
     formal = {}
-    for p in sorted((VERIFY / "logic_formal").glob("c-logic*.json")):
+    for p in [*sorted((VERIFY / "logic_formal").glob("c-logic*.json")), VERIFY / "logic_specs" / "formal_d.json"]:
         for f in read(p):
             if f["id"] in formal:
                 raise ValueError(f"{f['id']}: formalised twice")
-            formal[f["id"]] = (p.name, f)
-    for rid, (name, f) in formal.items():
+            formal[f["id"]] = (str(p.relative_to(ROOT)), f)
+
+    def apply_formal(rid, path, f):
         r = by_id[rid]
+        name = Path(path).name
         if r["grade"] == "excluded":
             raise ValueError(f"{rid}: formalised but not published")
-        by = f"results/verify/logic_formal/{name}"
+        by = path
         if f["status"] == "proved":
             module = f["lean_module"] or f"KrLaw.Sound.Faults.F{rid}"
             if module != f"KrLaw.Sound.Faults.F{rid}":
@@ -375,6 +427,10 @@ def main():
             raise ValueError(f"{rid}: unknown formal status {f['status']!r}")
         if f.get("decree_quote") and r["grade"] != "excluded":
             r["decree_quote"] = f["decree_quote"]
+
+    for rid, (path, f) in formal.items():
+        if rid in by_id:
+            apply_formal(rid, path, f)
     # Third reading of disputed logic faults (verify/logic_adjudication.json), where not formalised.
     for a in read(VERIFY / "logic_adjudication.json"):
         rid = a["id"]
@@ -402,6 +458,18 @@ def main():
         raise ValueError(f"A-stage IDs collide with existing rows: {sorted(clash)}")
     rows += new_rows
     retracted += a_retracted
+    by_id.update((r["id"], r) for r in new_rows)
+    for rid, (path, f) in formal.items():
+        if rid.startswith("D"):
+            if rid not in by_id:
+                raise ValueError(f"{rid}: formalised but no published row")
+            apply_formal(rid, path, f)
+    # The same fault published twice: keep the row published first, retract the other.
+    for rid, keep in DUPLICATES.items():
+        r, k = by_id[rid], by_id[keep]
+        if r["grade"] != "excluded" and k["grade"] != "excluded":
+            retract(r, f"duplicate of {keep}",
+                    f"{k['citing']} {k['citing_art']}의 {keep}와 같은 결함이어서 먼저 게시한 {keep} 행으로 합친다.")
     published = []
     for r in rows:
         if r["grade"] == "excluded":

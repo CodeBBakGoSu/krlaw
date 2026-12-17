@@ -1,6 +1,6 @@
 # 확인된 오류 목록
 
-대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 845건**입니다(등급 '확실').
+대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 848건**입니다(등급 '확실').
 기준일은 2026-12-10이고, 본문은 국가법령정보센터 Open API에서 받았습니다.
 
 > 실험 결과이며 법률 자문이나 공식 목록이 아닙니다. 각 항목의 [원문] 링크로 국가법령정보센터 본문을 직접 확인하세요.
@@ -23,6 +23,7 @@
 | [논리 오류](confirmed/logic.md) | [규칙 충돌](confirmed/logic.md#규칙-충돌) | `contradiction` | 3 |
 | [논리 오류](confirmed/logic.md) | [규칙의 빈틈](confirmed/logic.md#규칙의-빈틈) | `gap` | 20 |
 | [논리 오류](confirmed/logic.md) | [충족할 수 없는 규칙](confirmed/logic.md#충족할-수-없는-규칙) | `impossibleRule` | 10 |
+| [논리 오류](confirmed/logic.md) | [순환 의존](confirmed/logic.md#순환-의존) | `circular` | 3 |
 | [논리 오류](confirmed/logic.md) | [정의 충돌](confirmed/logic.md#정의-충돌) | `conflictingDefinition` | 5 |
 | [논리 오류](confirmed/logic.md) | [뒤집힌 규칙](confirmed/logic.md#뒤집힌-규칙) | `invertedRule` | 5 |
 | [논리 오류](confirmed/logic.md) | [위반할 의무가 없는 벌칙](confirmed/logic.md#위반할-의무가-없는-벌칙) | `penaltyWithoutDuty` | 2 |
@@ -30,7 +31,7 @@
 | [낡은 표현](confirmed/outdated.md) | [위헌 판단을 받은 문언](confirmed/outdated.md#위헌-판단을-받은-문언) | `heldUnconstitutional` | 29 |
 | [낡은 표현](confirmed/outdated.md) | [옛 법률 제목](confirmed/outdated.md#옛-법률-제목) | `staleAct` | 24 |
 | [낡은 표현](confirmed/outdated.md) | [효력이 끝난 인용과 절차](confirmed/outdated.md#효력이-끝난-인용과-절차) | `staleProvision` | 3 |
-| **합계** | | | **845** |
+| **합계** | | | **848** |
 
 각 항목의 형식은 이렇습니다.
 
@@ -55,7 +56,7 @@
 - [인용 오류](confirmed/reference.md) 492건
 - [번호 오류](confirmed/numbering.md) 17건
 - [문구 오류](confirmed/wording.md) 222건
-- [논리 오류](confirmed/logic.md) 45건
+- [논리 오류](confirmed/logic.md) 48건
 - [낡은 표현](confirmed/outdated.md) 69건
 
 ---
