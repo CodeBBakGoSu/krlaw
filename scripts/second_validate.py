@@ -12,6 +12,7 @@ A quote may span lines; every non-empty line must be a whitespace-insensitive su
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,17 +33,23 @@ def strings(v):
             yield from strings(x)
 
 
+def nfc(s: str) -> str:
+    """NFC folds CJK compatibility ideographs (U+F900-FAFF, e.g. 金 U+F90A) into the unified ones. The texts of
+    552 acts use them, and quotes written by a model come back unified, so both sides are compared in NFC."""
+    return unicodedata.normalize("NFC", s)
+
+
 def fields(lid):
     if lid not in _cache:
         p = API / f"{lid}.json"
         if not p.exists():
             p = API / "names" / f"{lid}.json"
-        _cache[lid] = [re.sub(r"\s+", "", s) for s in strings(json.loads(p.read_text(encoding="utf-8")))] if p.exists() else []
+        _cache[lid] = [re.sub(r"\s+", "", nfc(s)) for s in strings(json.loads(p.read_text(encoding="utf-8")))] if p.exists() else []
     return _cache[lid]
 
 
 def quoted(q, lid, minlen):
-    lines = [re.sub(r"\s+", "", x) for x in q.split("\n")]
+    lines = [re.sub(r"\s+", "", nfc(x)) for x in q.split("\n")]
     lines = [x for x in lines if x]
     fs = fields(lid)
     if not lines or not all(any(x in f for f in fs) for x in lines):

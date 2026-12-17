@@ -1046,5 +1046,6 @@
    ]
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

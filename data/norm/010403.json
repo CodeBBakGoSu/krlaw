@@ -545,5 +545,6 @@
    "note": "형법 제129조부터 제132조까지의 벌칙 적용에 한정."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

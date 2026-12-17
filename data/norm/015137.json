@@ -15,5 +15,6 @@
    "note": "자치구의 공식 명칭을 직접 변경한다."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

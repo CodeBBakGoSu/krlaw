@@ -591,5 +591,6 @@
    "note": "국가공무원법의 국회규칙 위임 사항을 포함. 국회운영위원회 동의 필요."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }
