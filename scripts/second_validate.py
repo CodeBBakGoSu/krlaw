@@ -44,6 +44,8 @@ def fields(lid):
         p = API / f"{lid}.json"
         if not p.exists():
             p = API / "names" / f"{lid}.json"
+        if not p.exists():  # a decree (시행령/시행규칙), cached by scripts/decree.py
+            p = API.parent / "decree" / f"{lid}.json"
         _cache[lid] = [re.sub(r"\s+", "", nfc(s)) for s in strings(json.loads(p.read_text(encoding="utf-8")))] if p.exists() else []
     return _cache[lid]
 

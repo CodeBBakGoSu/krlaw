@@ -21,6 +21,11 @@ Comparison (printed, and written to report.json when coverage is complete):
 
   python3 scripts/norm_sample.py --sample   # write the sample (once; do not regenerate after reading starts)
   python3 scripts/norm_sample.py            # validate reader files, print coverage and agreement
+
+Decrees (--decree): the same for data/norm_decree (시행령 and 시행규칙), in results/verify/norm_sample_decree/.
+  Readers "dot-s1" .. "dot-s6" | "claude-s1" .. "claude-s2". Each sampled unit lists in "avoid" the reader names that
+  must not answer it: a subagent never reclassifies a decree it classified. The Norm readers are named "dot-d<i>" in
+  data/norm_decree; "dot-d<i>" and "dot-s<i>" are the same subagent, so "dot-s<i>" is avoided wherever "dot-d<i>" read.
 """
 import argparse
 import json
@@ -43,6 +48,23 @@ SEED, SIZE = 20261218, 1500
 READERS = {f"dot-s{i}" for i in range(1, 7)} | {"claude-s1", "claude-s2"}
 
 
+def use_decrees():
+    global NORM, DIR, SAMPLE, REPORT
+    NORM = ROOT / "data" / "norm_decree"
+    DIR = ROOT / "results" / "verify" / "norm_sample_decree"
+    SAMPLE, REPORT = DIR / "sample.json", DIR / "report.json"
+
+
+def avoid_for(reader_field):
+    """Sample readers who must not answer a unit of a file read by reader_field ("dot-d1, dot-d3")."""
+    out = []
+    for r in str(reader_field).split(","):
+        r = r.strip()
+        if r.startswith("dot-d") and r[5:].isdigit():
+            out.append(f"dot-s{r[5:]}")
+    return out
+
+
 def read(p):
     return json.loads(Path(p).read_text(encoding="utf-8"))
 
@@ -54,15 +76,15 @@ def write_sample():
     for p in sorted(NORM.glob("*.json")):
         d = read(p)
         for k in sorted({n["key"] for n in d["norms"]}):
-            pool.append((d["act_id"], d.get("act_name", ""), k))
-    picked = sorted(random.Random(SEED).sample(pool, SIZE))
+            pool.append((d["act_id"], d.get("act_name", ""), k, tuple(avoid_for(d.get("reader", "")))))
+    picked = sorted(random.Random(SEED).sample(pool, min(SIZE, len(pool))))
     out = []
-    for aid in sorted({a for a, _, _ in picked}):
+    for aid in sorted({a for a, _, _, _ in picked}):
         us = {u["key"]: u for u in units(aid)}
-        for a, name, k in picked:
+        for a, name, k, avoid in picked:
             if a == aid:
                 out.append({"act_id": a, "act_name": name, "key": k, "art_str": us[k]["art_str"],
-                            "para": us[k]["para"]})
+                            "para": us[k]["para"], **({"avoid": list(avoid)} if avoid else {})})
     DIR.mkdir(parents=True, exist_ok=True)
     SAMPLE.write_text(json.dumps({"seed": SEED, "size": SIZE, "pool": len(pool), "units": out}, ensure_ascii=False,
                                  indent=1) + "\n", encoding="utf-8")
@@ -181,7 +203,10 @@ def compare(answered, sample):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--sample", action="store_true")
+    ap.add_argument("--decree", action="store_true", help="data/norm_decree, results/verify/norm_sample_decree")
     a = ap.parse_args()
+    if a.decree:
+        use_decrees()
     if a.sample:
         write_sample()
         return
@@ -202,6 +227,8 @@ def main():
                 continue
             if k in answered:
                 errs.append(f"{k} answered twice")
+            if d.get("reader") in sample[k].get("avoid", []):
+                errs.append(f"{k} is in a file {d.get('reader')} classified (avoid)")
             if k[0] not in ucache:
                 ucache[k[0]] = {u["key"]: u for u in units(k[0])}
             errs += [f"{k[0]} {k[1]} {e}" for e in check_norms(x.get("norms", []), ucache[k[0]][k[1]], rules)]

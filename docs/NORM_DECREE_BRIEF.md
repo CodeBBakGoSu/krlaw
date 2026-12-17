@@ -35,6 +35,9 @@ Read first: `AGENTS.md`, `docs/NORM_GUIDE.md` (the classification rules; every n
    - a decree reference to its own article that is wrong.
    Quote the decree verbatim; put the parent act's words in the note with their article.
 5. Do not grade, publish or edit anything outside `data/norm_decree/parts/`.
+6. Reader names: the six subagents are `dot-d1` .. `dot-d6`, one fixed name each, written in the part file's `reader`.
+   The later checks (`scripts/norm_sample.py --decree`, `scripts/decree_check.py`) use the same subagent as
+   `dot-s<i>` / `dot-e<i>` and keep it away from decrees it classified, so the numbering must not change.
 
 ## Done when
 Every decree in your list has part files covering every unit, each passing `norm_validate.py --strict`.
