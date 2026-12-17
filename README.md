@@ -314,6 +314,8 @@ Norm 층을 법률 1,732건 전부(헌법 포함)로 넓히면서 관찰이 모�
 | `results/verify/sample.json` | 무작위 표본 이중 독해 |
 | `results/verify/second/` | 조문 독해 관찰과 logic 후보의 2차 판정 (`second_queue.json`이 대상 목록) |
 | `results/verify/second3/` | Norm 확장 뒤 관찰 4,172건과 logic 후보 417건의 재독해(`assign.json`이 배정), 이유 대조·3차 판정 대상(`check_queue.json`)과 그 결과(`check/`) |
+| `results/verify/outdated_second/` | 옛 법 이름(N) 224건의 독립 2차 독해: 대상(`queue.json`)과 판정(`scripts/outdated_second.py`) |
+| `results/verify/norm_sample/` | Norm 층 무작위 표본 1,500단위의 독립 재분류와 일치율(`sample.json`, `report.json`, `scripts/norm_sample.py`) |
 | `results/verify/logic_specs/formal_d.json` | 정의 조항 7건(D)의 형식화 결과 |
 | `results/verify/observation_ids.json` | 대기열 밖 관찰에 붙인 게시 번호(R…) 고정표 |
 | `results/logic_candidates.json` | logic 후보 |
