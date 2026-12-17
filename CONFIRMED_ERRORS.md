@@ -1,6 +1,6 @@
 # 확인된 오류 목록
 
-대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 848건**입니다(등급 '확실').
+대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 1980건**입니다(등급 '확실').
 기준일은 2026-12-10이고, 본문은 국가법령정보센터 Open API에서 받았습니다.
 
 > 실험 결과이며 법률 자문이나 공식 목록이 아닙니다. 각 항목의 [원문] 링크로 국가법령정보센터 본문을 직접 확인하세요.
@@ -9,29 +9,30 @@
 
 | 계열 | 종류 | 종류 코드 | 건수 |
 |---|---|---|---:|
-| [인용 오류](confirmed/reference.md) | [대상이 없는 인용](confirmed/reference.md#대상이-없는-인용) | `danglingRef` | 68 |
-| [인용 오류](confirmed/reference.md) | [효력을 잃은 대상 인용](confirmed/reference.md#효력을-잃은-대상-인용) | `refToInactive` | 149 |
-| [인용 오류](confirmed/reference.md) | [잘못되거나 빠진 인용](confirmed/reference.md#잘못되거나-빠진-인용) | `wrongReference` | 183 |
-| [인용 오류](confirmed/reference.md) | [부칙으로 효력이 이어지는 옛 인용](confirmed/reference.md#부칙으로-효력이-이어지는-옛-인용) | `staleSaved` | 92 |
+| [인용 오류](confirmed/reference.md) | [대상이 없는 인용](confirmed/reference-danglingRef.md) | `danglingRef` | 83 |
+| [인용 오류](confirmed/reference.md) | [효력을 잃은 대상 인용](confirmed/reference-refToInactive.md) | `refToInactive` | 186 |
+| [인용 오류](confirmed/reference.md) | [잘못되거나 빠진 인용](confirmed/reference-wrongReference.md) | `wrongReference` | 411 |
+| [인용 오류](confirmed/reference.md) | [부칙으로 효력이 이어지는 옛 인용](confirmed/reference-staleSaved.md) | `staleSaved` | 120 |
 | [번호 오류](confirmed/numbering.md) | [번호 중복](confirmed/numbering.md#번호-중복) | `duplicateDesignation` | 1 |
-| [번호 오류](confirmed/numbering.md) | [조항 번호 표기 오류](confirmed/numbering.md#조항-번호-표기-오류) | `malformedDesignation` | 16 |
-| [문구 오류](confirmed/wording.md) | [잘못된 어휘 또는 문구](confirmed/wording.md#잘못된-어휘-또는-문구) | `wrongWord` | 125 |
-| [문구 오류](confirmed/wording.md) | [빠진 단어 또는 구절](confirmed/wording.md#빠진-단어-또는-구절) | `missingWord` | 44 |
-| [문구 오류](confirmed/wording.md) | [불필요하거나 중복된 단어 또는 구절](confirmed/wording.md#불필요하거나-중복된-단어-또는-구절) | `extraWord` | 30 |
-| [문구 오류](confirmed/wording.md) | [문장 부호와 띄어쓰기 오류](confirmed/wording.md#문장-부호와-띄어쓰기-오류) | `punctuation` | 22 |
-| [문구 오류](confirmed/wording.md) | [수치 오류](confirmed/wording.md#수치-오류) | `figureSlip` | 1 |
-| [논리 오류](confirmed/logic.md) | [규칙 충돌](confirmed/logic.md#규칙-충돌) | `contradiction` | 3 |
-| [논리 오류](confirmed/logic.md) | [규칙의 빈틈](confirmed/logic.md#규칙의-빈틈) | `gap` | 20 |
-| [논리 오류](confirmed/logic.md) | [충족할 수 없는 규칙](confirmed/logic.md#충족할-수-없는-규칙) | `impossibleRule` | 10 |
-| [논리 오류](confirmed/logic.md) | [순환 의존](confirmed/logic.md#순환-의존) | `circular` | 3 |
-| [논리 오류](confirmed/logic.md) | [정의 충돌](confirmed/logic.md#정의-충돌) | `conflictingDefinition` | 5 |
-| [논리 오류](confirmed/logic.md) | [뒤집힌 규칙](confirmed/logic.md#뒤집힌-규칙) | `invertedRule` | 5 |
-| [논리 오류](confirmed/logic.md) | [위반할 의무가 없는 벌칙](confirmed/logic.md#위반할-의무가-없는-벌칙) | `penaltyWithoutDuty` | 2 |
-| [낡은 표현](confirmed/outdated.md) | [옛 기관명과 용어](confirmed/outdated.md#옛-기관명과-용어) | `staleName` | 13 |
-| [낡은 표현](confirmed/outdated.md) | [위헌 판단을 받은 문언](confirmed/outdated.md#위헌-판단을-받은-문언) | `heldUnconstitutional` | 29 |
-| [낡은 표현](confirmed/outdated.md) | [옛 법률 제목](confirmed/outdated.md#옛-법률-제목) | `staleAct` | 24 |
-| [낡은 표현](confirmed/outdated.md) | [효력이 끝난 인용과 절차](confirmed/outdated.md#효력이-끝난-인용과-절차) | `staleProvision` | 3 |
-| **합계** | | | **848** |
+| [번호 오류](confirmed/numbering.md) | [조항 번호 표기 오류](confirmed/numbering.md#조항-번호-표기-오류) | `malformedDesignation` | 50 |
+| [문구 오류](confirmed/wording.md) | [잘못된 어휘 또는 문구](confirmed/wording.md#잘못된-어휘-또는-문구) | `wrongWord` | 306 |
+| [문구 오류](confirmed/wording.md) | [빠진 단어 또는 구절](confirmed/wording.md#빠진-단어-또는-구절) | `missingWord` | 92 |
+| [문구 오류](confirmed/wording.md) | [불필요하거나 중복된 단어 또는 구절](confirmed/wording.md#불필요하거나-중복된-단어-또는-구절) | `extraWord` | 83 |
+| [문구 오류](confirmed/wording.md) | [문장 부호와 띄어쓰기 오류](confirmed/wording.md#문장-부호와-띄어쓰기-오류) | `punctuation` | 258 |
+| [문구 오류](confirmed/wording.md) | [수치 오류](confirmed/wording.md#수치-오류) | `figureSlip` | 2 |
+| [논리 오류](confirmed/logic.md) | [규칙 충돌](confirmed/logic.md#규칙-충돌) | `contradiction` | 16 |
+| [논리 오류](confirmed/logic.md) | [규칙의 빈틈](confirmed/logic.md#규칙의-빈틈) | `gap` | 45 |
+| [논리 오류](confirmed/logic.md) | [충족할 수 없는 규칙](confirmed/logic.md#충족할-수-없는-규칙) | `impossibleRule` | 28 |
+| [논리 오류](confirmed/logic.md) | [순환 의존](confirmed/logic.md#순환-의존) | `circular` | 6 |
+| [논리 오류](confirmed/logic.md) | [정의 충돌](confirmed/logic.md#정의-충돌) | `conflictingDefinition` | 6 |
+| [논리 오류](confirmed/logic.md) | [뒤집힌 규칙](confirmed/logic.md#뒤집힌-규칙) | `invertedRule` | 8 |
+| [논리 오류](confirmed/logic.md) | [위반할 의무가 없는 벌칙](confirmed/logic.md#위반할-의무가-없는-벌칙) | `penaltyWithoutDuty` | 8 |
+| [낡은 표현](confirmed/outdated.md) | [기한이 지난 규정](confirmed/outdated.md#기한이-지난-규정) | `expired` | 22 |
+| [낡은 표현](confirmed/outdated.md) | [옛 기관명과 용어](confirmed/outdated.md#옛-기관명과-용어) | `staleName` | 73 |
+| [낡은 표현](confirmed/outdated.md) | [위헌 판단을 받은 문언](confirmed/outdated.md#위헌-판단을-받은-문언) | `heldUnconstitutional` | 35 |
+| [낡은 표현](confirmed/outdated.md) | [옛 법률 제목](confirmed/outdated.md#옛-법률-제목) | `staleAct` | 106 |
+| [낡은 표현](confirmed/outdated.md) | [효력이 끝난 인용과 절차](confirmed/outdated.md#효력이-끝난-인용과-절차) | `staleProvision` | 35 |
+| **합계** | | | **1980** |
 
 각 항목의 형식은 이렇습니다.
 
@@ -53,11 +54,11 @@
 
 계열별 목록:
 
-- [인용 오류](confirmed/reference.md) 492건
-- [번호 오류](confirmed/numbering.md) 17건
-- [문구 오류](confirmed/wording.md) 222건
-- [논리 오류](confirmed/logic.md) 48건
-- [낡은 표현](confirmed/outdated.md) 69건
+- [인용 오류](confirmed/reference.md) 800건
+- [번호 오류](confirmed/numbering.md) 51건
+- [문구 오류](confirmed/wording.md) 741건
+- [논리 오류](confirmed/logic.md) 117건
+- [낡은 표현](confirmed/outdated.md) 271건
 
 ---
 

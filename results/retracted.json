@@ -455,6 +455,19 @@
   "quote": "산학협력단등이 기술지주회사로부터 받은 배당이나 그 밖의 수익금은 제27조제1항에 따른 업무와 대학의 연구활동에 사용하여야 한다."
  },
  {
+  "id": "R00076",
+  "candidate": "O000959:1700:3:1",
+  "former_grade": "probable",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g2.json (dot-g2)",
+  "reason": "제17조제2항의 법정 명칭 ‘수방기준제정대상’에는 시설물과 지하 공간이 모두 들어간다. 위임을 받은 영 제15조제2호도 지하공간의 침수 방지 기준 대상을 ‘시설물’로 열거하므로 제3항의 ‘그 시설물’이 지하 시설을 빼는 근거는 없다.",
+  "citing": "자연재해대책법",
+  "citing_art": "제17조제3항",
+  "quote": "수방기준제정대상을 설치하는 자는 그 시설물을 설계하거나 시공할 때에는"
+ },
+ {
   "id": "R00086",
   "candidate": "",
   "former_grade": "probable",
@@ -479,6 +492,19 @@
   "citing": "자연재해대책법",
   "citing_art": "제69조제2항",
   "quote": "① 행정안전부장관, 중앙대책본부장, 시ㆍ도지사, 시장ㆍ군수 또는 구청장은 다음 각 호의 어느 하나에 해당하는 자에 대하여\n② 행정안전부장관, 시ㆍ도지사, 시장ㆍ군수 또는 구청장은 제1항제3호에 따라 필요한 처분을 하거나 조치를 명하였을 때에는 이로 인하여 발생한 손실을 보상하여야 한다."
+ },
+ {
+  "id": "R00112",
+  "candidate": "O001556:3100:2:1",
+  "former_grade": "probable",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g2.json (dot-g2)",
+  "reason": "‘의심할 만한’처럼 띄는 것이 원칙이지만, ‘-을 만하다’의 보조 용언은 ‘의심할만한’처럼 붙여 쓰는 것도 허용된다. 제31조제2항의 표기는 띄어쓰기 선택의 문제이지 오류로 보기 어렵다.",
+  "citing": "관세법",
+  "citing_art": "제31조제2항",
+  "quote": "그 가격의 정확성과 진실성을 의심할만한 합리적인 사유"
  },
  {
   "id": "R00119",
@@ -520,6 +546,19 @@
   "quote": "① 관세청장이나 세관장은 제241조제1항 및 제2항을 위반하여 수입하는 마약류등의 위치정보를 수집할 수 있다."
  },
  {
+  "id": "R00168",
+  "candidate": "O001563:7302:5:1",
+  "former_grade": "certain",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g6.json (dot-g6)",
+  "reason": "제73조의2제1항 자체가 징수월 다음 달 10일을 납부 기한으로 정하고 시행령 제115조제1항은 두 조문의 납부 절차를 함께 규율한다. 시행령 같은 조 제2항의 반기 납부 승인은 제73조제1항 세액을 지목하므로 제73조제9항을 준용 목록에서 뺀 것만으로 잘못은 성립하지 않는다.",
+  "citing": "법인세법",
+  "citing_art": "제73조의2제5항",
+  "quote": "위임ㆍ대리 및 납부에 관하여는 제73조제4항부터 제7항까지의 규정을 준용한다."
+ },
+ {
   "id": "R00175",
   "candidate": "",
   "former_grade": "probable",
@@ -531,6 +570,19 @@
   "citing": "법인세법",
   "citing_art": "제76조의19제2항",
   "quote": "1. 해당 연결사업연도의 감면세액ㆍ세액공제액\n1. 해당 연결사업연도의 해당 법인의 감면세액\n2. 해당 연결사업연도의 연결법인별 중간예납세액"
+ },
+ {
+  "id": "R00193",
+  "candidate": "O001569:400:0:2",
+  "former_grade": "probable",
+  "former_family": "outdated",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g5.json (dot-g5)",
+  "reason": "조세특례제한법 제30조의2는 삭제됐지만 법률 제19199호 부칙 제33조가 시행 전에 개시한 과세연도의 정규직 전환 세액공제를 종전 규정에 따르도록 했다. 농어촌특별세법 제4조제11호의3은 그 살아 있는 종전 감면에도 비과세를 연결할 수 있으므로, 현재 새 감면이 없다는 이유만으로 인용의 대상을 잃었다고 보지 않는다.",
+  "citing": "농어촌특별세법",
+  "citing_art": "제4조",
+  "quote": "「조세특례제한법」 제30조의2 및 제30조의4에 따른 감면"
  },
  {
   "id": "R00205",
@@ -557,6 +609,19 @@
   "citing": "조세특례제한법",
   "citing_art": "제12조의4제2항",
   "quote": "당초지분비율에서 현재지분비율을 차감한 값을 당초지분비율로 나눈 비율과 제1항에 따른 공제세액을 곱한 금액(지분비율 감소로 이미 납부한 공제세액은 제외한다)"
+ },
+ {
+  "id": "R00208",
+  "candidate": "O001584:1300:2:1",
+  "former_grade": "probable",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g5.json (dot-g5)",
+  "reason": "제13조제2항의 ‘출자는’은 문장 전체의 주제이고, 투자회사 등과 민간재간접벤처투자조합의 업무집행조합원은 각각 서로 다른 출자 경로를 대조하는 주체다. 두 번의 ‘은’이 문장을 무겁게 만들지만 ‘각각’으로 연결한 범위와 방법은 식별되므로 조사 변경은 가독성 개선에 가깝다.",
+  "citing": "조세특례제한법",
+  "citing_art": "제13조제2항",
+  "quote": "출자는 벤처투자회사, 창업기획자, 벤처기업출자유한회사ㆍ신기술사업금융업자 또는 기금운용법인등은 직접"
  },
  {
   "id": "R00210",
@@ -845,6 +910,19 @@
   "quote": "③ 징계혐의자가 징계 결정의 통지를 받은 후 제100조제1항에 따른 이의신청을 하지 아니하면 이의신청 기간이 끝난 날부터 변협징계위원회의 징계의 효력이 발생한다."
  },
  {
+  "id": "R00523",
+  "candidate": "O001725:1800:3:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제263조·제265조 자체가 별도의 구성요건을 만들지는 않지만 두 조문은 당선무효와 결부된 범죄를 선거비용 초과지출 또는 다른 조문의 범죄로 구체적으로 정한다. 제18조제3항이 정한 경합범의 분리선고 대상은 그 범죄를 가리킨다고 읽을 수 있어 독립 범죄가 없다는 이유로 적용 대상이 사라지지 않는다.",
+  "citing": "공직선거법",
+  "citing_art": "제18조제3항",
+  "quote": "제263조 및 제265조에 규정된 죄와 이 조 제1항제3호에 규정된 죄의 경합범"
+ },
+ {
   "id": "R00530",
   "candidate": "",
   "former_grade": "probable",
@@ -921,6 +999,19 @@
   "citing": "공직선거법",
   "citing_art": "제194조제4항",
   "quote": "그 득표비율에 당해 선거구의 의석정수를 곱하여 얻은 수에서 각 정당이 이미 배분받은 의석수를 뺀 수가 큰 순위에 따라 잔여의석을 배분하고 당선인을 결정한다. 이 경우 비례대표국회의원선거에 있어서는 제189조제1항부터 제5항까지의 규정을"
+ },
+ {
+  "id": "R00559",
+  "candidate": "O001725:21818:4:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g1.json (dot-g1)",
+  "reason": "제218조의16제1항과 제218조의19제3항은 통상적인 기표 절차이고, 제218조의18제4항은 발급 장애 때의 국회의원선거 투표 방법만 특별히 정한다. 직접 기재한 투표용지를 후속 제출 절차에 맞춰 처리할 수 있으므로 그 절차 조문에 예외를 한 번 더 인용하지 않았다는 것만으로 충돌하지 않는다.",
+  "citing": "공직선거법",
+  "citing_art": "제218조의18제4항",
+  "quote": "제218조의16제1항에도 불구하고 국회의원선거의 투표는"
  },
  {
   "id": "R00564",
@@ -1235,6 +1326,45 @@
   "quote": "3. 제58조의10에 따른 의료기관 인증 또는 조건부인증의 취소\n5. 제64조제1항에 따른 개설허가 취소나 의료기관 폐쇄 명령"
  },
  {
+  "id": "R00869",
+  "candidate": "O001788:8603:0:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g1.json (dot-g1)",
+  "reason": "제23조제1항은 기록의 전자 형식을 허용하고 제22조제2항은 그렇게 작성한 전자의무기록을 보존 대상으로 명시한다. 제86조의3이 두 항을 함께 인용한 것은 면책 대상 기록의 형식을 포함하기 위한 것으로 읽히며, 선택 규정 자체를 새 보존 의무로 바꾼다고 볼 이유가 없다.",
+  "citing": "의료법",
+  "citing_art": "제86조의3",
+  "quote": "제22조제2항, 제23조제1항, 제38조의2 또는 제40조의2제1항에 따라 보존ㆍ보관하여야 하는 기록"
+ },
+ {
+  "id": "R00891",
+  "candidate": "O001792:8000:0:1",
+  "former_grade": "certain",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제37조제2항은 지정된 기관장의 시설 설치 의무이고 제4항은 바로 그 설치 의무의 이행 거부를 금지한다. 제80조제3호는 후자의 거부 금지 위반으로 설치하지 않은 경우를 대상으로 삼으므로 제4항 인용과 벌칙 행위가 연결되지 않는 것은 아니다.",
+  "citing": "감염병의 예방 및 관리에 관한 법률",
+  "citing_art": "제80조",
+  "quote": "제37조제4항을 위반하여 감염병관리시설을 설치하지 아니한 자"
+ },
+ {
+  "id": "R00900",
+  "candidate": "O001808:2202:3:1",
+  "former_grade": "probable",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제22조의2제3항 첫 문장이 기간을 정해 최고하는 자를 수급인으로 명시한다. 다음 문장의 발주자는 그 기간 안에 이행하지 않는 자의 주어이고, 최고한 기간은 앞 문장의 수급인이 정한 기간을 받으므로 문맥상 최고 주체가 바뀌지 않는다.",
+  "citing": "건설산업기본법",
+  "citing_art": "제22조의2제3항",
+  "quote": "발주자가 최고한 기간 내에 그 이행을 하지 아니한 때에는"
+ },
+ {
   "id": "R00914",
   "candidate": "",
   "former_grade": "probable",
@@ -1311,6 +1441,19 @@
   "citing": "국가통합교통체계효율화법",
   "citing_art": "제47조제3항",
   "quote": "복합환승센터의 지정 후에 같은 항 제3호 및 제8호의 사항을 복합환승센터개발계획에 포함시킨 경우에는 그 내용을 포함하여 다시 제1항에 따라 고시를 하여야 한다."
+ },
+ {
+  "id": "R00983",
+  "candidate": "O001968:10600:2:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제106조제2항제10호는 위원회의 심의 업무를 열거한다. 지정에 반드시 심의를 먼저 거쳐야 하는 조건은 구체적인 처분 절차인 제45조제1항제2호 단서와 시행령 제39조에 있고, 제45조제5항의 변경 심의도 단서에 따라 지정된 곳에 한정되므로 모든 규모에 의무를 늘린 것은 아니다.",
+  "citing": "국가통합교통체계효율화법",
+  "citing_art": "제106조제2항",
+  "quote": "제45조제1항제2호에 따른 광역복합환승센터의 지정 및 같은 조 제5항에 따른 지정내용 중 중요 사항의 변경"
  },
  {
   "id": "R01008",
@@ -1430,6 +1573,19 @@
   "quote": "⑤ 산림청장은 국유림영림단이 다음 각 호의 어느 하나에 해당하면 6개월 이내의 기간을 정하여 영업정지를 명하거나 등록을 취소할 수 있다. 다만, 제1호부터 제3호까지의 규정에 해당하는 경우에는 등록을 취소하여야 한다.\n4. 국유림영림단을 해체한 경우"
  },
  {
+  "id": "R01162",
+  "candidate": "O010005:4203:2:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g5.json (dot-g5)",
+  "reason": "제42조의3제2항제3호가 인용한 제4조는 국유림ㆍ공유림ㆍ사유림을 포괄하는 산림의 범주를 정한다. 이 괄호는 조사 대상이 될 수 있는 산림의 범위를 밝히는 것으로 읽을 수 있고, 실제 복원 필요성은 제42조의5ㆍ제42조의6과 시행령 제48조의5의 실태조사ㆍ타당성 평가에서 별도로 확인하므로 제4조가 개별 대상지를 선정할 필요는 없다.",
+  "citing": "산림자원의 조성 및 관리에 관한 법률",
+  "citing_art": "제42조의3제2항",
+  "quote": "산림복원 대상지(제4조에 따른 산림을 말한다)"
+ },
+ {
   "id": "R01165",
   "candidate": "",
   "former_grade": "probable",
@@ -1441,6 +1597,19 @@
   "citing": "산림자원의 조성 및 관리에 관한 법률",
   "citing_art": "제42조의14제2항",
   "quote": "② 제42조의12제1항 및 제42조의13제1항에 따라 자생식물 종자를 공급하거나 대행하여 생산하는 자는 산림청장에게 인증을 받아야 한다."
+ },
+ {
+  "id": "R01171",
+  "candidate": "O010005:7900:6:1",
+  "former_grade": "probable",
+  "former_family": "outdated",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g3.json (dot-g3)",
+  "reason": "제3·4항은 삭제되었지만 제6항은 해당 범위에서 실제로 정한 과태료를 징수하도록 한다. 시행령 제73조는 부과기준을 별표 3에 정하므로, 연속된 범위에 삭제 번호가 들어 있다는 이유로 삭제된 제3·4항이 독립 과태료의 근거가 되거나 살아 있는 제1·2·5항을 배제하지 않는다.",
+  "citing": "산림자원의 조성 및 관리에 관한 법률",
+  "citing_art": "제79조제6항",
+  "quote": "제1항부터 제5항까지의 규정에 따른 과태료는 대통령령으로 정하는 바에 따라"
  },
  {
   "id": "R01191",
@@ -1547,6 +1716,19 @@
   "quote": "금융위원회는 금융투자업자가 제1항 및 제2항의 기준을 충족하지 못하거나 제30조제1항 및 제2항을 위반한 경우에는 금융투자업자에 대하여"
  },
  {
+  "id": "R01265",
+  "candidate": "O010513:3800:1:1",
+  "former_grade": "probable",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g6.json (dot-g6)",
+  "reason": "제38조제1항의 외국어 문자와 제2항 이하의 외국어문자는 이 문맥에서 같은 문자 범주를 나타낸다. 시행령 제42조가 각 항의 위임에 대응하면서 모두 ‘외국어문자’를 쓰므로 제1항의 띄어쓰기가 규율 대상을 달리하지 않는다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제38조제1항",
+  "quote": "이와 같은 의미를 가지는 외국어 문자로서 대통령령으로 정하는 문자"
+ },
+ {
   "id": "R01268",
   "candidate": "",
   "former_grade": "probable",
@@ -1558,6 +1740,58 @@
   "citing": "자본시장과 금융투자업에 관한 법률",
   "citing_art": "제78조제4항",
   "quote": "지정거래소는 다음 각 호의 어느 하나에 해당하는 경우에는 거래참가자에게 그 사유를 밝힌 서면으로 관련 자료의 제출을 요청하거나, 거래참가자에 대하여 그와 관련된 업무ㆍ재산상황ㆍ장부ㆍ서류, 그 밖의 물건을 감리할 수 있다.\n2. 거래참가자가 제1항에 따른 업무기준을 준수하는지를 확인하기 위한 경우"
+ },
+ {
+  "id": "R01291",
+  "candidate": "O010513:18000:1:1",
+  "former_grade": "certain",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제180조제1항은 공매도를 매도 유형으로 먼저 정의하며 단서의 ‘제2호에 해당하는 경우’는 차입한 증권으로 결제하려는 매도만을 가리킨다. 괄호가 ‘경우로서’ 뒤에 붙어도 제1호까지 포함하거나 별도의 행위를 정의하는 것으로 읽히지 않는다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제180조제1항",
+  "quote": "제2호에 해당하는 경우로서(이하 \"차입공매도\"라 한다)"
+ },
+ {
+  "id": "R01297",
+  "candidate": "O010513:20400:2:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g2.json (dot-g2)",
+  "reason": "제201조제2항 단서는 통상 조합 규약이 추가한 안건의 정족수를 정하지만, 제204조제2항은 합병 결의에 그 단서를 명시적으로 적용하는 특별규정이다. 별도로 열거된 소규모 합병 예외도 있어 단서의 일반 적용 범위 때문에 합병 결의의 정족수를 정할 수 없다고 볼 수 없다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제204조제2항",
+  "quote": "제201조제2항 단서에 따른 주주총회의 결의를 거쳐야 한다."
+ },
+ {
+  "id": "R01316",
+  "candidate": "O010513:22700:3:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g4.json (dot-g4)",
+  "reason": "제227조제3항이 투자익명조합의 해산·청산에 제221조를 준용하므로 해당 조합을 정하는 계약이 제221조제1항·제2항·제5항의 계약이다. 제226조제1항도 그 계약을 익명조합계약으로 특정하며, 경쟁하는 다른 계약이 명시되지 않아 치환 문구가 없다고 적용이 막히지는 않는다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제227조제3항",
+  "quote": "제221조는 투자익명조합의 해산ㆍ청산에 관하여 준용한다."
+ },
+ {
+  "id": "R01321",
+  "candidate": "O010513:24907:5:1",
+  "former_grade": "certain",
+  "former_family": "wording",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g1.json (dot-g1)",
+  "reason": "제249조의7제5항의 각 호는 의결권 있는 지분을 일정 수준 보유하게 된 경우와 지배력 행사 목적의 투자를 한 경우를 정하고 그 날짜로 처분 기한도 계산한다. 시행령 제271조의10제17항도 제2호의 투자 유형을 정하므로 같은 각 호를 운용 방법과 그 기산일에 함께 사용하는 것이 모순은 아니다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제249조의7제5항",
+  "quote": "다음 각 호의 어느 하나에 해당하는 방법으로 일반 사모집합투자기구의 집합투자재산을 운용하는 경우"
  },
  {
   "id": "R01328",
@@ -1584,6 +1818,32 @@
   "citing": "자본시장과 금융투자업에 관한 법률",
   "citing_art": "제253조제3항",
   "quote": "③ 금융위원회는 투자회사의 감독이사가 다음 각 호의 어느 하나에 해당하는 경우에는 해임요구, 6개월 이내의 직무정지, 문책경고, 주의적 경고, 주의, 그 밖에 대통령령으로 정하는 조치를 할 수 있다.\n1. 제195조제1항 각 호 외의 부분 단서를 위반하여 정관을 변경한 경우"
+ },
+ {
+  "id": "R01347",
+  "candidate": "O010513:29300:4:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g1.json (dot-g1)",
+  "reason": "제423조제1호는 종합금융투자사업자의 지정취소를 청문하는 조문이다. 협회 및 그 임직원에 대한 조치에 이를 준용하지 않도록 한 제293조제4항은 다른 대상의 지정 처분을 제외한 것이며, 협회 조치에 필요한 청문까지 배제했다는 근거가 없다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제293조제4항",
+  "quote": "④ 제422조제3항, 제423조(제1호를 제외한다), 제424조(제2항을 제외한다) 및 제425조는 협회 및 그 임직원에 대한 조치"
+ },
+ {
+  "id": "R01348",
+  "candidate": "O010513:37200:2:1",
+  "former_grade": "probable",
+  "former_family": "reference",
+  "former_kind": "",
+  "published_before": true,
+  "excluded_by": "results/verify/second3/check/dot-g3.json (dot-g3)",
+  "reason": "제423조제2호의 직접 대상은 제323조의20제1항의 금융투자상품거래청산회사 인가 취소이고 제372조는 제370조제1항에 따른 관계 단체의 허가 취소를 다룬다. 특정 유형의 청문 근거를 준용에서 빼더라도 그 회사의 직접 청문이나 관계 단체에 대한 별도 의견청취를 배제하는 것은 아니므로, 제외 사실만으로 잘못된 인용이라고 확정할 수 없다.",
+  "citing": "자본시장과 금융투자업에 관한 법률",
+  "citing_art": "제372조제2항",
+  "quote": "제423조(제2호를 제외한다), 제424조제1항ㆍ제2항 및 제425조는 금융투자 관계 단체의 허가 취소에 관하여 준용한다."
  },
  {
   "id": "R01358",

@@ -342,9 +342,13 @@ def main():
     # the second3 verdict; observations graded before change only through a dispute check.
     from second3_final import decisions as second3_decisions
     s3 = second3_decisions()
+    # Rows that went on to a later stage (formalisation in verify/logic_formal, the logic third reading in
+    # verify/logic_adjudication.json) are settled there, after a fuller reading; second3 does not reopen them.
+    later = {r["id"] for p in sorted((VERIFY / "logic_formal").glob("c-logic*.json")) for r in read(p)}
+    later |= {a["id"] for a in read(VERIFY / "logic_adjudication.json")}
     for r in rows:
         d = s3.get(r.get("_oid") or r["id"])
-        if not d:
+        if not d or r["id"] in later:
             continue
         if d["grade"] == "excluded":
             if d["was"] and d["was"] != "excluded":

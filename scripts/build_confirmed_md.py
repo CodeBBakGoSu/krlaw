@@ -1,6 +1,7 @@
 """Write CONFIRMED_ERRORS.md (index) and confirmed/<family>.md: only 'certain' rows of results/errors.json.
 
-Each family gets its own file so that every page stays under GitHub's 512 KB rendering limit.
+Each family gets its own file (confirmed/<family>.md); a family too large for one page is split into
+confirmed/<family>-<kind>.md, so that every page stays under GitHub's 512 KB rendering limit.
 
   python3 scripts/build_confirmed_md.py      (run after build_results.py)
 """
@@ -67,6 +68,7 @@ def main():
     for r in published:
         validate_kind(r)
     rows = [r for r in published if r["grade"] == "certain"]
+    pages = {}  # kind -> its own page, when its family is too large for one
     quotes = full_quotes()
     groups = defaultdict(lambda: defaultdict(list))
     for r in rows:
@@ -125,18 +127,40 @@ def main():
     for family, title in FAMILY_TITLES.items():
         if not family_counts[family]:
             continue
-        page = [f"# 확인된 오류: {title}", "", f"{family_counts[family]}건. 전체 목록과 읽는 법은 "
+        head = [f"# 확인된 오류: {title}", "", f"{family_counts[family]}건. 전체 목록과 읽는 법은 "
                 f"[CONFIRMED_ERRORS.md](../CONFIRMED_ERRORS.md)를 보세요.", ""]
+        sections = {}
         for kind, info in KINDS.items():
             if info.family != family or kind not in groups:
                 continue
-            page += [f"## {info.title}", "", f"{kind_counts[kind]}건", ""]
+            sec = [f"## {info.title}", "", f"{kind_counts[kind]}건", ""]
             acts = groups[kind]
             for act in sorted(acts):
-                page += [f"### 「{act}」", ""]
+                sec += [f"### 「{act}」", ""]
                 for r in sorted(acts[act], key=lambda r: r["id"]):
-                    page += [item(r, quotes), ""]
-        outputs[FAMILY_DIR / f"{family}.md"] = "\n".join(page + footer)
+                    sec += [item(r, quotes), ""]
+            sections[kind] = sec
+        whole = "\n".join(head + [x for sec in sections.values() for x in sec] + footer)
+        if len(whole.encode("utf-8")) < RENDER_LIMIT:
+            outputs[FAMILY_DIR / f"{family}.md"] = whole
+            continue
+        # Too large for one page: the family page lists its kinds, and each kind gets its own page.
+        index = head + ["이 계열은 한 쪽에 담기에 커서 종류별로 나눴습니다.", ""]
+        for kind in sections:
+            info = KINDS[kind]
+            pages[kind] = f"{family}-{kind}.md"
+            index.append(f"- [{info.title}]({pages[kind]}) {kind_counts[kind]}건")
+            sub = [f"# 확인된 오류: {title} · {info.title}", "", f"[{title}]({family}.md)의 일부입니다. 전체 목록과 "
+                   f"읽는 법은 [CONFIRMED_ERRORS.md](../CONFIRMED_ERRORS.md)를 보세요.", ""]
+            outputs[FAMILY_DIR / pages[kind]] = "\n".join(sub + sections[kind] + footer)
+        outputs[FAMILY_DIR / f"{family}.md"] = "\n".join(index + [""] + footer)
+    # Index table links: a kind on its own page links to that page.
+    text = outputs[OUT]
+    for kind, page in pages.items():
+        info = KINDS[kind]
+        anchor = info.title.replace(" ", "-")
+        text = text.replace(f"(confirmed/{info.family}.md#{anchor})", f"(confirmed/{page})")
+    outputs[OUT] = text
     for path, text in outputs.items():
         size = len(text.encode("utf-8"))
         if size >= RENDER_LIMIT:
