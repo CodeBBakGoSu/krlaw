@@ -248,7 +248,7 @@ def main():
         return 1 if bad else 0
 
     verdicts = {}
-    files = a.files or sorted(p for p in DIR.glob("*.json") if p.name not in {"assign.json", "check_queue.json"})
+    files = a.files or sorted(p for p in DIR.glob("*.json") if p.name not in {"assign.json", "check_queue.json", "later_review.json"})
     for f in files:
         e, reader, seen = check(f, assign)
         if reader in verdicts:

@@ -10,7 +10,7 @@ Every row has
 Inputs : results/api_findings.json, api_future_check.json, api_unresolved.json, api_text.json, logic_candidates.json,
          verify/final.json (3-reader adjudication of proved findings), verify/outdated.json (224 name rows, read one by one),
          data/norm/*.json observations, verify/second_queue.json and verify/observation_ids.json (observation IDs),
-         verify/second/s*.json, verify/second3 (+ check/, via scripts/second3_final.py),
+         verify/second/s*.json, verify/second3 (+ check/, via scripts/second3_final.py; later_review.json),
          verify/logic_formal/c-logic*.json and verify/logic_specs/formal_d.json (formalisation of logic faults;
          wins over earlier readings),
          verify/logic_adjudication.json (third reading of disputed logic faults, where not formalised),
@@ -455,6 +455,17 @@ def main():
             continue
         r.update(grade=a["grade"], family=a["family"], kind=a["kind"], note=a["note"], quote=a["quote"],
                  verdict=f"adjudication:{a['final']}", decree_quote=a.get("decree_quote", r["decree_quote"]))
+    # Rows kept by formalisation or adjudication after a blind second3 check excluded them, read again with all
+    # verdicts side by side (verify/second3/later_review.json). Only "keep" is recorded; the note is replaced.
+    for v in read(VERIFY / "second3" / "later_review.json")["reviews"]:
+        r = by_id[v["id"]]
+        if v["decision"] != "keep" or r["grade"] != v["grade"]:
+            raise ValueError(f"{v['id']}: later review {v['decision']}/{v['grade']} vs published {r['grade']}")
+        for q in v["quotes"]:
+            if not quoted(q["quote"], q["act_id"], 10):
+                raise ValueError(f"{v['id']}: later review quote not in {q['act_id']}")
+        r["note"] = v["note"]
+        r["verdict"] += " + second3 later review (verify/second3/later_review.json)"
     # A-stage candidates read twice (verify/second2).
     new_rows, a_retracted = a_stage_rows()
     clash = {r["id"] for r in new_rows} & set(by_id)
