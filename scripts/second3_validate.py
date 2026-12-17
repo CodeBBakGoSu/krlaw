@@ -1,6 +1,6 @@
 """Validate independent Norm rereadings: results/verify/second3/<reader>.json.
 
-File: {"reader": "dot-f1" … "dot-f6", "source": "second3", "verdicts": [...]}
+File: {"reader": "dot-f1" … "dot-f6" or "claude-c1"/"claude-c2", "source": "second3", "verdicts": [...]}
 Verdict: {"id": id in assign.json, "grade": "certain" | "probable" | "excluded",
           "family", "kind": matching FaultKind (both "-" for excluded),
           "act_id": law ID from the assignment, "citing_art": provision as printed,
@@ -39,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIR = ROOT / "results" / "verify" / "second3"
 API = ROOT / "data" / "api"
 DECREES = ROOT / "data" / "decree"
-READERS = {f"dot-f{i}" for i in range(1, 7)}
+READERS = {f"dot-f{i}" for i in range(1, 7)} | {"claude-c1", "claude-c2"}  # claude-c*: the 24 dot withheld
 GRADES = {"certain", "probable", "excluded"}
 NORM_KINDS = {"duty", "prohibition", "permission", "power", "definition", "penalty", "procedure", "other"}
 FAMILY_ALIASES = {"ref": "reference", "typo": "wording"}
