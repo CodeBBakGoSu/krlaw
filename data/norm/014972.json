@@ -433,5 +433,6 @@
    "note": "국회운영위원회의 동의 필요."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

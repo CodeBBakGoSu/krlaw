@@ -15,5 +15,6 @@
    "note": "공용 연호로 쓰이는 기원을 직접 정한다."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

@@ -31,6 +31,9 @@ def main():
                "reader": ", ".join(sorted({d.get("reader", "") for d in docs})),
                "norms": [x for d in docs for x in d.get("norms", [])],
                "observations": [x for d in docs for x in d.get("observations", [])]}
+        guides = {d.get("guide") for d in docs}
+        if len(guides) == 1 and None not in guides:  # every part read under the same guide (docs/NORM_BRIEF.md)
+            out["guide"] = guides.pop()
         (NORM / f"{lid}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         print(lid, "merged", len(ps), "parts,", len(out["norms"]), "norms")
 

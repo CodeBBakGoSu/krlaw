@@ -15,6 +15,7 @@ cover units[lo:hi] (index order of norm_units.py) and are merged by scripts/norm
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -56,10 +57,11 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
         u = us[k]
         if n.get("kind") not in KINDS:
             errs.append(f"norm[{i}] {k} bad kind {n.get('kind')}")
-        q = norm_ws(n.get("quote", ""))
-        hay = u["text"] + " " + u.get("lead", "")
+        # NFC on both sides: CJK compatibility ideographs in the text come back unified in written quotes.
+        q = unicodedata.normalize("NFC", norm_ws(n.get("quote", "")))
+        hay = unicodedata.normalize("NFC", u["text"] + " " + u.get("lead", ""))
         # >=15 chars, or the whole unit when the unit itself is shorter ("② 협회는 법인으로 한다.").
-        if q not in hay or (len(q) < 15 and q.lstrip("①②③④⑤⑥⑦⑧⑨⑩ ") != u["text"].lstrip("①②③④⑤⑥⑦⑧⑨⑩ ")):
+        if q not in hay or (len(q) < 15 and q.lstrip("①②③④⑤⑥⑦⑧⑨⑩ ") != unicodedata.normalize("NFC", u["text"]).lstrip("①②③④⑤⑥⑦⑧⑨⑩ ")):
             errs.append(f"norm[{i}] {k} quote not verbatim / too short: {q[:40]!r}")
         if strict:
             r = n.get("rule")
@@ -78,7 +80,8 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
             errs.append(f"unit {k} has no norm")
     for i, o in enumerate(doc.get("observations", [])):
         u = us.get(o.get("key"))
-        if not u or norm_ws(o.get("quote", "")) not in u["text"] + " " + u.get("lead", ""):
+        if not u or unicodedata.normalize("NFC", norm_ws(o.get("quote", ""))) not in \
+                unicodedata.normalize("NFC", u["text"] + " " + u.get("lead", "")):
             errs.append(f"observation[{i}] bad key or quote")
     return errs
 

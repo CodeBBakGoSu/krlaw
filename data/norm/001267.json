@@ -37,5 +37,6 @@
    "note": "금지나 의무의 예외가 아니라 대체 서명을 허용하는 법률 자체의 적용 범위를 제한한다."
   }
  ],
- "observations": []
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
 }

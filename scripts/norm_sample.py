@@ -26,6 +26,7 @@ import argparse
 import json
 import random
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -72,15 +73,15 @@ def check_norms(norms, u, rules):
     errs = []
     if not norms:
         errs.append("no norm")
-    hay = u["text"] + " " + u.get("lead", "")
+    hay = unicodedata.normalize("NFC", u["text"] + " " + u.get("lead", ""))  # see second_validate.nfc
     for i, n in enumerate(norms):
         if n.get("kind") not in KINDS:
             errs.append(f"norm[{i}] bad kind {n.get('kind')}")
         r = n.get("rule")
         if r not in rules or rules[r] != n.get("kind"):
             errs.append(f"norm[{i}] rule {r!r} does not match kind {n.get('kind')}")
-        q = norm_ws(n.get("quote", ""))
-        if q not in hay or (len(q) < 15 and q.lstrip("①②③④⑤⑥⑦⑧⑨⑩ ") != u["text"].lstrip("①②③④⑤⑥⑦⑧⑨⑩ ")):
+        q = unicodedata.normalize("NFC", norm_ws(n.get("quote", "")))
+        if q not in hay or (len(q) < 15 and q.lstrip("①②③④⑤⑥⑦⑧⑨⑩ ") != unicodedata.normalize("NFC", u["text"]).lstrip("①②③④⑤⑥⑦⑧⑨⑩ ")):
             errs.append(f"norm[{i}] quote not verbatim / too short: {q[:40]!r}")
         if n.get("kind") == "penalty" and not n.get("targets"):
             errs.append(f"norm[{i}] penalty without targets")
