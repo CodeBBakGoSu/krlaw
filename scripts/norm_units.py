@@ -21,7 +21,10 @@ def norm_ws(s: str) -> str:
 
 
 def units(lid: str) -> list[dict]:
-    L = json.loads((API / f"{lid}.json").read_text(encoding="utf-8"))["법령"]
+    src = API / f"{lid}.json"
+    if not src.exists():  # a decree (시행령/시행규칙), cached by scripts/decree.py
+        src = API.parent / "decree" / f"{lid}.json"
+    L = json.loads(src.read_text(encoding="utf-8"))["법령"]
     out = []
     entries = as_list(L["조문"]["조문단위"]) if L.get("조문") else []
     articles = [u for u in entries if u.get("조문여부") == "조문"]

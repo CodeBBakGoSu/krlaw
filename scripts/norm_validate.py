@@ -9,6 +9,8 @@ Contract:
  "observations": [{"key": "...", "family": "logic|reference|wording|numbering|outdated", "note": "...", "quote": "..."}]}
 Review files (data/norm/review/parts/<id>_<lo>_<hi>.json, always strict) also need on every norm
 "rule": a code from docs/NORM_GUIDE.md whose kind matches, and penalty norms need targets.
+Decree files (data/norm_decree/<id>.json, docs/NORM_DECREE_BRIEF.md) follow the same contract, plus optional
+"act_refs": [[art, para], ...], the provisions of the parent act (법) that the norm fills or cites.
 Every live unit (scripts/norm_units.py) needs >= 1 norm. Part files data/norm/parts/<id>_<lo>_<hi>.json
 cover units[lo:hi] (index order of norm_units.py) and are merged by scripts/norm_merge.py. Deleted units need none.
 """
@@ -23,6 +25,12 @@ from norm_units import norm_ws, units  # noqa: E402
 
 KINDS = {"duty", "prohibition", "permission", "power", "definition", "penalty", "procedure", "other"}
 NORM = Path(__file__).resolve().parent.parent / "data" / "norm"
+NORM_DECREE = NORM.parent / "norm_decree"  # 시행령 (docs/NORM_DECREE_BRIEF.md)
+
+
+def norm_path(lid: str) -> Path:
+    """data/norm/<id>.json for an act, data/norm_decree/<id>.json for a decree."""
+    return NORM / f"{lid}.json" if (NORM.parent / "api" / f"{lid}.json").exists() else NORM_DECREE / f"{lid}.json"
 GUIDE = NORM.parent.parent / "docs" / "NORM_GUIDE.md"
 
 
@@ -46,7 +54,7 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
     and every penalty norm has targets."""
     errs = []
     rules = guide_rules() if strict else {}
-    doc = json.loads((path or NORM / f"{lid}.json").read_text(encoding="utf-8"))
+    doc = json.loads((path or norm_path(lid)).read_text(encoding="utf-8"))
     us = {u["key"]: u for u in units(lid)[lo:hi]}
     seen = set()
     for i, n in enumerate(doc.get("norms", [])):
@@ -71,9 +79,9 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
                 errs.append(f"norm[{i}] {k} rule {r} is {rules[r]}, not {n.get('kind')}")
             if n.get("kind") == "penalty" and not n.get("targets"):
                 errs.append(f"norm[{i}] {k} penalty without targets")
-        for t in n.get("targets", []):
+        for t in n.get("targets", []) + n.get("act_refs", []):
             if not (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t)):
-                errs.append(f"norm[{i}] {k} bad target {t}")
+                errs.append(f"norm[{i}] {k} bad target/act_ref {t}")
         seen.add(k)
     for k, u in us.items():
         if not u["deleted"] and k not in seen:

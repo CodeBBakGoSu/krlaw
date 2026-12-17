@@ -1,4 +1,8 @@
-"""Merge data/norm/parts/<id>_<lo>_<hi>.json into data/norm/<id>.json once all parts of an act exist."""
+"""Merge data/norm/parts/<id>_<lo>_<hi>.json into data/norm/<id>.json once all parts of an act exist.
+
+  python3 scripts/norm_merge.py [--decree] [<id> ...]   # --decree: data/norm_decree/parts -> data/norm_decree;
+                                                        # ids: merge only those (others are left alone)
+"""
 import json
 import sys
 from collections import defaultdict
@@ -11,9 +15,16 @@ NORM = Path(__file__).resolve().parent.parent / "data" / "norm"
 
 
 def main():
+    global NORM
+    args = sys.argv[1:]
+    if "--decree" in args:
+        NORM = NORM.parent / "norm_decree"
+    only = {a for a in args if a != "--decree"}
     parts = defaultdict(list)
     for p in sorted((NORM / "parts").glob("*_*_*.json")):
         lid, lo, hi = p.stem.split("_")
+        if only and lid not in only:
+            continue
         parts[lid].append((int(lo), int(hi), p))
     for lid, ps in sorted(parts.items()):
         ps.sort()
