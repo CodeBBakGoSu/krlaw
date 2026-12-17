@@ -1,6 +1,6 @@
-# Norm reading brief for decrees (시행령; worker brief, English)
+# Norm reading brief for decrees (시행령 and 시행규칙; worker brief, English)
 
-Goal: write Norm records for every 시행령 of the acts in KrLaw, so that later checks can compare what an act leaves
+Goal: write Norm records for every 시행령 and then every 시행규칙 of the acts in KrLaw, so that later checks can compare what an act leaves
 to its decree ("대통령령으로 정하는 …") with what the decree actually says, and find faults inside decrees.
 
 Read first: `AGENTS.md`, `docs/NORM_GUIDE.md` (the classification rules; every norm carries a `rule` code from it),
@@ -8,8 +8,8 @@ Read first: `AGENTS.md`, `docs/NORM_GUIDE.md` (the classification rules; every n
 `data/norm/000156.json`.
 
 ## Where things are
-- Plan: `docs/norm_decree_plan.json` (`batches` of whole decrees, ~2,000 units each; `parents` maps each decree ID to
-  its parent act ID and name). A decree is done when `data/norm_decree/<decree ID>.json` exists.
+- Plan: `docs/norm_decree_plan.json` (`batches` of whole decrees, ~2,000 units each: `d…` are 시행령, `r…` are
+  시행규칙; `parents` maps each decree ID to its parent act ID, name and kind). Do the `d…` batches first. A decree is done when `data/norm_decree/<decree ID>.json` exists.
 - Decree texts: `data/decree/<decree ID>.json` (same DRF format as `data/api/`). `scripts/norm_units.py <decree ID>`
   reads them like an act: `--count`, then `--from N --to M`.
 - The parent act: `data/api/<parent act ID>.json` and its Norm `data/norm/<parent act ID>.json` (you may read both).
@@ -19,6 +19,8 @@ Read first: `AGENTS.md`, `docs/NORM_GUIDE.md` (the classification rules; every n
    `"guide": "docs/NORM_GUIDE.md"`. Validate with `python3 scripts/norm_validate.py --strict <that file>`.
 2. `act_refs` (new, on a norm): `[[art, para], ...]` for the provisions of the parent act that this norm fills or
    cites ("법 제16조제1항에서 \"대통령령으로 정하는 주주\"란 …" -> `[[1600, 1]]`; "법 제5조에 따른 신고" -> `[[500, 0]]`).
+   In a 시행규칙, write `decree_refs` the same way for the articles of the 시행령 it fills or cites ("영 제5조제2항에
+   따른 …" -> `[[500, 2]]`), and `act_refs` for 법. The 시행령 ID is in `data/decree/index.json` under the parent act.
    Encoding as in AGENTS.md (제n조의m -> n*100+m, para 0 = whole article). Write it whenever the text names an
    article of 법; leave it out when it does not. `targets` stays for provisions of the decree itself.
 3. Classification: a decree sentence is classified by what it does, as in an act.

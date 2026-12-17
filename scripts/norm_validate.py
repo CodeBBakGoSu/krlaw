@@ -10,7 +10,8 @@ Contract:
 Review files (data/norm/review/parts/<id>_<lo>_<hi>.json, always strict) also need on every norm
 "rule": a code from docs/NORM_GUIDE.md whose kind matches, and penalty norms need targets.
 Decree files (data/norm_decree/<id>.json, docs/NORM_DECREE_BRIEF.md) follow the same contract, plus optional
-"act_refs": [[art, para], ...], the provisions of the parent act (법) that the norm fills or cites.
+"act_refs": [[art, para], ...], the provisions of the parent act (법) that the norm fills or cites, and for a
+시행규칙 optional "decree_refs", the same for the 시행령 (영).
 Every live unit (scripts/norm_units.py) needs >= 1 norm. Part files data/norm/parts/<id>_<lo>_<hi>.json
 cover units[lo:hi] (index order of norm_units.py) and are merged by scripts/norm_merge.py. Deleted units need none.
 """
@@ -79,7 +80,7 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
                 errs.append(f"norm[{i}] {k} rule {r} is {rules[r]}, not {n.get('kind')}")
             if n.get("kind") == "penalty" and not n.get("targets"):
                 errs.append(f"norm[{i}] {k} penalty without targets")
-        for t in n.get("targets", []) + n.get("act_refs", []):
+        for t in n.get("targets", []) + n.get("act_refs", []) + n.get("decree_refs", []):
             if not (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t)):
                 errs.append(f"norm[{i}] {k} bad target/act_ref {t}")
         seen.add(k)
