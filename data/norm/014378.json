@@ -1,0 +1,30 @@
+{
+ "act_id": "014378",
+ "act_name": "경상북도와 대구광역시 간 관할구역 변경에 관한 법률",
+ "reader": "finish-d1",
+ "norms": [
+  {
+   "key": "0:0",
+   "art": 0,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "경상북도 군위군",
+   "quote": "경상북도 군위군을 경상북도의 관할구역에서 제외하고,",
+   "targets": [],
+   "note": "군위군에 대한 경상북도의 관할을 끝낸다."
+  },
+  {
+   "key": "0:0",
+   "art": 0,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "군위군",
+   "quote": "대구광역시의 관할구역에 편입한다.",
+   "targets": [],
+   "note": "군위군을 대구광역시 관할로 옮긴다."
+  }
+ ],
+ "observations": []
+}

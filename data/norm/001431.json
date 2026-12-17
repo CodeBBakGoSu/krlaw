@@ -1,0 +1,19 @@
+{
+ "act_id": "001431",
+ "act_name": "연호에 관한 법률",
+ "reader": "finish-d1",
+ "norms": [
+  {
+   "key": "0:0",
+   "art": 0,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "대한민국의 공용 연호",
+   "quote": "대한민국의 공용(公用) 연호(年號)는 서력기원(西曆紀元)으로 한다.",
+   "targets": [],
+   "note": "공용 연호로 쓰이는 기원을 직접 정한다."
+  }
+ ],
+ "observations": []
+}

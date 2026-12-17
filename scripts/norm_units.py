@@ -23,9 +23,17 @@ def norm_ws(s: str) -> str:
 def units(lid: str) -> list[dict]:
     L = json.loads((API / f"{lid}.json").read_text(encoding="utf-8"))["법령"]
     out = []
-    for u in as_list(L["조문"]["조문단위"]) if L.get("조문") else []:
-        if u.get("조문여부") != "조문":
-            continue
+    entries = as_list(L["조문"]["조문단위"]) if L.get("조문") else []
+    articles = [u for u in entries if u.get("조문여부") == "조문"]
+    if not articles:
+        # A short act may consist solely of a 전문 at 0. Never include the preamble of a numbered act.
+        for u in entries:
+            if u.get("조문여부") == "전문" and u.get("조문번호") == "0":
+                body = norm_ws(u.get("조문내용") or "")
+                if body:
+                    return [{"art": 0, "art_str": "전문", "title": u.get("조문제목", ""),
+                             "para": 0, "key": "0:0", "deleted": False, "moved": False, "text": body}]
+    for u in articles:
         art = desig(int(u["조문번호"]), int(u["조문가지번호"]) if u.get("조문가지번호") else None)
         head = u.get("조문내용", "").strip()
         paras = as_list(u.get("항"))

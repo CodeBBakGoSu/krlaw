@@ -1,0 +1,30 @@
+{
+ "act_id": "000132",
+ "act_name": "노동절 제정에 관한 법률",
+ "reader": "finish-d1",
+ "norms": [
+  {
+   "key": "0:0",
+   "art": 0,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "5월 1일",
+   "quote": "5월 1일을 노동절로 하고, 이 날을 「근로기준법」에 따른 유급휴일로 한다.",
+   "targets": [],
+   "note": "5월 1일을 노동절로 지정한다."
+  },
+  {
+   "key": "0:0",
+   "art": 0,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "노동절",
+   "quote": "이 날을 「근로기준법」에 따른 유급휴일로 한다.",
+   "targets": [],
+   "note": "노동절에 「근로기준법」상 유급휴일의 지위를 부여한다."
+  }
+ ],
+ "observations": []
+}
