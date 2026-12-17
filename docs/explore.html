@@ -11,7 +11,8 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<nav class="top"><div class="wrap">
+<a class="skip" href="#main">본문으로 바로가기</a>
+<nav class="top" aria-label="주요 메뉴"><div class="wrap">
   <a class="name" href="./">KrLaw</a>
   <a href="about.html">법을 코드로 읽기</a>
   <a href="lean.html">왜 Lean인가</a>
@@ -21,6 +22,7 @@
   <a class="star" href="https://github.com/CodeBBakGoSu/krlaw" title="GitHub에서 Star 누르기"><span aria-hidden="true">★</span> Star<span class="stars" hidden></span></a>
 </div></nav>
 
+<main id="main" tabindex="-1">
 <header class="page"><div class="wrap">
   <h1>오류 찾아보기</h1>
   <p class="lede">공개한 오류 전체를 법률 이름, 조문, 설명으로 검색할 수 있습니다. 조문 번호를 누르면 국가법령정보센터 원문이 열리고,
@@ -49,20 +51,28 @@
   <a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/results/retracted.json">results/retracted.json</a>에 남겨 두었습니다.</p>
 </div></section>
 
-<section id="explore"><div class="wrap">
+<section id="explore" aria-label="오류 목록 검색"><div class="wrap">
   <div class="controls">
+    <label class="sr-only" for="q">오류 검색</label>
     <input id="q" class="search" type="search" placeholder="예: 형사소송법, 제229조, 간통, 정의 충돌" aria-label="오류 검색">
     <div class="filters">
-      <div class="fgroup" id="fg-grade"><span>등급</span></div>
-      <div class="fgroup" id="fg-family"><span>계열</span></div>
-      <div class="fgroup" id="fg-basis"><span>근거</span></div>
+      <div class="fgroup" id="fg-grade" role="group" aria-labelledby="fg-grade-label"><span id="fg-grade-label">등급</span></div>
+      <div class="fgroup" id="fg-family" role="group" aria-labelledby="fg-family-label"><span id="fg-family-label">계열</span></div>
+      <div class="fgroup" id="fg-basis" role="group" aria-labelledby="fg-basis-label"><span id="fg-basis-label">근거</span></div>
+      <div class="fgroup" id="fg-kind">
+        <label for="f-kind">종류</label>
+        <select id="f-kind" class="fselect"><option value="">전체 종류</option></select>
+      </div>
+      <button type="button" class="reset" id="reset" disabled>초기화</button>
     </div>
   </div>
-  <div class="count" id="count">목록을 불러오고 있습니다.</div>
-  <div class="toplaws" id="toplaws"></div>
+  <div class="count" id="count" role="status" aria-live="polite" aria-atomic="true">목록을 불러오고 있습니다.</div>
+  <div id="live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  <div class="toplaws" id="toplaws" role="region" aria-label="확실한 오류가 많은 법률"></div>
   <div id="list"></div>
   <button class="more" id="more" type="button" hidden>더 보기</button>
 </div></section>
+</main>
 
 <footer><div class="wrap">
   KrLaw, 기준일 2026년 12월 10일. 법률 자문이 아닙니다. 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다.

@@ -11,7 +11,7 @@ OUT = ROOT / "docs" / "data"
 
 FIELDS = ["id", "family", "kind", "basis", "grade", "verdict", "note", "citing", "citing_art",
           "target", "target_art", "target_deleted_on", "fix_scheduled", "saving_clause",
-          "quote", "theorem", "citing_url", "target_url"]
+          "decree_quote", "quote", "theorem", "citing_url", "target_url"]
 
 
 def main():
