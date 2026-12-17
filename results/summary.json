@@ -99,8 +99,8 @@
   "heldUnconstitutional/certain": 35,
   "heldUnconstitutional/probable": 0,
   "heldUnconstitutional/candidate": 0,
-  "staleAct/certain": 106,
-  "staleAct/probable": 97,
+  "staleAct/certain": 108,
+  "staleAct/probable": 95,
   "staleAct/candidate": 0,
   "staleProvision/certain": 35,
   "staleProvision/probable": 43,
@@ -112,8 +112,8 @@
   "reading": 3459
  },
  "by_grade": {
-  "certain": 1980,
-  "probable": 1801,
+  "certain": 1982,
+  "probable": 1799,
   "candidate": 5
  },
  "family_x_basis": {
@@ -183,8 +183,8 @@
   "formal:proved/genuine (formal_d.json)": 6
  },
  "names_by_verdict": {
-  "renamed_deemed": 106,
-  "renamed_no_deeming": 21,
+  "renamed_deemed": 104,
+  "renamed_no_deeming": 23,
   "not_yet_in_force": 9,
   "typo_or_variant": 11,
   "not_an_act": 17,
@@ -198,8 +198,8 @@
   "logic/probable": 573,
   "numbering/certain": 51,
   "numbering/probable": 2,
-  "outdated/certain": 271,
-  "outdated/probable": 169,
+  "outdated/certain": 273,
+  "outdated/probable": 167,
   "reference/certain": 800,
   "reference/probable": 482,
   "wording/candidate": 5,

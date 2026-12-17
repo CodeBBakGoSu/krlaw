@@ -24,6 +24,10 @@ Reader files: results/verify/outdated_second/<reader>.json
     already_amended, not_an_act, not_yet_in_force, intentional_old_version   excluded
   Each queued ID is answered exactly once across reader files.
 
+Third reading: results/verify/outdated_second/third/<reader>.json (same format, reader claude-n1 ..), only for rows
+whose second grade differs from the first. Decision (decisions(), used by scripts/build_results.py): the third
+verdict where there is one; otherwise the first verdict, now confirmed by a second reading of the same grade.
+
   python3 scripts/outdated_second.py --queue   # write the queue
   python3 scripts/outdated_second.py           # validate reader files, print coverage and agreement
 """
@@ -109,6 +113,29 @@ def check(path, queue):
     return errs, out
 
 
+def decisions():
+    """N id -> (verdict, how): the verdict that stands after the second and third readings."""
+    first = read(FIRST)["rows"]
+    second = {}
+    for p in sorted(DIR.glob("*.json")):
+        if p.name != QUEUE.name:
+            second.update({v["id"]: v for v in read(p)["verdicts"]})
+    third = {}
+    for p in sorted((DIR / "third").glob("*.json")):
+        third.update({v["id"]: (v, p.stem) for v in read(p)["verdicts"]})
+    out = {}
+    for rid, f in first.items():
+        if rid in third:
+            v, who = third[rid]
+            out[rid] = ({**f, **{k: v[k] for k in ("class", "grade", "note", "citing_quote") if k in v}},
+                        f"third reading ({who}); second reading {second[rid]['grade']}")
+        elif rid in second and second[rid]["grade"] != f["grade"]:
+            raise ValueError(f"{rid}: first and second readings differ and no third reading")
+        else:
+            out[rid] = (f, "second reading agrees" if rid in second else "first reading only")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--queue", action="store_true")
@@ -118,6 +145,12 @@ def main():
         return
     queue = {q["id"]: q for q in read(QUEUE)["items"]}
     answered, bad = {}, False
+    for p in sorted((DIR / "third").glob("*.json")):
+        errs, got = check(p, queue)
+        print(p.relative_to(ROOT), "OK" if not errs else f"{len(errs)} errors", f"(third reading, {len(got)} rows)")
+        for e in errs[:30]:
+            print("  ", e)
+        bad |= bool(errs)
     for p in sorted(DIR.glob("*.json")):
         if p.name == QUEUE.name:
             continue

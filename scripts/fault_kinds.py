@@ -208,7 +208,7 @@ ROW_KINDS = {
     }),
     # In these renamed-act cases the reviewers found no corresponding current provision.
     "renamed_deemed": by_label({
-        "refToInactive": "N00066 N00067 N00087 N00118 N00119 N00120 N00138 N00143 N00148 N00190",
+        "refToInactive": "N00067 N00087 N00118 N00119 N00120 N00138 N00139 N00143 N00148 N00190",
     }),
     "typo_or_variant": by_label({
         "missingWord": "N00010 N00026 N00131 N00215 N00216",

@@ -264,10 +264,13 @@ def main():
             "target_url": law_url(f["target_name"], f["art_str"]),
         })
     # Old act names, every row read one by one (verify/outdated.json).
+    # Second and third readings (verify/outdated_second, scripts/outdated_second.py) settle the grade.
     od = json.loads((VERIFY / "outdated.json").read_text())
+    from outdated_second import decisions as n_decisions
+    n_final = n_decisions()
     for i, u in enumerate(json.loads((RESULTS / "api_unresolved.json").read_text()), 1):
         rid = f"N{i:05d}"
-        v = od["rows"][rid]
+        v, _ = n_final[rid]
         nm = od["names"].get(v["name"], {})
         fam = "wording" if v["class"] == "typo_or_variant" else "outdated"
         rows.append({

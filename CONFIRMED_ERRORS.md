@@ -1,6 +1,6 @@
 # 확인된 오류 목록
 
-대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 1980건**입니다(등급 '확실').
+대한민국 현행 법률에서 찾은 오류 중 **원문을 읽어 실제 오류로 확인한 1982건**입니다(등급 '확실').
 기준일은 2026-12-10이고, 본문은 국가법령정보센터 Open API에서 받았습니다.
 
 > 실험 결과이며 법률 자문이나 공식 목록이 아닙니다. 각 항목의 [원문] 링크로 국가법령정보센터 본문을 직접 확인하세요.
@@ -30,9 +30,9 @@
 | [낡은 표현](confirmed/outdated.md) | [기한이 지난 규정](confirmed/outdated.md#기한이-지난-규정) | `expired` | 22 |
 | [낡은 표현](confirmed/outdated.md) | [옛 기관명과 용어](confirmed/outdated.md#옛-기관명과-용어) | `staleName` | 73 |
 | [낡은 표현](confirmed/outdated.md) | [위헌 판단을 받은 문언](confirmed/outdated.md#위헌-판단을-받은-문언) | `heldUnconstitutional` | 35 |
-| [낡은 표현](confirmed/outdated.md) | [옛 법률 제목](confirmed/outdated.md#옛-법률-제목) | `staleAct` | 106 |
+| [낡은 표현](confirmed/outdated.md) | [옛 법률 제목](confirmed/outdated.md#옛-법률-제목) | `staleAct` | 108 |
 | [낡은 표현](confirmed/outdated.md) | [효력이 끝난 인용과 절차](confirmed/outdated.md#효력이-끝난-인용과-절차) | `staleProvision` | 35 |
-| **합계** | | | **1980** |
+| **합계** | | | **1982** |
 
 각 항목의 형식은 이렇습니다.
 
@@ -58,7 +58,7 @@
 - [번호 오류](confirmed/numbering.md) 51건
 - [문구 오류](confirmed/wording.md) 741건
 - [논리 오류](confirmed/logic.md) 117건
-- [낡은 표현](confirmed/outdated.md) 271건
+- [낡은 표현](confirmed/outdated.md) 273건
 
 ---
 
