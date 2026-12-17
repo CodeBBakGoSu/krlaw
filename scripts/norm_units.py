@@ -41,14 +41,23 @@ def units(lid: str) -> list[dict]:
             stub = bool(re.fullmatch(r"제\d+조(?:의\d+)?", body))
             out.append({**base, "para": 0, "key": f"{art}:0", "deleted": stub, "moved": stub, "text": body})
             continue
+        seen = set()
         for p in numbered:
             sym = p["항번호"].strip()
             m = re.fullmatch(r"<(\d+)>", sym)
             pno = CIRCLED.get(sym) or (int(m.group(1)) if m else 0)
+            extra = {}
+            if pno in seen:
+                # The official text repeats a paragraph number (수산종자산업육성법 제19조 has two ②, fault
+                # M00a81c83134183). Give the repeat its own unit, numbered after the highest so far, so it is
+                # not overwritten; numbered_as keeps the number the text prints.
+                extra = {"numbered_as": pno}
+                pno = max(seen) + 1
+            seen.add(pno)
             t = norm_ws(" ".join(texts(p)))
             out.append({**base, "para": pno, "key": f"{art}:{pno}",
                         "deleted": bool(re.match(rf"^{re.escape(sym)}?\s*삭제\s*<", t)), "text": t,
-                        "lead": norm_ws(head)})
+                        "lead": norm_ws(head), **extra})
     return out
 
 
