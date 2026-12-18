@@ -1,0 +1,68 @@
+{
+ "act_id": "014296",
+ "act_name": "원자력안전 정보공개 및 소통에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "규칙",
+   "quote": "제1조(목적) 이 규칙은 「원자력안전 정보공개 및 소통에 관한 법률」 및 같은 법 시행령에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": [],
+   "note": "상위 법령 위임사항 및 시행사항을 정하는 목적 조문."
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "원자력안전정보공유센터 지정 신청인",
+   "quote": "원자력안전정보공유센터 지정 신청서는 별지 제1호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "원자력안전위원회",
+   "quote": "별지 제2호서식의 지정서를 발급해야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "원자력안전정보 제공 요청인",
+   "quote": "정보제공 요청서는 별지 제3호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     500,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

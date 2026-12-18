@@ -1,0 +1,284 @@
+{
+ "act_id": "014272",
+ "act_name": "데이터 산업진흥 및 이용촉진에 관한 기본법 시행규칙",
+ "reader": "dot-d6",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "규칙",
+   "quote": "제1조(목적) 이 규칙은 「데이터 산업진흥 및 이용촉진에 관한 기본법」 및 같은 법 시행령에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": [],
+   "note": "상위 법령 위임과 시행사항을 정하는 목적 조문."
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터 가치평가기관 지정 신청인",
+   "quote": "데이터 가치평가기관 지정 신청서는 별지 제1호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     1400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "가치평가기관 지정권자",
+   "quote": "별지 제2호서식의 데이터 가치평가기관 지정서를 발급해야 한다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     1400,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터가치평가 신청인",
+   "quote": "데이터 가치평가 신청서는 별지 제3호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터사업자 신고인",
+   "quote": "별지 제4호서식의 데이터사업자 신고서(전자문서로 된 신고서를 포함한다)를 과학기술정보통신부장관에게 제출해야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "데이터사업자 변경신고인",
+   "quote": "신고한 사항을 변경하는 경우에도 또한 같다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "사업자등록증 또는 법인 등기사항증명서를 확인해야 한다.",
+   "targets": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "다만, 신고인이 사업자등록증의 확인에 동의하지 않는 경우에는 해당 서류를 첨부하게 해야 한다.",
+   "targets": []
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "별지 제5호서식의 데이터사업자 신고확인서를 신고인에게 발급해야 한다.",
+   "targets": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "402:1",
+   "art": 402,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "품질인증기관 지정 신청인",
+   "quote": "지정 신청서는 별지 제5호의2서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2003,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "402:2",
+   "art": 402,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "품질인증기관 지정권자",
+   "quote": "별지 제5호의3서식의 데이터 품질인증기관 지정서를 발급해야 한다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2003,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "403:1",
+   "art": 403,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터 품질인증 신청인",
+   "quote": "데이터 품질인증 신청서는 별지 제5호의4서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2004,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "403:2",
+   "art": 403,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터 품질인증서 발급기관",
+   "quote": "데이터 품질인증서는 별지 제5호의5서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2004,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "403:3",
+   "art": 403,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "품질인증 표시 사용자",
+   "quote": "데이터 품질인증 표시기준은 별표와 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2004,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터거래사 등록 신청인",
+   "quote": "데이터거래사 등록 신청서는 별지 제6호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2100,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터거래사 등록기관",
+   "quote": "데이터거래사 등록증은 별지 제7호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2100,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "데이터 전문인력 양성기관 지정 신청인",
+   "quote": "데이터 전문인력 양성기관 지정 신청서는 별지 제8호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "전문인력 양성기관 지정권자",
+   "quote": "별지 제9호서식의 데이터 전문인력 양성기관 지정서를 발급해야 한다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     2500,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

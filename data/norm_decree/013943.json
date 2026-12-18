@@ -1,0 +1,89 @@
+{
+ "act_id": "013943",
+ "act_name": "사할린동포 지원에 관한 특별법 시행규칙",
+ "reader": "dot-d6",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH6",
+   "subject": "규칙",
+   "quote": "제1조(목적) 이 규칙은 「사할린동포 지원에 관한 특별법 」 및 같은 법 시행령에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": [],
+   "note": "상위 법령 위임사항 및 시행사항을 정하는 목적 조문."
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "생활안정 지원 신청인",
+   "quote": "영주귀국ㆍ정착 및 생활안정 지원 신청서는 별지 제1호서식에 따른다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지원결정 통지기관",
+   "quote": "서면, 전자우편 또는 문자메시지 중에서 제2조의 신청 시 요청된 방법으로 하되, 요청된 방법이 없으면 서면으로 통지한다.",
+   "targets": [
+    [
+     200,
+     0
+    ]
+   ],
+   "decree_refs": [
+    [
+     400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지원결정 통지기관",
+   "quote": "이 경우 서면 또는 전자우편으로 하는 통지는 별지 제2호서식의 영주귀국ㆍ정착 및 생활안정 지원 결정 통지서에 따른다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지원신청 철회인",
+   "quote": "영주귀국ㆍ정착 및 생활안정 지원 신청 철회서는 별지 제3호서식에 따른다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     402,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}
