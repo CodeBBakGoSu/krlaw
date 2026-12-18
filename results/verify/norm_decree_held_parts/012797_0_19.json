@@ -1,0 +1,267 @@
+{
+ "act_id": "012797",
+ "act_name": "병원체자원의 수집ㆍ관리 및 활용 촉진에 관한 법률 시행령",
+ "reader": "dot-d5",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "병원체자원법 시행령의 목적",
+   "quote": "위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "자료 또는 의견의 제출 등을 요청할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ],
+    [
+     500,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "병원체자원심의위원회의 심의를 거칠 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "200:3",
+   "art": 200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "질병관리청장",
+   "quote": "질병관리청 인터넷 홈페이지에 게재하고, 관계 중앙행정기관의 장에게 알려야 한다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "국내 병원체자원 현황조사의 포함 사항",
+   "quote": "현황조사\"라 한다)에는 다음 각 호의 사항이 포함되어야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     1
+    ],
+    [
+     600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "질병관리청장",
+   "quote": "질병관리청장이 병원체자원의 현황조사를 위하여 특히 필요하다고 인정하는 사항",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국내 병원체자원 현황조사의 기본 조사 방법",
+   "quote": "현황조사는 서면조사 및 현장조사의 방법으로 실시한다.",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "등의 방법을 병행하여 실시할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "필요하다고 인정하는 경우에는 현황조사 결과를 공개할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "300:4",
+   "art": 300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "질병관리청장",
+   "quote": "현황조사의 범위ㆍ방법 및 공개 등에 필요한 세부 사항은 질병관리청장이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 위촉위원의 임기",
+   "quote": "위원회\"라 한다) 위촉위원의 임기는 2년으로 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 보궐위원의 임기",
+   "quote": "새로 위촉된 위원의 임기는 전임 위원의 남은 임기로 한다.",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "해당 위원을 해임하거나 해촉할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 위원장",
+   "quote": "위원회를 대표하며 위원회의 업무를 총괄한다.",
+   "targets": []
+  },
+  {
+   "key": "400:4",
+   "art": 400,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 위원장 직무대행",
+   "quote": "위원장이 지명하는 위원이 그 직무를 대행한다.",
+   "targets": []
+  },
+  {
+   "key": "400:5",
+   "art": 400,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 소집과 의장",
+   "quote": "위원장이 필요하다고 인정할 때에 소집하며, 위원장이 그 의장이 된다.",
+   "targets": []
+  },
+  {
+   "key": "400:6",
+   "art": 400,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원심의위원회 개회·의결 정족수",
+   "quote": "재적위원 과반수의 출석으로 개의(開議)하고, 출석위원 과반수의 찬성으로 의결한다.",
+   "targets": []
+  },
+  {
+   "key": "400:7",
+   "art": 400,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "질병관리청장",
+   "quote": "위원회의 구성 및 운영 등에 필요한 세부 사항은 질병관리청장이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원 분야별 전문위원회 구성",
+   "quote": "위원장 1명을 포함하여 10명 이내의 위원으로 구성한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "질병관리청장",
+   "quote": "전문위원회의 위원장 및 위원은 질병관리청장이 임명하거나 위촉한다.",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "병원체자원 전문위원회 개회·의결 정족수",
+   "quote": "재적위원 과반수의 출석으로 개의하고, 출석위원 과반수의 찬성으로 의결한다.",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "질병관리청장",
+   "quote": "전문위원회의 구성 및 운영 등에 필요한 세부 사항은 질병관리청장이 정한다.",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

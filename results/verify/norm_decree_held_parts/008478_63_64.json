@@ -1,0 +1,24 @@
+{
+ "act_id": "008478",
+ "act_name": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰서장",
+   "quote": "②경찰서장은 제1항의 규정에 의하여 공기총사용자를 지정한 때에는 별지 제8호서식의 공기총사용자지정서를 교부하여야 한다.",
+   "targets": [
+    [
+     1900,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

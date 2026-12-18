@@ -1,0 +1,19 @@
+{
+ "act_id": "012797",
+ "act_name": "병원체자원의 수집ㆍ관리 및 활용 촉진에 관한 법률 시행령",
+ "reader": "dot-d5",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "1200:7",
+   "art": 1200,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "질병관리청장",
+   "quote": "필요한 세부 사항은 질병관리청장이 정하여 고시한다.",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

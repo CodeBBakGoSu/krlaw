@@ -1,0 +1,28 @@
+{
+ "act_id": "009815",
+ "act_name": "보호소년 등의 처우에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "2406:3",
+   "art": 2406,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "법무부장관",
+   "quote": "③ 제1항 및 제2항에서 규정한 사항 외에 영상정보처리기기의 운영ㆍ관리 등에 관한 세부 사항은 법무부장관이 정한다.",
+   "targets": [
+    [
+     2406,
+     1
+    ],
+    [
+     2406,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

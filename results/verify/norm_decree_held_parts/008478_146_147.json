@@ -1,0 +1,19 @@
+{
+ "act_id": "008478",
+ "act_name": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "4004:1",
+   "art": 4004,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "화약류를 운반하는 차량의 운송인",
+   "quote": "① 화약류를 운반하는 차량은 화약류를 운반하고 있음을 나타내기 위해 다음 각 호에 따른 표지를 해야 한다.",
+   "targets": []
+  }
+ ],
+ "observations": []
+}

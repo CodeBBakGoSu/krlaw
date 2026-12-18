@@ -1,0 +1,25 @@
+{
+ "act_id": "008478",
+ "act_name": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "공기총 사용자 지정 신청인",
+   "quote": "①영 제12조제1항제2호의 규정에 의하여 공기총 사용자로 지정을 받고자 하는 사람은",
+   "targets": [],
+   "decree_refs": [
+    [
+     1200,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

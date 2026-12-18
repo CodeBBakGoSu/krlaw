@@ -1,0 +1,46 @@
+{
+ "act_id": "008478",
+ "act_name": "총포ㆍ도검ㆍ화약류 등의 안전관리에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "3800:1",
+   "art": 3800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "화약류 운반신고인",
+   "quote": "①법 제26조제1항에 따라 화약류운반신고를 하려는 사람은",
+   "targets": [],
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3800:3",
+   "art": 3800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "경찰서장",
+   "quote": "재해의 방지 또는 공공의 안전유지를 위하여 필요하다고 인정할 때에는 법 제47조의 규정에 의한 조치를 하여야 한다.",
+   "targets": [
+    [
+     3800,
+     1
+    ]
+   ],
+   "act_refs": [
+    [
+     4700,
+     0
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

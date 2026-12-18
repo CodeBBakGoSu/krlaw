@@ -1,0 +1,45 @@
+{
+ "act_id": "011880",
+ "act_name": "원자력안전법 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "10100:4",
+   "art": 10100,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "포장ㆍ운반 검사신청서",
+   "quote": "④ 영 제111조제4항 본문에 따른 검사신청서는 별지 제87호서식과 같다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     11100,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "10100:5",
+   "art": 10100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "원자력안전위원회",
+   "quote": "⑤ 위원회는 영 제111조제1항 또는 제2항에 따라 포장 또는 운반에 관한 검사를 받은 자에 대하여 합격 여부를 통지하여야 한다.",
+   "targets": [],
+   "decree_refs": [
+    [
+     11100,
+     1
+    ],
+    [
+     11100,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

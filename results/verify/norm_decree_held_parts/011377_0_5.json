@@ -1,0 +1,87 @@
+{
+ "act_id": "011377",
+ "act_name": "성폭력범죄의 처벌 등에 관한 특례법 시행령",
+ "reader": "dot-d5",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "성폭력처벌법 시행령",
+   "quote": "제1조(목적) 이 영은 「성폭력범죄의 처벌 등에 관한 특례법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "102:0",
+   "art": 102,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "모법 제12조에서 위임한 공공장소",
+   "quote": "다음 각 호의 어느 하나에 해당하는 장소를 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법무부장관",
+   "quote": "성폭력범죄자의 재범 예방을 위한 시책을 마련하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "202:1",
+   "art": 202,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "사법경찰관리",
+   "quote": "피해자에게 추가 피해가 발생하지 않도록 주의해야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     2202,
+     1
+    ],
+    [
+     2202,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "202:2",
+   "art": 202,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "사법경찰관리",
+   "quote": "피해자에 관한 자료가 유포되지 않도록 해야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     2202,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

@@ -1,0 +1,24 @@
+{
+ "act_id": "006982",
+ "act_name": "농약관리법 시행규칙",
+ "reader": "dot-d3",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "art": 2102,
+   "para": 3,
+   "key": "2102:3",
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국립농업과학원장",
+   "quote": "③ 국립농업과학원장은 제2항에 따른 신청서류 및 시료가 별표 3의2의 허가기준에 적합한지를 검토한 후 그 결과를 농촌진흥청장에게 제출하여야 한다.",
+   "targets": [
+    [
+     2102,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

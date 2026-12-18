@@ -1,0 +1,25 @@
+{
+ "act_id": "011880",
+ "act_name": "원자력안전법 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "6600:0",
+   "art": 6600,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "사용신고대상 방사선발생장치",
+   "quote": "제66조(사용 등의 신고대상 방사선발생장치) 법 제53조제2항 전단에서 \"총리령으로 정하는 용도 또는 용량 이하의 방사선발생장치\"란 다음 각 호의 기준에 적합한 방사선발생장치를 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     5300,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

@@ -1,0 +1,24 @@
+{
+ "act_id": "006982",
+ "act_name": "농약관리법 시행규칙",
+ "reader": "dot-d3",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "art": 2000,
+   "para": 1,
+   "key": "2000:1",
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "원제를 등록하려는 원제업자",
+   "quote": "법 제16조제1항에 따라 원제를 등록하려는 원제업자는 별지 제21호서식의 신청서에 다음 각호의 서류를 첨부하여 농촌진흥청장에게 제출하여야 한다.",
+   "act_refs": [
+    [
+     1600,
+     1
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

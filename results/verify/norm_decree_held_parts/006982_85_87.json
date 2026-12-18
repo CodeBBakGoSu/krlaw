@@ -1,0 +1,30 @@
+{
+ "act_id": "006982",
+ "act_name": "농약관리법 시행규칙",
+ "reader": "dot-d3",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "art": 2102,
+   "para": 5,
+   "key": "2102:5",
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "수입허가를 받은 수입업자",
+   "quote": "제4항에 따라 허가를 받은 수입업자는 법 제17조제4항 후단에 따라 다음 각 호의 조건을 준수하여야 한다.",
+   "targets": [
+    [
+     2102,
+     4
+    ]
+   ],
+   "act_refs": [
+    [
+     1700,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": []
+}

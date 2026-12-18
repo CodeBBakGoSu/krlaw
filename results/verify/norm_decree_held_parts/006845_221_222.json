@@ -1,0 +1,19 @@
+{
+ "act_id": "006845",
+ "act_name": "군에서의 형의 집행 및 군수용자의 처우에 관한 법률 시행규칙",
+ "reader": "dot-d6",
+ "guide": "docs/NORM_GUIDE.md",
+ "norms": [
+  {
+   "key": "12100:0",
+   "art": 12100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "소장",
+   "quote": "제121조(녹음ㆍ녹화 기록물의 관리) 소장은 전자장비로 녹음ㆍ녹화된 기록물을 「공공기록물 관리에 관한 법률」에 따라 관리하여야 한다.",
+   "targets": []
+  }
+ ],
+ "observations": []
+}
