@@ -1,0 +1,33 @@
+{
+ "act_id": "013207",
+ "act_name": "정부기관 및 공공법인 등의 광고시행에 관한 법률 시행규칙",
+ "reader": "dot-d2",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "정부기관 및 공공법인 광고시행 법률과 시행령의 위임 및 시행 사항 규정",
+   "quote": "위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다."
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "정부광고의 요청은 별지 정부광고 요청서에 따름",
+   "quote": "정부광고의 요청은 별지 서식의 정부광고 요청서에 따른다.",
+   "decree_refs": [
+    [
+     300,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

@@ -1,0 +1,93 @@
+{
+ "act_id": "012682",
+ "act_name": "탄소소재 융복합기술 개발 및 기반 조성 지원에 관한 법률 시행규칙",
+ "reader": "dot-d3",
+ "norms": [
+  {
+   "art": 100,
+   "para": 0,
+   "key": "100:0",
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": null,
+   "quote": "제1조(목적) 이 규칙은 「탄소소재 융복합기술 개발 및 기반 조성 지원에 관한 법률」 및 같은 법 시행령에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다."
+  },
+  {
+   "art": 200,
+   "para": 1,
+   "key": "200:1",
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": null,
+   "quote": "① 「탄소소재 융복합기술 개발 및 기반 조성 지원에 관한 법률 시행령」(이하 \"영\"이라 한다) 제4조제1항에 따른 신청서는 별지 제1호서식과 같다.",
+   "decree_refs": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "art": 200,
+   "para": 2,
+   "key": "200:2",
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": null,
+   "quote": "② 영 제4조제4항에 따른 지정서는 별지 제2호서식과 같다. <개정 2026.12.1>",
+   "decree_refs": [
+    [
+     400,
+     4
+    ]
+   ]
+  },
+  {
+   "art": 300,
+   "para": 0,
+   "key": "300:0",
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": null,
+   "quote": "제3조(탄소소재 융복합기술연구협의회의 운영) 영 제6조제5항에 따른 회의록 및 협의회 관리대장은 각각 별지 제3호서식 및 별지 제4호서식과 같다.",
+   "decree_refs": [
+    [
+     600,
+     5
+    ]
+   ]
+  },
+  {
+   "art": 400,
+   "para": 1,
+   "key": "400:1",
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": null,
+   "quote": "① 영 제7조제1항에 따른 신청서는 별지 제5호서식과 같다.",
+   "decree_refs": [
+    [
+     700,
+     1
+    ]
+   ]
+  },
+  {
+   "art": 400,
+   "para": 2,
+   "key": "400:2",
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": null,
+   "quote": "② 영 제7조제4항에 따른 지정서는 별지 제6호서식과 같다. <개정 2026.12.1>",
+   "decree_refs": [
+    [
+     700,
+     4
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}
