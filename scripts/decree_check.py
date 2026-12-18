@@ -30,6 +30,15 @@ Reader files: results/verify/decree/<reader>.json
   file. Certain needs both readers on the same grade, kind, act_id and citing_art; otherwise the primary verdict is
   kept at most probable.
 
+Same-reason check (python3 scripts/decree_check.py --check-queue): results/verify/decree/check_queue.json
+  Agreement on grade, kind, act_id and citing_art does not show that the two notes describe the same fault. Every
+  corroborated certain goes to a third reader (dot-e1 .. dot-e6, neither primary nor cross, nor the decree's Norm
+  reader), who reads both verdicts and the text and answers in results/verify/decree/check/<reader>.json:
+  {"reader", "source": "decree-check-reason", "checks": [{"id", "task": "same_reason", "same": true|false,
+   "note": Korean reason}]}
+  A row stays certain only with same: true; same: false makes it probable.
+
+  python3 scripts/decree_check.py --check-queue  # queue the same-reason check
   python3 scripts/decree_check.py --candidates   # (re)build candidates from data/norm_decree
   python3 scripts/decree_check.py --assign       # assign readers
   python3 scripts/decree_check.py                # validate reader files, coverage, corroboration
@@ -185,6 +194,95 @@ def write_assign():
     print(f"wrote {ASSIGN.relative_to(ROOT)}: {len(out)} items, load {dict(sorted(load.items()))}")
 
 
+CHECK_DIR = DIR / "check"
+CHECK_QUEUE = DIR / "check_queue.json"
+
+
+def load_verdicts(assign):
+    """reader -> {id: verdict}, and the list of (path, errors)."""
+    by_reader, report = {}, []
+    for p in sorted(DIR.glob("*.json")):
+        if p.name in {CANDS.name, ASSIGN.name, CHECK_QUEUE.name}:
+            continue
+        errs, got = check_file(p, assign)
+        report.append((p, errs))
+        by_reader[p.stem] = got
+    return by_reader, report
+
+
+def slots(by_reader, x, rid):
+    """Primary and cross verdicts; a claude-e* verdict fills a slot its reader withheld."""
+    extra = [by_reader[r][rid] for r in sorted(by_reader) if r.startswith("claude-") and rid in by_reader[r]]
+    pv = by_reader.get(x["reader"], {}).get(rid)
+    cv = by_reader.get(x["cross_reader"], {}).get(rid)
+    if pv is None and extra:
+        pv = extra.pop(0)
+    if cv is None and extra:
+        cv = extra.pop(0)
+    return pv, cv
+
+
+def corroborated(pv, cv):
+    return bool(pv and cv) and pv["grade"] == "certain" and all(pv.get(k) == cv.get(k)
+                                                                 for k in ("grade", "kind", "act_id", "citing_art"))
+
+
+def write_check_queue():
+    assign = {x["id"]: x for x in read(ASSIGN)["items"]}
+    by_reader, report = load_verdicts(assign)
+    if any(e for _, e in report):
+        sys.exit("reader files have errors; fix them first")
+    old = {q["id"]: q for q in read(CHECK_QUEUE)["items"]} if CHECK_QUEUE.exists() else {}
+    load = Counter(q["checker"] for q in old.values())
+    out = []
+    for rid, x in assign.items():
+        pv, cv = slots(by_reader, x, rid)
+        if not corroborated(pv, cv):
+            continue
+        if rid in old:
+            out.append(old[rid])
+            continue
+        ok = [r for r in READERS if r not in {x["reader"], x["cross_reader"], *x.get("avoid", [])}]
+        if not ok:
+            sys.exit(f"{rid}: no third reader")
+        c = min(ok, key=lambda r: (load[r], r))
+        load[c] += 1
+        out.append({"id": rid, "task": "same_reason", "checker": c, "reader": x["reader"],
+                    "cross_reader": x["cross_reader"]})
+    CHECK_QUEUE.write_text(json.dumps({"source": "decree-check-reason", "items": out}, ensure_ascii=False, indent=1)
+                           + "\n", encoding="utf-8")
+    print(f"wrote {CHECK_QUEUE.relative_to(ROOT)}: {len(out)} items, load {dict(sorted(load.items()))}")
+
+
+def load_checks():
+    """id -> (check, checker), and errors."""
+    queue = {q["id"]: q for q in read(CHECK_QUEUE)["items"]} if CHECK_QUEUE.exists() else {}
+    got, errs = {}, []
+    for p in sorted(CHECK_DIR.glob("*.json")):
+        d = read(p)
+        me = d.get("reader")
+        if me != p.stem or me not in ALL_READERS or d.get("source") != "decree-check-reason":
+            errs.append(f"{p.name}: reader must be the file name, one of {sorted(ALL_READERS)}, "
+                        "and source decree-check-reason")
+            continue
+        for c in d.get("checks", []):
+            q = queue.get(c.get("id"))
+            if not q:
+                errs.append(f"{p.name}: {c.get('id')} not in check_queue")
+            elif q["checker"] != me and not me.startswith("claude-"):
+                errs.append(f"{p.name}: {c['id']} is assigned to {q['checker']}")
+            elif me in {q["reader"], q["cross_reader"]}:
+                errs.append(f"{p.name}: {c['id']} {me} wrote one of the two verdicts")
+            elif c.get("task") != "same_reason" or not isinstance(c.get("same"), bool) \
+                    or not str(c.get("note", "")).strip():
+                errs.append(f"{p.name}: {c['id']} needs task same_reason, boolean same and a note")
+            elif c["id"] in got and got[c["id"]][1].startswith("claude-") == me.startswith("claude-"):
+                errs.append(f"{p.name}: {c['id']} twice")
+            elif c["id"] not in got or me.startswith("claude-"):
+                got[c["id"]] = (c, me)  # a claude-* check (for an item the checker withheld) wins
+    return queue, got, errs
+
+
 def check_file(path, assign):
     d, errs, got = read(path), [], {}
     if d.get("reader") != path.stem or d.get("reader") not in ALL_READERS or d.get("source") != "decree-check":
@@ -226,7 +324,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--candidates", action="store_true")
     ap.add_argument("--assign", action="store_true")
+    ap.add_argument("--check-queue", action="store_true")
     a = ap.parse_args()
+    if a.check_queue:
+        write_check_queue()
+        return
     if a.candidates:
         write_candidates()
         return
@@ -234,30 +336,35 @@ def main():
         write_assign()
         return
     assign = {x["id"]: x for x in read(ASSIGN)["items"]}
-    by_reader, bad = {}, False
-    for p in sorted(DIR.glob("*.json")):
-        if p.name in {CANDS.name, ASSIGN.name}:
-            continue
-        errs, got = check_file(p, assign)
+    by_reader, report = load_verdicts(assign)
+    bad = False
+    for p, errs in report:
         print(p.relative_to(ROOT), "OK" if not errs else f"{len(errs)} errors")
         for e in errs[:30]:
             print("  ", e)
-        by_reader[p.stem] = got
         bad |= bool(errs)
+    queue, checks, cerrs = load_checks()
+    for e in cerrs[:30]:
+        print("  ", e)
+    bad |= bool(cerrs)
     st, grades = Counter(), Counter()
     for rid, x in assign.items():
-        pv, cv = by_reader.get(x["reader"], {}).get(rid), by_reader.get(x["cross_reader"], {}).get(rid)
+        pv, cv = slots(by_reader, x, rid)
         st["primary done"] += pv is not None
         st["cross done"] += cv is not None
         if pv and cv:
-            same = all(pv.get(k) == cv.get(k) for k in ("grade", "kind", "act_id", "citing_art"))
-            final = pv["grade"] if same or pv["grade"] != "certain" else "probable"
+            final = pv["grade"] if corroborated(pv, cv) or pv["grade"] != "certain" else "probable"
+            if final == "certain" and queue:
+                c = checks.get(rid)
+                final = "certain" if c and c[0]["same"] else "probable" if c else "certain (unchecked)"
             grades[final] += 1
-            st["corroborated certain"] += same and pv["grade"] == "certain"
+            st["corroborated certain"] += corroborated(pv, cv)
     print(f"coverage: primary {st['primary done']}/{len(assign)}, cross {st['cross done']}/{len(assign)}")
+    if queue:
+        print(f"same-reason checks: {len(checks)}/{len(queue)}, same false: "
+              f"{sum(1 for c, _ in checks.values() if c['same'] is False)}")
     print("both read, final grades:", dict(grades), "| corroborated certain:", st["corroborated certain"])
     sys.exit(1 if bad else 0)
-
 
 if __name__ == "__main__":
     main()
