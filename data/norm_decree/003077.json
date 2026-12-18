@@ -1,0 +1,1217 @@
+{
+ "act_id": "003077",
+ "act_name": "한국자산관리공사 설립 등에 관한 법률 시행령",
+ "reader": "dot-d4",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "한국자산관리공사",
+   "quote": "시행에 필요한 사항을 규정함을 목적으로 한다"
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "금융업무 수행기관",
+   "quote": "대통령령으로 정하는 것\"이란 다음 각 호의 것을 말한다",
+   "act_refs": [
+    [
+     200,
+     0
+    ],
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "202:0",
+   "art": 202,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "부실채권",
+   "quote": "대통령령으로 정하는 채권\"이란 다음 각 호의 채권을 말한다",
+   "act_refs": [
+    [
+     200,
+     0
+    ],
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "203:0",
+   "art": 203,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "금융회사등",
+   "quote": "대통령령으로 정하는 것\"이란 다음 각 호의 자산을 말한다",
+   "act_refs": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "위탁사무의 처리에 필요한 사항을 금융회사등과 약정하여야 한다",
+   "act_refs": [
+    [
+     400,
+     1
+    ],
+    [
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "협의하여 인수계약을 체결하고 다음 각 호의 방법으로 해당 부실자산을 인수한다",
+   "act_refs": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "부실채권을 정산하는 방법으로 부실채권을 인수ㆍ정리할 수 있다"
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "객관적인 가격을 기준으로 하되, 선순위의 채권ㆍ물권 및 임차권 등을 고려하여 산정한다"
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사와 금융회사등",
+   "quote": "차액을 사후에 정산하는 것을 계약조건으로 붙일 수 있다"
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "부실자산을 우선적으로 인수할 수 있다",
+   "act_refs": [
+    [
+     3800,
+     0
+    ],
+    [
+     4302,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "공사",
+   "quote": "실행의 실익이 없을 것으로 예상되는 경우에는 이를 인수해서는 안 된다",
+   "act_refs": [
+    [
+     2600,
+     8
+    ]
+   ]
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "부실자산의 인수대금은 현금으로 지급함을 원칙으로 한다"
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "또는 법 제33조에 따른 사채로 지급할 수 있다",
+   "act_refs": [
+    [
+     4000,
+     0
+    ],
+    [
+     4303,
+     2
+    ],
+    [
+     3300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "공사",
+   "quote": "수임 방법ㆍ절차에 관하여는 제3조를 준용한다",
+   "act_refs": [
+    [
+     500,
+     2
+    ]
+   ],
+   "targets": [
+    [
+     300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "공사",
+   "quote": "인수 절차 등에 관하여는 제4조제1항ㆍ제5조제1항 및 제7조를 준용한다",
+   "act_refs": [
+    [
+     500,
+     2
+    ]
+   ],
+   "targets": [
+    [
+     400,
+     1
+    ],
+    [
+     500,
+     1
+    ],
+    [
+     700,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "이 경우 그 인수 방법은 다음 각 호에 따른다"
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "업무방법서에서 정하는 기준에 따라 우선적으로 인수할 수 있다"
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "공사의 정관으로 정하는 바에 따라 산정한다",
+   "act_refs": [
+    [
+     900,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "운영위원회",
+   "quote": "출자대상 금융회사등에서 제외할 수 있다",
+   "act_refs": [
+    [
+     1400,
+     1
+    ]
+   ],
+   "targets": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "출자하는 금융회사등",
+   "quote": "제1항에 따른 출자금은 현금으로 납입하여야 한다"
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "금융회사등",
+   "quote": "최초의 출자금을 공사의 설립등기 전에 납입하여야 한다"
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "공사",
+   "quote": "출자금의 납입 시기는 정관으로 정한다"
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "명칭, 소재지 및 설치 연월일을 등기해야 한다"
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "새 소재지에서 새 소재지와 이전 연월일을 등기해야 한다"
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "주된 사무소의 소재지에서 새 소재지와 이전 연월일을 등기해야 한다"
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "주된 사무소의 소재지에서 변경사항을 등기해야 한다",
+   "act_refs": [
+    [
+     1200,
+     2
+    ]
+   ],
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1300:0",
+   "art": 1300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "주된 사무소의 소재지에서 다음 각 호의 사항을 등기해야 한다",
+   "act_refs": [
+    [
+     2300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "해당 인가서 또는 승인서가 도달한 날부터 등기기간을 기산한다",
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사 사장",
+   "quote": "등기의 신청은 공사의 사장이 하여야 한다",
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "등기신청인",
+   "quote": "각각 그 사유를 증명하는 서류를 첨부하여야 한다",
+   "targets": [
+    [
+     1000,
+     0
+    ],
+    [
+     1100,
+     0
+    ],
+    [
+     1200,
+     0
+    ],
+    [
+     1300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1700:0",
+   "art": 1700,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "금융위원회",
+   "quote": "공사의 임원의 결격사유에 해당하지 않는 사람으로 한다",
+   "act_refs": [
+    [
+     1500,
+     1
+    ],
+    [
+     1900,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "운영위원회",
+   "quote": "의사에 관하여는 의사록을 작성하고",
+   "act_refs": [
+    [
+     1400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "의장과 출석위원",
+   "quote": "의장과 출석위원 모두가 이에 서명하거나 날인해야 한다"
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "운영위원회 위원",
+   "quote": "이해관계가 있는 사항에 관한 회의에 참석하지 못한다"
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "공사",
+   "quote": "공사의 예산의 범위에서 수당을 지급할 수 있다"
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "운영위원회 위원장",
+   "quote": "운영위원회의 의결을 거쳐 위원장이 정한다"
+  },
+  {
+   "key": "1802:0",
+   "art": 1802,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "합계액의 100분의 300을 말한다",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1803:0",
+   "art": 1803,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "대통령령으로 정하는 회사 등\"이란 다음 각 호의 것을 말한다",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1804:0",
+   "art": 1804,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "공사",
+   "quote": "자금대여 및 지급보증의 대상ㆍ방식ㆍ범위는 다음 각 호와 같다",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "자기자본의 100분의 20 이내로 한다",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2002:1",
+   "art": 2002,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공사",
+   "quote": "공사에 국외투자위험관리위원회",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2002:2",
+   "art": 2002,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "위험관리위원회",
+   "quote": "위험관리위원회는 다음 각 호의 사항을 심의한다"
+  },
+  {
+   "key": "2002:3",
+   "art": 2002,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위험관리위원회",
+   "quote": "위원장 1명을 포함하여 7명의 위원으로 구성한다"
+  },
+  {
+   "key": "2002:4",
+   "art": 2002,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "공사",
+   "quote": "위원장은 공사의 부사장이 되고"
+  },
+  {
+   "key": "2002:5",
+   "art": 2002,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위험관리위원회 위원",
+   "quote": "위원의 임기는 2년으로 한다"
+  },
+  {
+   "key": "2002:5",
+   "art": 2002,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "당연직 위원",
+   "quote": "당연직 위원의 임기는 그 직위에 재임하는 기간으로 한다"
+  },
+  {
+   "key": "2003:1",
+   "art": 2003,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장",
+   "quote": "위원장이 필요하다고 인정할 때에 위원장이 소집한다"
+  },
+  {
+   "key": "2003:2",
+   "art": 2003,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위험관리위원회",
+   "quote": "재적위원 과반수의 출석으로 개의(開議)하고"
+  },
+  {
+   "key": "2003:2",
+   "art": 2003,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위험관리위원회",
+   "quote": "출석위원 과반수의 찬성으로 의결한다"
+  },
+  {
+   "key": "2003:3",
+   "art": 2003,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "위원장",
+   "quote": "위험관리위원회의 의결을 거쳐 위원장이 정한다"
+  },
+  {
+   "key": "2004:1",
+   "art": 2004,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "매각될 것이 예상되는 부동산으로서 다음 각 호의 어느 하나에 해당하는 것으로 한다",
+   "act_refs": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2004:2",
+   "art": 2004,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "이사회의 승인을 받아 해당 부동산을 개발 대상 부동산으로 할 수 있다",
+   "act_refs": [
+    [
+     2200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2004:3",
+   "art": 2004,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "불가피한 사유에 의한 비용 상승분은 포함하지 아니한다"
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "토지이용상 불가분의 관계가 있는 부동산으로 한다",
+   "act_refs": [
+    [
+     2700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2100:1",
+   "art": 2100,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "공사",
+   "quote": "취득 대상 부동산의 면적과 가액을 초과하는 부동산은 제외한다"
+  },
+  {
+   "key": "2100:2",
+   "art": 2100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "인접 부동산의 소유자와 매입조건을 협의하여야 한다"
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "채권은 무기명식(無記名式)으로 한다"
+  },
+  {
+   "key": "2400:0",
+   "art": 2400,
+   "para": 0,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "응모자 또는 소지인이 청구하는 경우에는 기명식으로 할 수 있다"
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "모집, 총액인수 또는 매출의 방법으로 발행한다"
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "사항이 포함된 채권청약서를 작성하여 발급해야 한다"
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "채권의 모집에 응하려는 자",
+   "quote": "기명날인하거나 서명하여 공사에 제출하여야 한다"
+  },
+  {
+   "key": "2600:2",
+   "art": 2600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "채권의 모집에 응하려는 자",
+   "quote": "최저가액을 정하여 발행하는 경우에는 응모가액을 적어야 한다"
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "공사",
+   "quote": "총액인수의 방법으로 채권을 발행하는 경우에는 제26조를 적용하지 아니한다",
+   "targets": [
+    [
+     2600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2700:1",
+   "art": 2700,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "채권 모집을 위탁받은 자",
+   "quote": "채권의 일부를 인수하는 경우 그 인수분에 대해서도 또한 같다",
+   "targets": [
+    [
+     2600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2700:2",
+   "art": 2700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "사항과 매출기간을 미리 공고하여야 한다",
+   "targets": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "공사",
+   "quote": "발행총액에 미달되는 경우에도 채권을 발행할 수 있다",
+   "targets": [
+    [
+     2600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "이 경우 채권청약서에 그 뜻을 표시하여야 한다"
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "그 응모총액을 채권의 발행총액으로 한다"
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "응모자가 인수한 채권의 전액을 납입시켜야 한다"
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "채권 모집을 위탁받은 자",
+   "quote": "공사를 위하여 자기명의로 제1항에 따른 행위를 할 수 있다",
+   "targets": [
+    [
+     2900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "공사",
+   "quote": "납입금 전액이 납입된 후가 아니면 채권을 발행하지 못한다"
+  },
+  {
+   "key": "2900:3",
+   "art": 2900,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "공사",
+   "quote": "매출의 방법으로 채권을 발행하는 경우에는 그러하지 아니하다"
+  },
+  {
+   "key": "3000:0",
+   "art": 3000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사의 사장",
+   "quote": "다음 각 호의 사항을 적고 공사의 사장이 기명날인하여야 한다",
+   "targets": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "주된 사무소에 채권원부를 갖추어 두고, 다음 각 호의 사항을 적어야 한다",
+   "targets": [
+    [
+     2600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "제1항 각 호의 사항 외에 다음 각 호의 사항을 적어야 한다"
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "채권의 소유자 또는 소지인",
+   "quote": "공사에 채권원부의 열람을 요구할 수 있다"
+  },
+  {
+   "key": "3200:0",
+   "art": 3200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "기명식 채권 양수인",
+   "quote": "채권원부에 적지 아니하면 공사나 그 밖의 제3자에게 대항하지 못한다",
+   "targets": [
+    [
+     3100,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH7",
+   "subject": "질권자",
+   "quote": "채권원부에 등록하지 아니하면 공사나 그 밖의 제3자에게 대항하지 못한다"
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "해당 채권에 그 뜻을 표시하여야 한다"
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "공사",
+   "quote": "그 이권에 상당하는 금액을 상환액에서 공제한다"
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "이권 소지인",
+   "quote": "공제된 금액의 지급을 청구할 수 있다"
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "채권청약서에 적힌 주소로 하여야 한다"
+  },
+  {
+   "key": "3500:1",
+   "art": 3500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "따로 주소를 통보받은 경우에는 그 주소로 하여야 한다"
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "채권원부에 적힌 주소로 하여야 한다"
+  },
+  {
+   "key": "3500:2",
+   "art": 3500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "따로 주소를 통보받은 경우에는 그 주소로 하여야 한다"
+  },
+  {
+   "key": "3500:3",
+   "art": 3500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "공사",
+   "quote": "통지 또는 최고는 공고의 방법으로 한다"
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "공사",
+   "quote": "매회 그 내용을 금융위원회에 보고하여야 한다"
+  },
+  {
+   "key": "3602:0",
+   "art": 3602,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공공단체",
+   "quote": "「공공기관의 운영에 관한 법률」 제4조에 따른 공공기관을 말한다",
+   "act_refs": [
+    [
+     3600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3603:0",
+   "art": 3603,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "제공하는 경우를 말한다. 1. 국가기관 2.",
+   "act_refs": [
+    [
+     3600,
+     6
+    ],
+    [
+     2600,
+     1
+    ],
+    [
+     3600,
+     2
+    ],
+    [
+     3600,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "업무방법서에서 정하는 기준에 해당하는 것을 말한다",
+   "act_refs": [
+    [
+     4100,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "공사",
+   "quote": "실제 사용된 자금의 연간 규모를 말한다",
+   "act_refs": [
+    [
+     4100,
+     2
+    ],
+    [
+     4200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "금융위원회 또는 공사",
+   "quote": "개인식별번호가 포함된 자료를 처리할 수 있다",
+   "act_refs": [
+    [
+     4800,
+     2
+    ],
+    [
+     2600,
+     0
+    ],
+    [
+     2700,
+     0
+    ],
+    [
+     2800,
+     0
+    ],
+    [
+     3600,
+     0
+    ],
+    [
+     4700,
+     0
+    ],
+    [
+     4800,
+     0
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

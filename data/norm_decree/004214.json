@@ -1,0 +1,97 @@
+{
+ "act_id": "004214",
+ "act_name": "영상진흥기본법 시행령",
+ "reader": "dot-d3",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "이 영",
+   "quote": "제1조(목적) 이 영은 「영상진흥기본법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "영상물",
+   "quote": "제2조제1호에 따른 영상물은 다음 각 호와 같이 구분한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "문화체육관광부장관",
+   "quote": "영상진흥종합시책(이하 \"영상진흥종합시책\"이라 한다)을 수립하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "문화체육관광부장관",
+   "quote": "영상산업 분야의 관련 단체 또는 전문가의 의견을 들을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "300:4",
+   "art": 300,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "문화체육관광부장관",
+   "quote": "영상진흥종합시책에는 다음 각 호의 사항이 포함되어야 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "문화체육관광부장관ㆍ과학기술정보통신부장관ㆍ산업통상부장관",
+   "quote": "분야별로 전담반을 구성ㆍ운영할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "문화체육관광부장관ㆍ과학기술정보통신부장관ㆍ산업통상부장관",
+   "quote": "그 기금 또는 자금의 일부를 영상문화와 영상산업의 진흥을 위한 용도로 편성ㆍ사용하게 할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1200,
+     0
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}
