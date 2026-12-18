@@ -1,0 +1,1491 @@
+{
+ "act_id": "003916",
+ "act_name": "선박직원법 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "선박직원법 시행령",
+   "quote": "시행에 관하여 필요한 사항을 정함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "연안수역",
+   "quote": "\"연안수역\"이라 함은 다음 각목의 해역을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "원양수역",
+   "quote": "\"원양수역\"이라 함은 모든 해역을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "무제한수역",
+   "quote": "\"무제한수역\"이란 「원양산업발전법」",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "제한수역",
+   "quote": "\"제한수역\"이란 제2호의2에 따른 무제한수역 외의 수역을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "상선",
+   "quote": "\"상선\"이라 함은 제4호의 규정에 의한 어선이 아닌 선박을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "어선",
+   "quote": "\"어선\"이란 「어선법」 제2조제1호에 따른 어선",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "소형선박",
+   "quote": "\"소형선박\"이라 함은 총톤수 25톤미만의 선박을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "함정",
+   "quote": "\"함정\"이라 함은 군용 선박 및 경찰용 선박을 말한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "졸업예정자",
+   "quote": "\"졸업예정자\"라 함은 지정교육기관에서",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "이수예정자",
+   "quote": "\"이수예정자\"라 함은 지정교육기관에 설치한",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "주기관 추진력",
+   "quote": "선박의 모든 주 기관의 총 최대연속정격출력을 말한다",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "법상 선박 범위",
+   "quote": "\"대통령령으로 정하는 선박\"이란 다음 각 호의 어느 하나에 해당하는 선박을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "302:1",
+   "art": 302,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "자동운항설비",
+   "quote": "\"대통령령으로 정하는 자동운항설비\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "302:2",
+   "art": 302,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "선박소유자",
+   "quote": "관할 지방해양수산청장에게 자동화선박의 인정을 신청하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "302:3",
+   "art": 302,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "지방해양수산청장",
+   "quote": "자동화선박의 종류별 인정서를 교부한다",
+   "targets": []
+  },
+  {
+   "key": "302:4",
+   "art": 302,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "선박소유자",
+   "quote": "제3항의 규정에 의한 인정서를 반납하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "한정면허 유형",
+   "quote": "한정면허는 다음 각 호의 구분에 따른다",
+   "targets": [],
+   "act_refs": [
+    [
+     400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "한정면허의 효력",
+   "quote": "해당 선박에서 실제 승무하는 1년의 기간 동안 유효하며",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "한정면허 소지자",
+   "quote": "선박의 종류별 승무 제한이 없는 면허를 받은 것으로 보고",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "한정면허 소지자",
+   "quote": "면허증 기재사항의 변경을 신청해야 한다",
+   "targets": []
+  },
+  {
+   "key": "402:0",
+   "art": 402,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "운항사면허 전문분야",
+   "quote": "운항사면허의 전문분야는 항해전문과 기관전문으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     400,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "면허 취득 신청자",
+   "quote": "교육ㆍ훈련과정을 이수하여야 하는 자는 다음 각 호와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "직전 등급 면허 소지자",
+   "quote": "바로 아래등급의 면허를 소지한 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "해양수산부령",
+   "quote": "교육ㆍ훈련의 과정ㆍ기간 및 내용 등에 관하여 필요한 사항은 해양수산부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "해기사 시험 합격자",
+   "quote": "법 제5조제1항제1호에 따른 기간에 산입하지 아니한다",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "502:0",
+   "art": 502,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "면허 취득 신청자",
+   "quote": "직종 및 등급별 면허를 위한 승무경력",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "승무경력 산정",
+   "quote": "승선한 날로부터 하선한 날까지의 기간으로 하되, 승선한 날로부터 기산한다",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "승무경력 산정",
+   "quote": "합산하여 30일을 1월로 하고, 1년에 미달되는 승무경력기간은 합산하여 12월을 1년으로 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "승무경력 산정",
+   "quote": "직무별 기간의 비례에 따라 이를 환산하여 서로 합산할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "승무경력 산정",
+   "quote": "3월 이내의 범위 내에서 별표1의3제3호가목의 규정에 의한 직무별 기간에 합산할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "면허 취득 신청자",
+   "quote": "어느 하나에 해당하는 서류에 의하여 증명되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "해양수산부장관",
+   "quote": "경력의 증명방법은 해양수산부장관이 정하는 바에 의한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "승무경력 증명자",
+   "quote": "다음 각 호의 사항을 명시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "함정 및 시운전선박 승무경력 증명자",
+   "quote": "제1호ㆍ제6호 및 제7호의 사항을 제외한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지정교육기관의 과정 이수자",
+   "quote": "다음 각 호에 해당하는 서류에 의하여 승무경력을 증명하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "하위 등급 면허소지자",
+   "quote": "훈련기록부의 제출을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지정교육기관 상선교육과정 이수자",
+   "quote": "상선의 훈련기록부를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "정기시험ㆍ임시시험 및 상시시험으로 구분하여 시행한다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "해기사 시험과목",
+   "quote": "시험과목은 별표2와 같이 하고",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "해양수산부장관",
+   "quote": "과목 내용별 출제비율은 해양수산부장관이 정하여 고시한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "다른 과목으로 변경하거나 일부과목의 시험을 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:4",
+   "art": 1100,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "같은 필기시험의 해당 과목을 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1100:5",
+   "art": 1100,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "해양수산부장관",
+   "quote": "시험과목의 내용을 세부적으로 구분하여 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "항해사ㆍ기관사ㆍ운항사 시험",
+   "quote": "시험은 필기시험과 면접시험으로 구분한다",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "통신사 시험",
+   "quote": "통신사의 시험은 면접시험으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:3",
+   "art": 1200,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "소형선박조종사 시험",
+   "quote": "소형선박조종사의 시험은 필기시험ㆍ면접시험 또는 실기시험으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:4",
+   "art": 1200,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "전자기관사ㆍ수면비행선박 조종사 시험",
+   "quote": "전자기관사 및 수면비행선박 조종사의 시험은 필기시험으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "해기사 면접시험",
+   "quote": "필기시험에 합격한 자 또는 필기시험이 면제된 자에 대하여 실시한다",
+   "targets": []
+  },
+  {
+   "key": "1200:5",
+   "art": 1200,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "필기ㆍ면접 동시 실시",
+   "quote": "필기시험과 면접시험을 함께 실시하는 경우에는 그러하지 아니하다",
+   "targets": []
+  },
+  {
+   "key": "1200:6",
+   "art": 1200,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "해양수산부장관",
+   "quote": "시행에 관하여 필요한 사항은 해양수산부장관이 정한다",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "필기 합격 후 같은 동일 등급 재응시자",
+   "quote": "같은 직종, 같은 등급의 시험에 응시하는 경우에는 필기시험을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "경력ㆍ교육 요건 충족자",
+   "quote": "1등급 상위면허의 시험중 필기시험을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1300:3",
+   "art": 1300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "이미 60점 이상을 취득한 과목에 대한 필기시험을 해양수산부령으로 정하는 바에 따라 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:4",
+   "art": 1300,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "시험과목의 전부 또는 일부를 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "지정 등급 필기 합격자",
+   "quote": "필기시험에 합격한 자에 대하여는 면접시험을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1300:5",
+   "art": 1300,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "영어에 의한 의사소통능력의 평가를 위한 면접시험을 시행할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1300:6",
+   "art": 1300,
+   "para": 6,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "교육과정을 이수한 통신사면허 지원자",
+   "quote": "교육과정을 이수한 경우에는 면접시험을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "면허 효력 상실ㆍ취소 후 같은 시험 응시자",
+   "quote": "제12조제1항 또는 제3항의 규정에 불구하고 면접시험만을 실시한다",
+   "targets": [],
+   "act_refs": [
+    [
+     900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1400:2",
+   "art": 1400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특례 면접시험 합격자",
+   "quote": "면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1400:3",
+   "art": 1400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "필기시험과목중 일부 과목을 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1402:2",
+   "art": 1402,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "요건을 충족한 통신사",
+   "quote": "당해 등급의 면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1403:0",
+   "art": 1403,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "요트ㆍ동력수상레저기구 면허 장기보유자",
+   "quote": "모터보트ㆍ동력요트면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": [],
+   "act_refs": [
+    [
+     900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1404:0",
+   "art": 1404,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "소형선박 조종사면허 필기ㆍ실기 합격자 등",
+   "quote": "소형선박 조종사면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1405:1",
+   "art": 1405,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "중형 수면비행선박 면허 신청자",
+   "quote": "중형 수면비행선박 조종사면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1405:2",
+   "art": 1405,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "소형 수면비행선박 면허 신청자",
+   "quote": "소형 수면비행선박 조종사면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1405:3",
+   "art": 1405,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "수면비행선박 면허 신청자",
+   "quote": "작성된 비행경력증명서로 증명되어야 한다",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "상선면허 소지자",
+   "quote": "상위등급의 상선면허에 한하여 이를 받을 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "1500:1",
+   "art": 1500,
+   "para": 1,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "어선면허 소지자",
+   "quote": "상위등급의 어선면허에 한하여 이를 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:2",
+   "art": 1500,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "상선ㆍ어선 한정면허 소지자",
+   "quote": "같거나 그보다 낮은 등급의 어선면허 또는 상선면허를 받을 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1500:3",
+   "art": 1500,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "특례 면허 신청자",
+   "quote": "당해 면허를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1500:4",
+   "art": 1500,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "특례 면허 신청자",
+   "quote": "시험과목중 전문과목 외의 과목을 면제한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지정교육기관 교육과정 이수자",
+   "quote": "직무로 승무한 경력에 산입한다",
+   "targets": []
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지정교육기관 실습 이수자",
+   "quote": "실습기간을 합산하여 해당 승무경력기간에 산입한다",
+   "targets": []
+  },
+  {
+   "key": "1600:3",
+   "art": 1600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정교육기관 졸업자 등",
+   "quote": "받기 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1600:4",
+   "art": 1600,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "해양수산부장관이 정하는 바에 따라 필기시험을 면제할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1600:5",
+   "art": 1600,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "5급 이하 양성교육과정 이수자",
+   "quote": "면허취득 및 시험응시를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1600:6",
+   "art": 1600,
+   "para": 6,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "5급 양성교육과정 이수자",
+   "quote": "면허취득 및 시험응시를 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1600:7",
+   "art": 1600,
+   "para": 7,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정기관 졸업자 등 승선실습 프로그램 이수자",
+   "quote": "면허취득을 위한 승무경력이 있는 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1602:1",
+   "art": 1602,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "면허관리에 관한 품질평가(이하 \"해기품질평가\"라 한다)를 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1602:2",
+   "art": 1602,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "해기품질평가는 5년마다 실시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1602:3",
+   "art": 1602,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "해양수산부령",
+   "quote": "실시결과의 사후관리에 관하여 필요한 사항은 해양수산부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1603:0",
+   "art": 1603,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "면허취득교육ㆍ보수교육 이수자",
+   "quote": "그 교육과정과 같은 직무로 승무한 경력에 산입한다",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ],
+    [
+     1600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "이를 위한 시험 및 교육ㆍ훈련을 면제할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     1002,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "외국인해기사",
+   "quote": "별표 1의3의 규정에 의한 승무경력이 있는 것으로 보며",
+   "targets": []
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "외국인해기사",
+   "quote": "법 제5조제1항제3호의 요건을 갖춘 것으로 본다",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:3",
+   "art": 1700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "외국인해기사",
+   "quote": "승무자격증의 승무직종 및 승무등급 지정을 신청",
+   "targets": []
+  },
+  {
+   "key": "1700:4",
+   "art": 1700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "자료를 제공하고, 교육을 실시하는 등 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:5",
+   "art": 1700,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "외국인해기사 교육기관을 별도로 지정ㆍ고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1700:6",
+   "art": 1700,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "해양수산부령",
+   "quote": "외국인해기사 교육기관의 지정절차에 관한 사항은 해양수산부령으로 정한다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "필기시험 합격기준",
+   "quote": "전과목 평균 60점 이상 득점한 자를 합격자로 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "일부 과목 면제자",
+   "quote": "면제받지 아니한 시험과목에 대하여 제1항의 규정을 적용한다",
+   "targets": [
+    [
+     1800,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "면접시험 합격기준",
+   "quote": "위원마다 100점을 만점으로 하여 평균 60점이상으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "실기시험 합격기준",
+   "quote": "시험과목당 100점을 만점으로 하여 60점 이상으로 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "해기사 시험 부정행위",
+   "quote": "부정한 행위의 유형은 다음 각 호와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "유형, 내용, 정도, 동기 및 결과 등을 종합적으로 고려하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "즉시 수험행위를 중지시키고, 부정행위자로부터 그 사실을 확인하여 서명 또는 날인된 확인서를 받아야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1900:3",
+   "art": 1900,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "해양수산부장관",
+   "quote": "해당 시험을 감독하는 사람이 작성한 확인서로 갈음할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1900:4",
+   "art": 1900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "그 이유를 붙여 해당 응시자에게 서면으로 알려야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     503,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "면허 갱신 시 동등 능력",
+   "quote": "대통령령으로 정하는 바에 따라 이와 동등한 수준 이상의 능력이 있다고 인정되는 경우",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "선박직원 최저승무기준",
+   "quote": "선박별 선박직원의 최저승무기준은 별표3과 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     1100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2200:1",
+   "art": 2200,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "취업규칙에 지정 사항이 없는 자동화선박",
+   "quote": "별표3제1호 내지 제3호의 승무기준을 적용한다",
+   "targets": []
+  },
+  {
+   "key": "2200:2",
+   "art": 2200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "원양수역 선박의 선장 등",
+   "quote": "승무경력이 있고, 해양수산부령이 정하는 교육과정을 이수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:3",
+   "art": 2200,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연안수역 선박의 선장 등",
+   "quote": "해양수산부령이 정하는 교육과정을 이수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:4",
+   "art": 2200,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "최초로 운항사 직무를 하는 자",
+   "quote": "해양수산부령이 정하는 교육과정을 이수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:5",
+   "art": 2200,
+   "para": 5,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "자동화선박 아닌 선박의 운항사",
+   "quote": "전문분야와 동일한 직종의 직무로 승무하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:6",
+   "art": 2200,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "승무기준보다 강화하거나 필요한 교육을 이수하게 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2200:7",
+   "art": 2200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "무선설비 설치 선박의 선장 등",
+   "quote": "당해 직무와 관련한 면허 외에 4급 이상의 통신사면허를 갖추어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:7",
+   "art": 2200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "해상 조난 안전 설비 설치 선박의 선장 등",
+   "quote": "전파전자급의 통신사면허를 갖추어야 하며",
+   "targets": []
+  },
+  {
+   "key": "2200:7",
+   "art": 2200,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "그 밖의 선박의 선장 등",
+   "quote": "전파통신급 또는 전파전자급의 통신사면허를 갖추어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2200:8",
+   "art": 2200,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "전자기관사 최초 직무 수행자",
+   "quote": "해양수산부령으로 정하는 교육과정을 이수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2202:1",
+   "art": 2202,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "전파전자급 통신사 승무기준",
+   "quote": "전파전자급 통신사의 승무기준은 별표3의2와 같다",
+   "targets": []
+  },
+  {
+   "key": "2202:2",
+   "art": 2202,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "선장 등 통신업무 겸임자",
+   "quote": "통신장 또는 통신사의 직무를 겸임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2202:2",
+   "art": 2202,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "선박소유자",
+   "quote": "통신장 또는 통신사의 직무를 겸임할 사람을 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2202:3",
+   "art": 2202,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "겸임하는 선박의 나머지 선박직원",
+   "quote": "최소한 2인 이상은 전파전자급 4급 통신사 이상의 면허를 받은 자이어야 한다",
+   "targets": []
+  },
+  {
+   "key": "2300:1",
+   "art": 2300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "승무기준을 완화하여 승무를 허가할 수 있는 경우는 다음과 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     1300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "해양수산부장관",
+   "quote": "참작하여 선박항행의 안전을 확보할 수 있도록 하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     1300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2300:2",
+   "art": 2300,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "해양수산부장관",
+   "quote": "불가항력의 경우에 한하여 이를 할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "다음 각 호의 권한을 지방해양수산청장에게 위임한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2300,
+     1
+    ],
+    [
+     400,
+     0
+    ],
+    [
+     500,
+     3
+    ],
+    [
+     500,
+     4
+    ],
+    [
+     503,
+     1
+    ],
+    [
+     700,
+     2
+    ],
+    [
+     900,
+     5
+    ],
+    [
+     900,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1002,
+     2
+    ],
+    [
+     1200,
+     2
+    ],
+    [
+     1200,
+     3
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1700,
+     0
+    ],
+    [
+     3100,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2400:3",
+   "art": 2400,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관",
+   "quote": "시험의 관리에 관한 권한을 한국해양수산연수원장에게 위탁한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2402:0",
+   "art": 2402,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "해양수산부장관 및 수임ㆍ수탁기관",
+   "quote": "주민등록번호 또는 여권번호가 포함된 자료를 처리할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     1
+    ],
+    [
+     500,
+     3
+    ],
+    [
+     500,
+     4
+    ],
+    [
+     1002,
+     2
+    ],
+    [
+     1600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "영사",
+   "quote": "그 내용을 외교부장관을 통하여 해양수산부장관에게 통보하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "2600:0",
+   "art": 2600,
+   "para": 0,
+   "kind": "penalty",
+   "rule": "PEN2",
+   "subject": "과태료 부과기관",
+   "quote": "과태료의 부과기준은 별표 5와 같다",
+   "targets": [
+    [
+     2600,
+     0
+    ]
+   ],
+   "act_refs": [
+    [
+     3100,
+     1
+    ],
+    [
+     3100,
+     2
+    ],
+    [
+     3100,
+     3
+    ]
+   ],
+   "note": "시행령 본문은 위반행위 조문을 직접 나열하지 않고 법의 과태료 부과기준 별표를 정한다."
+  }
+ ],
+ "observations": [
+  {
+   "key": "500:1",
+   "family": "reference",
+   "quote": "제12조제3항 및 제5항에 따라 필기시험 및 실기시험으로",
+   "note": "제5조제1항제2호는 소형선박 조종사의 필기ㆍ실기시험 근거로 제12조제5항을 인용하나, 제5항은 같은 조 제1항의 면접시험에 관한 규정이다. 이 영 제14조의4는 해당 필기ㆍ실기시험에 대하여 제12조제3항과 제6항을 인용한다."
+  }
+ ],
+ "guide": "docs/NORM_GUIDE.md"
+}

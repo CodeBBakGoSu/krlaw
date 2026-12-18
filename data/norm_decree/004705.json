@@ -1,0 +1,19 @@
+{
+ "act_id": "004705",
+ "act_name": "전기통신기본법 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "전기통신기본법 시행령",
+   "quote": "위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다",
+   "targets": []
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

@@ -1,0 +1,3292 @@
+{
+ "act_id": "003623",
+ "act_name": "별정우체국법 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "별정우체국법 시행령",
+   "quote": "시행에 필요한 사항을 규정함을 목적으로 한다",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "기준소득월액",
+   "quote": "비과세소득의 범위, 기준소득월액의 결정방법 및 적용기간 등은 별표 1과 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "202:0",
+   "art": 202,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "별정우체국 연금 급여",
+   "quote": "직원의 보수인상률을 순차적으로 곱하여",
+   "targets": []
+  },
+  {
+   "key": "203:1",
+   "art": 203,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "부양 인정기준",
+   "quote": "부양의 인정기준은 별표 2와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "203:2",
+   "art": 203,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "유족 인정의 장애 정도",
+   "quote": "\"대통령령으로 정하는 정도의 장애 상태\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "203:3",
+   "art": 203,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족 증명자",
+   "quote": "발행한 진단서에 의한다. <",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     1
+    ],
+    [
+     200,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "미리 별정우체국 설치예정지를 고시하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "별정우체국 지정 신청자",
+   "quote": "관할 지방우정청장을 거쳐 과학기술정보통신부장관에게 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "관할 지방우정청장",
+   "quote": "지체 없이 과학기술정보통신부장관에게 송부하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "400:3",
+   "art": 400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 지정 여부를 결정하여 해당 신청인에게 통지하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     2
+    ],
+    [
+     302,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "400:4",
+   "art": 400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 사실을 통보하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "우수하다고 인정되는 사람을 별정우체국을 설치ㆍ운영할 사람으로 지정하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "우수 여부에 관한 세부 기준은 과학기술정보통신부장관이 정한다",
+   "targets": []
+  },
+  {
+   "key": "600:0",
+   "art": 600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 명칭ㆍ위치 및 관할구역을 고시하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "피지정인의 자녀 또는 배우자",
+   "quote": "피지정인의 자녀 또는 배우자 중 법 제3조의2에 따른 요건을 갖춘 사람이어야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     303,
+     0
+    ],
+    [
+     302,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "별정우체국 지정 승계 신청자",
+   "quote": "피지정인과 공동으로 과학기술정보통신부장관에게 승계를 신청하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     303,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "피지정인 사망 시 승계 신청자",
+   "quote": "단독으로 승계를 신청할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "피지정인 사망 시 승계 신청자",
+   "quote": "사망한 날부터 2개월 이내에 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "승인을 한 날부터 1개월 이내에 연금관리단에 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "별정우체국 직원",
+   "quote": "영리를 목적으로 종사할 수 없는 업무에 관하여는",
+   "targets": [],
+   "act_refs": [
+    [
+     1003,
+     1
+    ]
+   ],
+   "note": "「국가공무원 복무규정」 제25조의 영리업무 제한을 준용한다."
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "별정우체국 직원",
+   "quote": "\"공무원\"은 \"직원\"으로 본다",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 취소한 날부터 1개월 이내에 연금관리단에 그 사실을 통보하여야 하며",
+   "targets": [],
+   "act_refs": [
+    [
+     1500,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "다른 별정우체국이 그 업무를 인수할 수 있도록 필요한 조치를 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "취소 당시의 직종 및 직급별 보수에 상당한 보수를 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "지정취소 후 업무인계 기간의 직원",
+   "quote": "근무하는 기간 동안 직원으로서의 신분을 유지하고",
+   "targets": []
+  },
+  {
+   "key": "1100:3",
+   "art": 1100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지정취소 후 업무인계 기간의 직원",
+   "quote": "직원으로서의 신분을 유지하고 직무상의 책임을 진다",
+   "targets": []
+  },
+  {
+   "key": "1200:0",
+   "art": 1200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "별정우체국 시설사용료",
+   "quote": "유사한 시설에 대한 임차료에 준하는 정도의 사용료를 산정하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     1500,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "보상금 지급 청구자",
+   "quote": "보상금 산정에 관한 증명자료를 첨부하여",
+   "targets": [],
+   "act_refs": [
+    [
+     1500,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "보상금 지급 청구자",
+   "quote": "다음 각 호의 사항을 적고, 청구인이 기명날인하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1400:1",
+   "art": 1400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "보상 여부와 보상금액을 결정하여 청구인에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1600:1",
+   "art": 1600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "주된 사무소의 소재지에서 설립등기를 하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     1602,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1600:2",
+   "art": 1600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "연금관리단 설립등기",
+   "quote": "설립등기사항은 다음 각 호와 같다",
+   "targets": []
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "별정우체국장",
+   "quote": "기간까지 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     400,
+     0
+    ],
+    [
+     1900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "자료를 제출하여야 하는 자를 따로 정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "별정우체국의 직원에 대한 실태조사를 국장에게 의뢰할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     1900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "별정우체국장",
+   "quote": "관할우체국장\"이라 한다)을 거쳐 연금관리단에 보고하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     1900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "별정우체국장",
+   "quote": "직원 임용 보고서와 함께 급여카드교부신청서를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1802:1",
+   "art": 1802,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "신상 조사를 의뢰할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     2400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1802:2",
+   "art": 1802,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "실태 조사 의뢰를 받은 지방자치단체장",
+   "quote": "지체 없이 이를 조사하여 연금관리단에 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1802:3",
+   "art": 1802,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "관한 조사를 실시하거나 이와 관련된 자료의 제출을 요구할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     1900,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1802:4",
+   "art": 1802,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "외국 거주 수급자",
+   "quote": "매년 6월 30일까지 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1802:5",
+   "art": 1802,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "수급자에 대한 급여의 지급을 일시 중지할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     1900,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "1802:5",
+   "art": 1802,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "급여의 지급이 중지될 수 있다는 사실을 미리 수급자 또는 그 가족 등에게 알려야 한다",
+   "targets": []
+  },
+  {
+   "key": "1802:6",
+   "art": 1802,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "급여의 지급 중지 사유가 해소된 경우에는 즉시 지급을 재개하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "연금관리단 금융기관",
+   "quote": "\"대통령령으로 정하는 금융기관\"이란 다음 각 호의 금융기관을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "연금관리단 유가증권",
+   "quote": "\"대통령령으로 정하는 유가증권\"이란 다음 각 호의 것을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2000:0",
+   "art": 2000,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "연금관리단 수익사업",
+   "quote": "\"그 밖에 대통령령으로 정하는 수익사업\"이란 다음 각 호의 것을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2000,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2100:0",
+   "art": 2100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "연금관리단 회계연도",
+   "quote": "연금관리단의 회계연도는 정부의 회계연도에 따른다",
+   "targets": [],
+   "act_refs": [
+    [
+     2100,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2200:0",
+   "art": 2200,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "모든 회계거래를 발생의 사실에 의하여 정규부기의 원칙에 따라 처리하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2100,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2300:0",
+   "art": 2300,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "그 부속명세서를 작성하여 과학기술정보통신부장관에게 제출해야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2100,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "2400:1",
+   "art": 2400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "연금관리단",
+   "quote": "회계연도가 시작되기 1개월 전까지 승인을 받아야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2102,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "연금관리단의 예산",
+   "quote": "예산총칙ㆍ추정재무상태표ㆍ추정손익계산서를 내용으로 하고",
+   "targets": []
+  },
+  {
+   "key": "2400:2",
+   "art": 2400,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "연금관리단",
+   "quote": "내용을 명백히 하는 데에 필요한 부속서류를 첨부해야 한다",
+   "targets": []
+  },
+  {
+   "key": "2500:0",
+   "art": 2500,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH3",
+   "subject": "연금관리단",
+   "quote": "지출할 수 있는 최고한도액은 매 회계연도 운용수익금의 100분의 50으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2300,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "급여카드의 정본 및 부본(副本)을 작성하여 그 정본은 직접 갖추어 두어 관리하고",
+   "targets": []
+  },
+  {
+   "key": "2600:1",
+   "art": 2600,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "그 부본은 소속 국장에게 교부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2600:3",
+   "art": 2600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단 및 소속 국장",
+   "quote": "다음 각 호의 사실을 확인하고, 그 사실이 있을 때에는 급여카드에 기록하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2700:0",
+   "art": 2700,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "연금수급자에게 연금증서를 교부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "연금인 급여를 매월 25일에 지급하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2402,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "2800:1",
+   "art": 2800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "지급일이 토요일이거나 공휴일인 경우에는 그 전일에 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "2800:2",
+   "art": 2800,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "연금관리단",
+   "quote": "연금수급권이 소멸되는 경우에는 지급일 전에 이를 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "2800:3",
+   "art": 2800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "급여 지급액",
+   "quote": "급여를 지급할 때의 끝수처리는 「국고금관리법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "2900:1",
+   "art": 2900,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "이민으로 연금 청산을 청구하는 연금수급자",
+   "quote": "연금청산청구서에 다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2403,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "2900:2",
+   "art": 2900,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국적 상실로 연금 청산을 청구하는 연금수급자",
+   "quote": "연금청산청구서에 다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2403,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3000:1",
+   "art": 3000,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "연금관리단",
+   "quote": "등분 지급을 갈음하여 그 대표자에게 그 전액을 지급할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     2404,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3000:2",
+   "art": 3000,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족급여 신청자",
+   "quote": "대표자 선정서에 다음 각 호의 구분에 따른 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3100:1",
+   "art": 3100,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "행방불명 퇴직급여 청구자",
+   "quote": "경찰서장과 소속 국장이 확인하는 바에 의한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2405,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3100:2",
+   "art": 3100,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "퇴직급여 이자율 산정",
+   "quote": "\"대통령령으로 정하는 이자\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     2405,
+     3
+    ],
+    [
+     2405,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3100:3",
+   "art": 3100,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "행방불명 관련 퇴직연금 청구자",
+   "quote": "그 청구서를 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2405,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3200:1",
+   "art": 3200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "동순위 또는 차순위 유족",
+   "quote": "유족연금수급권 이전신청서에 다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2405,
+     6
+    ],
+    [
+     200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3200:2",
+   "art": 3200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족연금수급권 이전 신청자",
+   "quote": "1년 이상 행방불명된 사실의 증명은",
+   "targets": [],
+   "act_refs": [
+    [
+     2405,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "유족이 없는 경우의 급여한도",
+   "quote": "\"대통령령으로 정하는 한도의 금액\"이란 다음 각 호의 구분에 따른 금액을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2406,
+     1
+    ],
+    [
+     2502,
+     1
+    ],
+    [
+     2502,
+     2
+    ],
+    [
+     2402,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3300:1",
+   "art": 3300,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "유족연금일시금 및 유족일시금",
+   "quote": "유족연금일시금 및 유족일시금의 경우에는 원급여액의 2분의 1",
+   "targets": []
+  },
+  {
+   "key": "3300:2",
+   "art": 3300,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "연금관리단",
+   "quote": "기념사업 등이나 사망 전의 요양비 충당에 사용하게 할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     2406,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3300:3",
+   "art": 3300,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "소속 국장",
+   "quote": "급여청구서에 해당 급여의 사용계획서를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3300:4",
+   "art": 3300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "사용계획서에 따라 이를 집행하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "3300:4",
+   "art": 3300,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "사용 명세서에 영수증을 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3400:1",
+   "art": 3400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "현재가치 환산 방법",
+   "quote": "연금의 지급이 시작되는 시점의 현재가치로 환산하는 방법은 제2조의2를 준용한다",
+   "targets": [
+    [
+     202,
+     0
+    ]
+   ],
+   "act_refs": [
+    [
+     2500,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3400:2",
+   "art": 3400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "직원 전체 기준소득월액 평균",
+   "quote": "직원 전체의 수로 나누어 산정하되, 만원 단위로 절상한 금액으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2500,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "3400:3",
+   "art": 3400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "매년 4월 25일까지 소속 국장에게 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3500:0",
+   "art": 3500,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "퇴직연금 수급 장애 상태 기준",
+   "quote": "\"대통령령으로 정하는 장애 상태\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     2502,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3600:0",
+   "art": 3600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "재임용 후 퇴직급여",
+   "quote": "합한 금액보다 적은 경우에는 그 합한 금액을 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "퇴직급여 신청자",
+   "quote": "퇴직급여청구서를 소속 국장에게 제출하고",
+   "targets": [],
+   "act_refs": [
+    [
+     2502,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3700:1",
+   "art": 3700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "조사ㆍ확인한 후 관할우체국장의 확인을 거쳐 연금관리단에 이송하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:2",
+   "art": 3700,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지정 직종의 퇴직연금 신청자",
+   "quote": "과학기술정보통신부장관이 발급하는 확인서를 첨부하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2502,
+     1
+    ],
+    [
+     2502,
+     9
+    ]
+   ]
+  },
+  {
+   "key": "3700:3",
+   "art": 3700,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "장애 사유 퇴직연금 신청자",
+   "quote": "장애 상태를 증명할 수 있는 장애진단서를 첨부하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2502,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3700:4",
+   "art": 3700,
+   "para": 4,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "퇴직급여 또는 유족급여 변경 신청자",
+   "quote": "그 변경신청서를 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3700:5",
+   "art": 3700,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "급여 변경 신청자",
+   "quote": "연금관리단에 반납하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족급여 신청자",
+   "quote": "직원이었던 사람의 소속 국장에게 제출하고",
+   "targets": [],
+   "act_refs": [
+    [
+     2503,
+     0
+    ],
+    [
+     200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "조사ㆍ확인하여 관할우체국장을 거쳐 연금관리단에 이송하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3800:0",
+   "art": 3800,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "퇴직ㆍ조기퇴직연금 수급자의 유족",
+   "quote": "그 청구서에 연금증서를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "3900:1",
+   "art": 3900,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "사망조위금을 받을 직원",
+   "quote": "\"대통령령으로 정하는 1명의 직원\"이란 다음 각 호의 순위에 따른 직원 중 선순위자를 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2505,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "3900:2",
+   "art": 3900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "다음 각 호의 순위에 따른 선순위자에게 사망조위금을 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2505,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "3900:2",
+   "art": 3900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "사망한 직원의 직계비속 중 직원이 있는 경우에는 그 직원에게 지급한다",
+   "targets": []
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "사망조위금 청구자",
+   "quote": "소속 국장의 확인을 받아 관할우체국장을 거쳐 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2505,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "3900:3",
+   "art": 3900,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "사망조위금 청구자",
+   "quote": "그 확인으로 첨부서류를 갈음한다",
+   "targets": []
+  },
+  {
+   "key": "4000:1",
+   "art": 4000,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "재해부조금 대상 재해",
+   "quote": "재해부조금을 받을 수 있는 재해의 범위는",
+   "targets": [],
+   "act_refs": [
+    [
+     2506,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4000:2",
+   "art": 4000,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "재해부조금액",
+   "quote": "재해 정도별 부조금액은 다음 각 호와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     2506,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4000:3",
+   "art": 4000,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "재해부조금 청구자",
+   "quote": "소속 국장의 확인을 받아 관할우체국장을 거쳐 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2506,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4000:3",
+   "art": 4000,
+   "para": 3,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "재해부조금 청구자",
+   "quote": "그 확인으로 첨부서류를 갈음한다",
+   "targets": []
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "퇴직수당 금액",
+   "quote": "기준소득월액에 다음 각 호의 구분에 따른 비율을 곱한 금액으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2507,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4100:0",
+   "art": 4100,
+   "para": 0,
+   "kind": "prohibition",
+   "rule": "PRH2",
+   "subject": "퇴직수당 재직연수 산정",
+   "quote": "이 경우 그 재직연수는 33년을 초과하지 못한다",
+   "targets": []
+  },
+  {
+   "key": "4200:1",
+   "art": 4200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "퇴직수당 청구자",
+   "quote": "퇴직수당청구서를 소속 국장에게 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2507,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4200:2",
+   "art": 4200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "퇴직수당청구서를 관할우체국장을 거쳐 연금관리단에 이송하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4202:1",
+   "art": 4202,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "분할연금 지급기간",
+   "quote": "발생한 날이 속하는 달의 다음 달부터 분할연금 지급사유가 소멸한 날이 속하는 달까지 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2510,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4202:2",
+   "art": 4202,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "분할연금 청구자",
+   "quote": "분할연금청구서와 함께 다음 각 호의 서류를 갖추어 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2510,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4202:2",
+   "art": 4202,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "사실상 혼인관계였던 분할연금 청구자",
+   "quote": "그 사실을 증명할 수 있는 서류를 분할연금청구서와 함께 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4203:0",
+   "art": 4203,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "비업무상 장해연금 신청자",
+   "quote": "제40조, 별표 3 및 별표 4를 준용한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2514,
+     1
+    ]
+   ],
+   "note": "다른 시행령의 장애등급 기준을 준용한다."
+  },
+  {
+   "key": "4204:0",
+   "art": 4204,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "비업무상 장해연금 청구자",
+   "quote": "다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4205:1",
+   "art": 4205,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "비업무상장해연금심의위원회",
+   "quote": "위원장 1명을 포함하여 5명 이상 7명 이내의 위원으로 구성한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2514,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4205:2",
+   "art": 4205,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "비업무상장해연금심의위원회",
+   "quote": "위원장은 연금관리단의 이사장이 되고, 위원은 다음 각 호의 사람이 된다",
+   "targets": []
+  },
+  {
+   "key": "4205:3",
+   "art": 4205,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위촉위원",
+   "quote": "위촉위원의 임기는 3년으로 하며, 한 차례만 연임할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4205:4",
+   "art": 4205,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "비업무상장해연금심의위원회",
+   "quote": "재적위원 과반수의 출석으로 개의(開議)하고, 출석위원 과반수의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "4205:5",
+   "art": 4205,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "비업무상장해연금심의위원회",
+   "quote": "위원회에 출석한 위촉위원에게는 수당과 여비를 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4205:6",
+   "art": 4205,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "위원장",
+   "quote": "위원회의 의결을 거쳐 위원장이 정한다",
+   "targets": []
+  },
+  {
+   "key": "4206:0",
+   "art": 4206,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "비업무상장해연금심의위원회",
+   "quote": "위원회는 다음 각 호의 사항을 심의한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2514,
+     2
+    ],
+    [
+     2516,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4207:1",
+   "art": 4207,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "비업무상 장해연금 수급권자",
+   "quote": "다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2516,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4207:2",
+   "art": 4207,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "연금관리단이 지정한 요양기관에서 진단을 받게 할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     200,
+     2
+    ],
+    [
+     2502,
+     1
+    ],
+    [
+     2516,
+     0
+    ],
+    [
+     2703,
+     0
+    ],
+    [
+     2704,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4207:3",
+   "art": 4207,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "그 진단에 드는 비용을 부담하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4300:1",
+   "art": 4300,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "연금관리단",
+   "quote": "금융기관에 개설된 급여수급자의 예금계좌를 이용하여 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4300:2",
+   "art": 4300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "급여수급자",
+   "quote": "본인이 그 급여를 수령한 것으로 본다",
+   "targets": []
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "퇴직급여ㆍ퇴직수당 감액",
+   "quote": "감액되는 퇴직급여 및 퇴직수당의 금액은 다음 각 호와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "4400:1",
+   "art": 4400,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "퇴직연금ㆍ조기퇴직연금 수급자",
+   "quote": "감액사유에 해당하게 된 날이 속하는 달까지는 감액하지 아니한다",
+   "targets": []
+  },
+  {
+   "key": "4400:2",
+   "art": 4400,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "지급정지 사유가 있는 퇴직급여",
+   "quote": "그 급여액의 2분의 1에 상당하는 금액만을 각각 우선 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "그 해당 사실을 청구서에 적어야 한다",
+   "targets": []
+  },
+  {
+   "key": "4400:3",
+   "art": 4400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "그 해당 사실을 알게 된 경우에는 지체 없이 이를 연금관리단에 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4400:4",
+   "art": 4400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "다음 각 호의 어느 하나에 해당하게 되었을 때에 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4400:4",
+   "art": 4400,
+   "para": 4,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "연금관리단",
+   "quote": "형사재판이 진행 중인 경우에는 그 남은 금액을 지급하지 않는다",
+   "targets": []
+  },
+  {
+   "key": "4400:5",
+   "art": 4400,
+   "para": 5,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "지급정지 후 잔여금 지급 청구자",
+   "quote": "퇴직급여잔여금 또는 퇴직수당잔여금청구서에 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4400:6",
+   "art": 4400,
+   "para": 6,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "지급정지 잔여금 이자",
+   "quote": "\"대통령령으로 정하는 이자\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4402:1",
+   "art": 4402,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "직원 또는 전 직원의 유족",
+   "quote": "유족급여의 제한을 연금관리단에 신청할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     2700,
+     6
+    ]
+   ]
+  },
+  {
+   "key": "4402:1",
+   "art": 4402,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족급여제한 신청자",
+   "quote": "급여제한 신청서에 다음 각 호의 서류를 첨부하여 제출해야 한다",
+   "targets": []
+  },
+  {
+   "key": "4402:2",
+   "art": 4402,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "급여제한심의대상자에게 그 사실을 알리고",
+   "targets": []
+  },
+  {
+   "key": "4402:2",
+   "art": 4402,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "서류를 제출받아 사실관계를 조사ㆍ확인해야 한다",
+   "targets": []
+  },
+  {
+   "key": "4402:3",
+   "art": 4402,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "급여심사이사회의 심의를 거쳐 급여제한 여부와 감액비율을 결정한다",
+   "targets": []
+  },
+  {
+   "key": "4402:4",
+   "art": 4402,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "유족급여를 산정하여 지급한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2503,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4402:4",
+   "art": 4402,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "급여 제한 미지급분",
+   "quote": "지급하지 않은 급여액은 다음 각 호의 구분에 따라 지급한다",
+   "targets": []
+  },
+  {
+   "key": "4402:5",
+   "art": 4402,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "별표 4에서 정한 사항을 고려해야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:1",
+   "art": 4500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "연금 지급정지 기준액",
+   "quote": "전년도 5월에 산정된 금액을 기준으로 해당 연도 1월부터 12월까지 적용한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2702,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4500:2",
+   "art": 4500,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "전액 출자ㆍ출연 기관",
+   "quote": "인사혁신처장이 관보에 고시하는 기관으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2702,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4500:3",
+   "art": 4500,
+   "para": 3,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "소득월액",
+   "quote": "소득이 있는 업무에 종사하였던 월수로 나눈 금액을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2702,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "퇴직연금ㆍ조기퇴직연금 또는 비업무상 장해연금",
+   "targets": [],
+   "act_refs": [
+    [
+     2702,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "정지액 산정",
+   "quote": "전년도 평균연금월액을 적용하여 우선 정지금액을 산정하고",
+   "targets": []
+  },
+  {
+   "key": "4500:4",
+   "art": 4500,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "제4항에 따라 과세표준 확정신고가 있은 후에 정산한다",
+   "targets": []
+  },
+  {
+   "key": "4500:5",
+   "art": 4500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "국가기관 등으로부터 제공받은 자료에 근거하여 해당 연도 퇴직연금등의 지급을 정지한다",
+   "targets": [],
+   "act_refs": [
+    [
+     1900,
+     3
+    ],
+    [
+     2702,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "4500:5",
+   "art": 4500,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "전년도 또는 전전년도 소득금액을 기준으로 퇴직연금등의 지급을 정지한다",
+   "targets": []
+  },
+  {
+   "key": "4500:6",
+   "art": 4500,
+   "para": 6,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "그 정산차액을 다음 달 이후의 퇴직연금 등을 지급할 때에 가감한다",
+   "targets": []
+  },
+  {
+   "key": "4500:6",
+   "art": 4500,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "과세표준 확정신고가 있기 전에 연금지급정지액을 조정할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "4500:7",
+   "art": 4500,
+   "para": 7,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금수급자",
+   "quote": "확인을 받아 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "4500:8",
+   "art": 4500,
+   "para": 8,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "소득 없는 연금수급자의 정산차액",
+   "quote": "해당 연금월액의 100분의 20의 범위에서 정산차액을 공제한다",
+   "targets": []
+  },
+  {
+   "key": "4600:0",
+   "art": 4600,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "유족연금 수급권 관련 장애 상태",
+   "quote": "\"대통령령으로 정하는 정도의 장애 상태\"란",
+   "targets": [],
+   "act_refs": [
+    [
+     2704,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4700:1",
+   "art": 4700,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "유족연금수급권 상실 증명자",
+   "quote": "유족연금수급권의 상실에 대한 사실의 증명은 다음 각 호의 방법으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2704,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4700:2",
+   "art": 4700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "유족연금수급권 상실 신고자",
+   "quote": "그 사유가 발생한 날부터 15일 이내에 그 사실을 연금관리단에 신고하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2704,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4800:0",
+   "art": 4800,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "동순위 또는 차순위 유족",
+   "quote": "유족연금수급권 이전신청서에 다음 각 호의 서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     2704,
+     2
+    ],
+    [
+     200,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "4900:1",
+   "art": 4900,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "급여 유예금의 이자율",
+   "quote": "\"대통령령으로 정하는 이자율\"이란",
+   "targets": [],
+   "act_refs": [
+    [
+     2800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "4900:2",
+   "art": 4900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "급여 유예금의 이자액",
+   "quote": "연단위로 그 이자를 유예금에 산입하여 그 후의 이자액을 계산한다",
+   "targets": []
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "급여 환수금",
+   "quote": "환수하여야 할 급여액과 이에 가산할 이자ㆍ연체이자 및 환수비용은 다음 각 호와 같다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "환수금 이자 계산기간",
+   "quote": "급여를 받은 날의 다음 날부터 환수할 급여액과 이자",
+   "targets": []
+  },
+  {
+   "key": "5000:1",
+   "art": 5000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "환수금 연체이자의 계산기간",
+   "quote": "연체이자 계산기간은 납부기한의 다음 날부터 낸 날까지로 한다",
+   "targets": []
+  },
+  {
+   "key": "5000:2",
+   "art": 5000,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "급여 수령자 또는 소속 국장",
+   "quote": "지체 없이 이를 연금관리단에 보고하거나 통보하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "지체 없이 이를 조사하여 급여를 받았던 사람에게는 환수금 반납고지서를 송부하고",
+   "targets": []
+  },
+  {
+   "key": "5000:3",
+   "art": 5000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "소속 국장 및 관할우체국장에게는 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5000:4",
+   "art": 5000,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "반납고지서 수령인",
+   "quote": "반납고지서를 받은 날부터 30일 이내에 이를 납부하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5000:4",
+   "art": 5000,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "분할납부 승인을 받은 자",
+   "quote": "다음 각 호의 구분에 따른 범위에서 매월 분할납부할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:5",
+   "art": 5000,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "분할납부액",
+   "quote": "분할납부 횟수에 따라 원리금을 균등하게 나눈 금액으로 하며",
+   "targets": []
+  },
+  {
+   "key": "5000:5",
+   "art": 5000,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "분할납부 이자",
+   "quote": "분할납부기간 동안 내야 할 환수금에 제1항에 따른 이자율을 적용한 이자를 가산한다",
+   "targets": []
+  },
+  {
+   "key": "5000:5",
+   "art": 5000,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "소속 국장ㆍ연금관리단 착오 등 환수 대상자",
+   "quote": "착오나 누락으로 급여액을 환수하는 경우에는 이자를 가산하지 아니한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5000:6",
+   "art": 5000,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "분할납부 승인을 취소하고 환수금과 연체이자를 한꺼번에 환수할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5000:7",
+   "art": 5000,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "국세체납처분의 예에 따라 이를 징수할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5000:8",
+   "art": 5000,
+   "para": 8,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "환수금의 다음 납부 시에 이를 가감하여 정산처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5100:1",
+   "art": 5100,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "기간을 정하여 독촉장을 발부하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "5100:2",
+   "art": 5100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "독촉장",
+   "quote": "강제징수를 할 수 있다는 뜻을 분명히 밝혀야 한다",
+   "targets": []
+  },
+  {
+   "key": "5100:3",
+   "art": 5100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "과학기술정보통신부장관에게 체납처분승인신청서를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5100:4",
+   "art": 5100,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "과학기술정보통신부장관",
+   "quote": "그 승인여부를 결정하여 연금관리단에 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5100:5",
+   "art": 5100,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단 임직원",
+   "quote": "체납처분승인서 및 신분증을 이해관계인에게 제시하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5200:1",
+   "art": 5200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "결손처분은 다음 각 호의 경우에 할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     3000,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5200:2",
+   "art": 5200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT2",
+   "subject": "연금관리단",
+   "quote": "과학기술정보통신부장관의 승인을 받아야 한다",
+   "targets": []
+  },
+  {
+   "key": "5300:1",
+   "art": 5300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "개인부담금 및 피지정인부담금",
+   "quote": "각각 기준소득월액의 1,000분의 70에 해당하는 금액으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "5300:2",
+   "art": 5300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "부담금 끝수처리",
+   "quote": "부담금의 끝수처리는 「국고금관리법」에 따른다",
+   "targets": []
+  },
+  {
+   "key": "5300:3",
+   "art": 5300,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "제17조제2항에 따라 따로 지정된 자에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:1",
+   "art": 5400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "매월 직원에게 지급하는 보수에서 징수하되",
+   "targets": []
+  },
+  {
+   "key": "5400:1",
+   "art": 5400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "소속 국장",
+   "quote": "보수지급일부터 5일 이내에 연금관리단에 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:2",
+   "art": 5400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "해당 월의 보수를 받지 못한 직원",
+   "quote": "보수지급일까지 개인부담금을 소속 국장에게 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:2",
+   "art": 5400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "소속 국장",
+   "quote": "그 납부받은 날부터 5일 이내에 이를 연금관리단에 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:3",
+   "art": 5400,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "그 납입금과 함께 납입보고서를 연금관리단에 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:4",
+   "art": 5400,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "퇴직한 달에 다시 임용된 직원 및 피지정인",
+   "quote": "그 달의 개인부담금 및 피지정인부담금을 각각 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "5400:4",
+   "art": 5400,
+   "para": 4,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "재직기간을 합산받은 사람",
+   "quote": "재직기간을 합산받은 경우에는 그러하지 아니하다",
+   "targets": [],
+   "act_refs": [
+    [
+     3400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "5400:5",
+   "art": 5400,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "부담금의 다음 납부 시에 이를 가감하여 정산처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "무보수 휴직 직원",
+   "quote": "휴직기간 동안 부담금을 내지 아니하며",
+   "targets": []
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "해당 월분의 부담금과 같은 금액의 부담금을 따로 징수하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5500:1",
+   "art": 5500,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER2",
+   "subject": "무보수 휴직 직원",
+   "quote": "휴직기간에도 그 기간에 해당하는 부담금을 매월 낼 수 있다",
+   "targets": []
+  },
+  {
+   "key": "5500:2",
+   "art": 5500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT5",
+   "subject": "퇴직ㆍ사망한 직원의 부담금 납부자",
+   "quote": "법 제33조의2제1항 후단을 준용하여 정산납부하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3302,
+     1
+    ]
+   ],
+   "note": "모법의 개인부담금 정산납부 절차를 준용한다."
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "미납ㆍ과납 부담금",
+   "quote": "징수하거나 반환하는 달의 개인부담금의 금액을 기준으로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5600:0",
+   "art": 5600,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "차기 징수ㆍ급여 지급 시 조정",
+   "quote": "부담금 징수 시 또는 급여 지급 시에 가감할 경우에도 또한 같다",
+   "targets": [
+    [
+     5600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "5700:1",
+   "art": 5700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "및 10월 31일까지 연금관리단에 납입하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3300,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "5700:2",
+   "art": 5700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "산정한 추산금을 과학기술정보통신부장관에게 미리 통보해야 한다",
+   "targets": []
+  },
+  {
+   "key": "5700:2",
+   "art": 5700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "이 경우 전년도의 과부족액을 같이 통보해야 한다",
+   "targets": []
+  },
+  {
+   "key": "5700:3",
+   "art": 5700,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "다음 연도 1월 31일까지 정산하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5700:4",
+   "art": 5700,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "정산하지 아니한 금액은 이자를 가산하여 정산한다",
+   "targets": []
+  },
+  {
+   "key": "5700:4",
+   "art": 5700,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "지연 정산 이자",
+   "quote": "가장 높은 금리로 하되, 회계연도마다 복리로 계산한다",
+   "targets": []
+  },
+  {
+   "key": "5800:1",
+   "art": 5800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "피지정인부담금의 소요액을 매년 예산에 계상(計上)하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3300,
+     4
+    ]
+   ]
+  },
+  {
+   "key": "5800:2",
+   "art": 5800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "매 분기가 시작되는 달 말일까지 피지정인에게 지급하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "5900:0",
+   "art": 5900,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "재직기간에 포함하는 복무기간",
+   "quote": "\"대통령령으로 정하는 복무기간\"이란 다음 각 호의 복무기간을 말한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3400,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6000:0",
+   "art": 6000,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지방우정청장ㆍ관할우체국장ㆍ소속 국장",
+   "quote": "지체 없이 그 사실을 연금관리단에 통보하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3400,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "재직기간 합산 신청자",
+   "quote": "재직기간 합산신청서를 소속 국장에게 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     1
+    ],
+    [
+     3402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6100:1",
+   "art": 6100,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER3",
+   "subject": "퇴직급여 청구 없이 재임용된 직원 및 소속 국장",
+   "quote": "재직기간 합산신청서의 제출을 갈음할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6100:2",
+   "art": 6100,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "그 신청서를 7일 이내에 연금관리단에 이송하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6100:3",
+   "art": 6100,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "재직기간의 합산인정 여부를 결정하여 신청인 및 소속 국장에게 그 사실을 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "재직기간 합산 승인자",
+   "quote": "합산을 인정받은 날이 속하는 달의 다음 달에 연금관리단에 내야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6200:1",
+   "art": 6200,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT4",
+   "subject": "반납금 분할납부자",
+   "quote": "매월 보수 수령 시에 소속 국장에게 내거나 그 달의 말일까지 연금관리단에 내야 한다",
+   "targets": []
+  },
+  {
+   "key": "6200:2",
+   "art": 6200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "반납금 분할납부자",
+   "quote": "다음 각 호에 따른 횟수의 범위에서 합산을 받은 사람이 원하는 바에 따른다",
+   "targets": []
+  },
+  {
+   "key": "6200:3",
+   "art": 6200,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "미납된 반납금을 공제하고 급여를 지급할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6300:1",
+   "art": 6300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "반납금 산정 시 가산 이자",
+   "quote": "연단위로 그 이자를 그 급여액에 산입하여 그 후의 이자액을 계산한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "6300:1",
+   "art": 6300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "분할납부 반납금 산정",
+   "quote": "분할납부의 횟수에 따라 원리금을 균등하게 나눈 금액으로 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6300:2",
+   "art": 6300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "반납금 이자",
+   "quote": "정기예금이자율 중 가장 높은 이자율을 적용하여 계산한다",
+   "targets": []
+  },
+  {
+   "key": "6300:3",
+   "art": 6300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "분할납부 반납금 이자",
+   "quote": "가장 높은 이자율로 하되, 분할납부 중의 이자율과 재직기간 합산을 인정할 때의 이자율의 차이가 2퍼센트 이상인 경우에는 그 증가 또는 감소된 이자율을 적용하여 반납금을 다시 산정한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6300:3",
+   "art": 6300,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH5",
+   "subject": "분할납부 반납금의 재산정",
+   "quote": "다시 2퍼센트 이상 증감이 있는 경우에도 또한 같다",
+   "targets": [
+    [
+     6300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "6300:4",
+   "art": 6300,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "반납금 연체이자",
+   "quote": "정기예금금리 중 가장 높은 금리의 2배에 해당하는 금리로 한다",
+   "targets": []
+  },
+  {
+   "key": "6300:5",
+   "art": 6300,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "반납금의 다음 납부 시에 이를 가감하여 정산처리하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6400:1",
+   "art": 6400,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "임용 전 군복무기간 산입 신청자",
+   "quote": "복무기간 산입신청서를 소속 국장에게 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3402,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "6400:1",
+   "art": 6400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "소속 국장",
+   "quote": "7일 이내에 관할우체국장을 거쳐 연금관리단에 이를 제출하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6400:2",
+   "art": 6400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "산입인정 여부를 신청인, 소속 국장 및 관할우체국장에게 통보하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6500:0",
+   "art": 6500,
+   "para": 0,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "급여심사 청구자",
+   "quote": "심사에 필요한 증명서류를 첨부하여 연금관리단에 제출하여야 한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "6600:1",
+   "art": 6600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "급여심사이사회",
+   "quote": "공무원인 이사 중 연장자가 이를 소집하고, 그 의장이 된다",
+   "targets": []
+  },
+  {
+   "key": "6600:2",
+   "art": 6600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "급여심사이사회",
+   "quote": "재적이사 과반수의 출석으로 개의(開議)하고, 출석이사 과반수의 찬성으로 의결한다",
+   "targets": []
+  },
+  {
+   "key": "6600:3",
+   "art": 6600,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "급여심사이사회 이사장",
+   "quote": "급여심사이사회의 회의에서 이사장은 의결권이 없다",
+   "targets": []
+  },
+  {
+   "key": "6700:1",
+   "art": 6700,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "기간을 정하여 청구인 또는 이사장에게 보완을 요구할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6700:2",
+   "art": 6700,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "급여심사이사회",
+   "quote": "급여심사를 할 수 없을 때에는 그 청구를 기각할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6800:1",
+   "art": 6800,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "그에 관련되는 직원과 그 밖의 관계인에게 이를 통지하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6800:1",
+   "art": 6800,
+   "para": 1,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "통지 받은 직원 및 관계인",
+   "quote": "급여심사이사회에서 해당 사건에 대한 의견을 진술할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6800:2",
+   "art": 6800,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "급여심사이사회",
+   "quote": "보고 또는 의견을 진술하게 하거나 출석을 요구하여 질문할 수 있다",
+   "targets": []
+  },
+  {
+   "key": "6900:1",
+   "art": 6900,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "급여심사이사회",
+   "quote": "심사의 결정은 문서로 하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "6900:2",
+   "art": 6900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "심사 결정서",
+   "quote": "결정서에는 주문과 이유를 적고",
+   "targets": []
+  },
+  {
+   "key": "6900:2",
+   "art": 6900,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "급여심사이사회 이사장 및 참석 이사",
+   "quote": "이사장 및 회의에 참석한 이사가 서명하거나 도장을 찍은 후 그 등본을 청구인과 그 밖의 관계인에게 송달하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7000:0",
+   "art": 7000,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH2",
+   "subject": "급여심사 결정",
+   "quote": "청구인에게 그 결정서 등본이 송달된 날부터 그 효력을 발생한다",
+   "targets": []
+  },
+  {
+   "key": "7100:0",
+   "art": 7100,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "연금관리단",
+   "quote": "회의에 출석한 관계인에게 실비를 보상하여야 한다",
+   "targets": []
+  },
+  {
+   "key": "7200:0",
+   "art": 7200,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "연금관리단",
+   "quote": "규정의 시행에 필요한 서식은 연금관리단이 정한다",
+   "targets": []
+  },
+  {
+   "key": "7300:1",
+   "art": 7300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "다음 각 호의 권한을 우정사업본부장에게 위임한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3602,
+     0
+    ],
+    [
+     700,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1500,
+     4
+    ],
+    [
+     1602,
+     2
+    ],
+    [
+     1603,
+     0
+    ],
+    [
+     1605,
+     2
+    ],
+    [
+     1606,
+     0
+    ],
+    [
+     2102,
+     0
+    ],
+    [
+     2200,
+     0
+    ],
+    [
+     2800,
+     0
+    ],
+    [
+     3000,
+     2
+    ],
+    [
+     3700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "7300:2",
+   "art": 7300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관",
+   "quote": "다음 각 호의 권한을 지방우정청장에게 위임한다",
+   "targets": [],
+   "act_refs": [
+    [
+     3602,
+     0
+    ],
+    [
+     300,
+     1
+    ],
+    [
+     300,
+     3
+    ],
+    [
+     400,
+     0
+    ],
+    [
+     1300,
+     0
+    ],
+    [
+     1500,
+     1
+    ],
+    [
+     1500,
+     3
+    ],
+    [
+     1502,
+     0
+    ],
+    [
+     2502,
+     9
+    ]
+   ]
+  },
+  {
+   "key": "7400:1",
+   "art": 7400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "과학기술정보통신부장관 및 수임자",
+   "quote": "주민등록번호가 포함된 자료를 처리할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     302,
+     0
+    ],
+    [
+     500,
+     0
+    ],
+    [
+     800,
+     0
+    ],
+    [
+     1604,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "7400:2",
+   "art": 7400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "연금관리단",
+   "quote": "외국인등록번호가 포함된 자료를 처리할 수 있다",
+   "targets": [],
+   "act_refs": [
+    [
+     2000,
+     0
+    ],
+    [
+     2400,
+     0
+    ],
+    [
+     3300,
+     0
+    ]
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "key": "1900:2",
+   "family": "reference",
+   "quote": "제9조제13항에 따른 증권시장에 상장된 주식",
+   "note": "인용된 자본시장법 제9조제13항은 '주선인'을 정의하고, 증권시장의 정의는 같은 법 제8조의2제4항제1호에 있다."
+  },
+  {
+   "key": "4500:4",
+   "family": "reference",
+   "quote": "제4항에 따라 과세표준 확정신고가 있은 후에 정산한다",
+   "note": "제45조제4항의 '제4항에 따라'는 정산을 규정하는 항 자신을 가리킨다. 과세표준 확정신고 후 연금지급정지액 확정ㆍ차액 정산의 방법은 같은 조 제6항에 있다."
+  },
+  {
+   "key": "6100:1",
+   "family": "wording",
+   "quote": "퇴직급여액 이자(이하 \"반납금\"이라 한다)",
+   "note": "이 영은 '퇴직급여액 이자'를 반납금으로 약칭하나, 법 제34조의2제2항은 퇴직급여에 이자를 더한 금액을 반환하게 하고 같은 조 제3항도 '퇴직급여액과 이자'를 반납금으로 정의한다."
+  },
+  {
+   "key": "6100:2",
+   "family": "logic",
+   "quote": "그 신청서를 7일 이내에 연금관리단에 이송하여야 한다",
+   "note": "법 제34조의2제1항은 신청서가 소속 국장과 관할우체국장을 모두 거치도록 하지만, 이 영 제61조제2항은 소속 국장이 연금관리단에 이송한다고만 적는다. 같은 영 제64조제1항의 복무기간 산입 절차는 '관할우체국장을 거쳐'를 명시한다."
+  },
+  {
+   "key": "7300:2",
+   "family": "logic",
+   "quote": "제5조제2항에 따른 세부기준의 결정",
+   "note": "제73조제1항제13호는 제5조제2항의 별정우체국 지정 세부기준 제정 권한을 우정사업본부장에게 위임하지만, 제73조제2항제8호는 같은 제5조제2항의 세부기준 결정 권한을 지방우정청장에게도 위임한다. 적용 범위를 나누는 문언은 두 호에 없다."
+  }
+ ],
+ "guide": "docs/NORM_GUIDE.md"
+}
