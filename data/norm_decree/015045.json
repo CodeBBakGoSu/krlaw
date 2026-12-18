@@ -1,0 +1,35 @@
+{
+ "act_id": "015045",
+ "act_name": "염업조합법 시행규칙",
+ "reader": "dot-d6",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "규칙",
+   "quote": "제1조(목적) 이 규칙은 「염업조합법」 및 같은 법 시행령에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:0",
+   "art": 200,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "업무정지의 세부기준",
+   "quote": "제2조(업무정지의 세부기준) 「염업조합법」 제51조제2항에 따른 업무정지의 세부기준은 별표와 같다.",
+   "targets": [],
+   "act_refs": [
+    [
+     5100,
+     2
+    ]
+   ]
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}
