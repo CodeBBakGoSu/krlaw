@@ -8,6 +8,10 @@ Candidates (python3 scripts/decree_check.py --candidates): results/verify/decree
                                      or that is deleted
   unfilled     G<act>:<art>          an act article delegates to 대통령령 ("대통령령으로 정하…", found by a pattern: a
                                      candidate only) and no norm of its 시행령 names that article in act_refs
+  Sentences of one unit citing the same ref share one candidate; their quotes are listed in "quotes".
+  act_ref/decree_ref candidates often come from a mis-encoded act_ref in the Norm layer, not from the decree: if the
+  decree text cites a provision that exists, the verdict is excluded with a note saying the Norm entry was wrong.
+  act_refs/decree_refs with art < 100 are rejected by scripts/norm_validate.py (제n조 -> n*100).
 Scripts only find candidates; each one is read twice before anything is published (AGENTS.md).
 
 Assignment (python3 scripts/decree_check.py --assign): results/verify/decree/assign.json
@@ -90,7 +94,17 @@ def parents():
 
 def write_candidates():
     up, decree_of = parents()
-    out, cache = [], {}
+    out, cache, by_id = [], {}, {}
+
+    def add(c):
+        """One candidate per (decree, unit, ref): sentences of one unit citing the same ref share it."""
+        if c["id"] in by_id:
+            q = by_id[c["id"]].setdefault("quotes", [by_id[c["id"]]["quote"]])
+            if c["quote"] not in q:
+                q.append(c["quote"])
+            return
+        by_id[c["id"]] = c
+        out.append(c)
 
     def live(lid):
         if lid not in cache:
@@ -114,14 +128,14 @@ def write_candidates():
                 if kind == "시행령":
                     cited[aid].add(art)
                 if aid and not resolves((art, para), *live(aid)):
-                    out.append({"id": f"A{did}:{n['key']}:{art}:{para}", "source": "act_ref", **base, "key": n["key"],
-                                "ref": art_str(art, para), "quote": n.get("quote", "")})
+                    add({"id": f"A{did}:{n['key']}:{art}:{para}", "source": "act_ref", **base, "key": n["key"],
+                         "ref": art_str(art, para), "quote": n.get("quote", "")})
             sid = decree_of.get(aid)
             for art, para in n.get("decree_refs", []):
                 if sid and (ND / f"{sid}.json").exists() and not resolves((art, para), *live(sid)):
-                    out.append({"id": f"V{did}:{n['key']}:{art}:{para}", "source": "decree_ref", **base,
-                                "decree_of_act": sid, "key": n["key"], "ref": art_str(art, para),
-                                "quote": n.get("quote", "")})
+                    add({"id": f"V{did}:{n['key']}:{art}:{para}", "source": "decree_ref", **base,
+                         "decree_of_act": sid, "key": n["key"], "ref": art_str(art, para),
+                         "quote": n.get("quote", "")})
     for aid, sid in sorted(decree_of.items()):
         if sid not in done or not (ROOT / "data" / "api" / f"{aid}.json").exists():
             continue

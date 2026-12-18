@@ -80,9 +80,13 @@ def validate(lid: str, path: Path | None = None, lo: int = 0, hi: int = 10**9, s
                 errs.append(f"norm[{i}] {k} rule {r} is {rules[r]}, not {n.get('kind')}")
             if n.get("kind") == "penalty" and not n.get("targets"):
                 errs.append(f"norm[{i}] {k} penalty without targets")
-        for t in n.get("targets", []) + n.get("act_refs", []) + n.get("decree_refs", []):
-            if not (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t)):
-                errs.append(f"norm[{i}] {k} bad target/act_ref {t}")
+        for f in ("targets", "act_refs", "decree_refs"):
+            for t in n.get(f, []):
+                if not (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t)):
+                    errs.append(f"norm[{i}] {k} bad {f} {t}")
+                # 제1조 is 100; art 0 is only the whole text of an act without articles.
+                elif t[1] < 0 or (t[0] < 100 and not (f == "targets" and t[0] == 0 and "0:0" in us)):
+                    errs.append(f"norm[{i}] {k} {f} {t} is not an article (제n조 -> n*100)")
         seen.add(k)
     for k, u in us.items():
         if not u["deleted"] and k not in seen:
