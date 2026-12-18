@@ -1,0 +1,255 @@
+{
+ "act_id": "012157",
+ "act_name": "고려인동포 합법적 체류자격 취득 및 정착 지원을 위한 특별법 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "고려인동포 합법적 체류자격·정착 지원 특별법 시행령",
+   "quote": "제1조(목적) 이 영은 「고려인동포 합법적 체류자격 취득 및 정착 지원을 위한 특별법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "고려인동포 관련 단체",
+   "quote": "다음 각 호의 서류를 첨부하여 재외동포청장에게 제출하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국외 고려인동포 관련 단체",
+   "quote": "재외공관장\"이라 한다)을 거쳐 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대한민국 재외공관장",
+   "quote": "사업의 타당성 등에 대한 검토 의견을 첨부하여 재외동포청장에게 송부하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재외동포청장",
+   "quote": "사항을 종합적으로 고려하여 지원 여부를 결정한다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재외동포청장",
+   "quote": "다른 중앙행정기관에서 시행하고 있는 사업과 중복되지 아니하도록 하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재외동포청장",
+   "quote": "관계 기관 또는 전문가의 의견을 들을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재외동포청장",
+   "quote": "그 밖에 필요한 사항 등을 지원 대상 단체에 알려야 하며",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재외동포청장",
+   "quote": "지원금을 재외공관장을 통하여 지급하거나 직접 단체에 지급한다.",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지원금을 받은 단체",
+   "quote": "별도의 계정(計定)을 설정하여 관리하여야 하고",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "지원금을 받은 단체",
+   "quote": "지원받은 목적 외의 용도로 사용해서는 아니 된다.",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지원금을 받은 단체",
+   "quote": "사업이 끝난 후 30일 이내에 다음 각 호의 사항이 포함된 사업결과 보고서를 재외동포청장에게 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국외 고려인동포 관련 단체",
+   "quote": "관할 재외공관장을 거쳐 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "대한민국 재외공관장",
+   "quote": "사업결과 보고서에 대한 검토 의견을 첨부하여 재외동포청장에게 송부하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "500:3",
+   "art": 500,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재외동포청장",
+   "quote": "해당 단체의 사업에 대하여 평가를 한다.",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재외동포청장",
+   "quote": "관련 서류와 장부의 제출 요구 등 필요한 지시를 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "500:4",
+   "art": 500,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "재외동포청장",
+   "quote": "재외공관장으로 하여금 필요한 지시를 하게 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "사업계획을 변경하려는 단체",
+   "quote": "자금 조달 계획서를 포함한다)를 재외동포청장에게 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국외 고려인동포 관련 단체",
+   "quote": "관할 재외공관장을 거쳐 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "재외동포청장",
+   "quote": "제3조에 따라 지원 여부를 다시 결정하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "지원금 수령·지급 통지 단체",
+   "quote": "재외동포청장에게 지체 없이 알려야 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "국외 고려인동포 관련 단체",
+   "quote": "관할 재외공관장을 거쳐 알려야 한다.",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "재외동포청장",
+   "quote": "지원금의 전부 또는 일부의 지급을 정지하거나 지급한 지원금의 전부 또는 일부를 환수할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "700:0",
+   "art": 700,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "재외동포청장",
+   "quote": "지급된 지원금 전부에 이자를 붙여 환수하여야 한다.",
+   "targets": []
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}

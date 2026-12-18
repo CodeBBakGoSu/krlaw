@@ -1,0 +1,568 @@
+{
+ "act_id": "011307",
+ "act_name": "범죄피해자보호기금법 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "범죄피해자보호기금법 시행령",
+   "quote": "제1조(목적) 이 영은 「범죄피해자보호기금법」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "범죄피해자보호기금 벌금 전입비율",
+   "quote": "\"대통령령으로 정한 비율\"이란 100분의 8을 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     400,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "국가",
+   "quote": "대위하여 취득한 구상금의 전액을 범죄피해자보호기금(이하 \"기금\"이라 한다)에 납입하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "300:1",
+   "art": 300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH8",
+   "subject": "법무부장관이 작성하는 다음 연도 기금운용계획안",
+   "quote": "범죄피해자 보호ㆍ지원에 관한 기본계획에 부합하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "300:2",
+   "art": 300,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "다음 연도 기금운용계획안을 매년 5월 31일까지 심의하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "300:3",
+   "art": 300,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "범죄피해자보호위원회의 의견을 들을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "400:1",
+   "art": 400,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "다음 각 호의 방법으로 운용할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "400:2",
+   "art": 400,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "법무부장관",
+   "quote": "기금의 관리ㆍ운영에 필요한 사항은 법무부장관이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "기금 용도 중 피해자 보호·지원",
+   "quote": "다음 각 호의 어느 하나를 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "기금 용도인 대통령령 지정 사업·활동",
+   "quote": "다음 각 호의 어느 하나를 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "법무부장관이 심의회의 심의를 거쳐 정한 사업이나 활동",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "기금 지원 신청인",
+   "quote": "매년 3월 31일까지 다음 회계연도의 기금지원 신청서를 법무부장관에게 제출하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "심사보고서를 제출하게 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "600:3",
+   "art": 600,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "심의회의 심의를 거쳐 기금지원에 관한 사항을 결정한다.",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기금 지원을 받은 자",
+   "quote": "매년 1월 31까지 그 전년도 기금사용에 대한 결산보고서를 법무부장관에게 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "기금 지원을 받은 자",
+   "quote": "30일 이내에 기금사용에 대한 결산보고서를 법무부장관에게 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "700:3",
+   "art": 700,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "기금사용의 현황 및 결과를 소명할 자료의 제출을 요구할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "800:0",
+   "art": 800,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF1",
+   "subject": "기금운용심의회 추가 심의사항",
+   "quote": "제6조에 따른 기금의 지원에 관한 사항을 말한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     700,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "위원장 1명을 포함한 15명 이내의 위원으로 구성한다.",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "심의회 위원장은 법무부차관이 되고",
+   "targets": []
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "법무부장관",
+   "quote": "다음 각 호의 사람 중에서 법무부장관이 임명하거나 위촉한다.",
+   "targets": []
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위촉된 민간 심의회 위원",
+   "quote": "임기는 2년으로 하되, 한 번만 연임할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "법무부장관",
+   "quote": "해당 위원을 해촉하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "1000:1",
+   "art": 1000,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회 위원",
+   "quote": "해당 안건의 심의에서 제척(除斥)된다.",
+   "targets": []
+  },
+  {
+   "key": "1000:2",
+   "art": 1000,
+   "para": 2,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "심의 안건 당사자",
+   "quote": "심의회 위원장에게 기피 신청을 할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "기피 신청이 이유가 있다고 인정할 때에는 인용결정을 하여야 하며",
+   "targets": []
+  },
+  {
+   "key": "1000:3",
+   "art": 1000,
+   "para": 3,
+   "kind": "prohibition",
+   "rule": "PRH1",
+   "subject": "기피 결정된 심의회 위원",
+   "quote": "그 사항의 심의에 관여하지 못한다.",
+   "targets": []
+  },
+  {
+   "key": "1000:4",
+   "art": 1000,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "심의를 지연시킬 목적으로 하는 것이 분명한 경우에는 결정으로 기각한다.",
+   "targets": []
+  },
+  {
+   "key": "1000:5",
+   "art": 1000,
+   "para": 5,
+   "kind": "permission",
+   "rule": "PER1",
+   "subject": "범죄피해자보호기금운용심의회 위원",
+   "quote": "위원장의 허가를 받아 회피할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "1100:1",
+   "art": 1100,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "심의회를 대표하고, 심의회의 사무를 총괄한다.",
+   "targets": []
+  },
+  {
+   "key": "1100:2",
+   "art": 1100,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장이 지명한 위원",
+   "quote": "위원장이 지명한 위원이 그 직무를 대행한다.",
+   "targets": []
+  },
+  {
+   "key": "1200:1",
+   "art": 1200,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "심의회의 회의는 위원장이 소집하며, 그 의장이 된다.",
+   "targets": []
+  },
+  {
+   "key": "1200:2",
+   "art": 1200,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "재적위원 과반수의 출석으로 개의(開議)하고, 출석위원 과반수의 찬성으로 의결한다.",
+   "targets": []
+  },
+  {
+   "key": "1300:1",
+   "art": 1300,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "심의회 위원장이 지명하는 간사 1명을 둔다.",
+   "targets": []
+  },
+  {
+   "key": "1300:2",
+   "art": 1300,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "범죄피해자보호기금운용심의회 간사",
+   "quote": "위원장의 명을 받아 심의회의 사무를 처리한다.",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "범죄피해자보호기금운용심의회",
+   "quote": "예산의 범위에서 수당을 지급할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "1400:0",
+   "art": 1400,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "소관 업무 관련 참석 공무원 위원",
+   "quote": "공무원인 위원이 그 소관 업무와 직접 관련되어 참석한 경우에는 그러하지 아니하다.",
+   "targets": []
+  },
+  {
+   "key": "1500:0",
+   "art": 1500,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "범죄피해자보호기금운용심의회 위원장",
+   "quote": "심의회의 의결을 거쳐 위원장이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "1600:0",
+   "art": 1600,
+   "para": 0,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법무부장관",
+   "quote": "수입계정과 지출계정으로 구분하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     800,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1700:1",
+   "art": 1700,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법무부장관",
+   "quote": "재정경제부장관, 감사원장 및 한국은행 총재에게 알려야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     900,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1700:2",
+   "art": 1700,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기금계정 재원 수납자",
+   "quote": "즉시 그 납입서를 기금수입징수관에게 송부하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     400,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "법무부장관",
+   "quote": "기한을 정하여 지원받은 기금 전부의 반환을 명하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1800:1",
+   "art": 1800,
+   "para": 1,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "지원받은 기금 일부 반환 예외",
+   "quote": "그 부분을 제외한 나머지에 대해서만 반환하게 할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1400,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1800:2",
+   "art": 1800,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "법무부장관",
+   "quote": "더 이상 계속할 수 없는 사유가 발생한 경우에는 기금 지원을 중단하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "1800:3",
+   "art": 1800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "법무부장관",
+   "quote": "자료제출 요구에 따르지 않을 경우 기금 지원을 중단할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "1800:4",
+   "art": 1800,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "법무부장관",
+   "quote": "미리 지급한 기금이 있을 때에는 기한을 정하여 반환을 명하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "1900:1",
+   "art": 1900,
+   "para": 1,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기금수입징수관과 기금재무관",
+   "quote": "기금의 수입ㆍ지출에 관한 총괄사항과 기금지출원인행위에 관한 사항을 기록하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "1900:2",
+   "art": 1900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT3",
+   "subject": "기금출납공무원",
+   "quote": "기금출납부를 작성하여 갖추어 두고, 기금의 출납상황을 기록하여야 한다.",
+   "targets": []
+  }
+ ],
+ "observations": [
+  {
+   "key": "700:1",
+   "family": "wording",
+   "quote": "매년 1월 31까지 그 전년도 기금사용에 대한 결산보고서",
+   "note": "매년 결산보고서 제출기한에서 날짜 단위인 ‘일’이 빠졌다. 같은 영은 신청 기한을 ‘3월 31일까지’로 쓴다."
+  }
+ ],
+ "guide": "docs/NORM_GUIDE.md"
+}

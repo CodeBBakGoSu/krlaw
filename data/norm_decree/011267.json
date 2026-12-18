@@ -1,0 +1,455 @@
+{
+ "act_id": "011267",
+ "act_name": "노사관계 발전 지원에 관한 법률 시행령",
+ "reader": "dot-d5",
+ "norms": [
+  {
+   "key": "100:0",
+   "art": 100,
+   "para": 0,
+   "kind": "other",
+   "rule": "OTH1",
+   "subject": "노사관계 발전 지원법 시행령",
+   "quote": "제1조(목적) 이 영은 「노사관계 발전 지원에 관한 법률」에서 위임된 사항과 그 시행에 필요한 사항을 규정함을 목적으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "200:1",
+   "art": 200,
+   "para": 1,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "지역노사민정협의회(이하 \"협의회\"라 한다)를 둘 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "200:2",
+   "art": 200,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지역노사민정협의회",
+   "quote": "위원장을 포함한 30명 이내의 위원으로 구성한다.",
+   "targets": []
+  },
+  {
+   "key": "200:3",
+   "art": 200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "해당 지방자치단체의 장",
+   "quote": "협의회의 위원장은 해당 지방자치단체의 장이 된다.",
+   "targets": []
+  },
+  {
+   "key": "200:3",
+   "art": 200,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "협의회에서 호선하는 주민·전문가 대표 위원",
+   "quote": "해당 지방자치단체의 장과 공동으로 위원장이 될 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "200:4",
+   "art": 200,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "지방자치단체의 장",
+   "quote": "사람 중에서 지방자치단체의 장이 위촉한다.",
+   "targets": []
+  },
+  {
+   "key": "200:5",
+   "art": 200,
+   "para": 5,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "지역노사민정협의회",
+   "quote": "다음 각 호의 사항을 심의한다.",
+   "targets": []
+  },
+  {
+   "key": "200:5",
+   "art": 200,
+   "para": 5,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "기심의된 지역노사민정협의회 심의사항",
+   "quote": "협의회는 해당 사항에 대하여 심의하지 아니할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "200:6",
+   "art": 200,
+   "para": 6,
+   "kind": "procedure",
+   "rule": "PRO1",
+   "subject": "지방자치단체 조례",
+   "quote": "설치ㆍ구성 등에 필요한 사항은 지방자치단체의 조례로 정한다.",
+   "targets": []
+  },
+  {
+   "key": "300:0",
+   "art": 300,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관과 지방자치단체의 장",
+   "quote": "필요한 경비를 예산의 범위에서 지원할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     1
+    ],
+    [
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "400:0",
+   "art": 400,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "고용노동부장관",
+   "quote": "사용 범위 등에 관하여 필요한 사항은 고용노동부장관이 정한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     300,
+     3
+    ]
+   ]
+  },
+  {
+   "key": "500:1",
+   "art": 500,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회",
+   "quote": "위원장 1명을 포함한 15명 이내의 위원으로 구성한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     500,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회 위원",
+   "quote": "위원회의 위원장은 위원 중에서 호선(互選)하며",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관",
+   "quote": "사람 중에서 고용노동부장관이 위촉하거나 임명한다.",
+   "targets": []
+  },
+  {
+   "key": "500:2",
+   "art": 500,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "근로자 대표위원 및 사용자 대표위원",
+   "quote": "근로자를 대표하는 위원과 사용자를 대표하는 위원은 같은 수로 한다.",
+   "targets": []
+  },
+  {
+   "key": "600:1",
+   "art": 600,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회 위원장",
+   "quote": "위원회를 대표하고, 위원회의 업무를 총괄한다.",
+   "targets": []
+  },
+  {
+   "key": "600:2",
+   "art": 600,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "위원장이 지명한 위원",
+   "quote": "위원장이 지명하는 위원이 그 직무를 대행한다.",
+   "targets": []
+  },
+  {
+   "key": "700:1",
+   "art": 700,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "근로자·사용자 대표 및 전문가 위원",
+   "quote": "제5조제2항제1호부터 제3호까지의 위원의 임기는 2년으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "700:2",
+   "art": 700,
+   "para": 2,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회 보궐위원",
+   "quote": "보궐위원의 임기는 전임자 임기의 남은 기간으로 한다.",
+   "targets": []
+  },
+  {
+   "key": "800:1",
+   "art": 800,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회 위원장",
+   "quote": "위원회의 회의를 소집하고, 그 의장이 된다.",
+   "targets": []
+  },
+  {
+   "key": "800:2",
+   "art": 800,
+   "para": 2,
+   "kind": "procedure",
+   "rule": "PRO3",
+   "subject": "노사관계발전위원회",
+   "quote": "재적위원 과반수의 출석으로 개의(開議)하고, 출석위원 과반수의 찬성으로 의결한다.",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회",
+   "quote": "그 사무 처리를 위하여 간사 1명을 두며",
+   "targets": []
+  },
+  {
+   "key": "800:3",
+   "art": 800,
+   "para": 3,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관",
+   "quote": "3급 또는 4급 공무원 중에서 고용노동부장관이 지명한다.",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "other",
+   "rule": "OTH3",
+   "subject": "노사관계발전위원회",
+   "quote": "3명 이내의 비상근(非常勤) 조사ㆍ연구위원을 둘 수 있으며",
+   "targets": []
+  },
+  {
+   "key": "800:4",
+   "art": 800,
+   "para": 4,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관",
+   "quote": "학식과 경험이 풍부한 사람 중에서 고용노동부장관이 위촉한다.",
+   "targets": []
+  },
+  {
+   "key": "800:5",
+   "art": 800,
+   "para": 5,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "노사관계발전위원회",
+   "quote": "자료의 제출을 요청하거나 관계 공무원 또는 전문가 등을 출석시켜 의견을 들을 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "800:6",
+   "art": 800,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "노사관계발전위원회",
+   "quote": "예산의 범위에서 수당과 여비를 지급할 수 있다.",
+   "targets": []
+  },
+  {
+   "key": "800:6",
+   "art": 800,
+   "para": 6,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "소관 업무 관련 출석·의견 제출 공무원 위원",
+   "quote": "수당과 여비를 지급하지 아니한다.",
+   "targets": []
+  },
+  {
+   "key": "800:7",
+   "art": 800,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW3",
+   "subject": "노사관계발전위원회 위원장",
+   "quote": "위원회의 의결을 거쳐 위원장이 정한다.",
+   "targets": []
+  },
+  {
+   "key": "900:1",
+   "art": 900,
+   "para": 1,
+   "kind": "other",
+   "rule": "OTH4",
+   "subject": "노사발전재단의 사업연도",
+   "quote": "사업연도는 정부의 회계연도에 따른다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     1
+    ]
+   ]
+  },
+  {
+   "key": "900:2",
+   "art": 900,
+   "para": 2,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노사발전재단",
+   "quote": "이사회의 의결을 거쳐 12월 31일까지 고용노동부장관에게 제출하여야 한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "900:3",
+   "art": 900,
+   "para": 3,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노사발전재단",
+   "quote": "이사회의 의결을 거쳐 고용노동부장관에게 그 내용을 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "900:4",
+   "art": 900,
+   "para": 4,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노사발전재단",
+   "quote": "2월 말일까지 고용노동부장관에게 제출하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "900:5",
+   "art": 900,
+   "para": 5,
+   "kind": "duty",
+   "rule": "DUT1",
+   "subject": "노사발전재단",
+   "quote": "그 변제기간이 1년 이내인 것을 제외하고는 고용노동부장관에게 보고하여야 한다.",
+   "targets": []
+  },
+  {
+   "key": "900:6",
+   "art": 900,
+   "para": 6,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관",
+   "quote": "소속 공무원으로 하여금 재단의 장부, 서류를 검사하게 할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     5
+    ]
+   ]
+  },
+  {
+   "key": "900:7",
+   "art": 900,
+   "para": 7,
+   "kind": "power",
+   "rule": "POW2",
+   "subject": "고용노동부장관",
+   "quote": "위반 사항의 시정에 필요한 기간을 정하여 그 시정을 명할 수 있다.",
+   "targets": [],
+   "act_refs": [
+    [
+     600,
+     5
+    ],
+    [
+     600,
+     2
+    ]
+   ]
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "power",
+   "rule": "POW1",
+   "subject": "고용노동부장관",
+   "quote": "관리ㆍ감독 권한을 지방고용노동관서의 장에게 위임한다.",
+   "targets": [],
+   "act_refs": [
+    [
+     1000,
+     0
+    ],
+    [
+     900,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "1000:0",
+   "art": 1000,
+   "para": 0,
+   "kind": "definition",
+   "rule": "DEF2",
+   "subject": "노동단체 등 관리·감독 위임 예외",
+   "quote": "둘 이상의 지방고용노동관서의 관할구역에 걸치는 경우는 그러하지 아니하다.",
+   "targets": []
+  }
+ ],
+ "observations": [],
+ "guide": "docs/NORM_GUIDE.md"
+}
