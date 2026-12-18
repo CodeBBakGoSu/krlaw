@@ -330,8 +330,8 @@
    "key": "306:3",
    "art": 306,
    "para": 3,
-   "kind": "other",
-   "rule": "OTH4",
+   "kind": "procedure",
+   "rule": "PRO3",
    "subject": "인가 심사기간 불산입",
    "quote": "이 경우 보완에 소요된 기간은 제2항에 따른 기간에 산입하지 아니한다. <개정 2017.7.26>",
    "targets": [
