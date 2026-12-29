@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>법령 지도 · KrLaw</title>
+<meta name="description" content="대한민국 법률과 시행령, 시행규칙의 관계를 마인드맵과 관계망, 목록으로 살펴봅니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="mappage">
+<nav class="top"><div class="wrap">
+  <a class="name" href="./">KrLaw</a>
+  <a href="about.html">법을 코드로 읽기</a>
+  <a href="lean.html">왜 Lean인가</a>
+  <a href="map.html" aria-current="page">법령 지도</a>
+  <a href="explore.html">오류 찾아보기</a>
+  <a href="method.html">방법과 한계</a>
+  <a class="end" href="https://github.com/CodeBBakGoSu/krlaw">GitHub</a>
+  <a class="star" href="https://github.com/CodeBBakGoSu/krlaw" title="GitHub에서 Star 누르기"><span aria-hidden="true">★</span> Star<span class="stars" hidden></span></a>
+</div></nav>
+
+<header class="page"><div class="wrap">
+  <h1>법령 지도</h1>
+  <p class="lede">마인드맵은 분야에서 법률, 장, 조문, 시행령 조문으로 펼쳐집니다. 관계망은 어떤 법령이 서로 인용하는지 보여 줍니다.</p>
+</div></header>
+
+<section id="map" ><div class="wrap">
+  <div class="maptools">
+    <div class="mapsearch">
+      <input id="mapq" class="search" type="search" placeholder="법령 이름, 예: 농지법, 근로기준법 시행령" aria-label="법령 찾기" autocomplete="off"
+        role="combobox" aria-expanded="false" aria-controls="mapres" aria-autocomplete="list">
+      <ul id="mapres" role="listbox" aria-label="찾은 법령" hidden></ul>
+    </div>
+    <div class="filters">
+      <div class="fgroup" id="mapview"><span>보기</span><button type="button" class="tog" data-v="mind" aria-pressed="true">마인드맵</button><button type="button" class="tog" data-v="graph" aria-pressed="false">관계망</button><button type="button" class="tog" data-v="list" aria-pressed="false">목록</button></div>
+      <div class="fgroup" id="mapkind"><span>법령</span><button type="button" class="tog" data-v="" aria-pressed="true">전체</button><button type="button" class="tog" data-v="법률" aria-pressed="false">법률</button><button type="button" class="tog" data-v="시행령" aria-pressed="false">시행령</button><button type="button" class="tog" data-v="시행규칙" aria-pressed="false">시행규칙</button></div>
+      <div class="fgroup" id="mapgroup"><span>묶음</span><button type="button" class="tog" data-v="field" aria-pressed="true">분야</button><button type="button" class="tog" data-v="dept" aria-pressed="false">소관 부처</button></div>
+    </div>
+  </div>
+  <div class="mapbar"><div id="mapcrumb"></div><div id="mapdocs"></div></div>
+  <div class="mapbox">
+    <div id="mapcanvas" tabindex="-1"><p class="empty">법령 지도를 불러오고 있습니다.</p></div>
+    <aside id="mapdetail" aria-live="polite"></aside>
+  </div>
+  <p class="small mapnote">인용은 「법령 이름」과 조문 번호를 함께 적은 곳만 셌습니다. 하위 조문 연결은 시행령·시행규칙이 법률의 어느 조문을 채우거나 인용하는지 읽어 기록한 것이고,
+  규칙의 종류는 <a href="https://github.com/CodeBBakGoSu/krlaw/blob/main/docs/NORM_GUIDE.md">Norm 분류 기준</a>을 따릅니다. 분야는 법제처 분류입니다.</p>
+</div></section>
+
+<footer><div class="wrap">
+  KrLaw, 기준일 2026년 12월 10일. 법률 자문이 아닙니다. 효력이 있는 본문은 관보와 국가법령정보센터 원문입니다.
+</div></footer>
+<script src="assets/site.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/lawmap.js"></script>
+</body>
+</html>

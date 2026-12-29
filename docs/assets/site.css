@@ -284,3 +284,150 @@ nav.top a.star:hover{border-color:var(--ink);color:var(--ink)}
 nav.top a.star:active{background:var(--wash)}
 nav.top a.star span[aria-hidden]{color:var(--pen)}
 nav.top a.star .stars{font-weight:400;color:var(--muted);padding-left:8px;border-left:1px solid var(--rule);font-variant-numeric:tabular-nums}
+
+/* ---------- law map (map.html) ---------- */
+.mappage .wrap{max-width:1480px}
+.mappage header.page{padding:40px 0 28px;border-bottom:0}
+.mappage header.page h1{margin-bottom:10px}
+#map{padding-bottom:72px}
+.mapsearch{position:relative}
+#mapres{position:absolute;z-index:6;left:0;right:0;top:100%;margin:4px 0 0;padding:4px 0;list-style:none;background:var(--sheet);border:1px solid var(--ink);border-radius:4px;max-height:360px;overflow:auto}
+#mapres li{display:flex;justify-content:space-between;gap:16px;padding:9px 16px;cursor:pointer;line-height:1.5}
+#mapres li small{color:var(--muted);white-space:nowrap}
+#mapres li:hover,#mapres li[aria-selected="true"]{background:var(--wash)}
+#mapres li.none{color:var(--muted);cursor:default;background:none}
+.fgroup[hidden]{display:none}
+.mapbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;margin:18px 0 10px;min-height:44px}
+#mapcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;color:var(--muted);font-size:15px}
+#mapcrumb b{font-family:var(--serif);font-size:17px;color:var(--ink)}
+#mapcrumb button{font:inherit;border:0;background:none;padding:0;min-height:44px;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+#mapcrumb button:hover{text-decoration-color:var(--pen)}
+#mapdocs{display:flex;gap:6px}
+.mapbox{display:grid;grid-template-columns:minmax(0,1fr) 320px;border:1px solid var(--rule);border-radius:4px;background:var(--paper)}
+.mapbox{--h:max(600px,calc(100vh - 130px))}
+#mapcanvas{position:relative;height:var(--h);overflow:auto;overscroll-behavior:contain;outline:none}
+#mapcanvas .empty{padding:48px 24px}
+#mapdetail{height:var(--h);overflow:auto;border-left:1px solid var(--rule);padding:22px 20px;font-size:14px;line-height:1.65;background:var(--sheet)}
+#mapdetail h3{font-family:var(--serif);font-size:18px;line-height:1.5;margin:0 0 10px;overflow-wrap:anywhere}
+#mapdetail h4{font-size:13px;margin:22px 0 6px;color:var(--muted);font-weight:400}
+#mapdetail p{margin:0 0 10px}
+#mapdetail .small{font-size:13px}
+.mapnote{margin:14px 0 0}
+.facts{display:grid;grid-template-columns:56px 1fr;gap:3px 10px;margin:0 0 12px}
+.facts dt{color:var(--muted)} .facts dd{margin:0}
+.bars{display:grid;grid-template-columns:32px 1fr;gap:4px 10px;margin:0}
+.bars dd{margin:0;display:flex;align-items:center;gap:8px;padding-right:46px}
+.bars dd span{height:8px;background:var(--pencil);min-width:2px;flex:none}
+.bars dd b{font-weight:400;font-variant-numeric:tabular-nums;margin-right:-46px}
+.pairs,.faults{list-style:none;margin:0;padding:0}
+.pairs li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--rule)}
+.pairs li > span:last-child:not(:first-child){white-space:nowrap;color:var(--muted)}
+.faults li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.faults p{color:var(--text-2);margin:4px 0 0!important;font-size:13px}
+.ln{font:inherit;text-align:left;border:0;background:none;padding:0;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.ln:hover{text-decoration-color:var(--pen)}
+.ln small{color:var(--muted)}
+.act{display:inline-flex;align-items:center;text-decoration:none;font:inherit;font-size:13px;min-height:36px;padding:0 12px;border:1px solid var(--ink);border-radius:3px;background:var(--sheet);color:var(--ink);cursor:pointer}
+.act:hover{background:var(--ink);color:var(--on-ink)}
+.only{font:inherit;font-size:13px;min-height:32px;margin-left:10px;padding:2px 10px;border:1px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--on-ink);cursor:pointer}
+
+.mind{position:relative}
+.mind svg{position:absolute;inset:0}
+.mind svg path{fill:none;stroke:var(--pencil);stroke-opacity:.55}
+.mind svg path.off{stroke-dasharray:3 3}
+.mind svg marker path{fill:var(--pencil);stroke:none}
+.mind svg text{font-size:11px;fill:var(--muted);text-anchor:middle;paint-order:stroke;stroke:var(--paper);stroke-width:4px}
+.mn{position:absolute;display:flex;align-items:center;gap:6px;height:30px;padding:0 9px;font:inherit;font-size:13px;line-height:1;text-align:left;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:3px;cursor:pointer}
+.mn span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.5}
+.mn i{font-style:normal;font-size:11px;color:var(--muted);white-space:nowrap}
+.mn b{font-size:12px;color:var(--pen);font-variant-numeric:tabular-nums}
+.mn em{font-style:normal;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.mn:hover{border-color:var(--ink)}
+.mn.root{background:var(--ink);border-color:var(--ink);color:var(--on-ink);font-family:var(--serif);font-weight:800;font-size:14px}
+.mn.root b{color:var(--code-key)}
+.mn.sel,.mn[aria-expanded="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.mn.off{color:var(--muted)}
+.mn.plus{border-style:dashed;color:var(--muted)}
+.mn.kin{background:var(--wash)}
+.star .cap{position:absolute;top:12px;margin:0;font-size:13px}
+.star .cap b{color:var(--ink)}
+.star .cap.l{left:12px} .star .cap.r{right:12px}
+.ring{display:block;margin:0 auto}
+.ring path{fill:none;stroke:var(--pencil);stroke-opacity:.28}
+.ring g{cursor:pointer;outline:none}
+.ring rect{fill:transparent}
+.ring circle{fill:var(--ink)}
+.ring text{font-size:12px;fill:var(--ink)}
+.ring g:focus-visible rect{stroke:var(--pen);stroke-width:1.5}
+.ring.hot path{stroke-opacity:.08}
+.ring.hot path.on{stroke:var(--pen);stroke-opacity:.6}
+.ring.hot g:not(.on) text{fill:var(--pencil)}
+
+.maplist{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;line-height:1.5}
+.maplist th,.maplist td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
+.maplist thead th{position:sticky;top:0;z-index:1;background:var(--paper);font-weight:400;font-size:13px;color:var(--muted);border-bottom-color:var(--ink);white-space:nowrap}
+.maplist .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.maplist .n.c{color:var(--pen);font-weight:700}
+.maplist td:not(:first-child){color:var(--text-2);font-size:13px}
+.maplist td.n.c:not(:first-child){color:var(--pen)}
+.maplist button:not(.more){font:inherit;text-align:left;border:0;background:none;padding:0;color:var(--ink);cursor:pointer}
+.maplist tr:hover button{text-decoration:underline;text-decoration-color:var(--pen);text-underline-offset:3px}
+.maplist tr.sel td{background:var(--wash)}
+.maplist tr.ch th{font-family:var(--serif);font-weight:800;padding-top:20px}
+.maplist tr.l3 th,.maplist tr.l4 th{font-size:13px;padding-top:12px}
+#mapmore{margin:20px 12px}
+
+@media (max-width:860px){
+  .mapbox{grid-template-columns:minmax(0,1fr)}
+  #mapcanvas{height:480px}
+  #mapdetail{height:auto;max-height:440px;border-left:0;border-top:1px solid var(--rule)}
+  .maplist th:nth-child(3),.maplist td:nth-child(3){display:none}
+}
+
+/* ---------- by law and Lean (explore.html) ---------- */
+.jump{margin:24px 0 0;display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+#explore,#types,#leanproofs{scroll-margin-top:50px}
+#explore{padding-top:72px;border-top:0}
+.toplaws[hidden]{display:none}
+#lawhead{padding:28px 0 8px}
+#lawhead h2{margin:10px 0 12px;font-size:clamp(24px,2.6vw,34px);overflow-wrap:anywhere}
+.answer{font-size:18px;margin:0 0 18px;max-width:var(--col);color:var(--text-2)}
+.answer b{color:var(--pen)}
+.kinds{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.kindhead{font-family:var(--serif);font-size:22px;margin:40px 0 0;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.sort{margin-left:14px}
+.sort button{font:inherit;border:0;background:none;color:var(--muted);min-height:44px;padding:0 8px;cursor:pointer}
+.sort button[aria-pressed="true"]{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+table.laws{border-collapse:collapse;width:100%;font-size:15px}
+.laws th{text-align:left;font-weight:400;font-size:13px;color:var(--muted);padding:8px 16px 10px 0;border-bottom:1px solid var(--ink);white-space:nowrap}
+.laws td{padding:12px 16px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.laws td:nth-child(2){color:var(--text-2);font-size:14px}
+.laws .n{text-align:right;white-space:nowrap;padding-right:0;padding-left:16px;font-variant-numeric:tabular-nums}
+.laws td.n.c{color:var(--pen);font-weight:700}
+.laws button{font:inherit;font-family:var(--serif);font-weight:800;font-size:16px;line-height:1.5;text-align:left;border:0;background:none;padding:0;color:var(--ink);cursor:pointer}
+.laws tr:hover button{color:var(--pen)}
+.lean summary{color:var(--ink);font-weight:700}
+.lean p{margin:12px 0}
+.lean h4{font-size:13px;font-weight:400;color:var(--muted);margin:18px 0 6px}
+.lean pre.code{margin:0;max-height:440px;overflow:auto;font-size:12.5px}
+#formulas > div{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) auto;gap:10px 28px;align-items:center;padding:16px 0;border-top:1px solid var(--rule)}
+#formulas > div:last-child{border-bottom:1px solid var(--rule)}
+#formulas .name{margin:0;font-size:15px}
+#formulas .name b{display:block;font-family:var(--serif)}
+#formulas pre.code,.lean h4:first-of-type + pre.code{white-space:pre-wrap;overflow-wrap:anywhere}
+#formulas pre.code{margin:0;padding:12px 16px;max-width:none;font-size:12.5px}
+@media (max-width:860px){
+  .item{grid-template-columns:minmax(0,1fr);scroll-margin-top:70px}
+  #explore .controls{position:static}
+  .item code{overflow-wrap:anywhere}
+  .sort{margin-left:-8px;display:block}
+  #formulas > div{grid-template-columns:minmax(0,1fr)}
+  #formulas .act{justify-self:start}
+  .laws thead{display:none}
+  .laws tr{display:flex;flex-wrap:wrap;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+  .laws td{border:0;padding:0}
+  .laws td:nth-child(-n+2){flex:1 0 100%}
+  .laws td.n{padding:0}
+  .laws td.n::before{content:attr(data-l) " ";font-size:12px;font-weight:400;color:var(--muted)}
+}

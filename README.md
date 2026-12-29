@@ -351,6 +351,8 @@ Norm 층을 법률 1,732건 전부(헌법 포함)로 넓히면서 관찰이 모�
 | `scripts/gen_lean.py`, `gen_norm.py`, `gen_logic.py` | Lean 생성 |
 | `scripts/build_results.py`, `build_confirmed_md.py` | 오류 표, 확인된 오류 목록(`CONFIRMED_ERRORS.md`) 생성 |
 | `scripts/build_site.py`, `docs/` | GitHub Pages 사이트와 그 데이터(`docs/data/`) |
+| `scripts/build_lean.py` | 오류 찾아보기에 보이는 Lean 공식과 증명(`docs/data/lean.json`). `.lean` 파일에서 그대로 뽑습니다. `build_site.py`와 `build_map.py` 다음에 실행합니다 |
+| `scripts/build_map.py` | 사이트 법령 지도의 데이터(`docs/data/map.json`, `docs/data/laws/`). `data/api`, `data/decree`, `data/norm`, `data/norm_decree`가 있어야 합니다 |
 
 부호화: `제n조의m`은 `n*100+m`, 항 `①`은 1입니다. Lean core만 쓰고 `sorry`와 `native_decide`는 쓰지 않습니다.
 
